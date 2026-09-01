@@ -80,15 +80,17 @@ Pages.home = function (query) {
 /* ================= STORES DIRECTORY ================= */
 Pages.stores = function (query) {
   mapState.query = query.get('q') || '';
-  setPageMeta(`All Mumbai Wedding-Shopping Stores (${STORES.length})`, `Browse all ${STORES.length} real Mumbai wedding-shopping stores — bridal, designer and jewellery boutiques, each with address, hours and public ratings.`);
-  renderDirectory({ title: 'All stores', eyebrow: 'Mumbai wedding shopping' });
+  setPageMeta(`${STORES.length} Real Wedding-Shopping Stores in Mumbai (Bombay), Mapped`, `${STORES.length} real Bombay (Mumbai) wedding-shopping stores, mapped — bridal, designer and jewellery boutiques, each with address, hours and public ratings.`);
+  renderDirectory({ title: `All ${STORES.length} stores`, eyebrow: 'Bombay (Mumbai) wedding shopping' });
 };
+const TITLE_LABEL = { markets: 'Market' };
 Pages.category = function (categoryKey, query) {
   mapState.primary = PRIMARY_CATEGORIES.some(c => c.key === categoryKey) ? categoryKey : 'all';
   const label = (PRIMARY_CATEGORIES.find(c => c.key === categoryKey) || {}).label || categoryKey;
+  const titleLabel = TITLE_LABEL[categoryKey] || label;
   const count = filteredStores().length;
-  setPageMeta(`${label} Wedding Shopping in Mumbai (${count} Stores)`, `${count} real ${label.toLowerCase()} stores for Mumbai wedding shopping, mapped with address, hours and public ratings.`);
-  renderDirectory({ title: label, eyebrow: 'Category' });
+  setPageMeta(`${count} Real ${titleLabel} Stores in Mumbai (Bombay)`, `${count} real ${label.toLowerCase()} stores for Bombay (Mumbai) wedding shopping, mapped with address, hours and public ratings.`);
+  renderDirectory({ title: `${count} ${titleLabel} Stores`, eyebrow: 'Category' });
 };
 
 function renderDirectory({ title, eyebrow }) {

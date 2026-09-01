@@ -324,28 +324,32 @@ function formatDate(iso) {
   const canonical = `${BASE_URL}/stores`;
   write('stores/index.html', page({
     routeClass: 'route-stores',
-    title: `All Bombay (Mumbai) Wedding-Shopping Stores (${STORES.length}) | Mandap`,
-    description: `Browse all ${STORES.length} real Bombay (Mumbai) wedding-shopping stores on Mandap — bridal, designer and jewellery boutiques across Bandra, Lower Parel, Kalbadevi, Fort and more, each with address, hours and public ratings.`,
+    title: `${STORES.length} Real Wedding-Shopping Stores in Mumbai (Bombay), Mapped | Mandap`,
+    description: `${STORES.length} real Bombay (Mumbai) wedding-shopping stores, mapped — bridal, designer and jewellery boutiques across Bandra, Lower Parel, Kalbadevi, Fort and more, each with address, hours and public ratings.`,
     canonical,
-    extraLd: [breadcrumbLd([{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Stores', url: canonical }]), itemListLd(canonical, 'All Mumbai wedding-shopping stores', STORES)],
-    bodyHtml: directoryHtml(STORES, { title: 'All stores', eyebrow: 'Mumbai wedding shopping', intro: `Real Mumbai wedding-shopping listings, supplied and parsed from public search data — see each store's page for sourcing notes.` }),
+    extraLd: [breadcrumbLd([{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Stores', url: canonical }]), itemListLd(canonical, 'All Bombay (Mumbai) wedding-shopping stores', STORES)],
+    bodyHtml: directoryHtml(STORES, { title: `All ${STORES.length} stores`, eyebrow: 'Bombay (Mumbai) wedding shopping', intro: `Real Mumbai wedding-shopping listings, supplied and parsed from public search data — see each store's page for sourcing notes.` }),
   }));
   sitemapUrls.push({ loc: canonical, priority: '0.9', changefreq: 'weekly' });
 }
 
 // category pages (skip categories with 0 stores -- no thin/empty pages indexed)
+// "Markets" is already plural as a category label, so "Real Markets Stores" reads oddly --
+// singularize just for title/H1 copy where it's paired with "Stores".
+const TITLE_LABEL = { markets: 'Market' };
 for (const c of PRIMARY_CATEGORIES) {
   if (c.key === 'all') continue;
   const list = STORES.filter(s => (s.categories || []).includes(c.key) || (s.tags || []).includes(c.key));
   if (!list.length) continue;
+  const titleLabel = TITLE_LABEL[c.key] || c.label;
   const canonical = `${BASE_URL}/categories/${c.key}`;
   write(`categories/${c.key}/index.html`, page({
     routeClass: 'route-category',
-    title: `${c.label} Wedding Shopping in Mumbai (${list.length} Stores) | Mandap`,
-    description: `${list.length} real ${c.label.toLowerCase()} stores for Mumbai wedding shopping, mapped with address, hours and public ratings.`,
+    title: `${list.length} Real ${titleLabel} Stores in Mumbai (Bombay) | Mandap`,
+    description: `${list.length} real ${c.label.toLowerCase()} stores for Bombay (Mumbai) wedding shopping, mapped with address, hours and public ratings.`,
     canonical,
-    extraLd: [breadcrumbLd([{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Stores', url: `${BASE_URL}/stores` }, { name: c.label, url: canonical }]), itemListLd(canonical, `${c.label} wedding shopping in Mumbai`, list)],
-    bodyHtml: directoryHtml(list, { title: `${c.label} shopping`, eyebrow: 'Category', intro: `${c.label} stores from Mandap's real Mumbai wedding-shopping directory.` }),
+    extraLd: [breadcrumbLd([{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Stores', url: `${BASE_URL}/stores` }, { name: c.label, url: canonical }]), itemListLd(canonical, `${c.label} wedding shopping in Bombay (Mumbai)`, list)],
+    bodyHtml: directoryHtml(list, { title: `${list.length} ${titleLabel} Stores`, eyebrow: 'Category', intro: `${c.label} stores from Mandap's real Bombay (Mumbai) wedding-shopping directory.` }),
   }));
   sitemapUrls.push({ loc: canonical, priority: '0.6', changefreq: 'monthly' });
 }
