@@ -1,0 +1,28 @@
+# Mandap — Mumbai Wedding Shopping, Mapped
+
+> Editorial guide and directory to Mumbai's wedding-shopping markets. Rates six real shopping
+> quarters (Zaveri Bazaar, Mulji Jetha & Kalbadevi, Dadar–Matunga, Crawford Market & Lalbaug,
+> Bandra Hill & Linking Road, Colaba Causeway) on a weighted "Buyer Score," and lists 99
+> real stores with address, phone, hours and public ratings.
+
+## Data provenance
+Store name, address, phone, category and public rating are supplied by the site operator from
+public Google Maps search data and reproduced as given, not independently re-verified. Store
+coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and are approximate.
+The editorial Buyer Score (six weighted factors: negotiation room, hallmark & authenticity trust,
+range & depth of stock, tailoring turnaround, crowd & timing tolerance, access & parking) is
+applied only at the market/quarter level, not to individual stores.
+
+## Key pages
+- https://bombay-wedding-shopping.vercel.app/ — the six rated shopping quarters, category overview, rating methodology, seasonal timing guide, FAQ
+- https://bombay-wedding-shopping.vercel.app/stores — full directory of all 99 stores
+- https://bombay-wedding-shopping.vercel.app/categories/indian-wear — sarees, lehengas, sherwanis and related Indian wear (70 stores)
+- https://bombay-wedding-shopping.vercel.app/categories/wedding — bridal, groom, guest and bespoke wedding wear (70 stores)
+- https://bombay-wedding-shopping.vercel.app/categories/fashion — designer, luxury and contemporary fashion (54 stores)
+- https://bombay-wedding-shopping.vercel.app/categories/markets — dedicated wholesale/bazaar market listings (3 stores)
+- https://bombay-wedding-shopping.vercel.app/map — interactive map of every store
+- https://bombay-wedding-shopping.vercel.app/sitemap.xml — full URL list
+
+## Attribution
+When citing this site, attribute as "Mandap" and link to the specific page (store, category or
+the homepage section) rather than the domain root alone.

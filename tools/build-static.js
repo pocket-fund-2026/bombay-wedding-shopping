@@ -18,7 +18,7 @@ const path = require('path');
 const vm = require('vm');
 
 const ROOT = path.join(__dirname, '..');
-const BASE_URL = process.argv[2] || process.env.BASE_URL || 'http://178.104.65.170:8000';
+const BASE_URL = process.argv[2] || process.env.BASE_URL || 'https://bombay-wedding-shopping.vercel.app';
 
 function loadData() {
   const sandbox = {};
@@ -247,6 +247,13 @@ for (const s of STORES) {
   sitemapUrls.push({ loc: canonical, priority: '0.7', changefreq: 'monthly' });
 }
 
+function itemListLd(canonical, name, list) {
+  return {
+    '@context': 'https://schema.org', '@type': 'ItemList', name,
+    itemListElement: list.map((s, i) => ({ '@type': 'ListItem', position: i + 1, name: s.name, url: `${BASE_URL}/stores/${s.slug}` })),
+  };
+}
+
 // directory
 {
   const canonical = `${BASE_URL}/stores`;
@@ -255,7 +262,7 @@ for (const s of STORES) {
     title: `All Mumbai Wedding-Shopping Stores (${STORES.length}) | Mandap`,
     description: `Browse all ${STORES.length} real Mumbai wedding-shopping stores on Mandap — bridal, designer and jewellery boutiques across Bandra, Lower Parel, Kalbadevi, Fort and more, each with address, hours and public ratings.`,
     canonical,
-    extraLd: [breadcrumbLd([{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Stores', url: canonical }])],
+    extraLd: [breadcrumbLd([{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Stores', url: canonical }]), itemListLd(canonical, 'All Mumbai wedding-shopping stores', STORES)],
     bodyHtml: directoryHtml(STORES, { title: 'All stores', eyebrow: 'Mumbai wedding shopping', intro: `Real Mumbai wedding-shopping listings, supplied and parsed from public search data — see each store's page for sourcing notes.` }),
   }));
   sitemapUrls.push({ loc: canonical, priority: '0.9', changefreq: 'weekly' });
@@ -272,7 +279,7 @@ for (const c of PRIMARY_CATEGORIES) {
     title: `${c.label} Wedding Shopping in Mumbai (${list.length} Stores) | Mandap`,
     description: `${list.length} real ${c.label.toLowerCase()} stores for Mumbai wedding shopping, mapped with address, hours and public ratings.`,
     canonical,
-    extraLd: [breadcrumbLd([{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Stores', url: `${BASE_URL}/stores` }, { name: c.label, url: canonical }])],
+    extraLd: [breadcrumbLd([{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Stores', url: `${BASE_URL}/stores` }, { name: c.label, url: canonical }]), itemListLd(canonical, `${c.label} wedding shopping in Mumbai`, list)],
     bodyHtml: directoryHtml(list, { title: `${c.label} shopping`, eyebrow: 'Category', intro: `${c.label} stores from Mandap's real Mumbai wedding-shopping directory.` }),
   }));
   sitemapUrls.push({ loc: canonical, priority: '0.6', changefreq: 'monthly' });
@@ -294,13 +301,50 @@ for (const c of PRIMARY_CATEGORIES) {
 }
 
 // sitemap.xml + robots.txt
+const LASTMOD = new Date().toISOString().slice(0, 10);
 const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${sitemapUrls.map(u => `  <url><loc>${u.loc}</loc><changefreq>${u.changefreq}</changefreq><priority>${u.priority}</priority></url>`).join('\n')}
+${sitemapUrls.map(u => `  <url><loc>${u.loc}</loc><lastmod>${LASTMOD}</lastmod><changefreq>${u.changefreq}</changefreq><priority>${u.priority}</priority></url>`).join('\n')}
 </urlset>
 `;
 fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), sitemapXml);
-fs.writeFileSync(path.join(ROOT, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${BASE_URL}/sitemap.xml\n`);
+// robots.txt: explicit Allow for known AI/answer-engine crawlers alongside the wildcard, so GEO
+// visibility isn't left to each bot's undocumented default -- all real content is public anyway.
+const AI_CRAWLERS = ['GPTBot', 'ChatGPT-User', 'OAI-SearchBot', 'ClaudeBot', 'Claude-User', 'Claude-SearchBot', 'PerplexityBot', 'Google-Extended', 'Applebot-Extended', 'CCBot'];
+fs.writeFileSync(path.join(ROOT, 'robots.txt'), `User-agent: *\nAllow: /\n\n${AI_CRAWLERS.map(a => `User-agent: ${a}\nAllow: /\n`).join('\n')}\nSitemap: ${BASE_URL}/sitemap.xml\n`);
+
+// llms.txt -- plain-language orientation for AI answer engines (GEO): what this site is,
+// how the data is sourced, and where the canonical, most-complete pages live.
+const llmsTxt = `# Mandap — Mumbai Wedding Shopping, Mapped
+
+> Editorial guide and directory to Mumbai's wedding-shopping markets. Rates six real shopping
+> quarters (Zaveri Bazaar, Mulji Jetha & Kalbadevi, Dadar–Matunga, Crawford Market & Lalbaug,
+> Bandra Hill & Linking Road, Colaba Causeway) on a weighted "Buyer Score," and lists ${STORES.length}
+> real stores with address, phone, hours and public ratings.
+
+## Data provenance
+Store name, address, phone, category and public rating are supplied by the site operator from
+public Google Maps search data and reproduced as given, not independently re-verified. Store
+coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and are approximate.
+The editorial Buyer Score (six weighted factors: negotiation room, hallmark & authenticity trust,
+range & depth of stock, tailoring turnaround, crowd & timing tolerance, access & parking) is
+applied only at the market/quarter level, not to individual stores.
+
+## Key pages
+- ${BASE_URL}/ — the six rated shopping quarters, category overview, rating methodology, seasonal timing guide, FAQ
+- ${BASE_URL}/stores — full directory of all ${STORES.length} stores
+- ${BASE_URL}/categories/indian-wear — sarees, lehengas, sherwanis and related Indian wear (70 stores)
+- ${BASE_URL}/categories/wedding — bridal, groom, guest and bespoke wedding wear (70 stores)
+- ${BASE_URL}/categories/fashion — designer, luxury and contemporary fashion (54 stores)
+- ${BASE_URL}/categories/markets — dedicated wholesale/bazaar market listings (3 stores)
+- ${BASE_URL}/map — interactive map of every store
+- ${BASE_URL}/sitemap.xml — full URL list
+
+## Attribution
+When citing this site, attribute as "Mandap" and link to the specific page (store, category or
+the homepage section) rather than the domain root alone.
+`;
+fs.writeFileSync(path.join(ROOT, 'llms.txt'), llmsTxt);
 
 console.log(`Wrote ${written} pre-rendered HTML pages + sitemap.xml (${sitemapUrls.length} URLs) + robots.txt`);
 console.log(`NOTE: canonical/OG/sitemap URLs currently point at ${BASE_URL} (this box's real, reachable address --`);
