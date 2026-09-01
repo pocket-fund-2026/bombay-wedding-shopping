@@ -88,6 +88,7 @@ const HEADER = `<header>
       <a href="/#areas" data-link>Markets</a>
       <a href="/#method" data-link>How we rate</a>
       <a href="/#season" data-link>Timing</a>
+      <a href="/#faq" data-link>FAQ</a>
     </nav>
   </div>
 </header>`;
@@ -100,6 +101,7 @@ const FOOTER = `<footer>
       <a href="/map" data-link>Map</a>
       <a href="/#areas" data-link>Markets</a>
       <a href="/#method" data-link>Method</a>
+      <a href="/#faq" data-link>FAQ</a>
     </div>
   </div>
 </footer>`;

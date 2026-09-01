@@ -123,11 +123,15 @@
     flex-shrink: 0;
   }
 
+  .nav-row { flex-shrink: 0; }
+  .wordmark { flex-shrink: 0; }
+
   nav.links {
     display: flex;
     gap: clamp(14px, 2.4vw, 28px);
     font-size: 0.86rem;
     font-weight: 500;
+    min-width: 0;
   }
   nav.links a {
     text-decoration: none;
@@ -135,6 +139,17 @@
     border-bottom: 1px solid transparent;
     padding-bottom: 2px;
     transition: color .15s, border-color .15s;
+    white-space: nowrap;
+  }
+  @media (max-width: 640px) {
+    nav.links {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      gap: 18px;
+      mask-image: linear-gradient(to right, transparent, #000 12px, #000 calc(100% - 4px), transparent);
+      scrollbar-width: none;
+    }
+    nav.links::-webkit-scrollbar { display: none; }
   }
   nav.links a:hover, nav.links a:focus-visible {
     color: var(--maroon);
@@ -637,6 +652,16 @@
   .dir-row-name:hover { color: var(--mx-gold); }
   .dir-row-meta { font-size: 0.78rem; color: var(--mx-ivory-dim); margin-top: 2px; }
   .dir-row-rate { font-size: 0.82rem; color: var(--mx-gold); white-space: nowrap; }
+  @media (max-width: 560px) {
+    .dir-row {
+      grid-template-columns: 1fr auto;
+      grid-template-areas: "main main" "rate btn";
+      row-gap: 10px;
+    }
+    .dir-row-main { grid-area: main; }
+    .dir-row-rate { grid-area: rate; }
+    .mx-iconbtn { grid-area: btn; justify-self: end; }
+  }
 
   /* ---------- /stores/[slug] : store page ---------- */
   .store-page { background: var(--mx-bg); color: var(--mx-ivory); min-height: 100vh; padding: 40px 0 80px; }
