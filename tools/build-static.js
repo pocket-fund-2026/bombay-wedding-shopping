@@ -23,12 +23,12 @@ const BASE_URL = process.argv[2] || process.env.BASE_URL || 'https://bombay-wedd
 function loadData() {
   const sandbox = {};
   vm.createContext(sandbox);
-  for (const f of ['data/areas.js', 'data/categories.js', 'data/stores.js']) {
+  for (const f of ['data/areas.js', 'data/categories.js', 'data/stores.js', 'data/blog.js']) {
     vm.runInContext(fs.readFileSync(path.join(ROOT, f), 'utf8'), sandbox, { filename: f });
   }
   // top-level `const` in a vm script doesn't attach to the context object -- pull the
   // known names out explicitly via one more statement evaluated in the same context.
-  const names = ['AREAS', 'REGIONS', 'PRIMARY_CATEGORIES', 'SECONDARY_CATEGORIES', 'FILTER_DRAWER', 'STORES'];
+  const names = ['AREAS', 'REGIONS', 'PRIMARY_CATEGORIES', 'SECONDARY_CATEGORIES', 'FILTER_DRAWER', 'STORES', 'BLOG_POSTS'];
   return vm.runInContext(`({ ${names.join(', ')} })`, sandbox, { filename: 'extract' });
 }
 
@@ -44,7 +44,7 @@ function esc(str) {
 function escAttr(str) { return esc(str).replace(/\n/g, ' '); }
 function truncate(str, n) { return str.length > n ? str.slice(0, n - 1).trimEnd() + '…' : str; }
 
-const { AREAS, REGIONS, PRIMARY_CATEGORIES, STORES } = loadData();
+const { AREAS, REGIONS, PRIMARY_CATEGORIES, STORES, BLOG_POSTS } = loadData();
 const REGION_LABEL = Object.fromEntries(REGIONS.map(r => [r.key, r.label]));
 
 const SCHEMA_TYPE_BY_TAG = [
@@ -89,6 +89,7 @@ const HEADER = `<header>
       <a href="/#method" data-link>How we rate</a>
       <a href="/#season" data-link>Timing</a>
       <a href="/#faq" data-link>FAQ</a>
+      <a href="/blog" data-link>Blog</a>
     </nav>
   </div>
 </header>`;
@@ -102,6 +103,7 @@ const FOOTER = `<footer>
       <a href="/#areas" data-link>Markets</a>
       <a href="/#method" data-link>Method</a>
       <a href="/#faq" data-link>FAQ</a>
+      <a href="/blog" data-link>Blog</a>
     </div>
   </div>
 </footer>`;
@@ -109,6 +111,7 @@ const FOOTER = `<footer>
 const SCRIPTS = `<script src="/data/areas.js"></script>
 <script src="/data/categories.js"></script>
 <script src="/data/stores.js"></script>
+<script src="/data/blog.js"></script>
 <script src="/js/app.js"></script>
 <script src="/js/router.js"></script>`;
 
@@ -262,6 +265,60 @@ function itemListLd(canonical, name, list) {
   };
 }
 
+const BLOG_BY_SLUG = Object.fromEntries(BLOG_POSTS.map(p => [p.slug, p]));
+
+function blogPostHtml(post) {
+  const related = (post.related || []).map(s => BLOG_BY_SLUG[s]).filter(Boolean);
+  return `
+    <div class="blog-post-page">
+      <div class="wrap blog-post-wrap">
+        <a class="mx-back" href="/blog">&larr; All guides</a>
+        <div class="blog-post-meta">${esc(post.tags.join(' · '))} · ${formatDate(post.date)}</div>
+        <h1>${esc(post.title)}</h1>
+        <p class="blog-post-dek">${esc(post.excerpt)}</p>
+        <div class="blog-body">${post.body}</div>
+        ${related.length ? `
+        <div class="blog-post-related">
+          <h5>Related reading</h5>
+          <div class="blog-related-grid">
+            ${related.map(r => `
+              <a class="nearby-row" href="/blog/${r.slug}" data-link>
+                <div class="dir-row-name" style="font-size:1rem;">${esc(r.title)}</div>
+                <div class="dir-row-meta">${esc(r.tags.join(' · '))}</div>
+              </a>`).join('')}
+          </div>
+        </div>` : ''}
+      </div>
+    </div>`;
+}
+
+function blogIndexHtml(posts) {
+  return `
+    <div class="blog-index-page">
+      <div class="wrap">
+        <div class="blog-head">
+          <span class="mx-eyebrow-light">Mandap guides</span>
+          <h1>The Mumbai Wedding Shopping Blog</h1>
+          <p class="blog-sub">Season-by-season timing, market-by-market buying guides, and practical checklists for shopping a Bombay wedding &mdash; grounded in the same six quarters and 99 stores as the rest of the site.</p>
+        </div>
+        <div class="blog-grid">
+          ${posts.map(p => `
+            <a class="blog-card" href="/blog/${p.slug}" data-link>
+              <span class="blog-card-date">${formatDate(p.date)}</span>
+              <span class="blog-card-title">${esc(p.title)}</span>
+              <span class="blog-card-excerpt">${esc(p.excerpt)}</span>
+              <span class="blog-card-read">Read the guide &rarr;</span>
+            </a>`).join('')}
+        </div>
+      </div>
+    </div>`;
+}
+
+function formatDate(iso) {
+  const d = new Date(iso + 'T00:00:00Z');
+  return d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+}
+
 // directory
 {
   const canonical = `${BASE_URL}/stores`;
@@ -293,6 +350,45 @@ for (const c of PRIMARY_CATEGORIES) {
   sitemapUrls.push({ loc: canonical, priority: '0.6', changefreq: 'monthly' });
 }
 
+// blog: index + one page per post
+{
+  const canonical = `${BASE_URL}/blog`;
+  write('blog/index.html', page({
+    routeClass: 'route-blog',
+    title: `The Mumbai Wedding Shopping Blog — Guides & Checklists | Mandap`,
+    description: `Season-by-season timing, market-by-market buying guides and practical checklists for shopping a Bombay (Mumbai) wedding, from the team behind Mandap's 99-store directory.`,
+    canonical,
+    extraLd: [
+      breadcrumbLd([{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Blog', url: canonical }]),
+      { '@context': 'https://schema.org', '@type': 'Blog', name: 'The Mumbai Wedding Shopping Blog', url: canonical, publisher: { '@type': 'Organization', name: 'Mandap' } },
+    ],
+    bodyHtml: blogIndexHtml(BLOG_POSTS),
+  }));
+  sitemapUrls.push({ loc: canonical, priority: '0.8', changefreq: 'weekly' });
+}
+for (const post of BLOG_POSTS) {
+  const canonical = `${BASE_URL}/blog/${post.slug}`;
+  write(`blog/${post.slug}/index.html`, page({
+    routeClass: 'route-blog-post',
+    title: `${post.title} | Mandap`,
+    description: post.excerpt,
+    canonical,
+    extraLd: [
+      breadcrumbLd([{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Blog', url: `${BASE_URL}/blog` }, { name: post.title, url: canonical }]),
+      {
+        '@context': 'https://schema.org', '@type': 'BlogPosting',
+        headline: post.title, description: post.excerpt, url: canonical,
+        datePublished: post.date, dateModified: post.date,
+        author: { '@type': 'Organization', name: 'Mandap', url: BASE_URL },
+        publisher: { '@type': 'Organization', name: 'Mandap', url: BASE_URL },
+        mainEntityOfPage: canonical,
+      },
+    ],
+    bodyHtml: blogPostHtml(post),
+  }));
+  sitemapUrls.push({ loc: canonical, priority: '0.7', changefreq: 'monthly', lastmod: post.date });
+}
+
 // /map — no real content to pre-render (it's a canvas), but give it real meta + a noscript index
 {
   const canonical = `${BASE_URL}/map`;
@@ -312,7 +408,7 @@ for (const c of PRIMARY_CATEGORIES) {
 const LASTMOD = new Date().toISOString().slice(0, 10);
 const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${sitemapUrls.map(u => `  <url><loc>${u.loc}</loc><lastmod>${LASTMOD}</lastmod><changefreq>${u.changefreq}</changefreq><priority>${u.priority}</priority></url>`).join('\n')}
+${sitemapUrls.map(u => `  <url><loc>${u.loc}</loc><lastmod>${u.lastmod || LASTMOD}</lastmod><changefreq>${u.changefreq}</changefreq><priority>${u.priority}</priority></url>`).join('\n')}
 </urlset>
 `;
 fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), sitemapXml);

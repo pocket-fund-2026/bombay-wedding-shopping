@@ -9,6 +9,8 @@ const ROUTES = [
   { name: 'stores', re: /^\/stores\/?$/ },
   { name: 'store', re: /^\/stores\/([a-z0-9-]+)\/?$/ },
   { name: 'category', re: /^\/categories\/([a-z0-9-]+)\/?$/ },
+  { name: 'blog', re: /^\/blog\/?$/ },
+  { name: 'blog-post', re: /^\/blog\/([a-z0-9-]+)\/?$/ },
 ];
 
 function matchRoute(pathname) {
@@ -31,6 +33,8 @@ function render(pathname, search) {
     case 'stores': Pages.stores(query); break;
     case 'store': Pages.storeDetail(params[0], query); break;
     case 'category': Pages.category(params[0], query); break;
+    case 'blog': Pages.blog(query); break;
+    case 'blog-post': Pages.blogPost(params[0], query); break;
     default: Pages.notFound();
   }
 }

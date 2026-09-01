@@ -185,6 +185,63 @@ Pages.storeDetail = function (slug, query) {
     </div>`;
 };
 
+/* ================= BLOG ================= */
+const BLOG_BY_SLUG = Object.fromEntries(BLOG_POSTS.map(p => [p.slug, p]));
+function formatBlogDate(iso) {
+  return new Date(iso + 'T00:00:00Z').toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+}
+Pages.blog = function (query) {
+  setPageMeta('The Mumbai Wedding Shopping Blog — Guides & Checklists', "Season-by-season timing, market-by-market buying guides and practical checklists for shopping a Bombay (Mumbai) wedding, from the team behind Mandap's 99-store directory.");
+  const root = document.getElementById('app-root');
+  root.innerHTML = `
+    <div class="blog-index-page">
+      <div class="wrap">
+        <div class="blog-head">
+          <span class="mx-eyebrow-light">Mandap guides</span>
+          <h1>The Mumbai Wedding Shopping Blog</h1>
+          <p class="blog-sub">Season-by-season timing, market-by-market buying guides, and practical checklists for shopping a Bombay wedding — grounded in the same six quarters and 99 stores as the rest of the site.</p>
+        </div>
+        <div class="blog-grid">
+          ${BLOG_POSTS.map(p => `
+            <a class="blog-card" href="/blog/${p.slug}" data-link>
+              <span class="blog-card-date">${formatBlogDate(p.date)}</span>
+              <span class="blog-card-title">${p.title}</span>
+              <span class="blog-card-excerpt">${p.excerpt}</span>
+              <span class="blog-card-read">Read the guide →</span>
+            </a>`).join('')}
+        </div>
+      </div>
+    </div>`;
+};
+Pages.blogPost = function (slug, query) {
+  const post = BLOG_BY_SLUG[slug];
+  const root = document.getElementById('app-root');
+  if (!post) { setPageMeta('Guide Not Found', null); root.innerHTML = `<div class="wrap" style="padding:80px 0"><p>Guide not found. <a href="/blog" data-link>Back to the blog</a></p></div>`; return; }
+  setPageMeta(post.title, post.excerpt);
+  const related = (post.related || []).map(s => BLOG_BY_SLUG[s]).filter(Boolean);
+  root.innerHTML = `
+    <div class="blog-post-page">
+      <div class="wrap blog-post-wrap">
+        <a class="mx-back" href="/blog" data-link>← All guides</a>
+        <div class="blog-post-meta">${post.tags.join(' · ')} · ${formatBlogDate(post.date)}</div>
+        <h1>${post.title}</h1>
+        <p class="blog-post-dek">${post.excerpt}</p>
+        <div class="blog-body">${post.body}</div>
+        ${related.length ? `
+        <div class="blog-post-related">
+          <h5>Related reading</h5>
+          <div class="blog-related-grid">
+            ${related.map(r => `
+              <a class="nearby-row" href="/blog/${r.slug}" data-link>
+                <div class="dir-row-name" style="font-size:1rem;">${r.title}</div>
+                <div class="dir-row-meta">${r.tags.join(' · ')}</div>
+              </a>`).join('')}
+          </div>
+        </div>` : ''}
+      </div>
+    </div>`;
+};
+
 /* ================= MAP PAGE ================= */
 Pages.map = function (query) {
   setPageMeta(`Mumbai Wedding Shopping Map — ${STORES.length} Stores`, `Interactive map of ${STORES.length} real Mumbai wedding-shopping stores. Pan the city, filter by category, and get directions.`);
