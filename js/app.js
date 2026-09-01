@@ -481,7 +481,10 @@ function buildMap(onLoad) {
     container: 'map-canvas-full', style: 'https://tiles.openfreemap.org/styles/liberty',
     center: [72.8479, 19.0170], zoom: 11.2, pitch: 30, attributionControl: { compact: true },
   });
-  map.getContainer().style.filter = 'sepia(.16) saturate(.55) brightness(.62) hue-rotate(-6deg) contrast(1.05)';
+  // A light touch to fit the map into the site's palette without it reading as dim/muddy --
+  // the previous brightness(.62) + sepia + hue-rotate stack made the map look darkened every
+  // time it opened.
+  map.getContainer().style.filter = 'saturate(.85) brightness(.94) contrast(1.02)';
   map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), 'bottom-right');
   map.addControl(new maplibregl.GeolocateControl({ positionOptions: { enableHighAccuracy: true }, trackUserLocation: true }), 'bottom-right');
 
@@ -492,21 +495,21 @@ function buildMap(onLoad) {
     map.addLayer({ id: 'area-labels', type: 'symbol', source: 'areas', maxzoom: 13, filter: ['>', ['get', 'count'], 0], layout: {
       'text-field': ['concat', ['get', 'name'], '\n', ['to-string', ['get', 'count']], ' stores'],
       'text-font': ['Noto Sans Bold'], 'text-size': 12, 'text-line-height': 1.3, 'text-letter-spacing': 0.05,
-    }, paint: { 'text-color': '#F3E9D8', 'text-halo-color': '#0B0A08', 'text-halo-width': 1.4 } });
+    }, paint: { 'text-color': '#F3E4D0', 'text-halo-color': '#1B120F', 'text-halo-width': 1.4 } });
 
     map.addLayer({ id: 'clusters', type: 'circle', source: 'stores', filter: ['has', 'point_count'], paint: {
-      'circle-color': '#141210', 'circle-stroke-width': 2, 'circle-stroke-color': '#C9A227',
+      'circle-color': '#241713', 'circle-stroke-width': 2, 'circle-stroke-color': '#C99B3C',
       'circle-radius': ['step', ['get', 'point_count'], 22, 5, 28, 10, 34],
     } });
     map.addLayer({ id: 'cluster-count', type: 'symbol', source: 'stores', filter: ['has', 'point_count'], layout: {
       'text-field': '{point_count}', 'text-size': 14, 'text-font': ['Noto Sans Bold'],
-    }, paint: { 'text-color': '#F3E9D8' } });
+    }, paint: { 'text-color': '#F3E4D0' } });
 
     map.addLayer({ id: 'unclustered', type: 'circle', source: 'stores', filter: ['!', ['has', 'point_count']], paint: {
-      'circle-color': '#141210',
+      'circle-color': '#241713',
       'circle-radius': ['+', 12, ['case', ['boolean', ['feature-state', 'hover'], false], 4, 0], ['case', ['boolean', ['feature-state', 'selected'], false], 5, 0]],
       'circle-stroke-width': ['case', ['boolean', ['feature-state', 'selected'], false], 3, 2],
-      'circle-stroke-color': ['case', ['boolean', ['feature-state', 'selected'], false], '#C9A227', '#F3E9D8'],
+      'circle-stroke-color': ['case', ['boolean', ['feature-state', 'selected'], false], '#C99B3C', '#F3E4D0'],
     } });
 
     mapReady = true;

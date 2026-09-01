@@ -538,11 +538,14 @@
   .map-cta strong { color: var(--ink); }
 
   /* ================= app shell: routed pages ================= */
+  /* Same brand palette as the rest of the site (its own dark-mode tokens), not a separate
+     bespoke one -- this used to be a noticeably colder, blacker near-black (#0B0A08) with a
+     brassier gold than the warm cream/maroon homepage, which read as a bolted-on "app" theme. */
   #app-root {
-    --mx-bg: #0B0A08; --mx-panel: #141210; --mx-panel-2: #1B1815;
-    --mx-ivory: #F3E9D8; --mx-ivory-dim: #AFA089;
-    --mx-line: rgba(243,233,216,0.14); --mx-line-strong: rgba(243,233,216,0.30);
-    --mx-wine: #8C2038; --mx-wine-bright: #B23151; --mx-gold: #C9A227;
+    --mx-bg: #1B120F; --mx-panel: #241713; --mx-panel-2: #2E1C17;
+    --mx-ivory: #F3E4D0; --mx-ivory-dim: #CBB59A;
+    --mx-line: rgba(203,181,154,0.16); --mx-line-strong: rgba(203,181,154,0.32);
+    --mx-wine: #7C1F2E; --mx-wine-bright: #B2445A; --mx-gold: #C99B3C;
     display: none;
     font-family: "Work Sans", sans-serif;
   }

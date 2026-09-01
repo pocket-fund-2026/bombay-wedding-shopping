@@ -133,7 +133,7 @@ function page({ routeClass, title, description, canonical, extraLd = [], bodyHtm
 <meta name="description" content="${escAttr(description)}">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="${canonical}">
-<meta name="theme-color" content="#0B0A08">
+<meta name="theme-color" content="#1B120F">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Mandap">
 <meta property="og:title" content="${escAttr(title)}">
@@ -392,7 +392,7 @@ for (const post of BLOG_POSTS) {
 // /map — no real content to pre-render (it's a canvas), but give it real meta + a noscript index
 {
   const canonical = `${BASE_URL}/map`;
-  const noscript = `<noscript><div class="wrap" style="padding:100px 0;color:#F3E9D8;background:#0B0A08;"><h1>Mumbai Wedding Shopping Map</h1><p>This page needs JavaScript for the interactive map. Browse the <a href="/stores" style="color:#C9A227;">full store directory</a> instead, or jump to an area:</p><ul>${AREAS.map(a => `<li><a href="/stores?area=${encodeURIComponent(a.key)}" style="color:#C9A227;">${esc(a.key)}</a></li>`).join('')}</ul></div></noscript>`;
+  const noscript = `<noscript><div class="wrap" style="padding:100px 0;color:#F3E4D0;background:#1B120F;"><h1>Mumbai Wedding Shopping Map</h1><p>This page needs JavaScript for the interactive map. Browse the <a href="/stores" style="color:#C99B3C;">full store directory</a> instead, or jump to an area:</p><ul>${AREAS.map(a => `<li><a href="/stores?area=${encodeURIComponent(a.key)}" style="color:#C99B3C;">${esc(a.key)}</a></li>`).join('')}</ul></div></noscript>`;
   write('map/index.html', page({
     routeClass: 'route-map',
     title: `Mumbai Wedding Shopping Map — ${STORES.length} Stores | Mandap`,
