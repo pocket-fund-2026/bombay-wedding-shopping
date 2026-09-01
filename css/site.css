@@ -1,18 +1,21 @@
   .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
 
   :root {
-    --ink: #2A1710;
-    --ink-soft: #5A4436;
+    /* Lighter/softer than the original brand set -- the dark near-black ink and deep saturated
+       maroon were what made the page feel "heavy", not just the background. --maroon-deep now
+       holds the OLD default maroon (still used for hover, so it still darkens on interaction). */
+    --ink: #4A3626;
+    --ink-soft: #7A6552;
     --ground: #FFFCF7;
     --surface: #FFFFFF;
     --surface-sunk: #FAF2E5;
     --line: #EDE1CC;
-    --maroon: #7C1F2E;
-    --maroon-deep: #5A1520;
-    --gold: #B3822C;
-    --gold-bright: #C99B3C;
+    --maroon: #9E2F42;
+    --maroon-deep: #7C1F2E;
+    --gold: #BF9142;
+    --gold-bright: #D1A857;
     --jade: #2E5C4E;
-    --shadow: 0 20px 45px -28px rgba(90, 21, 32, 0.45);
+    --shadow: 0 16px 36px -26px rgba(158, 47, 66, 0.32);
   }
 
   @media (prefers-color-scheme: dark) {
@@ -543,10 +546,10 @@
      read as a bolted-on "app" theme against the rest of the site. --mx-ivory/-dim keep their
      names (used everywhere below as "the main text color") but now hold dark ink, not cream. */
   #app-root {
-    --mx-bg: #FBF1E4; --mx-panel: #FFFFFF; --mx-panel-2: #F3E6D3;
-    --mx-ivory: #2A1710; --mx-ivory-dim: #5A4436;
-    --mx-line: rgba(42,23,16,0.13); --mx-line-strong: rgba(42,23,16,0.28);
-    --mx-wine: #7C1F2E; --mx-wine-bright: #5A1520; --mx-gold: #B3822C;
+    --mx-bg: #FFFCF7; --mx-panel: #FFFFFF; --mx-panel-2: #FAF2E5;
+    --mx-ivory: #4A3626; --mx-ivory-dim: #7A6552;
+    --mx-line: rgba(74,54,38,0.13); --mx-line-strong: rgba(74,54,38,0.28);
+    --mx-wine: #9E2F42; --mx-wine-bright: #7C1F2E; --mx-gold: #BF9142;
     display: none;
     font-family: "Work Sans", sans-serif;
   }
