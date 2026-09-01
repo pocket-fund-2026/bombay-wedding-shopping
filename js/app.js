@@ -1,0 +1,508 @@
+/* Page renderers + map logic for the Mumbai Shopping Map.
+   Real store data (data/stores.js) has no curated score / price level -- we show the real
+   publicRating/publicReviewCount instead of inventing an editorial number for businesses
+   we haven't actually evaluated. */
+
+const Pages = {};
+const SITE_TITLE = 'Mandap';
+
+/* Keeps the tab title (and, for real browsers, the meta description) correct after a
+   client-side SPA navigation -- the pre-rendered HTML already has the right ones on a
+   fresh load, but router.js swaps #app-root without a full reload after that. */
+function setPageMeta(title, description) {
+  document.title = title ? `${title} | ${SITE_TITLE}` : SITE_TITLE;
+  if (description) {
+    let m = document.querySelector('meta[name="description"]');
+    if (!m) { m = document.createElement('meta'); m.name = 'description'; document.head.appendChild(m); }
+    m.setAttribute('content', description);
+  }
+}
+
+const AREA_BY_KEY = Object.fromEntries(AREAS.map(a => [a.key, a]));
+STORES.forEach(s => { s.googleMapsUrl = `https://www.google.com/maps/dir/?api=1&destination=${s.lat},${s.lng}`; });
+
+const mapState = {
+  primary: 'all', secondary: null, area: null, region: null, query: '',
+  filters: { region: [], product: [] }, selectedId: null,
+};
+let map = null, mapReady = false;
+
+function haversine(a, b) {
+  const R = 6371, toRad = d => d * Math.PI / 180;
+  const dLat = toRad(b.lat - a.lat), dLng = toRad(b.lng - a.lng);
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(toRad(a.lat)) * Math.cos(toRad(b.lat)) * Math.sin(dLng / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+}
+
+function matchesStore(s) {
+  const cats = s.categories || [], tags = s.tags || [];
+  if (mapState.primary !== 'all' && !cats.includes(mapState.primary) && !tags.includes(mapState.primary)) return false;
+  if (mapState.secondary) { const hay = tags.join(' '); if (!hay.includes(mapState.secondary)) return false; }
+  if (mapState.area && s.area !== mapState.area) return false;
+  if (mapState.region && s.region !== mapState.region) return false;
+  const f = mapState.filters;
+  if (f.region.length && !f.region.includes(s.region)) return false;
+  if (f.product.length && !f.product.some(k => tags.includes(k))) return false;
+  if (mapState.query) {
+    const q = mapState.query.toLowerCase();
+    const hay = [s.name, s.area, s.sourceCategory, ...(s.categories || []), ...(s.tags || [])].join(' ').toLowerCase();
+    if (!q.split(/\s+/).filter(Boolean).every(t => hay.includes(t))) return false;
+  }
+  return true;
+}
+function filteredStores() { return STORES.filter(matchesStore); }
+
+/* ---------- shared bits ---------- */
+function starRow(s) {
+  return s.publicRating ? `★ ${s.publicRating.toFixed(1)} <span class="mx-rc">(${s.publicReviewCount} public rating${s.publicReviewCount === 1 ? '' : 's'})</span>` : '<span class="mx-rc">No public rating on file</span>';
+}
+function chipsHtml(idPrefix) {
+  return `<div class="mx-chip-row" id="${idPrefix}-primary"></div><div class="mx-chip-row" id="${idPrefix}-secondary"></div>`;
+}
+function wireChips(idPrefix, onChange) {
+  const p = document.getElementById(`${idPrefix}-primary`);
+  p.innerHTML = PRIMARY_CATEGORIES.map(c => `<button class="mx-chip ${mapState.primary === c.key ? 'active' : ''}" data-p="${c.key}">${c.label}</button>`).join('');
+  p.querySelectorAll('button').forEach(b => b.onclick = () => { mapState.primary = b.dataset.p; mapState.secondary = null; onChange(); });
+  const s = document.getElementById(`${idPrefix}-secondary`);
+  const list = SECONDARY_CATEGORIES[mapState.primary];
+  s.innerHTML = list ? list.map(([k, l]) => `<button class="mx-chip sub ${mapState.secondary === k ? 'active' : ''}" data-s="${k}">${l}</button>`).join('') : '';
+  s.querySelectorAll('button').forEach(b => b.onclick = () => { mapState.secondary = mapState.secondary === b.dataset.s ? null : b.dataset.s; onChange(); });
+}
+
+/* ================= HOME ================= */
+Pages.home = function (query) {
+  document.title = 'Mandap — Mumbai Wedding Shopping, Mapped';
+  const m = document.querySelector('meta[name="description"]');
+  if (m) m.setAttribute('content', '99 real Mumbai wedding-shopping stores, mapped and rated — bridal lehengas, sarees, sherwanis and jewellery across Zaveri Bazaar, Bandra, Kalbadevi and more.');
+  if (location.hash) setTimeout(() => { const el = document.querySelector(location.hash); if (el) el.scrollIntoView({ behavior: 'smooth' }); }, 50);
+};
+
+/* ================= STORES DIRECTORY ================= */
+Pages.stores = function (query) {
+  mapState.query = query.get('q') || '';
+  setPageMeta(`All Mumbai Wedding-Shopping Stores (${STORES.length})`, `Browse all ${STORES.length} real Mumbai wedding-shopping stores — bridal, designer and jewellery boutiques, each with address, hours and public ratings.`);
+  renderDirectory({ title: 'All stores', eyebrow: 'Mumbai wedding shopping' });
+};
+Pages.category = function (categoryKey, query) {
+  mapState.primary = PRIMARY_CATEGORIES.some(c => c.key === categoryKey) ? categoryKey : 'all';
+  const label = (PRIMARY_CATEGORIES.find(c => c.key === categoryKey) || {}).label || categoryKey;
+  const count = filteredStores().length;
+  setPageMeta(`${label} Wedding Shopping in Mumbai (${count} Stores)`, `${count} real ${label.toLowerCase()} stores for Mumbai wedding shopping, mapped with address, hours and public ratings.`);
+  renderDirectory({ title: label, eyebrow: 'Category' });
+};
+
+function renderDirectory({ title, eyebrow }) {
+  const root = document.getElementById('app-root');
+  root.innerHTML = `
+    <div class="dir-page">
+      <div class="wrap">
+        <div class="dir-head">
+          <span class="mx-eyebrow-light">${eyebrow}</span>
+          <h1>${title}</h1>
+          <p class="dir-sub">Real Mumbai wedding-shopping listings, supplied and parsed from public search data — see each store's page for sourcing notes.</p>
+        </div>
+        <div class="dir-toolbar">
+          <div class="dir-search"><span aria-hidden="true">⌕</span><label for="dir-search-input" class="sr-only">Search stores, brands, areas</label><input id="dir-search-input" type="text" placeholder="Search stores, brands, areas…" value="${mapState.query || ''}"></div>
+          ${chipsHtml('dir')}
+        </div>
+        <div class="dir-count" id="dir-count"></div>
+        <div class="dir-grid" id="dir-grid"></div>
+      </div>
+    </div>`;
+  wireChips('dir', renderDirList);
+  let debounce;
+  document.getElementById('dir-search-input').addEventListener('input', e => {
+    clearTimeout(debounce);
+    debounce = setTimeout(() => { mapState.query = e.target.value.trim(); renderDirList(); }, 180);
+  });
+  renderDirList();
+}
+function renderDirList() {
+  const list = filteredStores();
+  document.getElementById('dir-count').textContent = `${list.length} store${list.length === 1 ? '' : 's'}`;
+  document.getElementById('dir-grid').innerHTML = list.map(s => `
+    <div class="dir-row">
+      <div class="dir-row-main">
+        <a class="dir-row-name" href="/stores/${s.slug}" data-link>${s.name}</a>
+        <div class="dir-row-meta">${s.sourceCategory} · ${s.area}</div>
+      </div>
+      <div class="dir-row-rate">${starRow(s)}</div>
+      <a class="mx-iconbtn" href="/map?store=${s.id}" data-link>View on map</a>
+    </div>`).join('') || `<div class="mx-empty">No stores match. This batch of real listings skews toward bridal/fashion boutiques — try "All".</div>`;
+}
+
+/* ================= STORE DETAIL ================= */
+Pages.storeDetail = function (slug, query) {
+  const s = STORES.find(x => x.slug === slug);
+  const root = document.getElementById('app-root');
+  if (!s) { setPageMeta('Store Not Found', null); root.innerHTML = `<div class="wrap" style="padding:80px 0"><p>Store not found. <a href="/stores" data-link>Back to directory</a></p></div>`; return; }
+  setPageMeta(`${s.name} — ${s.sourceCategory} in ${s.area}, Mumbai`, `${s.name}, a ${s.sourceCategory.toLowerCase()} in ${s.area}, Mumbai for wedding shopping.${s.publicRating ? ` Rated ${s.publicRating}/5 from ${s.publicReviewCount} public ratings.` : ''} Address, phone, hours and directions.`);
+  const nearby = STORES.filter(x => x.id !== s.id).map(x => ({ x, d: haversine(s, x) })).sort((a, b) => a.d - b.d).slice(0, 4);
+  root.innerHTML = `
+    <div class="store-page">
+      <div class="wrap">
+        <a class="mx-back" href="/stores" data-link>← All stores</a>
+        <div class="store-hero-image">Image not yet available</div>
+        <span class="mx-eyebrow-light">${(s.categories || []).join(' · ')}</span>
+        <h1>${s.name}</h1>
+        <div class="store-sub">${s.area} · ${s.sourceCategory}</div>
+        <div class="store-rate">${starRow(s)}</div>
+
+        <div class="store-body">
+          <div class="store-main">
+            <h3>Details</h3>
+            <div class="mx-meta-grid-light">
+              <div><div class="mx-mk">Address</div>${s.address}</div>
+              <div><div class="mx-mk">Phone</div>${s.phone ? `<a href="tel:${s.phone.replace(/\s+/g, '')}">${s.phone}</a>` : 'Not listed'}</div>
+              <div><div class="mx-mk">Hours (as listed)</div>${s.openingHoursNote || 'Not listed'}</div>
+              <div><div class="mx-mk">Category</div>${s.sourceCategory}</div>
+            </div>
+
+            <h3>Shopping relevance</h3>
+            <p class="store-desc">Tagged for: ${(s.tags || []).join(', ')}. Listed in ${s.area} (${(REGIONS.find(r => r.key === s.region) || {}).label || s.region}).</p>
+
+            ${s.reviewQuote ? `<h3>What a public review said</h3><p class="store-quote">"${s.reviewQuote}"</p>` : ''}
+
+            <h3>Evidence &amp; sourcing</h3>
+            <p class="store-desc">Name, address, phone, category, and the public rating (${s.publicRating ?? '—'} / 5 from ${s.publicReviewCount ?? 0} ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are ${s.geocodeConfidence === 'road-level' ? 'geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate' : "placed at the general area center because the address text didn't resolve to a specific street match — treat the pin as approximate only"}. No curated/editorial score is attached to individual stores in this dataset — see the site's own <a href="/#method" data-link>Buyer Score</a> for how we rate the six shopping quarters editorially.</p>
+
+            <div class="mx-links" style="margin-top:20px;">
+              <a href="${s.googleMapsUrl}" target="_blank" rel="noopener">Open in Google Maps</a>
+              <a href="/map?store=${s.id}" data-link>View on map</a>
+            </div>
+          </div>
+
+          <div class="store-nearby">
+            <h5>Nearby stores</h5>
+            ${nearby.map(({ x, d }) => `
+              <a class="nearby-row" href="/stores/${x.slug}" data-link>
+                <div class="dir-row-name" style="font-size:1rem;">${x.name}</div>
+                <div class="dir-row-meta">${x.area} · ${d.toFixed(1)} km</div>
+              </a>`).join('')}
+          </div>
+        </div>
+      </div>
+    </div>`;
+};
+
+/* ================= MAP PAGE ================= */
+Pages.map = function (query) {
+  setPageMeta(`Mumbai Wedding Shopping Map — ${STORES.length} Stores`, `Interactive map of ${STORES.length} real Mumbai wedding-shopping stores. Pan the city, filter by category, and get directions.`);
+  const root = document.getElementById('app-root');
+  root.innerHTML = `
+    <div class="map-page-root" id="map-page-root">
+      <div class="mx-loading" id="mx-loading">
+        <div class="mx-word">mandap <em>mumbai</em></div>
+        <div class="mx-bars" aria-hidden="true">${Array.from({ length: 8 }, (_, i) => `<span style="animation-delay:${i * 0.08}s"></span>`).join('')}</div>
+        <div class="mx-coords">18.9508° N — 72.8317° E · MUMBAI</div>
+      </div>
+
+      <div id="map-canvas-full"></div>
+
+      <div class="mp-topleft">
+        <a class="mp-brand" href="/" data-link>mandap <em>mumbai</em></a>
+        <div class="mx-search compact"><span aria-hidden="true">⌕</span><label for="map-search-input" class="sr-only">Search stores, brands, areas</label><input id="map-search-input" type="text" placeholder="Search stores, brands, areas…"></div>
+      </div>
+
+      <div class="mp-topright">
+        <button class="mx-iconbtn glass" id="mp-categories-btn" type="button">Categories</button>
+        <button class="mx-iconbtn glass" id="mp-filters-btn" type="button">Filters</button>
+        <button class="mx-iconbtn glass" id="mp-nearme-btn" type="button">Near me</button>
+        <a class="mx-iconbtn glass" href="/" data-link>Exit map ✕</a>
+      </div>
+
+      <div class="mp-popover" id="mp-categories-pop">${chipsHtml('mp')}</div>
+      <div class="mp-popover" id="mp-filters-pop">
+        <div><h5>Region</h5><div class="mx-chip-row" id="mp-f-region"></div></div>
+        <div><h5>Product</h5><div class="mx-chip-row" id="mp-f-product"></div></div>
+      </div>
+
+      <div class="mp-bottomcenter" id="mp-bottomcenter">
+        <span class="mx-count" id="mp-count">— stores</span>
+        <button class="mx-iconbtn" id="mp-reset-btn" type="button">Reset view</button>
+      </div>
+
+      <div class="mp-legend">
+        <span>● Curated area</span>
+        <span>≈ Approximate location</span>
+      </div>
+
+      <div class="mp-arealist" id="mp-arealist">
+        <div class="mp-arealist-head">
+          <button class="mp-arealist-close" id="mp-arealist-close" aria-label="Close">✕</button>
+          <span class="mx-eyebrow-light" id="mp-arealist-eyebrow">Shopping area</span>
+          <h4 id="mp-arealist-title">— stores</h4>
+        </div>
+        <div class="mp-arealist-scroll" id="mp-arealist-scroll"></div>
+      </div>
+
+    </div>`;
+
+  wireChips('mp', () => { refreshMap(); closePopovers(); });
+  renderFilterChips();
+
+  document.getElementById('mp-categories-btn').onclick = () => togglePopover('mp-categories-pop');
+  document.getElementById('mp-filters-btn').onclick = () => togglePopover('mp-filters-pop');
+  document.addEventListener('click', outsidePopoverClick);
+
+  let debounce;
+  document.getElementById('map-search-input').addEventListener('input', e => {
+    clearTimeout(debounce);
+    debounce = setTimeout(() => { mapState.query = e.target.value.trim(); refreshMap(); }, 180);
+  });
+
+  document.getElementById('mp-nearme-btn').onclick = (e) => nearMe(e.target);
+  document.getElementById('mp-arealist-close').onclick = () => { document.getElementById('mp-arealist').classList.remove('open'); mapState.area = null; refreshMap(); };
+  document.getElementById('mp-reset-btn').onclick = () => {
+    mapState.primary = 'all'; mapState.secondary = null; mapState.area = null; mapState.region = null; mapState.query = '';
+    mapState.filters = { region: [], product: [] }; mapState.selectedId = null;
+    document.getElementById('map-search-input').value = '';
+    document.getElementById('mp-arealist').classList.remove('open');
+    closePopovers();
+    clearSelection();
+    wireChips('mp', () => { refreshMap(); closePopovers(); });
+    renderFilterChips();
+    refreshMap();
+    if (mapReady) map.flyTo({ center: [72.8479, 19.0170], zoom: 11.2, pitch: 30, bearing: 0, duration: 900 });
+  };
+
+  window.__mxLoadStart = performance.now();
+
+  const areaParam = query.get('area');
+  const storeParam = query.get('store');
+  const catParam = query.get('category');
+  if (catParam) mapState.primary = catParam;
+  if (areaParam) {
+    const found = Object.keys(AREA_BY_KEY).find(a => a.toLowerCase().replace(/[^a-z]/g, '').includes(areaParam.toLowerCase().replace(/[^a-z]/g, '')));
+    if (found) mapState.area = found;
+  }
+  if (query.get('nearme')) setTimeout(() => nearMe(null), 400);
+
+  initMap(() => {
+    if (areaParam && mapState.area && !storeParam) { openAreaList(mapState.area, null); map.flyTo({ center: AREA_BY_KEY[mapState.area].center, zoom: 14.2, duration: 900 }); }
+    if (storeParam) { const s = STORES.find(x => x.id === storeParam); if (s) setTimeout(() => selectStore(s.id), 500); }
+  });
+};
+
+function togglePopover(id) {
+  ['mp-categories-pop', 'mp-filters-pop'].forEach(pid => {
+    document.getElementById(pid).classList.toggle('open', pid === id && !document.getElementById(id).classList.contains('open'));
+  });
+}
+function closePopovers() { ['mp-categories-pop', 'mp-filters-pop'].forEach(id => document.getElementById(id) && document.getElementById(id).classList.remove('open')); }
+function outsidePopoverClick(e) {
+  if (!document.getElementById('map-page-root')) { document.removeEventListener('click', outsidePopoverClick); return; }
+  if (e.target.closest('.mp-popover') || e.target.closest('#mp-categories-btn') || e.target.closest('#mp-filters-btn')) return;
+  closePopovers();
+}
+function renderFilterChips() {
+  const r = document.getElementById('mp-f-region');
+  r.innerHTML = FILTER_DRAWER.region.map(([k, l]) => `<button class="mx-chip ${mapState.filters.region.includes(k) ? 'active' : ''}" data-v="${k}">${l}</button>`).join('');
+  r.querySelectorAll('button').forEach(b => b.onclick = () => { toggleArr(mapState.filters.region, b.dataset.v); renderFilterChips(); refreshMap(); });
+  const p = document.getElementById('mp-f-product');
+  p.innerHTML = FILTER_DRAWER.product.map(([k, l]) => `<button class="mx-chip ${mapState.filters.product.includes(k) ? 'active' : ''}" data-v="${k}">${l}</button>`).join('');
+  p.querySelectorAll('button').forEach(b => b.onclick = () => { toggleArr(mapState.filters.product, b.dataset.v); renderFilterChips(); refreshMap(); });
+}
+function toggleArr(arr, v) { const i = arr.indexOf(v); if (i === -1) arr.push(v); else arr.splice(i, 1); }
+
+function toGeoJSON(list) {
+  return { type: 'FeatureCollection', features: list.map(s => ({ type: 'Feature', properties: { id: s.id }, geometry: { type: 'Point', coordinates: [s.lng, s.lat] } })) };
+}
+function areaGeoJSON() {
+  const counts = {}; STORES.forEach(s => { counts[s.area] = (counts[s.area] || 0) + 1; });
+  return { type: 'FeatureCollection', features: AREAS.map(a => ({ type: 'Feature', properties: { name: a.key, count: counts[a.key] || 0 }, geometry: { type: 'Point', coordinates: a.center } })) };
+}
+
+function refreshMap() {
+  const list = filteredStores();
+  const countEl = document.getElementById('mp-count');
+  if (countEl) countEl.textContent = `${list.length} store${list.length === 1 ? '' : 's'}${mapState.area ? ' in ' + mapState.area : ''}`;
+  if (mapReady) map.getSource('stores').setData(toGeoJSON(list));
+  updateLeftPanel(list);
+}
+
+function setHover(id, on) { if (mapReady) map.setFeatureState({ source: 'stores', id }, { hover: on }); }
+function clearSelection() { if (mapReady) STORES.forEach(s => map.setFeatureState({ source: 'stores', id: s.id }, { selected: false })); }
+
+/* Left-side popup: opens for ANY active filter -- an area click, a category chip,
+   a filter-drawer pick, or a search query -- not just area clicks. Without this,
+   narrowing the map to "1 store" left you with nothing but a single tiny marker
+   to hunt for. */
+function updateLeftPanel(list) {
+  const panel = document.getElementById('mp-arealist');
+  if (!panel) return;
+  list = list || filteredStores();
+  const active = !!(mapState.query || mapState.primary !== 'all' || mapState.secondary || mapState.area
+    || mapState.filters.region.length || mapState.filters.product.length || mapState.selectedId);
+  if (!active) { panel.classList.remove('open'); return; }
+
+  let eyebrow, title;
+  if (mapState.query) { eyebrow = 'Search results'; title = `${list.length} result${list.length === 1 ? '' : 's'} for "${mapState.query}"`; }
+  else if (mapState.area) { eyebrow = 'Shopping area'; title = `${list.length} store${list.length === 1 ? '' : 's'} in ${mapState.area}`; }
+  else { eyebrow = 'Filtered'; title = `${list.length} store${list.length === 1 ? '' : 's'}`; }
+
+  document.getElementById('mp-arealist-eyebrow').textContent = eyebrow;
+  document.getElementById('mp-arealist-title').textContent = title;
+  document.getElementById('mp-arealist-scroll').innerHTML = list.map(s => `
+    <button class="mp-row ${s.id === mapState.selectedId ? 'active' : ''}" data-id="${s.id}">
+      <div class="mp-row-name">${s.name}</div>
+      <div class="mp-row-meta">${s.sourceCategory} · ${s.area}</div>
+      <div class="mp-row-rate">${starRow(s)}</div>
+    </button>`).join('') || `<div class="mx-empty">Nothing matches yet -- this batch of real listings is skewed toward fashion/bridal boutiques. Try clearing a filter.</div>`;
+  panel.querySelectorAll('.mp-row').forEach(b => b.onclick = () => selectStore(b.dataset.id, { keepFilter: true }));
+  panel.classList.add('open');
+}
+
+function selectStore(id, opts = {}) {
+  const s = STORES.find(x => x.id === id);
+  if (!s) return;
+  mapState.selectedId = id;
+  if (!opts.keepFilter && !mapState.query) mapState.area = s.area;
+  clearSelection();
+  if (mapReady) { map.setFeatureState({ source: 'stores', id }, { selected: true }); map.flyTo({ center: [s.lng, s.lat], zoom: 15.5, duration: 800, essential: true }); }
+  showStoreDetailInPanel(s);
+}
+
+/* Full store info swapped into the SAME left panel (not a separate card off to the
+   side) -- so clicking a marker or a list row always lands you on real information,
+   with one click back to whatever list you came from. */
+function showStoreDetailInPanel(s) {
+  const panel = document.getElementById('mp-arealist');
+  if (!panel) return;
+  panel.classList.add('open');
+  document.getElementById('mp-arealist-eyebrow').innerHTML = `<button class="mp-back-link" id="mp-back-to-list">← Back to list</button>`;
+  document.getElementById('mp-arealist-title').textContent = s.name;
+  document.getElementById('mp-arealist-scroll').innerHTML = `
+    <div class="mp-detail-pad">
+      <div class="mx-eyebrow-light">${s.sourceCategory}</div>
+      <div class="mp-detail-area">${s.area} · ${(REGIONS.find(r => r.key === s.region) || {}).label || s.region}</div>
+      <div class="mp-detail-rate">${starRow(s)}</div>
+      <p class="mp-detail-address">${s.address}</p>
+      <div class="mx-meta-grid-light mp-detail-meta">
+        <div><div class="mx-mk">Phone</div>${s.phone ? `<a href="tel:${s.phone.replace(/\s+/g, '')}">${s.phone}</a>` : 'Not listed'}</div>
+        <div><div class="mx-mk">Hours (as listed)</div>${s.openingHoursNote || 'Not listed'}</div>
+      </div>
+      ${s.reviewQuote ? `<p class="mp-detail-quote">"${s.reviewQuote}"</p>` : ''}
+      <div class="mx-links mp-detail-links">
+        <a href="${s.googleMapsUrl}" target="_blank" rel="noopener">Directions</a>
+        <a href="/stores/${s.slug}" data-link>Full store page →</a>
+      </div>
+      <div class="mx-note">Approximate pin -- see the full store page for sourcing notes.</div>
+    </div>`;
+  document.getElementById('mp-back-to-list').onclick = () => { mapState.selectedId = null; clearSelection(); updateLeftPanel(); };
+}
+
+function openAreaList(area) {
+  mapState.area = area;
+  refreshMap();
+}
+
+let __maplibreLoading = null;
+function loadMaplibre() {
+  if (window.maplibregl) return Promise.resolve();
+  if (__maplibreLoading) return __maplibreLoading;
+  __maplibreLoading = new Promise((resolve, reject) => {
+    const css = document.createElement('link');
+    css.rel = 'stylesheet';
+    css.href = 'https://unpkg.com/maplibre-gl@3.6.2/dist/maplibre-gl.css';
+    document.head.appendChild(css);
+    const script = document.createElement('script');
+    script.src = 'https://unpkg.com/maplibre-gl@3.6.2/dist/maplibre-gl.js';
+    script.onload = resolve;
+    script.onerror = reject;
+    document.head.appendChild(script);
+  });
+  return __maplibreLoading;
+}
+
+function initMap(onLoad) {
+  loadMaplibre().then(() => buildMap(onLoad));
+}
+
+function buildMap(onLoad) {
+  map = new maplibregl.Map({
+    container: 'map-canvas-full', style: 'https://tiles.openfreemap.org/styles/liberty',
+    center: [72.8479, 19.0170], zoom: 11.2, pitch: 30, attributionControl: { compact: true },
+  });
+  map.getContainer().style.filter = 'sepia(.16) saturate(.55) brightness(.62) hue-rotate(-6deg) contrast(1.05)';
+  map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), 'bottom-right');
+  map.addControl(new maplibregl.GeolocateControl({ positionOptions: { enableHighAccuracy: true }, trackUserLocation: true }), 'bottom-right');
+
+  map.on('load', () => {
+    map.addSource('stores', { type: 'geojson', data: toGeoJSON(filteredStores()), cluster: true, clusterRadius: 46, clusterMaxZoom: 14, promoteId: 'id' });
+    map.addSource('areas', { type: 'geojson', data: areaGeoJSON() });
+
+    map.addLayer({ id: 'area-labels', type: 'symbol', source: 'areas', maxzoom: 13, filter: ['>', ['get', 'count'], 0], layout: {
+      'text-field': ['concat', ['get', 'name'], '\n', ['to-string', ['get', 'count']], ' stores'],
+      'text-font': ['Noto Sans Bold'], 'text-size': 12, 'text-line-height': 1.3, 'text-letter-spacing': 0.05,
+    }, paint: { 'text-color': '#F3E9D8', 'text-halo-color': '#0B0A08', 'text-halo-width': 1.4 } });
+
+    map.addLayer({ id: 'clusters', type: 'circle', source: 'stores', filter: ['has', 'point_count'], paint: {
+      'circle-color': '#141210', 'circle-stroke-width': 2, 'circle-stroke-color': '#C9A227',
+      'circle-radius': ['step', ['get', 'point_count'], 22, 5, 28, 10, 34],
+    } });
+    map.addLayer({ id: 'cluster-count', type: 'symbol', source: 'stores', filter: ['has', 'point_count'], layout: {
+      'text-field': '{point_count}', 'text-size': 14, 'text-font': ['Noto Sans Bold'],
+    }, paint: { 'text-color': '#F3E9D8' } });
+
+    map.addLayer({ id: 'unclustered', type: 'circle', source: 'stores', filter: ['!', ['has', 'point_count']], paint: {
+      'circle-color': '#141210',
+      'circle-radius': ['+', 12, ['case', ['boolean', ['feature-state', 'hover'], false], 4, 0], ['case', ['boolean', ['feature-state', 'selected'], false], 5, 0]],
+      'circle-stroke-width': ['case', ['boolean', ['feature-state', 'selected'], false], 3, 2],
+      'circle-stroke-color': ['case', ['boolean', ['feature-state', 'selected'], false], '#C9A227', '#F3E9D8'],
+    } });
+
+    mapReady = true;
+    hideLoading();
+    refreshMap();
+    map.on('click', 'clusters', e => {
+      const f = map.queryRenderedFeatures(e.point, { layers: ['clusters'] })[0];
+      map.getSource('stores').getClusterExpansionZoom(f.properties.cluster_id, (err, zoom) => { if (!err) map.easeTo({ center: f.geometry.coordinates, zoom }); });
+    });
+    map.on('click', 'unclustered', e => selectStore(e.features[0].properties.id));
+    map.on('click', 'area-labels', e => { openAreaList(e.features[0].properties.name, null); map.flyTo({ center: e.features[0].geometry.coordinates, zoom: 14.2, duration: 900 }); });
+    ['clusters', 'unclustered', 'area-labels'].forEach(l => {
+      map.on('mouseenter', l, () => map.getCanvas().style.cursor = 'pointer');
+      map.on('mouseleave', l, () => map.getCanvas().style.cursor = '');
+    });
+    map.on('mousemove', 'unclustered', e => setHover(e.features[0].properties.id, true));
+    map.on('mouseleave', 'unclustered', () => STORES.forEach(s => setHover(s.id, false)));
+    if (onLoad) onLoad();
+  });
+}
+
+function hideLoading() {
+  const el = document.getElementById('mx-loading');
+  if (!el) return;
+  const elapsed = performance.now() - window.__mxLoadStart;
+  setTimeout(() => el.classList.add('hide'), Math.max(0, 750 - elapsed));
+}
+
+function nearMe(btn) {
+  if (!navigator.geolocation) return;
+  navigator.geolocation.getCurrentPosition(pos => {
+    const { latitude, longitude } = pos.coords;
+    if (btn) btn.classList.add('active');
+    const go = () => map.flyTo({ center: [longitude, latitude], zoom: 14, duration: 900 });
+    loadMaplibre().then(() => { if (mapReady) go(); else if (map) map.once('load', go); });
+  }, () => {}, { timeout: 8000 });
+}
+
+Pages.notFound = function () {
+  document.getElementById('app-root').innerHTML = `<div class="wrap" style="padding:100px 0;"><h1>Page not found</h1><p><a href="/" data-link>Back home</a></p></div>`;
+};
+
+/* Wire the six static quarter cards on the homepage to the real /map route (once, not per-render). */
+document.addEventListener('DOMContentLoaded', () => {
+  const MATCH = { 'Zaveri': 'Zaveri Bazaar', 'Mulji Jetha': 'Kalbadevi', 'Kalbadevi': 'Kalbadevi', 'Dadar': 'Dadar-Matunga', 'Crawford': 'Crawford Market', 'Bandra': 'Bandra', 'Colaba': 'Colaba' };
+  document.querySelectorAll('.area-card').forEach(card => {
+    const h3 = card.querySelector('h3'); if (!h3) return;
+    const key = Object.keys(MATCH).find(k => h3.textContent.includes(k));
+    if (!key) return;
+    const a = document.createElement('a');
+    a.className = 'icon-btn'; a.style.alignSelf = 'flex-start';
+    a.href = `/map?area=${encodeURIComponent(MATCH[key])}`; a.setAttribute('data-link', '');
+    a.textContent = 'View shops on map →';
+    card.appendChild(a);
+  });
+});

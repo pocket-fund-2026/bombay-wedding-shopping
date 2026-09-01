@@ -1,0 +1,310 @@
+#!/usr/bin/env node
+/* Static-site generator for SEO: pre-renders real, crawlable HTML for every route
+ * (store pages, directory, categories) so search engines and non-JS bots see actual
+ * content and unique per-page <title>/meta/JSON-LD -- not just one shared SPA shell.
+ * The client router (js/router.js + js/app.js) re-renders the identical content into
+ * #app-root on load for interactivity; this script's output is what a crawler, or a
+ * user with JS disabled, actually gets on first paint.
+ *
+ * BASE_URL defaults to wherever this is actually being served right now, so the sitemap,
+ * robots.txt Sitemap: directive, and canonical/OG tags are all self-consistent and really
+ * resolve today (a claude-seo technical audit caught this: a prior version hardcoded a
+ * placeholder domain that isn't live, so the robots.txt-declared sitemap 404'd even though
+ * a crawler could still find /sitemap.xml by guessing). Override with an argv/env value
+ * once this has a real domain + HTTPS -- see the reminder this script prints at the end.
+ */
+const fs = require('fs');
+const path = require('path');
+const vm = require('vm');
+
+const ROOT = path.join(__dirname, '..');
+const BASE_URL = process.argv[2] || process.env.BASE_URL || 'http://178.104.65.170:8000';
+
+function loadData() {
+  const sandbox = {};
+  vm.createContext(sandbox);
+  for (const f of ['data/areas.js', 'data/categories.js', 'data/stores.js']) {
+    vm.runInContext(fs.readFileSync(path.join(ROOT, f), 'utf8'), sandbox, { filename: f });
+  }
+  // top-level `const` in a vm script doesn't attach to the context object -- pull the
+  // known names out explicitly via one more statement evaluated in the same context.
+  const names = ['AREAS', 'REGIONS', 'PRIMARY_CATEGORIES', 'SECONDARY_CATEGORIES', 'FILTER_DRAWER', 'STORES'];
+  return vm.runInContext(`({ ${names.join(', ')} })`, sandbox, { filename: 'extract' });
+}
+
+function toE164India(phone) {
+  if (!phone) return null;
+  const digits = phone.replace(/\D/g, '').replace(/^0+/, '');
+  return digits.length >= 8 ? `+91${digits}` : null; // too short to be a real Indian number -- leave unset rather than guess
+}
+
+function esc(str) {
+  return String(str == null ? '' : str).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+function escAttr(str) { return esc(str).replace(/\n/g, ' '); }
+function truncate(str, n) { return str.length > n ? str.slice(0, n - 1).trimEnd() + '…' : str; }
+
+const { AREAS, REGIONS, PRIMARY_CATEGORIES, STORES } = loadData();
+const REGION_LABEL = Object.fromEntries(REGIONS.map(r => [r.key, r.label]));
+
+const SCHEMA_TYPE_BY_TAG = [
+  ['jewellery', 'JewelryStore'], ['beauty', 'BeautySalon'], ['home', 'HomeGoodsStore'],
+  ['saree', 'ClothingStore'], ['lehenga', 'ClothingStore'], ['sherwani', 'ClothingStore'],
+];
+function schemaType(s) {
+  for (const [tag, type] of SCHEMA_TYPE_BY_TAG) if ((s.tags || []).includes(tag)) return type;
+  return 'ClothingStore';
+}
+
+function starRow(s) {
+  return s.publicRating ? `★ ${s.publicRating.toFixed(1)} <span class="mx-rc">(${s.publicReviewCount} public rating${s.publicReviewCount === 1 ? '' : 's'})</span>` : '<span class="mx-rc">No public rating on file</span>';
+}
+function haversine(a, b) {
+  const R = 6371, toRad = d => d * Math.PI / 180;
+  const dLat = toRad(b.lat - a.lat), dLng = toRad(b.lng - a.lng);
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(toRad(a.lat)) * Math.cos(toRad(b.lat)) * Math.sin(dLng / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+}
+
+/* ---------- shared page shell ---------- */
+const SITE_CSS_JS_HEAD = `<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230B0A08'/%3E%3Cpath d='M14 46 L32 14 L50 46 Z' fill='none' stroke='%23C9A227' stroke-width='4' stroke-linejoin='round'/%3E%3Cline x1='8' y1='46' x2='56' y2='46' stroke='%23C9A227' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/css/site.css">`;
+
+const HEADER = `<header>
+  <div class="nav-row">
+    <a class="wordmark" href="/" data-link>mandap <em>mumbai</em></a>
+    <nav class="links">
+      <a href="/stores" data-link>Stores</a>
+      <a href="/map" data-link>Map</a>
+      <a href="/#areas" data-link>Markets</a>
+      <a href="/#method" data-link>How we rate</a>
+      <a href="/#season" data-link>Timing</a>
+    </nav>
+  </div>
+</header>`;
+
+const FOOTER = `<footer>
+  <div class="footer-row">
+    <span>A shopper's guide to Mumbai's wedding markets, and a map of real stores.</span>
+    <div class="footer-links">
+      <a href="/stores" data-link>Stores</a>
+      <a href="/map" data-link>Map</a>
+      <a href="/#areas" data-link>Markets</a>
+      <a href="/#method" data-link>Method</a>
+    </div>
+  </div>
+</footer>`;
+
+const SCRIPTS = `<script src="/data/areas.js"></script>
+<script src="/data/categories.js"></script>
+<script src="/data/stores.js"></script>
+<script src="/js/app.js"></script>
+<script src="/js/router.js"></script>`;
+
+function breadcrumbLd(items) {
+  return {
+    '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+    itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it.name, item: it.url })),
+  };
+}
+
+function page({ routeClass, title, description, canonical, extraLd = [], bodyHtml, ogImage }) {
+  const ld = extraLd.map(obj => `<script type="application/ld+json">${JSON.stringify(obj)}</script>`).join('\n');
+  return `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(title)}</title>
+<meta name="description" content="${escAttr(description)}">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="${canonical}">
+<meta name="theme-color" content="#0B0A08">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mandap">
+<meta property="og:title" content="${escAttr(title)}">
+<meta property="og:description" content="${escAttr(description)}">
+<meta property="og:url" content="${canonical}">
+<meta property="og:image" content="${ogImage || BASE_URL + '/og-image.png'}">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${escAttr(title)}">
+<meta name="twitter:description" content="${escAttr(description)}">
+${ld}
+${SITE_CSS_JS_HEAD}
+</head>
+<body class="${routeClass}">
+${HEADER}
+<div id="app-root">${bodyHtml}</div>
+${FOOTER}
+${SCRIPTS}
+</body>
+</html>`;
+}
+
+/* ---------- templates (mirrors js/app.js so pre-render == client render) ---------- */
+function storeDetailHtml(s) {
+  const nearby = STORES.filter(x => x.id !== s.id).map(x => ({ x, d: haversine(s, x) })).sort((a, b) => a.d - b.d).slice(0, 4);
+  return `
+    <div class="store-page">
+      <div class="wrap">
+        <a class="mx-back" href="/stores" data-link>← All stores</a>
+        <div class="store-hero-image">Image not yet available</div>
+        <span class="mx-eyebrow-light">${esc((s.categories || []).join(' · '))}</span>
+        <h1>${esc(s.name)}</h1>
+        <div class="store-sub">${esc(s.area)} · ${esc(s.sourceCategory)}</div>
+        <div class="store-rate">${starRow(s)}</div>
+        <div class="store-body">
+          <div class="store-main">
+            <h3>Details</h3>
+            <div class="mx-meta-grid-light">
+              <div><div class="mx-mk">Address</div>${esc(s.address)}</div>
+              <div><div class="mx-mk">Phone</div>${s.phone ? `<a href="tel:${s.phone.replace(/\s+/g, '')}">${esc(s.phone)}</a>` : 'Not listed'}</div>
+              <div><div class="mx-mk">Hours (as listed)</div>${esc(s.openingHoursNote || 'Not listed')}</div>
+              <div><div class="mx-mk">Category</div>${esc(s.sourceCategory)}</div>
+            </div>
+            <h3>Shopping relevance</h3>
+            <p class="store-desc">Tagged for: ${esc((s.tags || []).join(', '))}. Listed in ${esc(s.area)} (${esc(REGION_LABEL[s.region] || s.region)}).</p>
+            ${s.reviewQuote ? `<h3>What a public review said</h3><p class="store-quote">"${esc(s.reviewQuote)}"</p>` : ''}
+            <h3>Evidence &amp; sourcing</h3>
+            <p class="store-desc">Name, address, phone, category, and the public rating (${s.publicRating ?? '—'} / 5 from ${s.publicReviewCount ?? 0} ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are ${s.geocodeConfidence === 'road-level' ? 'geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate' : "placed at the general area center because the address text didn't resolve to a specific street match — treat the pin as approximate only"}. No curated/editorial score is attached to individual stores in this dataset — see the site's own <a href="/#method" data-link>Buyer Score</a> for how we rate the six shopping quarters editorially.</p>
+            <div class="mx-links" style="margin-top:20px;">
+              <a href="https://www.google.com/maps/dir/?api=1&destination=${s.lat},${s.lng}" target="_blank" rel="noopener">Open in Google Maps</a>
+              <a href="/map?store=${s.id}" data-link>View on map</a>
+            </div>
+          </div>
+          <div class="store-nearby">
+            <h5>Nearby stores</h5>
+            ${nearby.map(({ x, d }) => `
+              <a class="nearby-row" href="/stores/${x.slug}" data-link>
+                <div class="dir-row-name" style="font-size:1rem;">${esc(x.name)}</div>
+                <div class="dir-row-meta">${esc(x.area)} · ${d.toFixed(1)} km</div>
+              </a>`).join('')}
+          </div>
+        </div>
+      </div>
+    </div>`;
+}
+
+function directoryHtml(list, { title, eyebrow, intro }) {
+  return `
+    <div class="dir-page">
+      <div class="wrap">
+        <div class="dir-head">
+          <span class="mx-eyebrow-light">${esc(eyebrow)}</span>
+          <h1>${esc(title)}</h1>
+          <p class="dir-sub">${esc(intro)}</p>
+        </div>
+        <div class="dir-count">${list.length} store${list.length === 1 ? '' : 's'}</div>
+        <div class="dir-grid">
+          ${list.map(s => `
+            <div class="dir-row">
+              <div class="dir-row-main">
+                <a class="dir-row-name" href="/stores/${s.slug}" data-link>${esc(s.name)}</a>
+                <div class="dir-row-meta">${esc(s.sourceCategory)} · ${esc(s.area)}</div>
+              </div>
+              <div class="dir-row-rate">${starRow(s)}</div>
+              <a class="mx-iconbtn" href="/map?store=${s.id}" data-link>View on map</a>
+            </div>`).join('')}
+        </div>
+      </div>
+    </div>`;
+}
+
+/* ---------- write files ---------- */
+let written = 0;
+function write(relPath, html) {
+  const full = path.join(ROOT, relPath);
+  fs.mkdirSync(path.dirname(full), { recursive: true });
+  fs.writeFileSync(full, html);
+  written++;
+}
+
+const sitemapUrls = [{ loc: `${BASE_URL}/`, priority: '1.0', changefreq: 'weekly' }];
+
+// store pages
+for (const s of STORES) {
+  const canonical = `${BASE_URL}/stores/${s.slug}`;
+  const title = `${s.name} — ${s.sourceCategory} in ${s.area}, Mumbai | Mandap`;
+  const description = truncate(`${s.name}, a ${s.sourceCategory.toLowerCase()} in ${s.area}, Mumbai for wedding shopping.${s.publicRating ? ` Rated ${s.publicRating}/5 from ${s.publicReviewCount} public ratings.` : ''} Address, phone, hours and directions.`, 160);
+  const ld = [
+    {
+      '@context': 'https://schema.org', '@type': schemaType(s), name: s.name, url: canonical,
+      address: { '@type': 'PostalAddress', streetAddress: s.address, addressLocality: 'Mumbai', addressRegion: 'Maharashtra', addressCountry: 'IN' },
+      ...(toE164India(s.phone) ? { telephone: toE164India(s.phone) } : {}),
+      geo: { '@type': 'GeoCoordinates', latitude: s.lat, longitude: s.lng },
+      ...(s.publicRating ? { aggregateRating: { '@type': 'AggregateRating', ratingValue: s.publicRating, reviewCount: s.publicReviewCount } } : {}),
+      areaServed: s.area,
+    },
+    breadcrumbLd([{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Stores', url: `${BASE_URL}/stores` }, { name: s.name, url: canonical }]),
+  ];
+  write(`stores/${s.slug}/index.html`, page({
+    routeClass: 'route-store', title, description, canonical, extraLd: ld, bodyHtml: storeDetailHtml(s),
+  }));
+  sitemapUrls.push({ loc: canonical, priority: '0.7', changefreq: 'monthly' });
+}
+
+// directory
+{
+  const canonical = `${BASE_URL}/stores`;
+  write('stores/index.html', page({
+    routeClass: 'route-stores',
+    title: `All Mumbai Wedding-Shopping Stores (${STORES.length}) | Mandap`,
+    description: `Browse all ${STORES.length} real Mumbai wedding-shopping stores on Mandap — bridal, designer and jewellery boutiques across Bandra, Lower Parel, Kalbadevi, Fort and more, each with address, hours and public ratings.`,
+    canonical,
+    extraLd: [breadcrumbLd([{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Stores', url: canonical }])],
+    bodyHtml: directoryHtml(STORES, { title: 'All stores', eyebrow: 'Mumbai wedding shopping', intro: `Real Mumbai wedding-shopping listings, supplied and parsed from public search data — see each store's page for sourcing notes.` }),
+  }));
+  sitemapUrls.push({ loc: canonical, priority: '0.9', changefreq: 'weekly' });
+}
+
+// category pages (skip categories with 0 stores -- no thin/empty pages indexed)
+for (const c of PRIMARY_CATEGORIES) {
+  if (c.key === 'all') continue;
+  const list = STORES.filter(s => (s.categories || []).includes(c.key) || (s.tags || []).includes(c.key));
+  if (!list.length) continue;
+  const canonical = `${BASE_URL}/categories/${c.key}`;
+  write(`categories/${c.key}/index.html`, page({
+    routeClass: 'route-category',
+    title: `${c.label} Wedding Shopping in Mumbai (${list.length} Stores) | Mandap`,
+    description: `${list.length} real ${c.label.toLowerCase()} stores for Mumbai wedding shopping, mapped with address, hours and public ratings.`,
+    canonical,
+    extraLd: [breadcrumbLd([{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Stores', url: `${BASE_URL}/stores` }, { name: c.label, url: canonical }])],
+    bodyHtml: directoryHtml(list, { title: `${c.label} shopping`, eyebrow: 'Category', intro: `${c.label} stores from Mandap's real Mumbai wedding-shopping directory.` }),
+  }));
+  sitemapUrls.push({ loc: canonical, priority: '0.6', changefreq: 'monthly' });
+}
+
+// /map — no real content to pre-render (it's a canvas), but give it real meta + a noscript index
+{
+  const canonical = `${BASE_URL}/map`;
+  const noscript = `<noscript><div class="wrap" style="padding:100px 0;color:#F3E9D8;background:#0B0A08;"><h1>Mumbai Wedding Shopping Map</h1><p>This page needs JavaScript for the interactive map. Browse the <a href="/stores" style="color:#C9A227;">full store directory</a> instead, or jump to an area:</p><ul>${AREAS.map(a => `<li><a href="/stores?area=${encodeURIComponent(a.key)}" style="color:#C9A227;">${esc(a.key)}</a></li>`).join('')}</ul></div></noscript>`;
+  write('map/index.html', page({
+    routeClass: 'route-map',
+    title: `Mumbai Wedding Shopping Map — ${STORES.length} Stores | Mandap`,
+    description: `Interactive map of ${STORES.length} real Mumbai wedding-shopping stores. Pan the city, filter by category, and get directions to bridal, jewellery and designer stores.`,
+    canonical,
+    extraLd: [breadcrumbLd([{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Map', url: canonical }])],
+    bodyHtml: noscript,
+  }));
+  sitemapUrls.push({ loc: canonical, priority: '0.8', changefreq: 'weekly' });
+}
+
+// sitemap.xml + robots.txt
+const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${sitemapUrls.map(u => `  <url><loc>${u.loc}</loc><changefreq>${u.changefreq}</changefreq><priority>${u.priority}</priority></url>`).join('\n')}
+</urlset>
+`;
+fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), sitemapXml);
+fs.writeFileSync(path.join(ROOT, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${BASE_URL}/sitemap.xml\n`);
+
+console.log(`Wrote ${written} pre-rendered HTML pages + sitemap.xml (${sitemapUrls.length} URLs) + robots.txt`);
+console.log(`NOTE: canonical/OG/sitemap URLs currently point at ${BASE_URL} (this box's real, reachable address --`);
+console.log(`self-consistent today, but an IP:port will never rank). Once on a real domain + HTTPS, regenerate with:`);
+console.log(`  node tools/build-static.js https://your-real-domain`);
+console.log(`  sed -i 's#${BASE_URL}#https://your-real-domain#g' index.html   # index.html's <head> isn't generated by this script`);
+console.log(`  then re-run this script (node tools/build-static.js) so it's baked into the source of truth (or add that BASE_URL as a build step).`);

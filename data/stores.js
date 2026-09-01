@@ -1,0 +1,2671 @@
+/* REAL store listings, supplied by the user from Google Maps search results and parsed/
+   geocoded for this prototype (tools/parse_and_geocode.py, OpenStreetMap Nominatim).
+   name, address, phone, publicRating, publicReviewCount, sourceCategory and reviewQuote
+   are the real values as pasted. Coordinates are geocoded from the address text, not
+   confirmed against the storefront -- treat as approximate. Neither we nor the user has
+   independently re-verified these are current (hours/phone/stock can change); no curated
+   editorial score is attached to these -- see the site's own six-quarter Buyer Score for
+   that. */
+const STORES = [
+  {
+    "id": "aza-fashions-bandra-mumbai",
+    "slug": "aza-fashions-bandra-mumbai",
+    "name": "Aza Fashions, Bandra, Mumbai.",
+    "area": "Bandra",
+    "region": "western-mumbai",
+    "address": "24 Turner Road",
+    "phone": "098332 81197",
+    "lat": 19.059521,
+    "lng": 72.836645,
+    "categories": [
+      "fashion"
+    ],
+    "tags": [
+      "fashion"
+    ],
+    "publicRating": 4.5,
+    "publicReviewCount": 1500,
+    "sourceCategory": "Clothing Shop",
+    "openingHoursNote": "Open · Closes 8 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "gaurav-gupta-couture-mumbai-kala-ghoda",
+    "slug": "gaurav-gupta-couture-mumbai-kala-ghoda",
+    "name": "Gaurav Gupta Couture - Mumbai, Kala Ghoda",
+    "area": "Fort",
+    "region": "south-mumbai",
+    "address": "opposite Bharat house",
+    "phone": "096996 93434",
+    "lat": 18.92232,
+    "lng": 72.83457,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding"
+    ],
+    "publicRating": 4.7,
+    "publicReviewCount": 87,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": "Open · Closes 7 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "asbaab-by-madiha-farooq",
+    "slug": "asbaab-by-madiha-farooq",
+    "name": "Asbaab by Madiha farooq",
+    "area": "Vile Parle",
+    "region": "western-mumbai",
+    "address": "Pandit Jawaharlal Nehru Rd",
+    "phone": "098199 54540",
+    "lat": 19.09991,
+    "lng": 72.844004,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": 4.8,
+    "publicReviewCount": 1900,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 8:30 pm",
+    "reviewQuote": "Perfect place for wedding shopping ❤️ Love their collection!",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "bmby-wear",
+    "slug": "bmby-wear",
+    "name": "Bmby Wear",
+    "area": "Santacruz",
+    "region": "western-mumbai",
+    "address": "Prabhu Plaza, Swami Vivekanand Rd, next to Natraj Market",
+    "phone": "084339 60640",
+    "lat": 19.07662,
+    "lng": 72.83769,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": 4.8,
+    "publicReviewCount": 2500,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 9 pm",
+    "reviewQuote": "Their service made our wedding shopping quick, smooth, and stress-free.",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "3m-fashion-wedding-collection-bridal-wear-lehenga-choli-indo",
+    "slug": "3m-fashion-wedding-collection-bridal-wear-lehenga-choli-indo",
+    "name": "3M Fashion - Wedding Collection Bridal Wear Lehenga Choli Indo Western Chaniya Choli Pre Wedding Gown on hire on rent",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "Shop No. 8, Vikram Apartments, New",
+    "phone": "098339 89897",
+    "lat": 19.05962,
+    "lng": 72.86133,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "lehenga",
+      "gown",
+      "indo-western",
+      "sharara",
+      "custom"
+    ],
+    "publicRating": 4.9,
+    "publicReviewCount": 541,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 8 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "manpasand-bridal",
+    "slug": "manpasand-bridal",
+    "name": "MANPASAND BRIDAL",
+    "area": "Dadar-Matunga",
+    "region": "central-mumbai",
+    "address": "Dharod Terrace 9, B1 & B2, Dada Saheb Phalke Marg",
+    "phone": "082919 42790",
+    "lat": 19.03045,
+    "lng": 72.84164,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "lehenga"
+    ],
+    "publicRating": 4.7,
+    "publicReviewCount": 640,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 8:30 pm",
+    "reviewQuote": "Amazing lehenga collection for all wedding functions at reasonable prices.",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "feathership-design-couture-best-bridal-store-in-santacruz-mu",
+    "slug": "feathership-design-couture-best-bridal-store-in-santacruz-mu",
+    "name": "Feathership Design Couture: Best Bridal Store in Santacruz, Mumbai",
+    "area": "Santacruz",
+    "region": "western-mumbai",
+    "address": "3rd Floor, Le Magasin, Swami Vivekanand Rd, near Podar School",
+    "phone": "070451 09911",
+    "lat": 19.076517,
+    "lng": 72.837937,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "designer"
+    ],
+    "publicRating": 4.9,
+    "publicReviewCount": 334,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 8 pm",
+    "reviewQuote": "... for anyone looking for classy and stylish wedding wear.",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "roopkala-heritage",
+    "slug": "roopkala-heritage",
+    "name": "Roopkala Heritage",
+    "area": "Santacruz",
+    "region": "western-mumbai",
+    "address": "Le Magazine, Roopkala Heritage, 3/102/103, Swami Vivekanand Rd",
+    "phone": "022 6865 6600",
+    "lat": 19.07627,
+    "lng": 72.83804,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": 4.3,
+    "publicReviewCount": 2200,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 8 pm",
+    "reviewQuote": "Highly recommend this store for affordable wedding outfits.",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "shan-wedding-designer-clothes",
+    "slug": "shan-wedding-designer-clothes",
+    "name": "Shan Wedding & Designer Clothes",
+    "area": "Santacruz",
+    "region": "western-mumbai",
+    "address": "Under skywalk, Unit No.4/A, 1st Floor, Masrani Industrial Estate CST Road, Santacruz – Chembur Link Rd",
+    "phone": "098201 58126",
+    "lat": 19.07929,
+    "lng": 72.84463,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "designer"
+    ],
+    "publicRating": 4.3,
+    "publicReviewCount": 711,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 8 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "chamee-and-palak",
+    "slug": "chamee-and-palak",
+    "name": "Chamee and Palak",
+    "area": "Dadar-Matunga",
+    "region": "central-mumbai",
+    "address": "103, ML SPACES, Dashrathlal Joshi Rd, opp. Jain temple, above bank of Baroda",
+    "phone": "099307 82891",
+    "lat": 19.030275,
+    "lng": 72.841943,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding"
+    ],
+    "publicRating": 4.6,
+    "publicReviewCount": 647,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": "Open · Closes 7 pm",
+    "reviewQuote": "Great experience for wedding shopping, highly recommend!",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "shobhna-designer-wear-womens-anarkali-gowns-salwar-kameez-we",
+    "slug": "shobhna-designer-wear-womens-anarkali-gowns-salwar-kameez-we",
+    "name": "Shobhna Designer Wear - Womens Anarkali Gowns, Salwar Kameez, Wedding Wear, Gharara with kurta's, Casuals cottons n muslin",
+    "area": "Bandra",
+    "region": "western-mumbai",
+    "address": "C/25, Elco Arcade,, Hill Road, Bandra West",
+    "phone": "098336 90700",
+    "lat": 19.05569,
+    "lng": 72.83596,
+    "categories": [
+      "fashion"
+    ],
+    "tags": [
+      "fashion",
+      "gown",
+      "anarkali",
+      "kurta",
+      "salwar",
+      "designer"
+    ],
+    "publicRating": 4.9,
+    "publicReviewCount": 267,
+    "sourceCategory": "Women's clothing store",
+    "openingHoursNote": "Open · Closes 8:30 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "lasa-wedding-gown",
+    "slug": "lasa-wedding-gown",
+    "name": "Lasa wedding gown",
+    "area": "Bandra",
+    "region": "western-mumbai",
+    "address": "43, Hill Rd, opp. Elco Market",
+    "phone": "098205 88827",
+    "lat": 19.05499,
+    "lng": 72.83596,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "gown"
+    ],
+    "publicRating": 4.6,
+    "publicReviewCount": 351,
+    "sourceCategory": "Wedding store",
+    "openingHoursNote": "Open · Closes 8:30 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "zarkash-bridals",
+    "slug": "zarkash-bridals",
+    "name": "Zarkash bridals",
+    "area": "Kalbadevi",
+    "region": "south-mumbai",
+    "address": "4th Marine St",
+    "phone": "098191 83510",
+    "lat": 18.943849,
+    "lng": 72.827084,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": 4.8,
+    "publicReviewCount": 141,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 8:30 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "heritage-bridal-gown",
+    "slug": "heritage-bridal-gown",
+    "name": "Heritage Bridal Gown",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "Maharashtra",
+    "phone": "098334 78956",
+    "lat": 19.059573,
+    "lng": 72.861505,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "gown",
+      "designer"
+    ],
+    "publicRating": 4.5,
+    "publicReviewCount": 466,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 8 pm",
+    "reviewQuote": "Best designer wedding gown in mumbai the designer is polite and attentive.",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "wear-it-once-store",
+    "slug": "wear-it-once-store",
+    "name": "Wear It Once Store",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "1st Floor, Rahat Manzil, Dr Ambedkar Rd, opp. St. Elias High School",
+    "phone": "077450 40057",
+    "lat": 19.059445,
+    "lng": 72.861633,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": 4.9,
+    "publicReviewCount": 607,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 8 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "aari",
+    "slug": "aari",
+    "name": "Aari",
+    "area": "Dadar-Matunga",
+    "region": "central-mumbai",
+    "address": "Kunj vihar, D Joshi Marg, next to bank of baroda",
+    "phone": "098200 17584",
+    "lat": 19.029925,
+    "lng": 72.841943,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": 4.6,
+    "publicReviewCount": 8600,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 8 pm",
+    "reviewQuote": "Amazing collection, especially for wedding wear.",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "pernia-s-pop-up-studio-fort-mumbai",
+    "slug": "pernia-s-pop-up-studio-fort-mumbai",
+    "name": "Pernia's Pop-Up Studio, Fort, Mumbai",
+    "area": "Fort",
+    "region": "south-mumbai",
+    "address": "Flora Fountain, Hutatma Chowk, 381, Ismail Building, Dr Dadabhai Naoroji Rd",
+    "phone": "082913 59246",
+    "lat": 18.935408,
+    "lng": 72.833309,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": 4.8,
+    "publicReviewCount": 2200,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 9 pm",
+    "reviewQuote": "Had a fantastic experience with Aarti for my wedding shopping at Pernias!",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "seasons",
+    "slug": "seasons",
+    "name": "Seasons",
+    "area": "Santacruz",
+    "region": "western-mumbai",
+    "address": "175, Plaza Asiad Ground Floor Junction of S.V. Road, and, Santacruz Railway Station Rd",
+    "phone": "022 6145 9999",
+    "lat": 19.079048,
+    "lng": 72.844963,
+    "categories": [
+      "fashion"
+    ],
+    "tags": [
+      "fashion"
+    ],
+    "publicRating": 4.1,
+    "publicReviewCount": 4100,
+    "sourceCategory": "Women's clothing store",
+    "openingHoursNote": "Open · Closes 8:30 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "fashion-designer-studio-x-risa-by-rinkesh-and-sanchi",
+    "slug": "fashion-designer-studio-x-risa-by-rinkesh-and-sanchi",
+    "name": "Fashion Designer Studio x RISA BY RINKESH AND SANCHI",
+    "area": "Santacruz",
+    "region": "western-mumbai",
+    "address": "x RISA G-15, Fashion Designer Studio, Kothari Milestone, Swami Vivekanand Rd, next to Shanker Mandir",
+    "phone": "090826 23584",
+    "lat": 19.076023,
+    "lng": 72.837937,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "designer"
+    ],
+    "publicRating": 4.6,
+    "publicReviewCount": 588,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 9 pm",
+    "reviewQuote": "Perfect wedding shop .. high quality 👌 and timely delivery 👌",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "styleyug-bridal-wear-lehengas-sarees-salwar-suits-and-gowns",
+    "slug": "styleyug-bridal-wear-lehengas-sarees-salwar-suits-and-gowns",
+    "name": "Styleyug - Bridal Wear Lehengas, Sarees, Salwar Suits And Gowns Store In Santacruz",
+    "area": "Santacruz",
+    "region": "western-mumbai",
+    "address": "Shop No.5, Santacruz Railway Station Rd, below Bohri Masjid",
+    "phone": "077384 60485",
+    "lat": 19.078657,
+    "lng": 72.844836,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "lehenga",
+      "saree",
+      "gown",
+      "salwar"
+    ],
+    "publicRating": 4.8,
+    "publicReviewCount": 262,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 9:30 pm",
+    "reviewQuote": "Must visit if you looking for outfits this wedding season!",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "jain-collection",
+    "slug": "jain-collection",
+    "name": "Jain Collection",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "Hira Manek Pragati Enclave , Dadi Seth, 1st Agiary Ln",
+    "phone": "091522 01151",
+    "lat": 19.0398,
+    "lng": 72.843616,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "custom",
+      "groom"
+    ],
+    "publicRating": 4.5,
+    "publicReviewCount": 2900,
+    "sourceCategory": "Wedding dress rental service",
+    "openingHoursNote": "Open · Closes 9 pm",
+    "reviewQuote": "They provide wedding clothes on rent for bride and groom",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "manish-malhotra-flagship-bridal-store",
+    "slug": "manish-malhotra-flagship-bridal-store",
+    "name": "Manish Malhotra Flagship Bridal Store",
+    "area": "Bandra",
+    "region": "western-mumbai",
+    "address": "Showroom no 2/3/4/5 Vishnudham CHS, Corner of 14th Road, &, Linking Rd",
+    "phone": "022 2605 0724",
+    "lat": 19.07843,
+    "lng": 72.83429,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": 4.0,
+    "publicReviewCount": 172,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 7 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "karleo",
+    "slug": "karleo",
+    "name": "Karleo",
+    "area": "Dadar-Matunga",
+    "region": "central-mumbai",
+    "address": "96, Ground Floor, Krishna Niwas, Senapati Bapat Marg",
+    "phone": "074001 58311",
+    "lat": 19.02061,
+    "lng": 72.84326,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "gown"
+    ],
+    "publicRating": 4.3,
+    "publicReviewCount": 127,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 7 pm",
+    "reviewQuote": "Karleo made my wedding gown experience absolutely magical!",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "novelty-exclusive-lehenga-store",
+    "slug": "novelty-exclusive-lehenga-store",
+    "name": "Novelty - Exclusive Lehenga Store",
+    "area": "Dadar-Matunga",
+    "region": "central-mumbai",
+    "address": "Shop No. 72-73, Gandhi Market, King Circle East, Dr Babasaheb Ambedkar Rd",
+    "phone": "098198 20930",
+    "lat": 19.024258,
+    "lng": 72.853035,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "lehenga"
+    ],
+    "publicRating": 4.8,
+    "publicReviewCount": 33,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 8 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "gangore-bridal-studio-best-ethnic-wear-store-gown-shop-and-d",
+    "slug": "gangore-bridal-studio-best-ethnic-wear-store-gown-shop-and-d",
+    "name": "Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "B-1 & 2, off Rani Sati Road",
+    "phone": "097699 85047",
+    "lat": 19.05927,
+    "lng": 72.86168,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "lehenga",
+      "gown",
+      "designer"
+    ],
+    "publicRating": 4.4,
+    "publicReviewCount": 242,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 8:30 pm",
+    "reviewQuote": "Excellent place for bridal wedding shopping",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "brides-r-us",
+    "slug": "brides-r-us",
+    "name": "Brides R Us",
+    "area": "Crawford Market",
+    "region": "south-mumbai",
+    "address": "Shop Number 4,280, Lokmanya Tilak Rd, opposite G.T.Hospital",
+    "phone": "099206 35309",
+    "lat": 18.9477,
+    "lng": 72.83451,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": 4.4,
+    "publicReviewCount": 224,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 8:30 pm",
+    "reviewQuote": "Good collection but very expensive",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "vivaaha",
+    "slug": "vivaaha",
+    "name": "Vivaaha",
+    "area": "Santacruz",
+    "region": "western-mumbai",
+    "address": "Shop no. 30, 1st Flr, Natraj Market, Swami Vivekanand Rd",
+    "phone": "097698 47979",
+    "lat": 19.07592,
+    "lng": 72.83769,
+    "categories": [
+      "fashion",
+      "markets"
+    ],
+    "tags": [
+      "markets",
+      "fashion"
+    ],
+    "publicRating": 4.2,
+    "publicReviewCount": 562,
+    "sourceCategory": "Outlet mall",
+    "openingHoursNote": "Open · Closes 9 pm",
+    "reviewQuote": "Highly recommend coming here for all your wedding shopping",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "rajkumari-by-richa-haware",
+    "slug": "rajkumari-by-richa-haware",
+    "name": "Rajkumari by Richa Haware",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "Navi Mumbai, Maharashtra",
+    "phone": "022 2087 0200",
+    "lat": 19.15145,
+    "lng": 72.99954,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": 4.3,
+    "publicReviewCount": 429,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 9 pm",
+    "reviewQuote": "Amazing collection, must visit for all type of wedding attire ✨",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "beautiful-bride",
+    "slug": "beautiful-bride",
+    "name": "Beautiful Bride",
+    "area": "Andheri West",
+    "region": "western-mumbai",
+    "address": "Ahead of Mariam Dairy, Supreme Building, Sahar Church, Supreme Bldg, Ground floor, Road no 3",
+    "phone": "098337 72257",
+    "lat": 19.109807,
+    "lng": 72.833437,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": 4.7,
+    "publicReviewCount": 105,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 6 pm",
+    "reviewQuote": "Its a one stop for getting your wedding dream dress...",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "sony-bridals",
+    "slug": "sony-bridals",
+    "name": "Sony Bridals",
+    "area": "Kalbadevi",
+    "region": "south-mumbai",
+    "address": "Shop No 8 , Ground Floor, 1, Atmaram Merchant Rd, near kabutar Khana",
+    "phone": "098923 41344",
+    "lat": 18.94961,
+    "lng": 72.82794,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": 4.9,
+    "publicReviewCount": 1100,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 9:30 pm",
+    "reviewQuote": "The collection is awesome For bridal and siders for the wedding 🥰",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "tulsi-studio",
+    "slug": "tulsi-studio",
+    "name": "Tulsi Studio",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "Maharashtra",
+    "phone": "099304 07588",
+    "lat": 19.059095,
+    "lng": 72.861633,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "designer"
+    ],
+    "publicRating": 4.8,
+    "publicReviewCount": 12000,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 7 pm",
+    "reviewQuote": "Hospitality is superb and the designer is top notch for bridal.",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "khan-s-collection",
+    "slug": "khan-s-collection",
+    "name": "Khan`s Collection",
+    "area": "Kalbadevi",
+    "region": "south-mumbai",
+    "address": "Floor Shop no.1, 61, Tauhid Mansion, Mohammed Ali Road, 2,3, Zakeria Masjid St",
+    "phone": "090823 44733",
+    "lat": 18.949435,
+    "lng": 72.828243,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": 4.3,
+    "publicReviewCount": 60,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 10 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "ayra-bridal-couture",
+    "slug": "ayra-bridal-couture",
+    "name": "Ayra Bridal Couture",
+    "area": "Santacruz",
+    "region": "western-mumbai",
+    "address": "First Floor, Poddar Building, Swami Vivekanand Rd, opp. Asha Parekh Hospital",
+    "phone": "099870 07909",
+    "lat": 19.076023,
+    "lng": 72.837443,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "designer"
+    ],
+    "publicRating": 4.6,
+    "publicReviewCount": 357,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 8:30 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "christian-heritage",
+    "slug": "christian-heritage",
+    "name": "Christian Heritage",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "Maharashtra",
+    "phone": "098334 78956",
+    "lat": 19.058967,
+    "lng": 72.861505,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": 4.9,
+    "publicReviewCount": 51,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 8 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "ghazali-bridals",
+    "slug": "ghazali-bridals",
+    "name": "Ghazali bridals",
+    "area": "Kalbadevi",
+    "region": "south-mumbai",
+    "address": "Yasmin tower, sane guruji marg, ghas gali, Agripada",
+    "phone": "091369 23105",
+    "lat": 18.949085,
+    "lng": 72.828243,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": 4.3,
+    "publicReviewCount": 43,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 8:30 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "pernia-s-pop-up-studio-linking-road-santacruz-west",
+    "slug": "pernia-s-pop-up-studio-linking-road-santacruz-west",
+    "name": "Pernia's Pop-up Studio, Linking Road, Santacruz West",
+    "area": "Santacruz",
+    "region": "western-mumbai",
+    "address": "CTS No. G-136, Junction of Vallabhbhai Patel Road (Linking Road), and JK Mehta Rd",
+    "phone": "091521 00964",
+    "lat": 19.078657,
+    "lng": 72.844424,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": 4.8,
+    "publicReviewCount": 1600,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 9 pm",
+    "reviewQuote": "I had the best experience shopping for my wedding outfits here!",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "7aatrang",
+    "slug": "7aatrang",
+    "name": "7aatrang",
+    "area": "Bandra",
+    "region": "western-mumbai",
+    "address": "Shop no 6, new nagri building, 2nd Hasnabad Ln",
+    "phone": "093266 44537",
+    "lat": 19.054979,
+    "lng": 72.84022,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": 4.5,
+    "publicReviewCount": 33,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 8:30 pm",
+    "reviewQuote": "The collection is very nice but its expensive",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "white-maison-de-couture",
+    "slug": "white-maison-de-couture",
+    "name": "White Maison de Couture",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "Shop No. 1, Sukhmani Apartment, 10th Rd",
+    "phone": null,
+    "lat": 19.073312,
+    "lng": 72.836732,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "designer"
+    ],
+    "publicRating": 4.5,
+    "publicReviewCount": 60,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 8 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "adrian-paul-house-of-bridal",
+    "slug": "adrian-paul-house-of-bridal",
+    "name": "Adrian Paul - House of Bridal",
+    "area": "Khar",
+    "region": "western-mumbai",
+    "address": "Chuim Village Rd, opp Ahmed chicken shop, Khar",
+    "phone": "098196 62924",
+    "lat": 19.073568,
+    "lng": 72.826034,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "gown"
+    ],
+    "publicRating": 4.4,
+    "publicReviewCount": 77,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 7 pm",
+    "reviewQuote": "I had a great experience shopping for my wedding gown from here!",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "q-s-bridal",
+    "slug": "q-s-bridal",
+    "name": "Q's bridal",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "B-11, Ground Floor, Aidun Building, Plot 12, opp. David & Company",
+    "phone": "098336 02168",
+    "lat": 19.05892,
+    "lng": 72.86133,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": 4.3,
+    "publicReviewCount": 93,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 6:30 pm",
+    "reviewQuote": "I found my perfect wedding dress here.",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "jajobaa",
+    "slug": "jajobaa",
+    "name": "Jajobaa",
+    "area": "Malabar Hill",
+    "region": "south-mumbai",
+    "address": "Petit Hall, 1-A, Nepean Sea Rd",
+    "phone": "098206 33367",
+    "lat": 18.959058,
+    "lng": 72.803524,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding"
+    ],
+    "publicRating": 4.8,
+    "publicReviewCount": 138,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": "Open · Closes 8 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "janamaakshar",
+    "slug": "janamaakshar",
+    "name": "Janamaakshar",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "Mumbai",
+    "phone": "073733 53573",
+    "lat": 19.058967,
+    "lng": 72.861155,
+    "categories": [
+      "fashion"
+    ],
+    "tags": [
+      "fashion"
+    ],
+    "publicRating": 4.3,
+    "publicReviewCount": 377,
+    "sourceCategory": "Clothing store",
+    "openingHoursNote": "Open · Closes 9:30 pm",
+    "reviewQuote": "Must shop here for any wedding functions.",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "raj-gharana",
+    "slug": "raj-gharana",
+    "name": "Raj Gharana",
+    "area": "Khar",
+    "region": "western-mumbai",
+    "address": "2nd Floor, Jagdale Avesa, 201, Pokharan Rd No. 2",
+    "phone": "077180 61966",
+    "lat": 19.068241,
+    "lng": 72.840041,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": 4.4,
+    "publicReviewCount": 870,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 10 pm",
+    "reviewQuote": "Amazing collection, did all my wedding shopping from here.",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "vaibhavlaxmi-designer-saree-dresses",
+    "slug": "vaibhavlaxmi-designer-saree-dresses",
+    "name": "VaibhavLaxmi Designer Saree & Dresses",
+    "area": "Govandi",
+    "region": "eastern-mumbai",
+    "address": "Shop No. 2, Rajaput, Kori Dnyati Mahal, Govandi Station Rd",
+    "phone": "092209 80780",
+    "lat": 19.048351,
+    "lng": 72.918121,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "saree",
+      "designer"
+    ],
+    "publicRating": 5.0,
+    "publicReviewCount": 56,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 9 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "aliishadliima-the-bridal-studio",
+    "slug": "aliishadliima-the-bridal-studio",
+    "name": "Aliishadliima - The Bridal Studio",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "702, Movie Time Cinema, Ramchandra Ln",
+    "phone": "098198 19027",
+    "lat": 19.189097,
+    "lng": 72.836759,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": 4.8,
+    "publicReviewCount": 77,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 7 pm",
+    "reviewQuote": "... me so well, and I received many compliments at the wedding.",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "the-wedding-knot",
+    "slug": "the-wedding-knot",
+    "name": "The Wedding Knot",
+    "area": "Kalbadevi",
+    "region": "south-mumbai",
+    "address": "Shop no 3, Mukund Mansion, CP Tank Cir, near Chandaramji high school",
+    "phone": "097734 09641",
+    "lat": 18.94891,
+    "lng": 72.82794,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding",
+      "custom"
+    ],
+    "publicRating": 4.1,
+    "publicReviewCount": 51,
+    "sourceCategory": "Fashion designer",
+    "openingHoursNote": "Open · Closes 8 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "mehr-by-pretty",
+    "slug": "mehr-by-pretty",
+    "name": "Mehr by Pretty",
+    "area": "Bandra",
+    "region": "western-mumbai",
+    "address": "142, Waterfield Road",
+    "phone": "093729 10351",
+    "lat": 19.059348,
+    "lng": 72.83416,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": 4.4,
+    "publicReviewCount": 14,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 9 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "popin-kandivali",
+    "slug": "popin-kandivali",
+    "name": "POPIN - KANDIVALI",
+    "area": "Kandivali",
+    "region": "western-mumbai",
+    "address": "2nd floor, Super Shopping Complex, 6/B, Bajaj Cross Road, near Ghare Jewellers",
+    "phone": "089765 56699",
+    "lat": 19.205276,
+    "lng": 72.850708,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": 4.4,
+    "publicReviewCount": 3200,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 9 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "queenie-bridal-shoppe",
+    "slug": "queenie-bridal-shoppe",
+    "name": "Queenie Bridal Shoppe",
+    "area": "Crawford Market",
+    "region": "south-mumbai",
+    "address": "280, Ramachandra Building, No.5, near Crawford Market, L.T. Marg, opp. GT Hospital",
+    "phone": "098208 55989",
+    "lat": 18.947175,
+    "lng": 72.834813,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": 4.0,
+    "publicReviewCount": 69,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 7:30 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "brides-laaces",
+    "slug": "brides-laaces",
+    "name": "Brides & Laaces",
+    "area": "Crawford Market",
+    "region": "south-mumbai",
+    "address": "Shop No 2, 274, Carmellos House, Lokmanya Tilak Rd, opp. G. T. Hospital",
+    "phone": "022 2208 8811",
+    "lat": 18.947175,
+    "lng": 72.834207,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": 4.4,
+    "publicReviewCount": 57,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 8:30 pm",
+    "reviewQuote": "Worth visit place for wedding shopping",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "payal-singhal",
+    "slug": "payal-singhal",
+    "name": "Payal Singhal",
+    "area": "Malabar Hill",
+    "region": "south-mumbai",
+    "address": "Shop No.3, Raj Mahal, Altamount Rd",
+    "phone": "090821 12095",
+    "lat": 18.96473,
+    "lng": 72.80786,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding"
+    ],
+    "publicRating": 4.3,
+    "publicReviewCount": 94,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": "Open · Closes 7 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "tajore",
+    "slug": "tajore",
+    "name": "Tajore",
+    "area": "Andheri West",
+    "region": "western-mumbai",
+    "address": "K3, Ground Floor Old Sonal Industrial Estate, New Link Rd, opp. Bikaji Sweet House",
+    "phone": "090762 22206",
+    "lat": 19.1176,
+    "lng": 72.83397,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": 4.8,
+    "publicReviewCount": 167,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 8 pm",
+    "reviewQuote": "I felt like a modern royal bride must visit for every wedding shopper.",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "forever-pretty",
+    "slug": "forever-pretty",
+    "name": "Forever Pretty",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "Navi Mumbai, Maharashtra",
+    "phone": "098197 34541",
+    "lat": 19.15075,
+    "lng": 72.99954,
+    "categories": [
+      "fashion"
+    ],
+    "tags": [
+      "fashion"
+    ],
+    "publicRating": 4.9,
+    "publicReviewCount": 1200,
+    "sourceCategory": "Women's clothing store",
+    "openingHoursNote": "Open · Closes 10 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "natraj-market",
+    "slug": "natraj-market",
+    "name": "NATRAJ MARKET",
+    "area": "Santacruz",
+    "region": "western-mumbai",
+    "address": "Shop No 01, opp. Kasturba Talkies, near Natraj Market",
+    "phone": "082917 76824",
+    "lat": 19.079048,
+    "lng": 72.844297,
+    "categories": [
+      "markets"
+    ],
+    "tags": [
+      "markets",
+      "lehenga"
+    ],
+    "publicRating": 4.2,
+    "publicReviewCount": 8700,
+    "sourceCategory": "Market",
+    "openingHoursNote": "Open 24 hours",
+    "reviewQuote": "Good place for wedding shopping lehenga starts from rs 1500",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "eliperi-fashion-india-pvt-ltd",
+    "slug": "eliperi-fashion-india-pvt-ltd",
+    "name": "Eliperi Fashion (India) Pvt. Ltd.",
+    "area": "Andheri West",
+    "region": "western-mumbai",
+    "address": "Shop No.24/25A, opp. Adani Western Heights",
+    "phone": "091376 62911",
+    "lat": 19.117075,
+    "lng": 72.834273,
+    "categories": [
+      "fashion"
+    ],
+    "tags": [
+      "fashion"
+    ],
+    "publicRating": 4.4,
+    "publicReviewCount": 399,
+    "sourceCategory": "Clothing store",
+    "openingHoursNote": "Open · Closes 9:30 pm",
+    "reviewQuote": "Shop has good, fabulous materials and superb quality dresses",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "kulswamini-paithani",
+    "slug": "kulswamini-paithani",
+    "name": "Kulswamini Paithani",
+    "area": "Dadar-Matunga",
+    "region": "central-mumbai",
+    "address": "Shop No 2 Ground Floor, Kulswamini Paithani, Jivan Prakash, Senapati Bapat Marg, opp. Matunga Road Railway Station",
+    "phone": "077009 94656",
+    "lat": 19.02975,
+    "lng": 72.84164,
+    "categories": [
+      "fashion"
+    ],
+    "tags": [
+      "fashion"
+    ],
+    "publicRating": 4.9,
+    "publicReviewCount": 111,
+    "sourceCategory": "Women's clothing store",
+    "openingHoursNote": "Open · Closes 8 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "retail-mills-cloth-stores",
+    "slug": "retail-mills-cloth-stores",
+    "name": "Retail Mills Cloth Stores",
+    "area": "Dadar-Matunga",
+    "region": "central-mumbai",
+    "address": "1, Ram Niwas Bldg, Jerbai Wadia Road, Hindamata Flyover",
+    "phone": "093219 85124",
+    "lat": 19.029925,
+    "lng": 72.841337,
+    "categories": [
+      "fashion"
+    ],
+    "tags": [
+      "fashion"
+    ],
+    "publicRating": 4.2,
+    "publicReviewCount": 791,
+    "sourceCategory": "Women's clothing store",
+    "openingHoursNote": "Open · Closes 8:30 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "fantasy-collections",
+    "slug": "fantasy-collections",
+    "name": "Fantasy Collections",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "Shop No. 5, Twin Tower, 2nd Cross Rd",
+    "phone": "074004 63634",
+    "lat": 18.954525,
+    "lng": 72.838772,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": 4.3,
+    "publicReviewCount": 129,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": "Open · Closes 10:30 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "veera",
+    "slug": "veera",
+    "name": "VEERA",
+    "area": "Lower Parel",
+    "region": "central-mumbai",
+    "address": "SIGMA 2 ESTATE, Sayani Rd",
+    "phone": null,
+    "lat": 18.99603,
+    "lng": 72.83028,
+    "categories": [
+      "fashion",
+      "markets"
+    ],
+    "tags": [
+      "markets",
+      "fashion",
+      "kurta"
+    ],
+    "publicRating": 4.9,
+    "publicReviewCount": 248,
+    "sourceCategory": "Shopping mall",
+    "openingHoursNote": "Open · Closes 8 pm",
+    "reviewQuote": "They have best collection in kurtas to wedding",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "tirumala-shopping-centre",
+    "slug": "tirumala-shopping-centre",
+    "name": "Tirumala Shopping Centre",
+    "area": "Andheri West",
+    "region": "western-mumbai",
+    "address": "Adani Western Height, JP Rd",
+    "phone": "098194 89453",
+    "lat": 19.117075,
+    "lng": 72.833667,
+    "categories": [
+      "fashion"
+    ],
+    "tags": [
+      "fashion"
+    ],
+    "publicRating": 4.1,
+    "publicReviewCount": 5200,
+    "sourceCategory": "Clothing store",
+    "openingHoursNote": "Open · Closes 9:30 pm",
+    "reviewQuote": "Clothes are expensive but the quality and design are amazing.",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "bombaim",
+    "slug": "bombaim",
+    "name": "Bombaim",
+    "area": "Fort",
+    "region": "south-mumbai",
+    "address": "off Forbes Street",
+    "phone": "098756 05414",
+    "lat": 18.921795,
+    "lng": 72.834873,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding"
+    ],
+    "publicRating": 4.7,
+    "publicReviewCount": 46,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": "Open · Closes 7 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "house-of-masaba-palladium-mall",
+    "slug": "house-of-masaba-palladium-mall",
+    "name": "House of Masaba - Palladium Mall",
+    "area": "Lower Parel",
+    "region": "central-mumbai",
+    "address": "14B, 41&47, Phoenix Palladium Mall, S-41, 2nd Floor Block No.34, Senapati Bapat Marg",
+    "phone": "098674 12760",
+    "lat": 19.0,
+    "lng": 72.82831,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding"
+    ],
+    "publicRating": 4.4,
+    "publicReviewCount": 46,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": "Open · Closes 9:30 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "aashni-co",
+    "slug": "aashni-co",
+    "name": "Aashni + Co",
+    "area": "Fort",
+    "region": "south-mumbai",
+    "address": "Ador House, 6, K Dubash Marg",
+    "phone": "091521 25954",
+    "lat": 18.926433,
+    "lng": 72.833799,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding"
+    ],
+    "publicRating": 4.3,
+    "publicReviewCount": 224,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": "Open · Closes 7 pm",
+    "reviewQuote": "The best luxury fashion boutique for designer Indian wear.",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "aza-fashions-altamount-road-mumbai",
+    "slug": "aza-fashions-altamount-road-mumbai",
+    "name": "Aza Fashions, Altamount Road, Mumbai.",
+    "area": "Malabar Hill",
+    "region": "south-mumbai",
+    "address": "21, Prithvi Apartment African Consulate, Altamount Rd, opp. South",
+    "phone": "022 2353 0212",
+    "lat": 18.96403,
+    "lng": 72.80786,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding"
+    ],
+    "publicRating": 4.6,
+    "publicReviewCount": 824,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": "Open · Closes 8 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "riyaz-gangji-libas-designer-clothes-shworoon-in-mumbai",
+    "slug": "riyaz-gangji-libas-designer-clothes-shworoon-in-mumbai",
+    "name": "RIYAZ GANGJI LIBAS - Designer Clothes Shworoon in Mumbai",
+    "area": "Malabar Hill",
+    "region": "south-mumbai",
+    "address": "2, Sukh Shanti Building, 19, Dr Gopalrao Deshmukh Marg",
+    "phone": "098690 54756",
+    "lat": 18.95851,
+    "lng": 72.80337,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding"
+    ],
+    "publicRating": 4.4,
+    "publicReviewCount": 126,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": "Open · Closes 8:30 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "mulmul-mumbai-lower-parel",
+    "slug": "mulmul-mumbai-lower-parel",
+    "name": "Mulmul - Mumbai Lower Parel",
+    "area": "Lower Parel",
+    "region": "central-mumbai",
+    "address": "Unit No.4, Ground Floor, Prathmesh Towers, Raghuvanshi Mills Compound, Senapati Bapat Marg",
+    "phone": "081301 03516",
+    "lat": 18.999868,
+    "lng": 72.828584,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding"
+    ],
+    "publicRating": 4.7,
+    "publicReviewCount": 214,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": "Open · Closes 8:30 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "sandhya-shah-designer-clothing-store",
+    "slug": "sandhya-shah-designer-clothing-store",
+    "name": "Sandhya Shah Designer clothing store",
+    "area": "Dadar-Matunga",
+    "region": "central-mumbai",
+    "address": "471/A, Bhanu Kunj, Ground Floor, Adenwala Road, Kings Cir, next to banana leaf",
+    "phone": "081698 74540",
+    "lat": 19.022487,
+    "lng": 72.854367,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding"
+    ],
+    "publicRating": 4.8,
+    "publicReviewCount": 370,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": "Open · Closes 7 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "nishly-fashion-house",
+    "slug": "nishly-fashion-house",
+    "name": "Nishly Fashion House",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "Plot no. 27",
+    "phone": "080806 42642",
+    "lat": 19.067065,
+    "lng": 72.922759,
+    "categories": [
+      "fashion"
+    ],
+    "tags": [
+      "fashion"
+    ],
+    "publicRating": 4.4,
+    "publicReviewCount": 323,
+    "sourceCategory": "Women's clothing store",
+    "openingHoursNote": "Open · Closes 9 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "mogra-mumbai",
+    "slug": "mogra-mumbai",
+    "name": "Mogra Mumbai",
+    "area": "Dadar-Matunga",
+    "region": "central-mumbai",
+    "address": "Senapati Bapat Marg",
+    "phone": "085918 74284",
+    "lat": 19.01991,
+    "lng": 72.84326,
+    "categories": [
+      "fashion"
+    ],
+    "tags": [
+      "fashion"
+    ],
+    "publicRating": 3.6,
+    "publicReviewCount": 58,
+    "sourceCategory": "Clothing store",
+    "openingHoursNote": "Open · Closes 9:45 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "status-india-fashion",
+    "slug": "status-india-fashion",
+    "name": "Status India Fashion",
+    "area": "Lower Parel",
+    "region": "central-mumbai",
+    "address": "3rd floor, 2, Sigma Estate, 1028, Sayani Rd",
+    "phone": "022 2430 7294",
+    "lat": 18.99568,
+    "lng": 72.83063,
+    "categories": [
+      "fashion"
+    ],
+    "tags": [
+      "fashion",
+      "accessories"
+    ],
+    "publicRating": 4.4,
+    "publicReviewCount": 37,
+    "sourceCategory": "Clothing Accessories Store",
+    "openingHoursNote": "Open · Closes 7 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "ayesha-designer-studio",
+    "slug": "ayesha-designer-studio",
+    "name": "Ayesha Designer Studio",
+    "area": "Kalbadevi",
+    "region": "south-mumbai",
+    "address": "Shop no 04, Ahmed Manzil, 132, ME Sarang Marg, opp. Ambika Jewellers, near Bismillah Hotel",
+    "phone": "084510 84580",
+    "lat": 18.949085,
+    "lng": 72.827637,
+    "categories": [
+      "fashion"
+    ],
+    "tags": [
+      "fashion",
+      "designer"
+    ],
+    "publicRating": 4.8,
+    "publicReviewCount": 221,
+    "sourceCategory": "Women's clothing store",
+    "openingHoursNote": "Open · Closes 10 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "nikhaar-creations",
+    "slug": "nikhaar-creations",
+    "name": "Nikhaar Creations",
+    "area": "Bandra",
+    "region": "western-mumbai",
+    "address": "1, Joswil Apartments, 14th Rd",
+    "phone": "098693 05108",
+    "lat": 19.06516,
+    "lng": 72.832555,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "custom",
+      "tailoring"
+    ],
+    "publicRating": 4.7,
+    "publicReviewCount": 218,
+    "sourceCategory": "Tailor",
+    "openingHoursNote": "Open · Closes 9 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "ritu-kumar",
+    "slug": "ritu-kumar",
+    "name": "Ritu Kumar",
+    "area": "Lower Parel",
+    "region": "central-mumbai",
+    "address": "3rd floor, SN T 1, Senapati Bapat Marg, near Phoenix Mills Compound",
+    "phone": "022 6666 9901",
+    "lat": 18.999572,
+    "lng": 72.828651,
+    "categories": [
+      "fashion"
+    ],
+    "tags": [
+      "fashion"
+    ],
+    "publicRating": 3.5,
+    "publicReviewCount": 13,
+    "sourceCategory": "Women's clothing store",
+    "openingHoursNote": "Open · Closes 10 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "le-mill",
+    "slug": "le-mill",
+    "name": "Le Mill",
+    "area": "Fort",
+    "region": "south-mumbai",
+    "address": "1st Floor, Pheroze Building, Chhatrapati Shivaji Maharaj Marg",
+    "phone": "085919 07690",
+    "lat": 18.924319,
+    "lng": 72.83314,
+    "categories": [
+      "fashion"
+    ],
+    "tags": [
+      "fashion"
+    ],
+    "publicRating": 4.5,
+    "publicReviewCount": 69,
+    "sourceCategory": "Clothing store",
+    "openingHoursNote": "Open · Closes 7 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "indian-art-ethnic-wear",
+    "slug": "indian-art-ethnic-wear",
+    "name": "Indian Art Ethnic Wear",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "Shop no 5, Makwabi Bldg 3, opp. Tilak Bhavan",
+    "phone": "096645 55878",
+    "lat": 19.059035,
+    "lng": 72.860923,
+    "categories": [
+      "fashion"
+    ],
+    "tags": [
+      "fashion"
+    ],
+    "publicRating": 5.0,
+    "publicReviewCount": 31,
+    "sourceCategory": "Men's clothing store",
+    "openingHoursNote": "Open · Closes 8:30 pm",
+    "reviewQuote": "Good quality with good collection and good price.",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "sds-satyam-designer-studio",
+    "slug": "sds-satyam-designer-studio",
+    "name": "SDS SATYAM DESIGNER STUDIO",
+    "area": "Dadar-Matunga",
+    "region": "central-mumbai",
+    "address": "8,9,13,14, Mahatma Gandhi Market Gate 6, Dr Babasaheb Ambedkar Road, next to Kings Circle",
+    "phone": "076662 77004",
+    "lat": 19.030275,
+    "lng": 72.841337,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding"
+    ],
+    "publicRating": 4.7,
+    "publicReviewCount": 96,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": "Open · Closes 9 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "insha-s-fashion-hub",
+    "slug": "insha-s-fashion-hub",
+    "name": "Insha's Fashion Hub",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "Building Plot no 22, 24 Samant, Shop no-3, City Arcade, Samantbhai Nanji Marg",
+    "phone": "098336 80923",
+    "lat": 19.05927,
+    "lng": 72.86086,
+    "categories": [
+      "fashion"
+    ],
+    "tags": [
+      "fashion"
+    ],
+    "publicRating": 5.0,
+    "publicReviewCount": 58,
+    "sourceCategory": "Clothing store",
+    "openingHoursNote": "Open · Closes 9 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "deepika-arora",
+    "slug": "deepika-arora",
+    "name": "Deepika Arora",
+    "area": "Lower Parel",
+    "region": "central-mumbai",
+    "address": "1st Floor, Raghuvanshi Mills Compound, Unit Block 12, Senapati Bapat Marg",
+    "phone": "098200 00541",
+    "lat": 18.999335,
+    "lng": 72.828462,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding"
+    ],
+    "publicRating": 4.5,
+    "publicReviewCount": 26,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": "Open · Closes 7 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "stylein-studio",
+    "slug": "stylein-studio",
+    "name": "Stylein Studio",
+    "area": "Kalbadevi",
+    "region": "south-mumbai",
+    "address": "Patel Building, 66, New Kazi St",
+    "phone": "070456 68746",
+    "lat": 18.955392,
+    "lng": 72.831102,
+    "categories": [
+      "fashion"
+    ],
+    "tags": [
+      "fashion"
+    ],
+    "publicRating": 4.5,
+    "publicReviewCount": 354,
+    "sourceCategory": "Men's clothing store",
+    "openingHoursNote": "Open · Closes 9 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "aisha-rao-kala-ghoda-mumbai",
+    "slug": "aisha-rao-kala-ghoda-mumbai",
+    "name": "Aisha Rao, Kala Ghoda, Mumbai",
+    "area": "Fort",
+    "region": "south-mumbai",
+    "address": "06, 14/18, Yashwant Chambers, Military Square Lane",
+    "phone": "090042 75094",
+    "lat": 18.921795,
+    "lng": 72.834267,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding"
+    ],
+    "publicRating": 4.5,
+    "publicReviewCount": 25,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": "Open · Closes 8 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "arha-world-designer-studio",
+    "slug": "arha-world-designer-studio",
+    "name": "ARHA world - Designer Studio",
+    "area": "Santacruz",
+    "region": "western-mumbai",
+    "address": "Mansarovar, 5, Swami Vivekanand Rd, opp. standard charted bank",
+    "phone": "098205 43501",
+    "lat": 19.07627,
+    "lng": 72.83734,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding"
+    ],
+    "publicRating": 4.7,
+    "publicReviewCount": 158,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": "Open · Closes 7:30 pm",
+    "reviewQuote": "The best place for the most gorgeous designer Indian wear.",
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "fuel-the-fashion-store",
+    "slug": "fuel-the-fashion-store",
+    "name": "Fuel The Fashion Store",
+    "area": "Malabar Hill",
+    "region": "south-mumbai",
+    "address": "No. 539, Ground Floor, Chowpatty View Building, Sandhurst Bridge Road, opposite Sukh Sagar",
+    "phone": "093212 65741",
+    "lat": 18.95781,
+    "lng": 72.80337,
+    "categories": [
+      "fashion"
+    ],
+    "tags": [
+      "fashion",
+      "designer"
+    ],
+    "publicRating": 4.4,
+    "publicReviewCount": 395,
+    "sourceCategory": "Boutique",
+    "openingHoursNote": "Open · Closes 7:30 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "kalki-flagship-store-santacruz",
+    "slug": "kalki-flagship-store-santacruz",
+    "name": "KALKI Flagship Store Santacruz",
+    "area": "Santacruz",
+    "region": "western-mumbai",
+    "address": "Prime Plaza, 101, Swami Vivekanand Rd",
+    "phone": "022 4890 0247",
+    "lat": 19.076517,
+    "lng": 72.837443,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding"
+    ],
+    "publicRating": 4.5,
+    "publicReviewCount": 6200,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": "Open · Closes 9 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "desi-india",
+    "slug": "desi-india",
+    "name": "Desi India",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "Mumbai, Maharashtra",
+    "phone": "089288 66110",
+    "lat": 19.059505,
+    "lng": 72.860923,
+    "categories": [
+      "fashion"
+    ],
+    "tags": [
+      "fashion"
+    ],
+    "publicRating": 4.9,
+    "publicReviewCount": 23,
+    "sourceCategory": "Clothing store",
+    "openingHoursNote": "Open · Closes 8 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "mitesh-lodha",
+    "slug": "mitesh-lodha",
+    "name": "MITESH LODHA",
+    "area": "Lower Parel",
+    "region": "central-mumbai",
+    "address": "G6, Vasan Udyog Bhavan, Senapati Bapat Marg, opp. Phoenix Mall",
+    "phone": "098330 00027",
+    "lat": 18.999335,
+    "lng": 72.828158,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding"
+    ],
+    "publicRating": 4.6,
+    "publicReviewCount": 44,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": "Open · Closes 8 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "ginza-room",
+    "slug": "ginza-room",
+    "name": "GINZA ROOM",
+    "area": "Worli",
+    "region": "central-mumbai",
+    "address": "Shop no. 7, Kakad Estate, Dr RG Thadani Marg, opposite HP Petrol pump",
+    "phone": "098924 59305",
+    "lat": 19.011739,
+    "lng": 72.817871,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding"
+    ],
+    "publicRating": 4.9,
+    "publicReviewCount": 16,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": "Open · Closes 8 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "jaypore-store-hsp-mumbai",
+    "slug": "jaypore-store-hsp-mumbai",
+    "name": "Jaypore Store, HSP Mumbai",
+    "area": "Lower Parel",
+    "region": "central-mumbai",
+    "address": "Unit No G 21,22,23 and 24, Phoenix Palladium, Senapati Bapat Marg",
+    "phone": "022 6808 6809",
+    "lat": 18.999572,
+    "lng": 72.827969,
+    "categories": [
+      "fashion"
+    ],
+    "tags": [
+      "fashion"
+    ],
+    "publicRating": 4.3,
+    "publicReviewCount": 33,
+    "sourceCategory": "Clothing store",
+    "openingHoursNote": "Open · Closes 10 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "ziaaz-designs",
+    "slug": "ziaaz-designs",
+    "name": "Ziaaz Designs",
+    "area": "Kalbadevi",
+    "region": "south-mumbai",
+    "address": "Bawla building, attar gulli, near Bismillah hotel, Mohammed Ali Road",
+    "phone": "092233 93399",
+    "lat": 18.949435,
+    "lng": 72.827637,
+    "categories": [
+      "fashion"
+    ],
+    "tags": [
+      "fashion"
+    ],
+    "publicRating": 3.0,
+    "publicReviewCount": 77,
+    "sourceCategory": "Women's clothing store",
+    "openingHoursNote": "Open · Closes 10:30 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "pravi-collection",
+    "slug": "pravi-collection",
+    "name": "Pravi Collection",
+    "area": "Kalbadevi",
+    "region": "south-mumbai",
+    "address": "silk saree, Laxmi Chawl, Kumbharwada Rd",
+    "phone": "096881 91527",
+    "lat": 18.960782,
+    "lng": 72.828155,
+    "categories": [
+      "fashion"
+    ],
+    "tags": [
+      "fashion"
+    ],
+    "publicRating": 4.6,
+    "publicReviewCount": 16,
+    "sourceCategory": "Clothing store",
+    "openingHoursNote": "Open · Closes 10:30 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "krish-sanghvi",
+    "slug": "krish-sanghvi",
+    "name": "Krish Sanghvi",
+    "area": "Lower Parel",
+    "region": "central-mumbai",
+    "address": "Shop no.15, Ground, Sun Mill Compound, opposite Phoenix Mall",
+    "phone": "099678 57257",
+    "lat": 18.99533,
+    "lng": 72.83028,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding"
+    ],
+    "publicRating": 5.0,
+    "publicReviewCount": 7,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": "Open · Closes 8 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "simran",
+    "slug": "simran",
+    "name": "Simran",
+    "area": "Dadar-Matunga",
+    "region": "central-mumbai",
+    "address": "Shop No 4-5, Waman Hari Pethe Building, Ranade Rd",
+    "phone": "080808 00404",
+    "lat": 19.019372,
+    "lng": 72.842709,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding"
+    ],
+    "publicRating": 4.6,
+    "publicReviewCount": 208,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": "Open · Closes 9:30 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "hs-sara-fashion-boutique",
+    "slug": "hs-sara-fashion-boutique",
+    "name": "HS SARA Fashion Boutique",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "Shop No 7, Build 01, Ground Floor, Lady Ratan Complex, Dainik Shivner Marg",
+    "phone": null,
+    "lat": 18.996905,
+    "lng": 72.822349,
+    "categories": [
+      "fashion"
+    ],
+    "tags": [
+      "fashion",
+      "designer"
+    ],
+    "publicRating": 5.0,
+    "publicReviewCount": 4,
+    "sourceCategory": "Boutique",
+    "openingHoursNote": "Open 24 hours",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "lp-designer-studio",
+    "slug": "lp-designer-studio",
+    "name": "Lp designer studio",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "Shop no 247, 6th lane",
+    "phone": "097687 57955",
+    "lat": 18.964363,
+    "lng": 72.826656,
+    "categories": [
+      "fashion"
+    ],
+    "tags": [
+      "fashion",
+      "designer"
+    ],
+    "publicRating": 4.9,
+    "publicReviewCount": 120,
+    "sourceCategory": "Clothing store",
+    "openingHoursNote": "Open · Closes 8 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "rareism-senapati-bapat-marg",
+    "slug": "rareism-senapati-bapat-marg",
+    "name": "Rareism, Senapati Bapat Marg",
+    "area": "Lower Parel",
+    "region": "central-mumbai",
+    "address": "Palladium Mall, LGF 17, Senapati Bapat Marg",
+    "phone": "080660 85236",
+    "lat": 18.999868,
+    "lng": 72.828036,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding"
+    ],
+    "publicRating": 4.7,
+    "publicReviewCount": 233,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": "Open · Closes 9:30 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "kunal-rawal",
+    "slug": "kunal-rawal",
+    "name": "Kunal Rawal",
+    "area": "Fort",
+    "region": "south-mumbai",
+    "address": "Building Bhadekaru CPS Ltd, 1st Floor, Forbes St",
+    "phone": "097690 01537",
+    "lat": 18.928266,
+    "lng": 72.832847,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding",
+      "custom"
+    ],
+    "publicRating": 4.3,
+    "publicReviewCount": 21,
+    "sourceCategory": "Fashion designer",
+    "openingHoursNote": "Open · Closes 8 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "label-bhavik",
+    "slug": "label-bhavik",
+    "name": "Label Bhavik",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "Giriraj Residency, S14C1, Sardar Vallabhbhai Patel Rd, near Airtel Gallery",
+    "phone": "094492 20786",
+    "lat": 19.174655,
+    "lng": 72.958887,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding"
+    ],
+    "publicRating": 5.0,
+    "publicReviewCount": 26,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": "Open · Closes 8:30 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "label-ritu-kumar",
+    "slug": "label-ritu-kumar",
+    "name": "Label Ritu Kumar",
+    "area": "Lower Parel",
+    "region": "central-mumbai",
+    "address": "Phoenix Mills Compound, Unit No. T 5A6, Third Floor, Phoenix Palladium",
+    "phone": "022 4964 6569",
+    "lat": 18.99568,
+    "lng": 72.82993,
+    "categories": [
+      "fashion"
+    ],
+    "tags": [
+      "fashion"
+    ],
+    "publicRating": 3.7,
+    "publicReviewCount": 73,
+    "sourceCategory": "Women's clothing store",
+    "openingHoursNote": "Open · Closes 10 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "tausha-design-s",
+    "slug": "tausha-design-s",
+    "name": "Tausha design's",
+    "area": "Bandra",
+    "region": "western-mumbai",
+    "address": "Shop no. 6, Sant Kutir Building, 24th Road, Linking Rd, near vijay sales",
+    "phone": "022 7966 0370",
+    "lat": 19.07773,
+    "lng": 72.83429,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding"
+    ],
+    "publicRating": 4.6,
+    "publicReviewCount": 81,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": "Open · Closes 8:30 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "jade-by-monica-and-karishma",
+    "slug": "jade-by-monica-and-karishma",
+    "name": "JADE by Monica and Karishma",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "Mumbai, Maharashtra",
+    "phone": "098331 15000",
+    "lat": 19.059677,
+    "lng": 72.861095,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding",
+      "custom"
+    ],
+    "publicRating": 4.4,
+    "publicReviewCount": 91,
+    "sourceCategory": "Fashion designer",
+    "openingHoursNote": "Open · Closes 8 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  }
+];
