@@ -1,6 +1,8 @@
-# Mandap — Mumbai Wedding Shopping, Mapped
+# Mandap — Bombay (Mumbai) Wedding Shopping, Mapped
 
-> Editorial guide and directory to Mumbai's wedding-shopping markets. Rates six real shopping
+> Editorial guide and directory to Bombay's (Mumbai's) wedding-shopping markets -- Bombay is the
+> city's former name, still used colloquially and by the diaspora; Mumbai is its official name
+> today, and this site covers the same markets and stores under either name. Rates six real shopping
 > quarters (Zaveri Bazaar, Mulji Jetha & Kalbadevi, Dadar–Matunga, Crawford Market & Lalbaug,
 > Bandra Hill & Linking Road, Colaba Causeway) on a weighted "Buyer Score," and lists 99
 > real stores with address, phone, hours and public ratings.

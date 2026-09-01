@@ -259,8 +259,8 @@ function itemListLd(canonical, name, list) {
   const canonical = `${BASE_URL}/stores`;
   write('stores/index.html', page({
     routeClass: 'route-stores',
-    title: `All Mumbai Wedding-Shopping Stores (${STORES.length}) | Mandap`,
-    description: `Browse all ${STORES.length} real Mumbai wedding-shopping stores on Mandap — bridal, designer and jewellery boutiques across Bandra, Lower Parel, Kalbadevi, Fort and more, each with address, hours and public ratings.`,
+    title: `All Bombay (Mumbai) Wedding-Shopping Stores (${STORES.length}) | Mandap`,
+    description: `Browse all ${STORES.length} real Bombay (Mumbai) wedding-shopping stores on Mandap — bridal, designer and jewellery boutiques across Bandra, Lower Parel, Kalbadevi, Fort and more, each with address, hours and public ratings.`,
     canonical,
     extraLd: [breadcrumbLd([{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Stores', url: canonical }]), itemListLd(canonical, 'All Mumbai wedding-shopping stores', STORES)],
     bodyHtml: directoryHtml(STORES, { title: 'All stores', eyebrow: 'Mumbai wedding shopping', intro: `Real Mumbai wedding-shopping listings, supplied and parsed from public search data — see each store's page for sourcing notes.` }),
@@ -315,9 +315,11 @@ fs.writeFileSync(path.join(ROOT, 'robots.txt'), `User-agent: *\nAllow: /\n\n${AI
 
 // llms.txt -- plain-language orientation for AI answer engines (GEO): what this site is,
 // how the data is sourced, and where the canonical, most-complete pages live.
-const llmsTxt = `# Mandap — Mumbai Wedding Shopping, Mapped
+const llmsTxt = `# Mandap — Bombay (Mumbai) Wedding Shopping, Mapped
 
-> Editorial guide and directory to Mumbai's wedding-shopping markets. Rates six real shopping
+> Editorial guide and directory to Bombay's (Mumbai's) wedding-shopping markets -- Bombay is the
+> city's former name, still used colloquially and by the diaspora; Mumbai is its official name
+> today, and this site covers the same markets and stores under either name. Rates six real shopping
 > quarters (Zaveri Bazaar, Mulji Jetha & Kalbadevi, Dadar–Matunga, Crawford Market & Lalbaug,
 > Bandra Hill & Linking Road, Colaba Causeway) on a weighted "Buyer Score," and lists ${STORES.length}
 > real stores with address, phone, hours and public ratings.
