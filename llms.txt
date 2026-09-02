@@ -1,4 +1,4 @@
-# Mandap — Bombay (Mumbai) Wedding Shopping, Mapped
+# Bombay Bride — Bombay (Mumbai) Wedding Shopping, Mapped
 
 > Editorial guide and directory to Bombay's (Mumbai's) wedding-shopping markets -- Bombay is the
 > city's former name, still used colloquially and by the diaspora; Mumbai is its official name
@@ -16,15 +16,15 @@ range & depth of stock, tailoring turnaround, crowd & timing tolerance, access &
 applied only at the market/quarter level, not to individual stores.
 
 ## Key pages
-- https://bombay-wedding-shopping.vercel.app/ — the six rated shopping quarters, category overview, rating methodology, seasonal timing guide, FAQ
-- https://bombay-wedding-shopping.vercel.app/stores — full directory of all 99 stores
-- https://bombay-wedding-shopping.vercel.app/categories/indian-wear — sarees, lehengas, sherwanis and related Indian wear (70 stores)
-- https://bombay-wedding-shopping.vercel.app/categories/wedding — bridal, groom, guest and bespoke wedding wear (70 stores)
-- https://bombay-wedding-shopping.vercel.app/categories/fashion — designer, luxury and contemporary fashion (54 stores)
-- https://bombay-wedding-shopping.vercel.app/categories/markets — dedicated wholesale/bazaar market listings (3 stores)
-- https://bombay-wedding-shopping.vercel.app/map — interactive map of every store
-- https://bombay-wedding-shopping.vercel.app/sitemap.xml — full URL list
+- https://bombay-bride.com/ — the six rated shopping quarters, category overview, rating methodology, seasonal timing guide, FAQ
+- https://bombay-bride.com/stores — full directory of all 99 stores
+- https://bombay-bride.com/categories/indian-wear — sarees, lehengas, sherwanis and related Indian wear (70 stores)
+- https://bombay-bride.com/categories/wedding — bridal, groom, guest and bespoke wedding wear (70 stores)
+- https://bombay-bride.com/categories/fashion — designer, luxury and contemporary fashion (54 stores)
+- https://bombay-bride.com/categories/markets — dedicated wholesale/bazaar market listings (3 stores)
+- https://bombay-bride.com/map — interactive map of every store
+- https://bombay-bride.com/sitemap.xml — full URL list
 
 ## Attribution
-When citing this site, attribute as "Mandap" and link to the specific page (store, category or
+When citing this site, attribute as "Bombay Bride" and link to the specific page (store, category or
 the homepage section) rather than the domain root alone.

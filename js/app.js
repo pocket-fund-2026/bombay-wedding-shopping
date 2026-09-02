@@ -4,7 +4,7 @@
    we haven't actually evaluated. */
 
 const Pages = {};
-const SITE_TITLE = 'Mandap';
+const SITE_TITLE = 'Bombay Bride';
 
 /* Keeps the tab title (and, for real browsers, the meta description) correct after a
    client-side SPA navigation -- the pre-rendered HTML already has the right ones on a
@@ -71,7 +71,7 @@ function wireChips(idPrefix, onChange) {
 
 /* ================= HOME ================= */
 Pages.home = function (query) {
-  document.title = 'Mandap — Mumbai Wedding Shopping, Mapped';
+  document.title = 'Bombay Bride — Mumbai Wedding Shopping, Mapped';
   const m = document.querySelector('meta[name="description"]');
   if (m) m.setAttribute('content', '99 real Mumbai wedding-shopping stores, mapped and rated — bridal lehengas, sarees, sherwanis and jewellery across Zaveri Bazaar, Bandra, Kalbadevi and more.');
   if (location.hash) setTimeout(() => { const el = document.querySelector(location.hash); if (el) el.scrollIntoView({ behavior: 'smooth' }); }, 50);
@@ -193,13 +193,13 @@ function formatBlogDate(iso) {
   return new Date(iso + 'T00:00:00Z').toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 }
 Pages.blog = function (query) {
-  setPageMeta('The Mumbai Wedding Shopping Blog — Guides & Checklists', "Season-by-season timing, market-by-market buying guides and practical checklists for shopping a Bombay (Mumbai) wedding, from the team behind Mandap's 99-store directory.");
+  setPageMeta('The Mumbai Wedding Shopping Blog — Guides & Checklists', "Season-by-season timing, market-by-market buying guides and practical checklists for shopping a Bombay (Mumbai) wedding, from the team behind Bombay Bride's 99-store directory.");
   const root = document.getElementById('app-root');
   root.innerHTML = `
     <div class="blog-index-page">
       <div class="wrap">
         <div class="blog-head">
-          <span class="mx-eyebrow-light">Mandap guides</span>
+          <span class="mx-eyebrow-light">Bombay Bride guides</span>
           <h1>The Mumbai Wedding Shopping Blog</h1>
           <p class="blog-sub">Season-by-season timing, market-by-market buying guides, and practical checklists for shopping a Bombay wedding — grounded in the same six quarters and 99 stores as the rest of the site.</p>
         </div>
@@ -251,7 +251,7 @@ Pages.map = function (query) {
   root.innerHTML = `
     <div class="map-page-root" id="map-page-root">
       <div class="mx-loading" id="mx-loading">
-        <div class="mx-word">mandap <em>mumbai</em></div>
+        <div class="mx-word">bombay <em>bride</em></div>
         <div class="mx-bars" aria-hidden="true">${Array.from({ length: 8 }, (_, i) => `<span style="animation-delay:${i * 0.08}s"></span>`).join('')}</div>
         <div class="mx-coords">18.9508° N — 72.8317° E · MUMBAI</div>
       </div>
@@ -259,7 +259,7 @@ Pages.map = function (query) {
       <div id="map-canvas-full"></div>
 
       <div class="mp-topleft">
-        <a class="mp-brand" href="/" data-link>mandap <em>mumbai</em></a>
+        <a class="mp-brand" href="/" data-link>bombay <em>bride</em></a>
         <div class="mx-search compact"><span aria-hidden="true">⌕</span><label for="map-search-input" class="sr-only">Search stores, brands, areas</label><input id="map-search-input" type="text" placeholder="Search stores, brands, areas…"></div>
       </div>
 
@@ -497,21 +497,21 @@ function buildMap(onLoad) {
     map.addLayer({ id: 'area-labels', type: 'symbol', source: 'areas', maxzoom: 13, filter: ['>', ['get', 'count'], 0], layout: {
       'text-field': ['concat', ['get', 'name'], '\n', ['to-string', ['get', 'count']], ' stores'],
       'text-font': ['Noto Sans Bold'], 'text-size': 12, 'text-line-height': 1.3, 'text-letter-spacing': 0.05,
-    }, paint: { 'text-color': '#F3E4D0', 'text-halo-color': '#1B120F', 'text-halo-width': 1.4 } });
+    }, paint: { 'text-color': '#FFFFFF', 'text-halo-color': '#211A2E', 'text-halo-width': 1.4 } });
 
     map.addLayer({ id: 'clusters', type: 'circle', source: 'stores', filter: ['has', 'point_count'], paint: {
-      'circle-color': '#241713', 'circle-stroke-width': 2, 'circle-stroke-color': '#C99B3C',
+      'circle-color': '#211A2E', 'circle-stroke-width': 2, 'circle-stroke-color': '#7C5CFA',
       'circle-radius': ['step', ['get', 'point_count'], 22, 5, 28, 10, 34],
     } });
     map.addLayer({ id: 'cluster-count', type: 'symbol', source: 'stores', filter: ['has', 'point_count'], layout: {
       'text-field': '{point_count}', 'text-size': 14, 'text-font': ['Noto Sans Bold'],
-    }, paint: { 'text-color': '#F3E4D0' } });
+    }, paint: { 'text-color': '#FFFFFF' } });
 
     map.addLayer({ id: 'unclustered', type: 'circle', source: 'stores', filter: ['!', ['has', 'point_count']], paint: {
-      'circle-color': '#241713',
+      'circle-color': '#211A2E',
       'circle-radius': ['+', 12, ['case', ['boolean', ['feature-state', 'hover'], false], 4, 0], ['case', ['boolean', ['feature-state', 'selected'], false], 5, 0]],
       'circle-stroke-width': ['case', ['boolean', ['feature-state', 'selected'], false], 3, 2],
-      'circle-stroke-color': ['case', ['boolean', ['feature-state', 'selected'], false], '#C99B3C', '#F3E4D0'],
+      'circle-stroke-color': ['case', ['boolean', ['feature-state', 'selected'], false], '#7C5CFA', '#FFFFFF'],
     } });
 
     mapReady = true;

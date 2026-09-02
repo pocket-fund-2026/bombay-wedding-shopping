@@ -18,7 +18,7 @@ const path = require('path');
 const vm = require('vm');
 
 const ROOT = path.join(__dirname, '..');
-const BASE_URL = process.argv[2] || process.env.BASE_URL || 'https://bombay-wedding-shopping.vercel.app';
+const BASE_URL = process.argv[2] || process.env.BASE_URL || 'https://bombay-bride.com';
 
 function loadData() {
   const sandbox = {};
@@ -42,7 +42,15 @@ function esc(str) {
   return String(str == null ? '' : str).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
 function escAttr(str) { return esc(str).replace(/\n/g, ' '); }
-function truncate(str, n) { return str.length > n ? str.slice(0, n - 1).trimEnd() + '…' : str; }
+function truncate(str, n) {
+  if (str.length <= n) return str;
+  const cut = str.slice(0, n - 1);
+  const lastSpace = cut.lastIndexOf(' ');
+  // Break on the last whole word instead of mid-word, but not so far back that
+  // a description with one long word gets truncated to almost nothing.
+  const clean = lastSpace > n * 0.6 ? cut.slice(0, lastSpace) : cut;
+  return clean.trimEnd() + '…';
+}
 
 const { AREAS, REGIONS, PRIMARY_CATEGORIES, STORES, BLOG_POSTS } = loadData();
 const REGION_LABEL = Object.fromEntries(REGIONS.map(r => [r.key, r.label]));
@@ -81,7 +89,7 @@ const SITE_CSS_JS_HEAD = `<link rel="preconnect" href="https://fonts.googleapis.
 
 const HEADER = `<header>
   <div class="nav-row">
-    <a class="wordmark" href="/" data-link>${WORDMARK_ICON_SVG}mandap <em>mumbai</em></a>
+    <a class="wordmark" href="/" data-link>${WORDMARK_ICON_SVG}bombay <em>bride</em></a>
     <nav class="links">
       <a href="/stores" data-link>Stores</a>
       <a href="/map" data-link>Map</a>
@@ -135,7 +143,7 @@ function page({ routeClass, title, description, canonical, extraLd = [], bodyHtm
 <link rel="canonical" href="${canonical}">
 <meta name="theme-color" content="#1B120F">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Mandap">
+<meta property="og:site_name" content="Bombay Bride">
 <meta property="og:title" content="${escAttr(title)}">
 <meta property="og:description" content="${escAttr(description)}">
 <meta property="og:url" content="${canonical}">
@@ -239,7 +247,11 @@ const sitemapUrls = [{ loc: `${BASE_URL}/`, priority: '1.0', changefreq: 'weekly
 // store pages
 for (const s of STORES) {
   const canonical = `${BASE_URL}/stores/${s.slug}`;
-  const title = `${s.name} — ${s.sourceCategory} in ${s.area}, Mumbai | Mandap`;
+  // Raw scraped Google-Maps business names run long (some 100+ chars on their own);
+  // cap the name portion so the full title (name + category/area/brand suffix,
+  // which itself runs up to ~67 chars) stays close to Google's practical
+  // display budget instead of running 150-190 chars.
+  const title = `${truncate(s.name, 42)} — ${s.sourceCategory} in ${s.area}, Mumbai | Bombay Bride`;
   const description = truncate(`${s.name}, a ${s.sourceCategory.toLowerCase()} in ${s.area}, Mumbai for wedding shopping.${s.publicRating ? ` Rated ${s.publicRating}/5 from ${s.publicReviewCount} public ratings.` : ''} Address, phone, hours and directions.`, 160);
   const ld = [
     {
@@ -297,7 +309,7 @@ function blogIndexHtml(posts) {
     <div class="blog-index-page">
       <div class="wrap">
         <div class="blog-head">
-          <span class="mx-eyebrow-light">Mandap guides</span>
+          <span class="mx-eyebrow-light">Bombay Bride guides</span>
           <h1>The Mumbai Wedding Shopping Blog</h1>
           <p class="blog-sub">Season-by-season timing, market-by-market buying guides, and practical checklists for shopping a Bombay wedding &mdash; grounded in the same six quarters and 99 stores as the rest of the site.</p>
         </div>
@@ -324,7 +336,7 @@ function formatDate(iso) {
   const canonical = `${BASE_URL}/stores`;
   write('stores/index.html', page({
     routeClass: 'route-stores',
-    title: `${STORES.length} Real Wedding-Shopping Stores in Mumbai (Bombay), Mapped | Mandap`,
+    title: `${STORES.length} Real Wedding-Shopping Stores in Mumbai (Bombay), Mapped | Bombay Bride`,
     description: `${STORES.length} real Bombay (Mumbai) wedding-shopping stores, mapped — bridal, designer and jewellery boutiques across Bandra, Lower Parel, Kalbadevi, Fort and more, each with address, hours and public ratings.`,
     canonical,
     extraLd: [breadcrumbLd([{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Stores', url: canonical }]), itemListLd(canonical, 'All Bombay (Mumbai) wedding-shopping stores', STORES)],
@@ -345,11 +357,11 @@ for (const c of PRIMARY_CATEGORIES) {
   const canonical = `${BASE_URL}/categories/${c.key}`;
   write(`categories/${c.key}/index.html`, page({
     routeClass: 'route-category',
-    title: `${list.length} Real ${titleLabel} Stores in Mumbai (Bombay) | Mandap`,
+    title: `${list.length} Real ${titleLabel} Stores in Mumbai (Bombay) | Bombay Bride`,
     description: `${list.length} real ${c.label.toLowerCase()} stores for Bombay (Mumbai) wedding shopping, mapped with address, hours and public ratings.`,
     canonical,
     extraLd: [breadcrumbLd([{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Stores', url: `${BASE_URL}/stores` }, { name: c.label, url: canonical }]), itemListLd(canonical, `${c.label} wedding shopping in Bombay (Mumbai)`, list)],
-    bodyHtml: directoryHtml(list, { title: `${list.length} ${titleLabel} Stores`, eyebrow: 'Category', intro: `${c.label} stores from Mandap's real Bombay (Mumbai) wedding-shopping directory.` }),
+    bodyHtml: directoryHtml(list, { title: `${list.length} ${titleLabel} Stores`, eyebrow: 'Category', intro: `${c.label} stores from Bombay Bride's real Bombay (Mumbai) wedding-shopping directory.` }),
   }));
   sitemapUrls.push({ loc: canonical, priority: '0.6', changefreq: 'monthly' });
 }
@@ -359,12 +371,12 @@ for (const c of PRIMARY_CATEGORIES) {
   const canonical = `${BASE_URL}/blog`;
   write('blog/index.html', page({
     routeClass: 'route-blog',
-    title: `The Mumbai Wedding Shopping Blog — Guides & Checklists | Mandap`,
-    description: `Season-by-season timing, market-by-market buying guides and practical checklists for shopping a Bombay (Mumbai) wedding, from the team behind Mandap's 99-store directory.`,
+    title: `The Mumbai Wedding Shopping Blog — Guides & Checklists | Bombay Bride`,
+    description: `Season-by-season timing, market-by-market buying guides and practical checklists for shopping a Bombay (Mumbai) wedding, from the team behind Bombay Bride's 99-store directory.`,
     canonical,
     extraLd: [
       breadcrumbLd([{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Blog', url: canonical }]),
-      { '@context': 'https://schema.org', '@type': 'Blog', name: 'The Mumbai Wedding Shopping Blog', url: canonical, publisher: { '@type': 'Organization', name: 'Mandap' } },
+      { '@context': 'https://schema.org', '@type': 'Blog', name: 'The Mumbai Wedding Shopping Blog', url: canonical, publisher: { '@type': 'Organization', name: 'Bombay Bride' } },
     ],
     bodyHtml: blogIndexHtml(BLOG_POSTS),
   }));
@@ -374,7 +386,7 @@ for (const post of BLOG_POSTS) {
   const canonical = `${BASE_URL}/blog/${post.slug}`;
   write(`blog/${post.slug}/index.html`, page({
     routeClass: 'route-blog-post',
-    title: `${post.title} | Mandap`,
+    title: `${post.title} | Bombay Bride`,
     description: post.excerpt,
     canonical,
     extraLd: [
@@ -383,8 +395,8 @@ for (const post of BLOG_POSTS) {
         '@context': 'https://schema.org', '@type': 'BlogPosting',
         headline: post.title, description: post.excerpt, url: canonical,
         datePublished: post.date, dateModified: post.date,
-        author: { '@type': 'Organization', name: 'Mandap', url: BASE_URL },
-        publisher: { '@type': 'Organization', name: 'Mandap', url: BASE_URL },
+        author: { '@type': 'Organization', name: 'Bombay Bride', url: BASE_URL },
+        publisher: { '@type': 'Organization', name: 'Bombay Bride', url: BASE_URL },
         mainEntityOfPage: canonical,
       },
     ],
@@ -399,7 +411,7 @@ for (const post of BLOG_POSTS) {
   const noscript = `<noscript><div class="wrap" style="padding:100px 0;color:#F3E4D0;background:#1B120F;"><h1>Mumbai Wedding Shopping Map</h1><p>This page needs JavaScript for the interactive map. Browse the <a href="/stores" style="color:#C99B3C;">full store directory</a> instead, or jump to an area:</p><ul>${AREAS.map(a => `<li><a href="/stores?area=${encodeURIComponent(a.key)}" style="color:#C99B3C;">${esc(a.key)}</a></li>`).join('')}</ul></div></noscript>`;
   write('map/index.html', page({
     routeClass: 'route-map',
-    title: `Mumbai Wedding Shopping Map — ${STORES.length} Stores | Mandap`,
+    title: `Mumbai Wedding Shopping Map — ${STORES.length} Stores | Bombay Bride`,
     description: `Interactive map of ${STORES.length} real Mumbai wedding-shopping stores. Pan the city, filter by category, and get directions to bridal, jewellery and designer stores.`,
     canonical,
     extraLd: [breadcrumbLd([{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Map', url: canonical }])],
@@ -423,7 +435,7 @@ fs.writeFileSync(path.join(ROOT, 'robots.txt'), `User-agent: *\nAllow: /\n\n${AI
 
 // llms.txt -- plain-language orientation for AI answer engines (GEO): what this site is,
 // how the data is sourced, and where the canonical, most-complete pages live.
-const llmsTxt = `# Mandap — Bombay (Mumbai) Wedding Shopping, Mapped
+const llmsTxt = `# Bombay Bride — Bombay (Mumbai) Wedding Shopping, Mapped
 
 > Editorial guide and directory to Bombay's (Mumbai's) wedding-shopping markets -- Bombay is the
 > city's former name, still used colloquially and by the diaspora; Mumbai is its official name
@@ -451,7 +463,7 @@ applied only at the market/quarter level, not to individual stores.
 - ${BASE_URL}/sitemap.xml — full URL list
 
 ## Attribution
-When citing this site, attribute as "Mandap" and link to the specific page (store, category or
+When citing this site, attribute as "Bombay Bride" and link to the specific page (store, category or
 the homepage section) rather than the domain root alone.
 `;
 fs.writeFileSync(path.join(ROOT, 'llms.txt'), llmsTxt);

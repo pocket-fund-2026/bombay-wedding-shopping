@@ -37,7 +37,7 @@ const BLOG_POSTS = [
     excerpt: 'Deepest stock of bridal gold in the city, lane after lane of it since the 18th century — here is how to actually shop it without getting lost or overpaying.',
     tags: ['Jewellery', 'Zaveri Bazaar'],
     body: `
-      <p>Zaveri Bazaar has been Mumbai's jewellery spine since the 18th century, and it still carries the deepest stock of bridal gold, kundan and diamond pieces in the city &mdash; lane after lane of showrooms packed around Mumbadevi Temple. It rates 4.3 out of 5 on Mandap's <a href="/#method" data-link>Buyer Score</a>, the highest of the six quarters, largely on the strength of negotiation room and how deep the stock actually goes once you start asking.</p>
+      <p>Zaveri Bazaar has been Mumbai's jewellery spine since the 18th century, and it still carries the deepest stock of bridal gold, kundan and diamond pieces in the city &mdash; lane after lane of showrooms packed around Mumbadevi Temple. It rates 4.3 out of 5 on Bombay Bride's <a href="/#method" data-link>Buyer Score</a>, the highest of the six quarters, largely on the strength of negotiation room and how deep the stock actually goes once you start asking.</p>
       <h2>Where to start</h2>
       <p>A handful of long-standing houses anchor the bazaar and are a reasonable first stop before you branch into the smaller family-run counters lining the side lanes:</p>
       <ul>
@@ -48,7 +48,7 @@ const BLOG_POSTS = [
       </ul>
       <p>Beyond these, dozens of family-run counters line every side lane off Zaveri Bazaar Road &mdash; this is where most of the bazaar's real negotiation room lives, but it's also where doing your homework first matters most.</p>
       <h2>Buying safely: what actually matters</h2>
-      <p>Zaveri Bazaar's own strength &mdash; deep, dense, competitive stock &mdash; is also why "hallmark &amp; authenticity trust" carries real weight (24%) in how Mandap rates it. A few things worth doing before you commit to a set:</p>
+      <p>Zaveri Bazaar's own strength &mdash; deep, dense, competitive stock &mdash; is also why "hallmark &amp; authenticity trust" carries real weight (24%) in how Bombay Bride rates it. A few things worth doing before you commit to a set:</p>
       <ul>
         <li><strong>Check the BIS hallmark</strong> on every gold piece &mdash; it's the government-mandated purity certification, and a legitimate jeweller will show it without hesitation.</li>
         <li><strong>Ask for a written bill</strong> that itemises weight, purity (karat) and making charges separately &mdash; making charges are where negotiation room usually lives, not the gold rate itself, which is fixed daily.</li>

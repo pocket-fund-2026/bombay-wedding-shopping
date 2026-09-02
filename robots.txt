@@ -31,4 +31,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://bombay-wedding-shopping.vercel.app/sitemap.xml
+Sitemap: https://bombay-bride.com/sitemap.xml
