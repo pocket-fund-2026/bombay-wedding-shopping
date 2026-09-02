@@ -78,7 +78,16 @@ function haversine(a, b) {
 // Logo mark: an ogee canopy arch on twin pillars with a finial -- the mandap silhouette
 // the brand is named for. Favicon is a fixed-color flattened version (data URIs can't use
 // CSS vars); the inline header icon uses var(--maroon) so it flips with the dark-mode theme.
-const FAVICON_HREF = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230B0A08'/%3E%3Cg fill='none' stroke='%23C99B3C' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cline x1='20' y1='44' x2='20' y2='54'/%3E%3Cline x1='44' y1='44' x2='44' y2='54'/%3E%3Cline x1='14' y1='54' x2='50' y2='54'/%3E%3Cpath d='M20,44 Q24,24 32,9 Q40,24 44,44'/%3E%3C/g%3E%3Ccircle cx='32' cy='9' r='3' fill='%23C99B3C'/%3E%3C/svg%3E";
+const GTAG_SNIPPET = `<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RN0KYGG4V5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-RN0KYGG4V5');
+</script>`;
+const FAVICON_HREF = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23FF8FC0'/%3E%3Cstop offset='1' stop-color='%23B92E68'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M32 47 C17 36 12 25 21 19 C27 15 32 19.5 32 24 C32 19.5 37 15 43 19 C52 25 47 36 32 47 Z' fill='%23FFFFFF'/%3E%3C/svg%3E";
 const WORDMARK_ICON_SVG = `<svg class="wordmark-icon" viewBox="0 0 64 64" fill="none" stroke="var(--maroon)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="20" y1="44" x2="20" y2="54"/><line x1="44" y1="44" x2="44" y2="54"/><line x1="14" y1="54" x2="50" y2="54"/><path d="M20,44 Q24,24 32,9 Q40,24 44,44"/><circle cx="32" cy="9" r="3.2" fill="var(--maroon)" stroke="none"/></svg>`;
 
 const SITE_CSS_JS_HEAD = `<link rel="preconnect" href="https://fonts.googleapis.com">
@@ -135,13 +144,15 @@ function page({ routeClass, title, description, canonical, extraLd = [], bodyHtm
   return `<!doctype html>
 <html lang="en">
 <head>
+${GTAG_SNIPPET}
+<meta name="google-site-verification" content="ug2De0pME6zGvnbp-yFoz5vT-Y-tasw6qu9cSs1J0xs" />
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${escAttr(description)}">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="${canonical}">
-<meta name="theme-color" content="#1B120F">
+<meta name="theme-color" content="#D6407F">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bombay Bride">
 <meta property="og:title" content="${escAttr(title)}">

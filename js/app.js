@@ -497,10 +497,10 @@ function buildMap(onLoad) {
     map.addLayer({ id: 'area-labels', type: 'symbol', source: 'areas', maxzoom: 13, filter: ['>', ['get', 'count'], 0], layout: {
       'text-field': ['concat', ['get', 'name'], '\n', ['to-string', ['get', 'count']], ' stores'],
       'text-font': ['Noto Sans Bold'], 'text-size': 12, 'text-line-height': 1.3, 'text-letter-spacing': 0.05,
-    }, paint: { 'text-color': '#FFFFFF', 'text-halo-color': '#211A2E', 'text-halo-width': 1.4 } });
+    }, paint: { 'text-color': '#FFFFFF', 'text-halo-color': '#2B1C24', 'text-halo-width': 1.4 } });
 
     map.addLayer({ id: 'clusters', type: 'circle', source: 'stores', filter: ['has', 'point_count'], paint: {
-      'circle-color': '#211A2E', 'circle-stroke-width': 2, 'circle-stroke-color': '#7C5CFA',
+      'circle-color': '#2B1C24', 'circle-stroke-width': 2, 'circle-stroke-color': '#D6407F',
       'circle-radius': ['step', ['get', 'point_count'], 22, 5, 28, 10, 34],
     } });
     map.addLayer({ id: 'cluster-count', type: 'symbol', source: 'stores', filter: ['has', 'point_count'], layout: {
@@ -508,10 +508,10 @@ function buildMap(onLoad) {
     }, paint: { 'text-color': '#FFFFFF' } });
 
     map.addLayer({ id: 'unclustered', type: 'circle', source: 'stores', filter: ['!', ['has', 'point_count']], paint: {
-      'circle-color': '#211A2E',
+      'circle-color': '#2B1C24',
       'circle-radius': ['+', 12, ['case', ['boolean', ['feature-state', 'hover'], false], 4, 0], ['case', ['boolean', ['feature-state', 'selected'], false], 5, 0]],
       'circle-stroke-width': ['case', ['boolean', ['feature-state', 'selected'], false], 3, 2],
-      'circle-stroke-color': ['case', ['boolean', ['feature-state', 'selected'], false], '#7C5CFA', '#FFFFFF'],
+      'circle-stroke-color': ['case', ['boolean', ['feature-state', 'selected'], false], '#D6407F', '#FFFFFF'],
     } });
 
     mapReady = true;

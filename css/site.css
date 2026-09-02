@@ -1,63 +1,65 @@
   .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
 
   :root {
-    /* "Direction 2" system, picked from three sketched homepage directions: a clean, minimal,
-       modern shopping-app look -- one sans font (Manrope) instead of a serif/sans pairing, a
-       single purple accent instead of the old maroon/gold pairing, pure white instead of cream.
-       --gold survives as a SECOND accent reserved for ratings/stars only (a near-universal
-       convention), not used as a general brand color anymore. --maroon/--maroon-deep keep their
-       names (touched in many places below) but now hold the purple accent, not an actual maroon. */
-    --ink: #211A2E;
-    --ink-soft: #6B6478;
+    /* "Direction 3" -- Bombay Bride rebrand: white-to-pink gradient system replacing the
+       purple "Direction 2" accent. --maroon/--maroon-deep keep their names (touched in many
+       places below via var()) but now hold a rose/pink brand accent. --gold survives as a
+       SECOND accent reserved for ratings/stars only (a near-universal convention). --gradient
+       is the shared white->pink wash used on body background and hero/section surfaces. */
+    --ink: #2B1C24;
+    --ink-soft: #7A6470;
     --ground: #FFFFFF;
     --surface: #FFFFFF;
-    --surface-sunk: #F7F6FC;
-    --line: #EEEBFA;
-    --maroon: #7C5CFA;
-    --maroon-deep: #6344E0;
+    --surface-sunk: #FDF1F6;
+    --line: #F6DEEA;
+    --maroon: #D6407F;
+    --maroon-deep: #B92E68;
     --gold: #E0A100;
     --gold-bright: #F0B429;
     --jade: #2E5C4E;
-    --shadow: 0 16px 36px -26px rgba(124, 92, 250, 0.28);
+    --shadow: 0 16px 36px -26px rgba(214, 64, 127, 0.28);
+    --gradient: linear-gradient(180deg, #FFFFFF 0%, #FFF6FA 45%, #FCE7F1 100%);
   }
 
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
-      --ink: #F1EEFB;
-      --ink-soft: #B8B0CC;
-      --ground: #1A1625;
-      --surface: #241F35;
-      --surface-sunk: #2C2740;
-      --line: #3D3654;
-      --maroon: #9B7FFF;
-      --maroon-deep: #7C5CFA;
+      --ink: #FBEAF2;
+      --ink-soft: #CCA9BB;
+      --ground: #241621;
+      --surface: #331F2E;
+      --surface-sunk: #3B2534;
+      --line: #55324A;
+      --maroon: #F084B0;
+      --maroon-deep: #D6407F;
       --gold: #F0B429;
       --gold-bright: #FFC94D;
       --jade: #6FBBA0;
       --shadow: 0 20px 45px -24px rgba(0, 0, 0, 0.6);
+      --gradient: linear-gradient(180deg, #241621 0%, #2C1B27 45%, #331F2E 100%);
     }
   }
 
   :root[data-theme="dark"] {
-    --ink: #F1EEFB;
-    --ink-soft: #B8B0CC;
-    --ground: #1A1625;
-    --surface: #241F35;
-    --surface-sunk: #2C2740;
-    --line: #3D3654;
-    --maroon: #9B7FFF;
-    --maroon-deep: #7C5CFA;
+    --ink: #FBEAF2;
+    --ink-soft: #CCA9BB;
+    --ground: #241621;
+    --surface: #331F2E;
+    --surface-sunk: #3B2534;
+    --line: #55324A;
+    --maroon: #F084B0;
+    --maroon-deep: #D6407F;
     --gold: #F0B429;
     --gold-bright: #FFC94D;
     --jade: #6FBBA0;
     --shadow: 0 20px 45px -24px rgba(0, 0, 0, 0.6);
+    --gradient: linear-gradient(180deg, #241621 0%, #2C1B27 45%, #331F2E 100%);
   }
 
   * { box-sizing: border-box; }
 
   body {
     margin: 0;
-    background: var(--ground);
+    background: var(--gradient);
     color: var(--ink);
     font-family: "Manrope", ui-sans-serif, system-ui, sans-serif;
     font-size: 17px;
@@ -176,7 +178,7 @@
     inset: -40% -10% auto auto;
     width: 620px;
     height: 620px;
-    background: radial-gradient(circle, color-mix(in srgb, var(--gold) 22%, transparent) 0%, transparent 68%);
+    background: radial-gradient(circle, color-mix(in srgb, var(--maroon) 20%, transparent) 0%, transparent 68%);
     pointer-events: none;
   }
   .hero-inner { position: relative; }
@@ -551,10 +553,10 @@
      read as a bolted-on "app" theme against the rest of the site. --mx-ivory/-dim keep their
      names (used everywhere below as "the main text color") but now hold dark ink, not cream. */
   #app-root {
-    --mx-bg: #FFFFFF; --mx-panel: #FFFFFF; --mx-panel-2: #F7F6FC;
-    --mx-ivory: #211A2E; --mx-ivory-dim: #6B6478;
-    --mx-line: rgba(33,26,46,0.10); --mx-line-strong: rgba(33,26,46,0.22);
-    --mx-wine: #7C5CFA; --mx-wine-bright: #6344E0; --mx-gold: #E0A100;
+    --mx-bg: #FFFFFF; --mx-panel: #FFFFFF; --mx-panel-2: #FDF1F6;
+    --mx-ivory: #2B1C24; --mx-ivory-dim: #7A6470;
+    --mx-line: rgba(43,28,36,0.10); --mx-line-strong: rgba(43,28,36,0.22);
+    --mx-wine: #D6407F; --mx-wine-bright: #B92E68; --mx-gold: #E0A100;
     display: none;
     font-family: "Manrope", sans-serif;
   }
