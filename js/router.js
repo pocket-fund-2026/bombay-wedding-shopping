@@ -23,11 +23,22 @@ function matchRoute(pathname) {
   return { name: 'notfound', params: [] };
 }
 
+// Maps a route to the header/footer nav link it should highlight (sub-routes highlight
+// their parent section -- e.g. an individual store page highlights "Stores").
+const NAV_HIGHLIGHT = { stores: '/stores', store: '/stores', category: '/stores', markets: '/markets', market: '/markets', blog: '/blog', 'blog-post': '/blog', map: '/map' };
+function updateNavActive(routeName) {
+  document.querySelectorAll('.links a[aria-current]').forEach(a => a.removeAttribute('aria-current'));
+  const href = NAV_HIGHLIGHT[routeName];
+  if (!href) return;
+  document.querySelectorAll(`.links a[href="${href}"]`).forEach(a => a.setAttribute('aria-current', 'page'));
+}
+
 function render(pathname, search) {
   const { name, params } = matchRoute(pathname);
   const query = new URLSearchParams(search || '');
   document.body.className = document.body.className.replace(/\broute-\S+/g, '').trim();
   document.body.classList.add('route-' + name);
+  updateNavActive(name);
   window.scrollTo(0, 0);
   switch (name) {
     case 'home': Pages.home(query); break;

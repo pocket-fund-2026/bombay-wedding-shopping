@@ -198,9 +198,10 @@ ${ld}
 ${SITE_CSS_JS_HEAD}
 </head>
 <body class="${routeClass}">
+<a class="skip-link" href="#app-root">Skip to content</a>
 ${HEADER}
 ${crumbsHtml(crumbs)}
-<div id="app-root">${bodyHtml}</div>
+<div id="app-root" tabindex="-1">${bodyHtml}</div>
 ${FOOTER}
 ${SCRIPTS}
 </body>

@@ -1,11 +1,18 @@
   .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+  .skip-link { position: absolute; top: -100px; left: 12px; z-index: 100; background: var(--maroon, #B92E68); color: #fff; padding: 10px 18px; border-radius: 4px; font-size: 0.85rem; font-weight: 600; text-decoration: none; transition: top .15s ease; }
+  .skip-link:focus { top: 12px; }
 
   :root {
     /* "Direction 3" -- Bombay Bride rebrand: white-to-pink gradient system replacing the
        purple "Direction 2" accent. --maroon/--maroon-deep keep their names (touched in many
        places below via var()) but now hold a rose/pink brand accent. --gold survives as a
        SECOND accent reserved for ratings/stars only (a near-universal convention). --gradient
-       is the shared white->pink wash used on body background and hero/section surfaces. */
+       is the shared white->pink wash used on body background and hero/section surfaces.
+       --gold (and --mx-gold below) are darkened from the original #E0A100 brand swatch --
+       that value is only 2.3:1 against white, failing WCAG AA (4.5:1) for the small
+       uppercase labels/links it's used as a text color for across the app-shell; #926900
+       keeps the same hue at 4.95:1. Dark-mode's gold values are unaffected (already 8:1+
+       against the dark surfaces they render on). */
     --ink: #2B1C24;
     --ink-soft: #7A6470;
     --ground: #FFFFFF;
@@ -14,7 +21,7 @@
     --line: #F6DEEA;
     --maroon: #D6407F;
     --maroon-deep: #B92E68;
-    --gold: #E0A100;
+    --gold: #926900;
     --gold-bright: #F0B429;
     --jade: #2E5C4E;
     --shadow: 0 16px 36px -26px rgba(214, 64, 127, 0.28);
@@ -169,6 +176,11 @@
   }
   nav.links a:hover, nav.links a:focus-visible {
     color: var(--maroon);
+    border-color: var(--maroon);
+  }
+  nav.links a[aria-current="page"] {
+    color: var(--maroon);
+    font-weight: 700;
     border-color: var(--maroon);
   }
 
@@ -563,7 +575,7 @@
     --mx-bg: #FFFFFF; --mx-panel: #FFFFFF; --mx-panel-2: #FDF1F6;
     --mx-ivory: #2B1C24; --mx-ivory-dim: #7A6470;
     --mx-line: rgba(43,28,36,0.10); --mx-line-strong: rgba(43,28,36,0.22);
-    --mx-wine: #D6407F; --mx-wine-bright: #B92E68; --mx-gold: #E0A100;
+    --mx-wine: #D6407F; --mx-wine-bright: #B92E68; --mx-gold: #926900;
     display: none;
     font-family: "Manrope", sans-serif;
   }
