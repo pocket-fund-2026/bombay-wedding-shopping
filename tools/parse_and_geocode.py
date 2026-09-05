@@ -156,10 +156,17 @@ def geocode(addr, area, name):
         if re.search(r'\b(road|rd|marg|street|st|lane|ln|circle|cross)\b', part, re.I):
             road_seg = part
             break
+    # NOTE: deliberately does NOT fall back to a bare f'{area}, Mumbai, India' query. That
+    # query used to be tried last, and for the common case of area == 'Mumbai' (guess_area()'s
+    # own default when no keyword matches) it resolves to "Mumbai, Mumbai, India" -- which
+    # Nominatim happily "matches" to some unrelated specific building whose address text
+    # contains the word "mumbai" (verified: it returned a Bandra Kurla Complex office building
+    # at 19.0592671, 72.8613260). Every store whose real address failed to geocode collapsed
+    # onto that single coincidental point instead of correctly falling through to this
+    # function's caller, which has its own honest, jittered AREA_FALLBACK for exactly this case.
     for q in filter(None, [
         f'{addr}, {area}, Mumbai, India',
         f'{road_seg}, {area}, Mumbai, India' if road_seg else None,
-        f'{area}, Mumbai, India',
     ]):
         try:
             res = try_query(q)

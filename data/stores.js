@@ -121,8 +121,8 @@ const STORES = [
     "region": "south-mumbai",
     "address": "Shop No. 8, Vikram Apartments, New",
     "phone": "098339 89897",
-    "lat": 19.05962,
-    "lng": 72.86133,
+    "lat": 19.070000,
+    "lng": 72.872900,
     "categories": [
       "indian-wear",
       "wedding"
@@ -143,7 +143,7 @@ const STORES = [
     "openingHoursNote": "Open · Closes 8 pm",
     "reviewQuote": null,
     "approxLocation": true,
-    "geocodeConfidence": "road-level"
+    "geocodeConfidence": "area-level"
   },
   {
     "id": "manpasand-bridal",
@@ -376,8 +376,8 @@ const STORES = [
     "region": "south-mumbai",
     "address": "Maharashtra",
     "phone": "098334 78956",
-    "lat": 19.059573,
-    "lng": 72.861505,
+    "lat": 19.074800,
+    "lng": 72.878900,
     "categories": [
       "indian-wear",
       "wedding"
@@ -395,18 +395,18 @@ const STORES = [
     "openingHoursNote": "Open · Closes 8 pm",
     "reviewQuote": "Best designer wedding gown in mumbai the designer is polite and attentive.",
     "approxLocation": true,
-    "geocodeConfidence": "road-level"
+    "geocodeConfidence": "area-level"
   },
   {
     "id": "wear-it-once-store",
     "slug": "wear-it-once-store",
     "name": "Wear It Once Store",
-    "area": "Mumbai",
-    "region": "south-mumbai",
+    "area": "Dadar-Matunga",
+    "region": "central-mumbai",
     "address": "1st Floor, Rahat Manzil, Dr Ambedkar Rd, opp. St. Elias High School",
     "phone": "077450 40057",
-    "lat": 19.059445,
-    "lng": 72.861633,
+    "lat": 19.024258,
+    "lng": 72.853035,
     "categories": [
       "indian-wear",
       "wedding"
@@ -677,12 +677,12 @@ const STORES = [
     "id": "gangore-bridal-studio-best-ethnic-wear-store-gown-shop-and-d",
     "slug": "gangore-bridal-studio-best-ethnic-wear-store-gown-shop-and-d",
     "name": "Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai",
-    "area": "Mumbai",
-    "region": "south-mumbai",
+    "area": "Malad East",
+    "region": "western-mumbai",
     "address": "B-1 & 2, off Rani Sati Road",
     "phone": "097699 85047",
-    "lat": 19.05927,
-    "lng": 72.86168,
+    "lat": 19.183665,
+    "lng": 72.855196,
     "categories": [
       "indian-wear",
       "wedding"
@@ -845,8 +845,8 @@ const STORES = [
     "region": "south-mumbai",
     "address": "Maharashtra",
     "phone": "099304 07588",
-    "lat": 19.059095,
-    "lng": 72.861633,
+    "lat": 19.080800,
+    "lng": 72.881300,
     "categories": [
       "indian-wear",
       "wedding"
@@ -863,7 +863,7 @@ const STORES = [
     "openingHoursNote": "Open · Closes 7 pm",
     "reviewQuote": "Hospitality is superb and the designer is top notch for bridal.",
     "approxLocation": true,
-    "geocodeConfidence": "road-level"
+    "geocodeConfidence": "area-level"
   },
   {
     "id": "khan-s-collection",
@@ -928,8 +928,8 @@ const STORES = [
     "region": "south-mumbai",
     "address": "Maharashtra",
     "phone": "098334 78956",
-    "lat": 19.058967,
-    "lng": 72.861505,
+    "lat": 19.084400,
+    "lng": 72.876500,
     "categories": [
       "indian-wear",
       "wedding"
@@ -945,7 +945,7 @@ const STORES = [
     "openingHoursNote": "Open · Closes 8 pm",
     "reviewQuote": null,
     "approxLocation": true,
-    "geocodeConfidence": "road-level"
+    "geocodeConfidence": "area-level"
   },
   {
     "id": "ghazali-bridals",
@@ -1092,8 +1092,8 @@ const STORES = [
     "region": "south-mumbai",
     "address": "B-11, Ground Floor, Aidun Building, Plot 12, opp. David & Company",
     "phone": "098336 02168",
-    "lat": 19.05892,
-    "lng": 72.86133,
+    "lat": 19.072400,
+    "lng": 72.875300,
     "categories": [
       "indian-wear",
       "wedding"
@@ -1109,7 +1109,7 @@ const STORES = [
     "openingHoursNote": "Open · Closes 6:30 pm",
     "reviewQuote": "I found my perfect wedding dress here.",
     "approxLocation": true,
-    "geocodeConfidence": "road-level"
+    "geocodeConfidence": "area-level"
   },
   {
     "id": "jajobaa",
@@ -1147,8 +1147,8 @@ const STORES = [
     "region": "south-mumbai",
     "address": "Mumbai",
     "phone": "073733 53573",
-    "lat": 19.058967,
-    "lng": 72.861155,
+    "lat": 19.077200,
+    "lng": 72.872900,
     "categories": [
       "fashion"
     ],
@@ -1161,7 +1161,7 @@ const STORES = [
     "openingHoursNote": "Open · Closes 9:30 pm",
     "reviewQuote": "Must shop here for any wedding functions.",
     "approxLocation": true,
-    "geocodeConfidence": "road-level"
+    "geocodeConfidence": "area-level"
   },
   {
     "id": "raj-gharana",
@@ -2015,8 +2015,8 @@ const STORES = [
     "region": "south-mumbai",
     "address": "Shop no 5, Makwabi Bldg 3, opp. Tilak Bhavan",
     "phone": "096645 55878",
-    "lat": 19.059035,
-    "lng": 72.860923,
+    "lat": 19.082000,
+    "lng": 72.882500,
     "categories": [
       "fashion"
     ],
@@ -2029,7 +2029,7 @@ const STORES = [
     "openingHoursNote": "Open · Closes 8:30 pm",
     "reviewQuote": "Good quality with good collection and good price.",
     "approxLocation": true,
-    "geocodeConfidence": "road-level"
+    "geocodeConfidence": "area-level"
   },
   {
     "id": "sds-satyam-designer-studio",
@@ -2067,8 +2067,8 @@ const STORES = [
     "region": "south-mumbai",
     "address": "Building Plot no 22, 24 Samant, Shop no-3, City Arcade, Samantbhai Nanji Marg",
     "phone": "098336 80923",
-    "lat": 19.05927,
-    "lng": 72.86086,
+    "lat": 19.076000,
+    "lng": 72.883700,
     "categories": [
       "fashion"
     ],
@@ -2081,7 +2081,7 @@ const STORES = [
     "openingHoursNote": "Open · Closes 9 pm",
     "reviewQuote": null,
     "approxLocation": true,
-    "geocodeConfidence": "road-level"
+    "geocodeConfidence": "area-level"
   },
   {
     "id": "deepika-arora",
@@ -2252,8 +2252,8 @@ const STORES = [
     "region": "south-mumbai",
     "address": "Mumbai, Maharashtra",
     "phone": "089288 66110",
-    "lat": 19.059505,
-    "lng": 72.860923,
+    "lat": 19.083200,
+    "lng": 72.880100,
     "categories": [
       "fashion"
     ],
@@ -2266,7 +2266,7 @@ const STORES = [
     "openingHoursNote": "Open · Closes 8 pm",
     "reviewQuote": null,
     "approxLocation": true,
-    "geocodeConfidence": "road-level"
+    "geocodeConfidence": "area-level"
   },
   {
     "id": "mitesh-lodha",
@@ -2647,8 +2647,8 @@ const STORES = [
     "region": "south-mumbai",
     "address": "Mumbai, Maharashtra",
     "phone": "098331 15000",
-    "lat": 19.059677,
-    "lng": 72.861095,
+    "lat": 19.072400,
+    "lng": 72.872900,
     "categories": [
       "fashion",
       "indian-wear"
@@ -2666,6 +2666,6 @@ const STORES = [
     "openingHoursNote": "Open · Closes 8 pm",
     "reviewQuote": null,
     "approxLocation": true,
-    "geocodeConfidence": "road-level"
+    "geocodeConfidence": "area-level"
   }
 ];
