@@ -18,6 +18,26 @@ function setPageMeta(title, description) {
   }
 }
 
+/* The pre-rendered HTML already has the right breadcrumb nav on a fresh load (see
+   tools/build-static.js's crumbsHtml); after a client-side SPA nav only #app-root gets
+   swapped, so this keeps the persistent #crumbs-nav element (creating it if the page --
+   e.g. the hand-authored homepage -- never had one) in sync with the new route. */
+function renderCrumbs(items) {
+  let nav = document.getElementById('crumbs-nav');
+  if (!items || items.length < 2) { if (nav) nav.remove(); return; }
+  if (!nav) {
+    nav = document.createElement('nav');
+    nav.id = 'crumbs-nav';
+    nav.className = 'crumbs';
+    nav.setAttribute('aria-label', 'Breadcrumb');
+    const root = document.getElementById('app-root');
+    root.parentNode.insertBefore(nav, root);
+  }
+  nav.innerHTML = `<div class="wrap">${items.map((c, i) => i === items.length - 1
+    ? `<span aria-current="page">${c.name}</span>`
+    : `<a href="${c.url}" data-link>${c.name}</a><span class="crumb-sep" aria-hidden="true">/</span>`).join('')}</div>`;
+}
+
 // No real per-store photos exist -- use one of 3 illustrated category hero images
 // (mirrors tools/build-static.js's heroImage() so client nav matches the pre-rendered page).
 function heroImage(s) {
@@ -84,6 +104,7 @@ Pages.home = function (query) {
   document.title = 'Bombay Bride — Mumbai Wedding Shopping, Mapped';
   const m = document.querySelector('meta[name="description"]');
   if (m) m.setAttribute('content', '99 real Mumbai wedding-shopping stores, mapped and rated — bridal lehengas, sarees, sherwanis and jewellery across Zaveri Bazaar, Bandra, Kalbadevi and more.');
+  renderCrumbs(null);
   if (location.hash) setTimeout(() => { const el = document.querySelector(location.hash); if (el) el.scrollIntoView({ behavior: 'smooth' }); }, 50);
 };
 
@@ -91,6 +112,7 @@ Pages.home = function (query) {
 Pages.stores = function (query) {
   mapState.query = query.get('q') || '';
   setPageMeta(`${STORES.length} Real Wedding-Shopping Stores in Mumbai (Bombay), Mapped`, `${STORES.length} real Bombay (Mumbai) wedding-shopping stores, mapped — bridal, designer and jewellery boutiques, each with address, hours and public ratings.`);
+  renderCrumbs([{ name: 'Home', url: '/' }, { name: 'Stores', url: '/stores' }]);
   renderDirectory({ title: `All ${STORES.length} stores`, eyebrow: 'Bombay (Mumbai) wedding shopping' });
 };
 const TITLE_LABEL = { markets: 'Market' };
@@ -107,6 +129,7 @@ Pages.category = function (categoryKey, query) {
   const titleLabel = TITLE_LABEL[categoryKey] || label;
   const count = filteredStores().length;
   setPageMeta(`${count} Real ${titleLabel} Stores in Mumbai (Bombay)`, `${count} real ${label.toLowerCase()} stores for Bombay (Mumbai) wedding shopping, mapped with address, hours and public ratings.`);
+  renderCrumbs([{ name: 'Home', url: '/' }, { name: 'Stores', url: '/stores' }, { name: label, url: `/categories/${categoryKey}` }]);
   renderDirectory({ title: `${count} ${titleLabel} Stores`, eyebrow: 'Category', intro: CATEGORY_INTRO[categoryKey] });
 };
 
@@ -132,6 +155,7 @@ function marketCardHtml(m) {
 
 Pages.marketHub = function () {
   setPageMeta('The Six Bombay (Mumbai) Wedding Shopping Quarters, Rated', 'The six real Mumbai wedding-shopping quarters, each rated on the Bombay Bride Buyer Score -- Zaveri Bazaar, Kalbadevi, Dadar-Matunga, Crawford Market, Bandra and Colaba Causeway.');
+  renderCrumbs([{ name: 'Home', url: '/' }, { name: 'Markets', url: '/markets' }]);
   document.getElementById('app-root').innerHTML = `
     <div class="market-hub-page">
       <div class="wrap">
@@ -149,8 +173,9 @@ Pages.marketHub = function () {
 Pages.marketDetail = function (slug) {
   const m = MARKETS.find(x => x.slug === slug);
   const root = document.getElementById('app-root');
-  if (!m) { setPageMeta('Market Not Found', null); root.innerHTML = `<div class="wrap" style="padding:80px 0"><p>Not found. <a href="/markets" data-link>Back to the six quarters</a></p></div>`; return; }
+  if (!m) { setPageMeta('Market Not Found', null); renderCrumbs(null); root.innerHTML = `<div class="wrap" style="padding:80px 0"><p>Not found. <a href="/markets" data-link>Back to the six quarters</a></p></div>`; return; }
   setPageMeta(`${m.name} — Mumbai Wedding Shopping Guide (${m.score.toFixed(1)}/5)`, m.description);
+  renderCrumbs([{ name: 'Home', url: '/' }, { name: 'Markets', url: '/markets' }, { name: m.name, url: `/markets/${m.slug}` }]);
   const matches = STORES.filter(s => m.areaKeys.includes(s.area));
   root.innerHTML = `
     <div class="market-page">
@@ -231,8 +256,9 @@ function renderDirList() {
 Pages.storeDetail = function (slug, query) {
   const s = STORES.find(x => x.slug === slug);
   const root = document.getElementById('app-root');
-  if (!s) { setPageMeta('Store Not Found', null); root.innerHTML = `<div class="wrap" style="padding:80px 0"><p>Store not found. <a href="/stores" data-link>Back to directory</a></p></div>`; return; }
+  if (!s) { setPageMeta('Store Not Found', null); renderCrumbs(null); root.innerHTML = `<div class="wrap" style="padding:80px 0"><p>Store not found. <a href="/stores" data-link>Back to directory</a></p></div>`; return; }
   setPageMeta(`${s.name} — ${s.sourceCategory} in ${s.area}, Mumbai`, `${s.name}, a ${s.sourceCategory.toLowerCase()} in ${s.area}, Mumbai for wedding shopping.${s.publicRating ? ` Rated ${s.publicRating}/5 from ${s.publicReviewCount} public ratings.` : ''} Address, phone, hours and directions.`);
+  renderCrumbs([{ name: 'Home', url: '/' }, { name: 'Stores', url: '/stores' }, { name: s.name, url: `/stores/${s.slug}` }]);
   const nearby = STORES.filter(x => x.id !== s.id).map(x => ({ x, d: haversine(s, x) })).sort((a, b) => a.d - b.d).slice(0, 4);
   const market = MARKETS.find(m => m.areaKeys.includes(s.area));
   root.innerHTML = `
@@ -289,6 +315,7 @@ function formatBlogDate(iso) {
 }
 Pages.blog = function (query) {
   setPageMeta('The Mumbai Wedding Shopping Blog — Guides & Checklists', "Season-by-season timing, market-by-market buying guides and practical checklists for shopping a Bombay (Mumbai) wedding, from the team behind Bombay Bride's 99-store directory.");
+  renderCrumbs([{ name: 'Home', url: '/' }, { name: 'Blog', url: '/blog' }]);
   const root = document.getElementById('app-root');
   root.innerHTML = `
     <div class="blog-index-page">
@@ -313,8 +340,9 @@ Pages.blog = function (query) {
 Pages.blogPost = function (slug, query) {
   const post = BLOG_BY_SLUG[slug];
   const root = document.getElementById('app-root');
-  if (!post) { setPageMeta('Guide Not Found', null); root.innerHTML = `<div class="wrap" style="padding:80px 0"><p>Guide not found. <a href="/blog" data-link>Back to the blog</a></p></div>`; return; }
+  if (!post) { setPageMeta('Guide Not Found', null); renderCrumbs(null); root.innerHTML = `<div class="wrap" style="padding:80px 0"><p>Guide not found. <a href="/blog" data-link>Back to the blog</a></p></div>`; return; }
   setPageMeta(post.title, post.excerpt);
+  renderCrumbs([{ name: 'Home', url: '/' }, { name: 'Blog', url: '/blog' }, { name: post.title, url: `/blog/${post.slug}` }]);
   const related = (post.related || []).map(s => BLOG_BY_SLUG[s]).filter(Boolean);
   root.innerHTML = `
     <div class="blog-post-page">
@@ -342,6 +370,7 @@ Pages.blogPost = function (slug, query) {
 /* ================= MAP PAGE ================= */
 Pages.map = function (query) {
   setPageMeta(`Mumbai Wedding Shopping Map — ${STORES.length} Stores`, `Interactive map of ${STORES.length} real Mumbai wedding-shopping stores. Pan the city, filter by category, and get directions.`);
+  renderCrumbs([{ name: 'Home', url: '/' }, { name: 'Map', url: '/map' }]);
   const root = document.getElementById('app-root');
   root.innerHTML = `
     <div class="map-page-root" id="map-page-root">
@@ -646,6 +675,8 @@ function nearMe(btn) {
 }
 
 Pages.notFound = function () {
+  setPageMeta('Page Not Found', null);
+  renderCrumbs(null);
   document.getElementById('app-root').innerHTML = `<div class="wrap" style="padding:100px 0;"><h1>Page not found</h1><p><a href="/" data-link>Back home</a></p></div>`;
 };
 

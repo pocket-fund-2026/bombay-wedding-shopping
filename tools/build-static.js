@@ -159,7 +159,18 @@ function breadcrumbLd(items) {
   };
 }
 
-function page({ routeClass, title, description, canonical, extraLd = [], bodyHtml, ogImage }) {
+function crumbsHtml(crumbs) {
+  if (!crumbs || crumbs.length < 2) return '';
+  // Schema breadcrumbLd needs absolute URLs, but a data-link anchor with an absolute
+  // (http...) href is treated as external by router.js's click handler and forces a full
+  // page reload instead of a client-side nav -- strip BASE_URL back to a relative path here.
+  const rel = (url) => url.startsWith(BASE_URL) ? (url.slice(BASE_URL.length) || '/') : url;
+  return `<nav class="crumbs" aria-label="Breadcrumb"><div class="wrap">${crumbs.map((c, i) => i === crumbs.length - 1
+    ? `<span aria-current="page">${esc(c.name)}</span>`
+    : `<a href="${rel(c.url)}" data-link>${esc(c.name)}</a><span class="crumb-sep" aria-hidden="true">/</span>`).join('')}</div></nav>`;
+}
+
+function page({ routeClass, title, description, canonical, extraLd = [], bodyHtml, ogImage, crumbs }) {
   const ld = extraLd.map(obj => `<script type="application/ld+json">${JSON.stringify(obj)}</script>`).join('\n');
   return `<!doctype html>
 <html lang="en">
@@ -188,6 +199,7 @@ ${SITE_CSS_JS_HEAD}
 </head>
 <body class="${routeClass}">
 ${HEADER}
+${crumbsHtml(crumbs)}
 <div id="app-root">${bodyHtml}</div>
 ${FOOTER}
 ${SCRIPTS}
@@ -367,6 +379,7 @@ for (const s of STORES) {
   // display budget instead of running 150-190 chars.
   const title = `${truncate(s.name, 42)} — ${s.sourceCategory} in ${s.area}, Mumbai | Bombay Bride`;
   const description = truncate(`${s.name}, a ${s.sourceCategory.toLowerCase()} in ${s.area}, Mumbai for wedding shopping.${s.publicRating ? ` Rated ${s.publicRating}/5 from ${s.publicReviewCount} public ratings.` : ''} Address, phone, hours and directions.`, 160);
+  const crumbItems = [{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Stores', url: `${BASE_URL}/stores` }, { name: s.name, url: canonical }];
   const ld = [
     {
       '@context': 'https://schema.org', '@type': schemaType(s), name: s.name, url: canonical,
@@ -377,10 +390,10 @@ for (const s of STORES) {
       ...(s.publicRating ? { aggregateRating: { '@type': 'AggregateRating', ratingValue: s.publicRating, reviewCount: s.publicReviewCount } } : {}),
       areaServed: s.area,
     },
-    breadcrumbLd([{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Stores', url: `${BASE_URL}/stores` }, { name: s.name, url: canonical }]),
+    breadcrumbLd(crumbItems),
   ];
   write(`stores/${s.slug}/index.html`, page({
-    routeClass: 'route-store', title, description, canonical, extraLd: ld, bodyHtml: storeDetailHtml(s),
+    routeClass: 'route-store', title, description, canonical, extraLd: ld, bodyHtml: storeDetailHtml(s), crumbs: crumbItems,
   }));
   sitemapUrls.push({ loc: canonical, priority: '0.7', changefreq: 'monthly' });
 }
@@ -449,13 +462,15 @@ function formatDate(iso) {
 // directory
 {
   const canonical = `${BASE_URL}/stores`;
+  const crumbItems = [{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Stores', url: canonical }];
   write('stores/index.html', page({
     routeClass: 'route-stores',
     title: `${STORES.length} Real Wedding-Shopping Stores in Mumbai (Bombay), Mapped | Bombay Bride`,
     description: `${STORES.length} real Bombay (Mumbai) wedding-shopping stores, mapped — bridal, designer and jewellery boutiques across Bandra, Lower Parel, Kalbadevi, Fort and more, each with address, hours and public ratings.`,
     canonical,
-    extraLd: [breadcrumbLd([{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Stores', url: canonical }]), itemListLd(canonical, 'All Bombay (Mumbai) wedding-shopping stores', STORES)],
+    extraLd: [breadcrumbLd(crumbItems), itemListLd(canonical, 'All Bombay (Mumbai) wedding-shopping stores', STORES)],
     bodyHtml: directoryHtml(STORES, { title: `All ${STORES.length} stores`, eyebrow: 'Bombay (Mumbai) wedding shopping', intro: `Real Mumbai wedding-shopping listings, supplied and parsed from public search data — see each store's page for sourcing notes.` }),
+    crumbs: crumbItems,
   }));
   sitemapUrls.push({ loc: canonical, priority: '0.9', changefreq: 'weekly' });
 }
@@ -479,13 +494,15 @@ for (const c of PRIMARY_CATEGORIES) {
   const titleLabel = TITLE_LABEL[c.key] || c.label;
   const canonical = `${BASE_URL}/categories/${c.key}`;
   const intro = CATEGORY_INTRO[c.key] || `${c.label} stores from Bombay Bride's real Bombay (Mumbai) wedding-shopping directory.`;
+  const crumbItems = [{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Stores', url: `${BASE_URL}/stores` }, { name: c.label, url: canonical }];
   write(`categories/${c.key}/index.html`, page({
     routeClass: 'route-category',
     title: `${list.length} Real ${titleLabel} Stores in Mumbai (Bombay) | Bombay Bride`,
     description: `${list.length} real ${c.label.toLowerCase()} stores for Bombay (Mumbai) wedding shopping, mapped with address, hours and public ratings.`,
     canonical,
-    extraLd: [breadcrumbLd([{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Stores', url: `${BASE_URL}/stores` }, { name: c.label, url: canonical }]), itemListLd(canonical, `${c.label} wedding shopping in Bombay (Mumbai)`, list)],
+    extraLd: [breadcrumbLd(crumbItems), itemListLd(canonical, `${c.label} wedding shopping in Bombay (Mumbai)`, list)],
     bodyHtml: directoryHtml(list, { title: `${list.length} ${titleLabel} Stores`, eyebrow: 'Category', intro, introIsHtml: c.key === 'markets' }),
+    crumbs: crumbItems,
   }));
   sitemapUrls.push({ loc: canonical, priority: '0.6', changefreq: 'monthly' });
 }
@@ -493,28 +510,31 @@ for (const c of PRIMARY_CATEGORIES) {
 // blog: index + one page per post
 {
   const canonical = `${BASE_URL}/blog`;
+  const crumbItems = [{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Blog', url: canonical }];
   write('blog/index.html', page({
     routeClass: 'route-blog',
     title: `The Mumbai Wedding Shopping Blog — Guides & Checklists | Bombay Bride`,
     description: `Season-by-season timing, market-by-market buying guides and practical checklists for shopping a Bombay (Mumbai) wedding, from the team behind Bombay Bride's 99-store directory.`,
     canonical,
     extraLd: [
-      breadcrumbLd([{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Blog', url: canonical }]),
+      breadcrumbLd(crumbItems),
       { '@context': 'https://schema.org', '@type': 'Blog', name: 'The Mumbai Wedding Shopping Blog', url: canonical, publisher: { '@type': 'Organization', name: 'Bombay Bride' } },
     ],
     bodyHtml: blogIndexHtml(BLOG_POSTS),
+    crumbs: crumbItems,
   }));
   sitemapUrls.push({ loc: canonical, priority: '0.8', changefreq: 'weekly' });
 }
 for (const post of BLOG_POSTS) {
   const canonical = `${BASE_URL}/blog/${post.slug}`;
+  const crumbItems = [{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Blog', url: `${BASE_URL}/blog` }, { name: post.title, url: canonical }];
   write(`blog/${post.slug}/index.html`, page({
     routeClass: 'route-blog-post',
     title: `${post.title} | Bombay Bride`,
     description: post.excerpt,
     canonical,
     extraLd: [
-      breadcrumbLd([{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Blog', url: `${BASE_URL}/blog` }, { name: post.title, url: canonical }]),
+      breadcrumbLd(crumbItems),
       {
         '@context': 'https://schema.org', '@type': 'BlogPosting',
         headline: post.title, description: post.excerpt, url: canonical,
@@ -526,6 +546,7 @@ for (const post of BLOG_POSTS) {
       },
     ],
     bodyHtml: blogPostHtml(post),
+    crumbs: crumbItems,
   }));
   sitemapUrls.push({ loc: canonical, priority: '0.7', changefreq: 'monthly', lastmod: post.date });
 }
@@ -533,14 +554,16 @@ for (const post of BLOG_POSTS) {
 // /map — no real content to pre-render (it's a canvas), but give it real meta + a noscript index
 {
   const canonical = `${BASE_URL}/map`;
+  const crumbItems = [{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Map', url: canonical }];
   const noscript = `<noscript><div class="wrap" style="padding:100px 0;color:#F3E4D0;background:#1B120F;"><h1>Mumbai Wedding Shopping Map</h1><p>This page needs JavaScript for the interactive map. Browse the <a href="/stores" style="color:#C99B3C;">full store directory</a> instead, or jump to an area:</p><ul>${AREAS.map(a => `<li><a href="/stores?area=${encodeURIComponent(a.key)}" style="color:#C99B3C;">${esc(a.key)}</a></li>`).join('')}</ul></div></noscript>`;
   write('map/index.html', page({
     routeClass: 'route-map',
     title: `Mumbai Wedding Shopping Map — ${STORES.length} Stores | Bombay Bride`,
     description: `Interactive map of ${STORES.length} real Mumbai wedding-shopping stores. Pan the city, filter by category, and get directions to bridal, jewellery and designer stores.`,
     canonical,
-    extraLd: [breadcrumbLd([{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Map', url: canonical }])],
+    extraLd: [breadcrumbLd(crumbItems)],
     bodyHtml: noscript,
+    crumbs: crumbItems,
   }));
   sitemapUrls.push({ loc: canonical, priority: '0.8', changefreq: 'weekly' });
 }
@@ -548,21 +571,24 @@ for (const post of BLOG_POSTS) {
 // markets hub + one page per quarter
 {
   const canonical = `${BASE_URL}/markets`;
+  const crumbItems = [{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Markets', url: canonical }];
   write('markets/index.html', page({
     routeClass: 'route-market-hub',
     title: `The Six Bombay (Mumbai) Wedding Shopping Quarters, Rated | Bombay Bride`,
     description: `The six real Mumbai wedding-shopping quarters, each rated on the Bombay Bride Buyer Score -- Zaveri Bazaar, Kalbadevi, Dadar-Matunga, Crawford Market, Bandra and Colaba Causeway.`,
     canonical,
-    extraLd: [breadcrumbLd([{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Markets', url: canonical }])],
+    extraLd: [breadcrumbLd(crumbItems)],
     bodyHtml: marketHubHtml(MARKETS),
+    crumbs: crumbItems,
   }));
   sitemapUrls.push({ loc: canonical, priority: '0.9', changefreq: 'monthly' });
 }
 for (const m of MARKETS) {
   const canonical = `${BASE_URL}/markets/${m.slug}`;
   const matches = STORES.filter(s => m.areaKeys.includes(s.area));
+  const crumbItems = [{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Markets', url: `${BASE_URL}/markets` }, { name: m.name, url: canonical }];
   const extraLd = [
-    breadcrumbLd([{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Markets', url: `${BASE_URL}/markets` }, { name: m.name, url: canonical }]),
+    breadcrumbLd(crumbItems),
     { '@context': 'https://schema.org', '@type': 'Place', name: m.name, description: m.blurb, url: canonical },
   ];
   if (matches.length) extraLd.push(itemListLd(canonical, `Real stores in ${m.name}`, matches));
@@ -574,6 +600,7 @@ for (const m of MARKETS) {
     canonical,
     extraLd,
     bodyHtml: marketDetailHtml(m),
+    crumbs: crumbItems,
   }));
   sitemapUrls.push({ loc: canonical, priority: '0.7', changefreq: 'monthly' });
 }

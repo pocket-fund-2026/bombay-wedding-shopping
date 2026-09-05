@@ -135,6 +135,13 @@
   .nav-row { flex-shrink: 0; }
   .wordmark { flex-shrink: 0; }
 
+  .crumbs { background: var(--mx-panel-2, var(--surface-sunk)); border-bottom: 1px solid var(--mx-line, var(--line)); }
+  .crumbs .wrap { padding: 10px clamp(20px, 4vw, 48px); font-size: 0.78rem; }
+  .crumbs a { color: var(--mx-ivory-dim, var(--ink-soft)); text-decoration: none; }
+  .crumbs a:hover { color: var(--maroon); text-decoration: underline; }
+  .crumbs span[aria-current] { color: var(--mx-ivory, var(--ink)); font-weight: 600; }
+  .crumbs .crumb-sep { margin: 0 6px; color: var(--mx-line-strong, var(--line)); }
+
   nav.links {
     display: flex;
     gap: clamp(14px, 2.4vw, 28px);
