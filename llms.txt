@@ -17,6 +17,7 @@ applied only at the market/quarter level, not to individual stores.
 
 ## Key pages
 - https://bombay-bride.com/ — the six rated shopping quarters, category overview, rating methodology, seasonal timing guide, FAQ
+- https://bombay-bride.com/markets — the six rated shopping quarters as standalone guides, each with real matching store listings
 - https://bombay-bride.com/stores — full directory of all 99 stores
 - https://bombay-bride.com/categories/indian-wear — sarees, lehengas, sherwanis and related Indian wear (70 stores)
 - https://bombay-bride.com/categories/wedding — bridal, groom, guest and bespoke wedding wear (70 stores)

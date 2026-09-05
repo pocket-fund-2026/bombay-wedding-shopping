@@ -103,6 +103,83 @@ Pages.category = function (categoryKey, query) {
   renderDirectory({ title: `${count} ${titleLabel} Stores`, eyebrow: 'Category' });
 };
 
+/* ================= MARKETS (the six shopping quarters) ================= */
+function scorePill(score) { return `<div class="score-pill"><span class="val">${score.toFixed(1)}</span><span class="max">/5</span></div>`; }
+
+function marketCardHtml(m) {
+  return `
+    <div class="area-card">
+      <div class="area-top">
+        <h3><a href="/markets/${m.slug}" data-link>${m.name}</a></h3>
+        ${scorePill(m.score)}
+      </div>
+      <p>${m.blurb}</p>
+      <div class="best-for">Best for: ${m.bestFor}</div>
+      <div class="stores">
+        <div class="stores-label">Where to start</div>
+        <ul>${m.notableNames.map(n => `<li><strong>${n.name}</strong> — ${n.note}</li>`).join('')}</ul>
+      </div>
+      <a class="mx-iconbtn" href="/markets/${m.slug}" data-link>Read the full guide →</a>
+    </div>`;
+}
+
+Pages.marketHub = function () {
+  setPageMeta('The Six Bombay (Mumbai) Wedding Shopping Quarters, Rated', 'The six real Mumbai wedding-shopping quarters, each rated on the Bombay Bride Buyer Score -- Zaveri Bazaar, Kalbadevi, Dadar-Matunga, Crawford Market, Bandra and Colaba Causeway.');
+  document.getElementById('app-root').innerHTML = `
+    <div class="market-hub-page">
+      <div class="wrap">
+        <div class="dir-head">
+          <span class="mx-eyebrow-light">Bombay (Mumbai) wedding shopping</span>
+          <h1>The Six Shopping Quarters</h1>
+          <p class="dir-sub">Every wedding list eventually runs through one of these. Each is rated on the Bombay Bride Buyer Score — see the <a href="/#method" data-link>full methodology</a> on the homepage.</p>
+        </div>
+        <div class="areas-grid">${MARKETS.map(marketCardHtml).join('')}</div>
+        <p class="stores-caveat">Store rosters on the ground shift lane to lane and season to season — the "where to start" names favour long-standing, easy-to-find shops over an exhaustive list. Call ahead before a special trip, especially Nov–Feb.</p>
+      </div>
+    </div>`;
+};
+
+Pages.marketDetail = function (slug) {
+  const m = MARKETS.find(x => x.slug === slug);
+  const root = document.getElementById('app-root');
+  if (!m) { setPageMeta('Market Not Found', null); root.innerHTML = `<div class="wrap" style="padding:80px 0"><p>Not found. <a href="/markets" data-link>Back to the six quarters</a></p></div>`; return; }
+  setPageMeta(`${m.name} — Mumbai Wedding Shopping Guide (${m.score.toFixed(1)}/5)`, m.description);
+  const matches = STORES.filter(s => m.areaKeys.includes(s.area));
+  root.innerHTML = `
+    <div class="market-page">
+      <div class="wrap">
+        <a class="mx-back" href="/markets" data-link>← All six quarters</a>
+        <div class="area-top" style="margin-bottom:6px;">
+          <span class="mx-eyebrow-light">Shopping quarter</span>
+          ${scorePill(m.score)}
+        </div>
+        <h1>${m.name}</h1>
+        <p class="store-desc" style="font-size:1.05rem;margin:14px 0 22px;">${m.description}</p>
+        <div class="best-for" style="margin-bottom:24px;">Best for: ${m.bestFor}</div>
+
+        <h3>Notable names to know</h3>
+        <p class="store-desc">Editorial picks, not independently verified or drawn from our scraped store dataset below — call ahead, especially in season.</p>
+        <div class="stores" style="margin:10px 0 30px;">
+          <ul>${m.notableNames.map(n => `<li><strong>${n.name}</strong> — ${n.note}</li>`).join('')}</ul>
+        </div>
+
+        <h3>Real stores in our directory${matches.length ? ` (${matches.length})` : ''}</h3>
+        ${matches.length ? `
+        <div class="dir-grid">
+          ${matches.map(s => `
+            <div class="dir-row">
+              <div class="dir-row-main">
+                <a class="dir-row-name" href="/stores/${s.slug}" data-link>${s.name}</a>
+                <div class="dir-row-meta">${s.sourceCategory} · ${s.area}</div>
+              </div>
+              <div class="dir-row-rate">${starRow(s)}</div>
+              <a class="mx-iconbtn" href="/map?store=${s.id}" data-link>View on map</a>
+            </div>`).join('')}
+        </div>` : `<p class="store-desc">Our scraped dataset doesn't have a listing from this exact quarter yet. Browse the <a href="/stores" data-link>full 99-store directory</a> or the <a href="/map" data-link>map</a> instead.</p>`}
+      </div>
+    </div>`;
+};
+
 function renderDirectory({ title, eyebrow }) {
   const root = document.getElementById('app-root');
   root.innerHTML = `

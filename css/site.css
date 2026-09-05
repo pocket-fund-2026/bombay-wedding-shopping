@@ -677,6 +677,13 @@
     .mx-iconbtn { grid-area: btn; justify-self: end; }
   }
 
+  /* ---------- /markets and /markets/[slug] : shopping-quarter pages ---------- */
+  .market-hub-page, .market-page { background: var(--mx-bg); color: var(--mx-ivory); min-height: 100vh; padding: 100px 0 80px; }
+  .market-hub-page .dir-head h1, .market-page h1 { font-size: clamp(2rem, 4vw, 3rem); margin: 8px 0 10px; }
+  .market-hub-page .dir-sub { font-size: 0.9rem; color: var(--mx-ivory-dim); max-width: 60ch; margin: 0 0 28px; }
+  .market-page { padding-top: 40px; }
+  .market-page h3 { font-size: 1rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--mx-gold); margin: 26px 0 10px; }
+
   /* ---------- /stores/[slug] : store page ---------- */
   .store-page { background: var(--mx-bg); color: var(--mx-ivory); min-height: 100vh; padding: 40px 0 80px; }
   .store-hero-image { height: 260px; background: var(--mx-panel-2); border: 1px solid var(--mx-line); border-radius: 4px; display: flex; align-items: center; justify-content: center; overflow: hidden; margin-bottom: 20px; }

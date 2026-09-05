@@ -23,12 +23,12 @@ const BASE_URL = process.argv[2] || process.env.BASE_URL || 'https://bombay-brid
 function loadData() {
   const sandbox = {};
   vm.createContext(sandbox);
-  for (const f of ['data/areas.js', 'data/categories.js', 'data/stores.js', 'data/blog.js']) {
+  for (const f of ['data/areas.js', 'data/categories.js', 'data/stores.js', 'data/blog.js', 'data/markets.js']) {
     vm.runInContext(fs.readFileSync(path.join(ROOT, f), 'utf8'), sandbox, { filename: f });
   }
   // top-level `const` in a vm script doesn't attach to the context object -- pull the
   // known names out explicitly via one more statement evaluated in the same context.
-  const names = ['AREAS', 'REGIONS', 'PRIMARY_CATEGORIES', 'SECONDARY_CATEGORIES', 'FILTER_DRAWER', 'STORES', 'BLOG_POSTS'];
+  const names = ['AREAS', 'REGIONS', 'PRIMARY_CATEGORIES', 'SECONDARY_CATEGORIES', 'FILTER_DRAWER', 'STORES', 'BLOG_POSTS', 'MARKETS'];
   return vm.runInContext(`({ ${names.join(', ')} })`, sandbox, { filename: 'extract' });
 }
 
@@ -52,7 +52,7 @@ function truncate(str, n) {
   return clean.trimEnd() + '…';
 }
 
-const { AREAS, REGIONS, PRIMARY_CATEGORIES, STORES, BLOG_POSTS } = loadData();
+const { AREAS, REGIONS, PRIMARY_CATEGORIES, STORES, BLOG_POSTS, MARKETS } = loadData();
 const REGION_LABEL = Object.fromEntries(REGIONS.map(r => [r.key, r.label]));
 
 const SCHEMA_TYPE_BY_TAG = [
@@ -121,7 +121,7 @@ const HEADER = `<header>
     <nav class="links">
       <a href="/stores" data-link>Stores</a>
       <a href="/map" data-link>Map</a>
-      <a href="/#areas" data-link>Markets</a>
+      <a href="/markets" data-link>Markets</a>
       <a href="/#method" data-link>How we rate</a>
       <a href="/#season" data-link>Timing</a>
       <a href="/#faq" data-link>FAQ</a>
@@ -136,7 +136,7 @@ const FOOTER = `<footer>
     <div class="footer-links">
       <a href="/stores" data-link>Stores</a>
       <a href="/map" data-link>Map</a>
-      <a href="/#areas" data-link>Markets</a>
+      <a href="/markets" data-link>Markets</a>
       <a href="/#method" data-link>Method</a>
       <a href="/#faq" data-link>FAQ</a>
       <a href="/blog" data-link>Blog</a>
@@ -148,6 +148,7 @@ const SCRIPTS = `<script src="/data/areas.js"></script>
 <script src="/data/categories.js"></script>
 <script src="/data/stores.js"></script>
 <script src="/data/blog.js"></script>
+<script src="/data/markets.js"></script>
 <script src="/js/app.js"></script>
 <script src="/js/router.js"></script>`;
 
@@ -259,6 +260,86 @@ function directoryHtml(list, { title, eyebrow, intro }) {
               <a class="mx-iconbtn" href="/map?store=${s.id}" data-link>View on map</a>
             </div>`).join('')}
         </div>
+      </div>
+    </div>`;
+}
+
+function scorePill(score) {
+  return `<div class="score-pill"><span class="val">${score.toFixed(1)}</span><span class="max">/5</span></div>`;
+}
+
+function marketCardHtml(m, { linked = true } = {}) {
+  const heading = linked ? `<a href="/markets/${m.slug}" data-link>${esc(m.name)}</a>` : esc(m.name);
+  return `
+    <div class="area-card">
+      <div class="area-top">
+        <h3>${heading}</h3>
+        ${scorePill(m.score)}
+      </div>
+      <p>${esc(m.blurb)}</p>
+      <div class="best-for">Best for: ${esc(m.bestFor)}</div>
+      <div class="stores">
+        <div class="stores-label">Where to start</div>
+        <ul>
+          ${m.notableNames.map(n => `<li><strong>${esc(n.name)}</strong> — ${esc(n.note)}</li>`).join('')}
+        </ul>
+      </div>
+      ${linked ? `<a class="mx-iconbtn" href="/markets/${m.slug}" data-link>Read the full guide →</a>` : ''}
+    </div>`;
+}
+
+function marketHubHtml(markets) {
+  return `
+    <div class="market-hub-page">
+      <div class="wrap">
+        <div class="dir-head">
+          <span class="mx-eyebrow-light">Bombay (Mumbai) wedding shopping</span>
+          <h1>The Six Shopping Quarters</h1>
+          <p class="dir-sub">Every wedding list eventually runs through one of these. Each is rated on the Bombay Bride Buyer Score — see the <a href="/#method" data-link>full methodology</a> on the homepage.</p>
+        </div>
+        <div class="areas-grid">
+          ${markets.map(m => marketCardHtml(m)).join('')}
+        </div>
+        <p class="stores-caveat">Store rosters on the ground shift lane to lane and season to season — the "where to start" names favour long-standing, easy-to-find shops over an exhaustive list. Call ahead before a special trip, especially Nov–Feb.</p>
+      </div>
+    </div>`;
+}
+
+function marketDetailHtml(m) {
+  const matches = STORES.filter(s => m.areaKeys.includes(s.area));
+  return `
+    <div class="market-page">
+      <div class="wrap">
+        <a class="mx-back" href="/markets" data-link>← All six quarters</a>
+        <div class="area-top" style="margin-bottom:6px;">
+          <span class="mx-eyebrow-light">Shopping quarter</span>
+          ${scorePill(m.score)}
+        </div>
+        <h1>${esc(m.name)}</h1>
+        <p class="store-desc" style="font-size:1.05rem;margin:14px 0 22px;">${esc(m.description)}</p>
+        <div class="best-for" style="margin-bottom:24px;">Best for: ${esc(m.bestFor)}</div>
+
+        <h3>Notable names to know</h3>
+        <p class="store-desc">Editorial picks, not independently verified or drawn from our scraped store dataset below — call ahead, especially in season.</p>
+        <div class="stores" style="margin:10px 0 30px;">
+          <ul>
+            ${m.notableNames.map(n => `<li><strong>${esc(n.name)}</strong> — ${esc(n.note)}</li>`).join('')}
+          </ul>
+        </div>
+
+        <h3>Real stores in our directory${matches.length ? ` (${matches.length})` : ''}</h3>
+        ${matches.length ? `
+        <div class="dir-grid">
+          ${matches.map(s => `
+            <div class="dir-row">
+              <div class="dir-row-main">
+                <a class="dir-row-name" href="/stores/${s.slug}" data-link>${esc(s.name)}</a>
+                <div class="dir-row-meta">${esc(s.sourceCategory)} · ${esc(s.area)}</div>
+              </div>
+              <div class="dir-row-rate">${starRow(s)}</div>
+              <a class="mx-iconbtn" href="/map?store=${s.id}" data-link>View on map</a>
+            </div>`).join('')}
+        </div>` : `<p class="store-desc">Our scraped dataset doesn't have a listing from this exact quarter yet. Browse the <a href="/stores" data-link>full 99-store directory</a> or the <a href="/map" data-link>map</a> instead.</p>`}
       </div>
     </div>`;
 }
@@ -452,6 +533,39 @@ for (const post of BLOG_POSTS) {
   sitemapUrls.push({ loc: canonical, priority: '0.8', changefreq: 'weekly' });
 }
 
+// markets hub + one page per quarter
+{
+  const canonical = `${BASE_URL}/markets`;
+  write('markets/index.html', page({
+    routeClass: 'route-market-hub',
+    title: `The Six Bombay (Mumbai) Wedding Shopping Quarters, Rated | Bombay Bride`,
+    description: `The six real Mumbai wedding-shopping quarters, each rated on the Bombay Bride Buyer Score -- Zaveri Bazaar, Kalbadevi, Dadar-Matunga, Crawford Market, Bandra and Colaba Causeway.`,
+    canonical,
+    extraLd: [breadcrumbLd([{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Markets', url: canonical }])],
+    bodyHtml: marketHubHtml(MARKETS),
+  }));
+  sitemapUrls.push({ loc: canonical, priority: '0.9', changefreq: 'monthly' });
+}
+for (const m of MARKETS) {
+  const canonical = `${BASE_URL}/markets/${m.slug}`;
+  const matches = STORES.filter(s => m.areaKeys.includes(s.area));
+  const extraLd = [
+    breadcrumbLd([{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Markets', url: `${BASE_URL}/markets` }, { name: m.name, url: canonical }]),
+    { '@context': 'https://schema.org', '@type': 'Place', name: m.name, description: m.blurb, url: canonical },
+  ];
+  if (matches.length) extraLd.push(itemListLd(canonical, `Real stores in ${m.name}`, matches));
+  if (m.faq) extraLd.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [{ '@type': 'Question', name: m.faq.q, acceptedAnswer: { '@type': 'Answer', text: m.faq.a } }] });
+  write(`markets/${m.slug}/index.html`, page({
+    routeClass: 'route-market',
+    title: `${m.name} — Mumbai Wedding Shopping Guide (${m.score.toFixed(1)}/5) | Bombay Bride`,
+    description: m.description,
+    canonical,
+    extraLd,
+    bodyHtml: marketDetailHtml(m),
+  }));
+  sitemapUrls.push({ loc: canonical, priority: '0.7', changefreq: 'monthly' });
+}
+
 // sitemap.xml + robots.txt
 const LASTMOD = new Date().toISOString().slice(0, 10);
 const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
@@ -486,6 +600,7 @@ applied only at the market/quarter level, not to individual stores.
 
 ## Key pages
 - ${BASE_URL}/ — the six rated shopping quarters, category overview, rating methodology, seasonal timing guide, FAQ
+- ${BASE_URL}/markets — the six rated shopping quarters as standalone guides, each with real matching store listings
 - ${BASE_URL}/stores — full directory of all ${STORES.length} stores
 - ${BASE_URL}/categories/indian-wear — sarees, lehengas, sherwanis and related Indian wear (70 stores)
 - ${BASE_URL}/categories/wedding — bridal, groom, guest and bespoke wedding wear (70 stores)
