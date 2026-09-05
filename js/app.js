@@ -94,13 +94,20 @@ Pages.stores = function (query) {
   renderDirectory({ title: `All ${STORES.length} stores`, eyebrow: 'Bombay (Mumbai) wedding shopping' });
 };
 const TITLE_LABEL = { markets: 'Market' };
+// Mirrors tools/build-static.js's CATEGORY_INTRO so client nav matches the pre-rendered page.
+const CATEGORY_INTRO = {
+  'indian-wear': "Lehengas, sarees, sherwanis, anarkalis and the rest of the Indian-wear list — the single biggest category on the site, and the one most wedding shopping trips are actually built around. Cross-reference with the Buyer Score's six shopping quarters if you're deciding wholesale (Kalbadevi) versus fixed-price designer (Bandra).",
+  wedding: "Everything tagged specifically for a wedding role — bride, groom, bridesmaid or guest — plus custom/bespoke and tailoring services. If you're outfitting more than one person on the list, this is the fastest way to see who covers which role.",
+  fashion: "Designer, luxury and contemporary labels that show up on a wedding list even though they're not exclusively bridal — reception outfits, sangeet looks, and going-away wear. Skews toward Bandra and Santacruz studios with faster turnaround than the wholesale bazaars.",
+  markets: 'The three listings tagged specifically as wholesale markets or bazaars, rather than individual boutiques. For the full editorial picture of Mumbai\'s six shopping quarters (bazaars included), see the <a href="/markets" data-link>Markets guide</a>.',
+};
 Pages.category = function (categoryKey, query) {
   mapState.primary = PRIMARY_CATEGORIES.some(c => c.key === categoryKey) ? categoryKey : 'all';
   const label = (PRIMARY_CATEGORIES.find(c => c.key === categoryKey) || {}).label || categoryKey;
   const titleLabel = TITLE_LABEL[categoryKey] || label;
   const count = filteredStores().length;
   setPageMeta(`${count} Real ${titleLabel} Stores in Mumbai (Bombay)`, `${count} real ${label.toLowerCase()} stores for Bombay (Mumbai) wedding shopping, mapped with address, hours and public ratings.`);
-  renderDirectory({ title: `${count} ${titleLabel} Stores`, eyebrow: 'Category' });
+  renderDirectory({ title: `${count} ${titleLabel} Stores`, eyebrow: 'Category', intro: CATEGORY_INTRO[categoryKey] });
 };
 
 /* ================= MARKETS (the six shopping quarters) ================= */
@@ -180,7 +187,7 @@ Pages.marketDetail = function (slug) {
     </div>`;
 };
 
-function renderDirectory({ title, eyebrow }) {
+function renderDirectory({ title, eyebrow, intro }) {
   const root = document.getElementById('app-root');
   root.innerHTML = `
     <div class="dir-page">
@@ -188,7 +195,7 @@ function renderDirectory({ title, eyebrow }) {
         <div class="dir-head">
           <span class="mx-eyebrow-light">${eyebrow}</span>
           <h1>${title}</h1>
-          <p class="dir-sub">Real Mumbai wedding-shopping listings, supplied and parsed from public search data — see each store's page for sourcing notes.</p>
+          <p class="dir-sub">${intro || 'Real Mumbai wedding-shopping listings, supplied and parsed from public search data — see each store\'s page for sourcing notes.'}</p>
         </div>
         <div class="dir-toolbar">
           <div class="dir-search"><span aria-hidden="true">⌕</span><label for="dir-search-input" class="sr-only">Search stores, brands, areas</label><input id="dir-search-input" type="text" placeholder="Search stores, brands, areas…" value="${mapState.query || ''}"></div>
@@ -227,6 +234,7 @@ Pages.storeDetail = function (slug, query) {
   if (!s) { setPageMeta('Store Not Found', null); root.innerHTML = `<div class="wrap" style="padding:80px 0"><p>Store not found. <a href="/stores" data-link>Back to directory</a></p></div>`; return; }
   setPageMeta(`${s.name} — ${s.sourceCategory} in ${s.area}, Mumbai`, `${s.name}, a ${s.sourceCategory.toLowerCase()} in ${s.area}, Mumbai for wedding shopping.${s.publicRating ? ` Rated ${s.publicRating}/5 from ${s.publicReviewCount} public ratings.` : ''} Address, phone, hours and directions.`);
   const nearby = STORES.filter(x => x.id !== s.id).map(x => ({ x, d: haversine(s, x) })).sort((a, b) => a.d - b.d).slice(0, 4);
+  const market = MARKETS.find(m => m.areaKeys.includes(s.area));
   root.innerHTML = `
     <div class="store-page">
       <div class="wrap">
@@ -248,7 +256,7 @@ Pages.storeDetail = function (slug, query) {
             </div>
 
             <h3>Shopping relevance</h3>
-            <p class="store-desc">Tagged for: ${(s.tags || []).join(', ')}. Listed in ${s.area} (${(REGIONS.find(r => r.key === s.region) || {}).label || s.region}).</p>
+            <p class="store-desc">Tagged for: ${(s.tags || []).join(', ')}. Listed in ${s.area} (${(REGIONS.find(r => r.key === s.region) || {}).label || s.region}).${market ? ` Part of the <a href="/markets/${market.slug}" data-link>${market.name}</a> shopping quarter — rated ${market.score.toFixed(1)}/5 on the Buyer Score.` : ''}</p>
 
             ${s.reviewQuote ? `<h3>What a public review said</h3><p class="store-quote">"${s.reviewQuote}"</p>` : ''}
 

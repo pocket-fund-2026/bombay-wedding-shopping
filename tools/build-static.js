@@ -195,9 +195,12 @@ ${SCRIPTS}
 </html>`;
 }
 
+function findMarketForArea(area) { return MARKETS.find(m => m.areaKeys.includes(area)); }
+
 /* ---------- templates (mirrors js/app.js so pre-render == client render) ---------- */
 function storeDetailHtml(s) {
   const nearby = STORES.filter(x => x.id !== s.id).map(x => ({ x, d: haversine(s, x) })).sort((a, b) => a.d - b.d).slice(0, 4);
+  const market = findMarketForArea(s.area);
   return `
     <div class="store-page">
       <div class="wrap">
@@ -217,7 +220,7 @@ function storeDetailHtml(s) {
               <div><div class="mx-mk">Category</div>${esc(s.sourceCategory)}</div>
             </div>
             <h3>Shopping relevance</h3>
-            <p class="store-desc">Tagged for: ${esc((s.tags || []).join(', '))}. Listed in ${esc(s.area)} (${esc(REGION_LABEL[s.region] || s.region)}).</p>
+            <p class="store-desc">Tagged for: ${esc((s.tags || []).join(', '))}. Listed in ${esc(s.area)} (${esc(REGION_LABEL[s.region] || s.region)}).${market ? ` Part of the <a href="/markets/${market.slug}" data-link>${esc(market.name)}</a> shopping quarter — rated ${market.score.toFixed(1)}/5 on the Buyer Score.` : ''}</p>
             ${s.reviewQuote ? `<h3>What a public review said</h3><p class="store-quote">"${esc(s.reviewQuote)}"</p>` : ''}
             <h3>Evidence &amp; sourcing</h3>
             <p class="store-desc">Name, address, phone, category, and the public rating (${s.publicRating ?? '—'} / 5 from ${s.publicReviewCount ?? 0} ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are ${s.geocodeConfidence === 'road-level' ? 'geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate' : "placed at the general area center because the address text didn't resolve to a specific street match — treat the pin as approximate only"}. No curated/editorial score is attached to individual stores in this dataset — see the site's own <a href="/#method" data-link>Buyer Score</a> for how we rate the six shopping quarters editorially.</p>
@@ -239,14 +242,14 @@ function storeDetailHtml(s) {
     </div>`;
 }
 
-function directoryHtml(list, { title, eyebrow, intro }) {
+function directoryHtml(list, { title, eyebrow, intro, introIsHtml = false }) {
   return `
     <div class="dir-page">
       <div class="wrap">
         <div class="dir-head">
           <span class="mx-eyebrow-light">${esc(eyebrow)}</span>
           <h1>${esc(title)}</h1>
-          <p class="dir-sub">${esc(intro)}</p>
+          <p class="dir-sub">${introIsHtml ? intro : esc(intro)}</p>
         </div>
         <div class="dir-count">${list.length} store${list.length === 1 ? '' : 's'}</div>
         <div class="dir-grid">
@@ -461,19 +464,28 @@ function formatDate(iso) {
 // "Markets" is already plural as a category label, so "Real Markets Stores" reads oddly --
 // singularize just for title/H1 copy where it's paired with "Stores".
 const TITLE_LABEL = { markets: 'Market' };
+// Bespoke editorial intros (replacing a one-line generic template) for the categories that
+// actually have live stores -- grounded in the same real angle as the homepage, not filler.
+const CATEGORY_INTRO = {
+  'indian-wear': "Lehengas, sarees, sherwanis, anarkalis and the rest of the Indian-wear list — the single biggest category on the site, and the one most wedding shopping trips are actually built around. Cross-reference with the Buyer Score's six shopping quarters if you're deciding wholesale (Kalbadevi) versus fixed-price designer (Bandra).",
+  wedding: "Everything tagged specifically for a wedding role — bride, groom, bridesmaid or guest — plus custom/bespoke and tailoring services. If you're outfitting more than one person on the list, this is the fastest way to see who covers which role.",
+  fashion: "Designer, luxury and contemporary labels that show up on a wedding list even though they're not exclusively bridal — reception outfits, sangeet looks, and going-away wear. Skews toward Bandra and Santacruz studios with faster turnaround than the wholesale bazaars.",
+  markets: "The three listings tagged specifically as wholesale markets or bazaars, rather than individual boutiques. For the full editorial picture of Mumbai's six shopping quarters (bazaars included), see the <a href=\"/markets\" data-link>Markets guide</a>.",
+};
 for (const c of PRIMARY_CATEGORIES) {
   if (c.key === 'all') continue;
   const list = STORES.filter(s => (s.categories || []).includes(c.key) || (s.tags || []).includes(c.key));
   if (!list.length) continue;
   const titleLabel = TITLE_LABEL[c.key] || c.label;
   const canonical = `${BASE_URL}/categories/${c.key}`;
+  const intro = CATEGORY_INTRO[c.key] || `${c.label} stores from Bombay Bride's real Bombay (Mumbai) wedding-shopping directory.`;
   write(`categories/${c.key}/index.html`, page({
     routeClass: 'route-category',
     title: `${list.length} Real ${titleLabel} Stores in Mumbai (Bombay) | Bombay Bride`,
     description: `${list.length} real ${c.label.toLowerCase()} stores for Bombay (Mumbai) wedding shopping, mapped with address, hours and public ratings.`,
     canonical,
     extraLd: [breadcrumbLd([{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Stores', url: `${BASE_URL}/stores` }, { name: c.label, url: canonical }]), itemListLd(canonical, `${c.label} wedding shopping in Bombay (Mumbai)`, list)],
-    bodyHtml: directoryHtml(list, { title: `${list.length} ${titleLabel} Stores`, eyebrow: 'Category', intro: `${c.label} stores from Bombay Bride's real Bombay (Mumbai) wedding-shopping directory.` }),
+    bodyHtml: directoryHtml(list, { title: `${list.length} ${titleLabel} Stores`, eyebrow: 'Category', intro, introIsHtml: c.key === 'markets' }),
   }));
   sitemapUrls.push({ loc: canonical, priority: '0.6', changefreq: 'monthly' });
 }
