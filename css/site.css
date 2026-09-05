@@ -26,6 +26,7 @@
     --jade: #2E5C4E;
     --shadow: 0 16px 36px -26px rgba(214, 64, 127, 0.28);
     --gradient: linear-gradient(180deg, #FFFFFF 0%, #FFF6FA 45%, #FCE7F1 100%);
+    --header-h: 65px;
   }
 
   @media (prefers-color-scheme: dark) {
@@ -66,12 +67,13 @@
 
   body {
     margin: 0;
-    background: var(--gradient);
+    background: var(--ground);
     color: var(--ink);
     font-family: "Manrope", ui-sans-serif, system-ui, sans-serif;
     font-size: 17px;
     line-height: 1.6;
     -webkit-font-smoothing: antialiased;
+    padding-top: var(--header-h, 65px);
   }
 
   h1, h2, h3, .display {
@@ -101,12 +103,17 @@
   }
 
   /* ---------- header ---------- */
+  /* Fixed (not sticky) so it reliably stays pinned to the viewport top on every browser --
+     sticky's containing-block rules are easy to break by accident in an ancestor; fixed has
+     no such dependency. body/main get --header-h of padding-top to compensate (see body{}). */
   header {
-    position: sticky;
+    position: fixed;
     top: 0;
+    left: 0;
+    right: 0;
+    height: var(--header-h);
     z-index: 20;
-    background: color-mix(in srgb, var(--ground) 88%, transparent);
-    backdrop-filter: blur(10px);
+    background: var(--ground);
     border-bottom: 1px solid var(--line);
   }
 
@@ -115,7 +122,8 @@
     align-items: center;
     justify-content: space-between;
     gap: 24px;
-    padding: 16px clamp(20px, 4vw, 48px);
+    height: 100%;
+    padding: 0 clamp(20px, 4vw, 48px);
   }
 
   .wordmark {
@@ -185,20 +193,15 @@
   }
 
   /* ---------- hero ---------- */
+  /* The pink wash used to be the whole page's <body> background (every section, however far
+     down the scroll, faded toward the same candy-pink) -- confined here to just the hero
+     banner instead, which reads as a deliberate brand accent rather than a page-wide tint. */
   .hero {
     padding: clamp(56px, 9vw, 104px) 0 clamp(40px, 6vw, 72px);
     border-bottom: 1px solid var(--line);
+    background: var(--gradient);
     position: relative;
     overflow: hidden;
-  }
-  .hero::before {
-    content: "";
-    position: absolute;
-    inset: -40% -10% auto auto;
-    width: 620px;
-    height: 620px;
-    background: radial-gradient(circle, color-mix(in srgb, var(--maroon) 20%, transparent) 0%, transparent 68%);
-    pointer-events: none;
   }
   .hero-inner { position: relative; }
 
@@ -584,7 +587,7 @@
   body:not(.route-home) #top, body:not(.route-home) footer { display: none; }
   body:not(.route-home) #app-root { display: block; }
   body.route-map header { display: none; }
-  body.route-map { overflow: hidden; height: 100vh; }
+  body.route-map { overflow: hidden; height: 100vh; padding-top: 0; }
 
   .mx-eyebrow-light { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--mx-gold); }
   .mx-chip-row { display: flex; gap: 6px; flex-wrap: wrap; }
