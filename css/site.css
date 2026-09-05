@@ -679,7 +679,8 @@
 
   /* ---------- /stores/[slug] : store page ---------- */
   .store-page { background: var(--mx-bg); color: var(--mx-ivory); min-height: 100vh; padding: 40px 0 80px; }
-  .store-hero-image { height: 260px; background: repeating-linear-gradient(135deg, var(--mx-panel-2), var(--mx-panel-2) 10px, #E3D2B4 10px, #E3D2B4 20px); border: 1px solid var(--mx-line); display: flex; align-items: center; justify-content: center; font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--mx-ivory-dim); margin-bottom: 20px; }
+  .store-hero-image { height: 260px; background: var(--mx-panel-2); border: 1px solid var(--mx-line); border-radius: 4px; display: flex; align-items: center; justify-content: center; overflow: hidden; margin-bottom: 20px; }
+  .store-hero-image img { width: 100%; height: 100%; object-fit: cover; }
   .store-page h1 { font-size: clamp(2rem, 4vw, 3rem); margin: 8px 0 4px; }
   .store-sub { font-size: 0.9rem; color: var(--mx-ivory-dim); margin-bottom: 10px; }
   .store-rate { font-size: 0.9rem; color: var(--mx-gold); margin-bottom: 30px; }

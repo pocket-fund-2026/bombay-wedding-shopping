@@ -18,6 +18,16 @@ function setPageMeta(title, description) {
   }
 }
 
+// No real per-store photos exist -- use one of 3 illustrated category hero images
+// (mirrors tools/build-static.js's heroImage() so client nav matches the pre-rendered page).
+function heroImage(s) {
+  const src = (s.sourceCategory || '').toLowerCase();
+  const tags = s.tags || [];
+  if (/\bmen's\b/.test(src) || src.includes('tailor') || tags.includes('sherwani') || tags.includes('groom')) return 'hero-menswear';
+  if (src.includes('bridal') || src.includes('wedding') || tags.includes('bridal') || tags.includes('lehenga')) return 'hero-bridal';
+  return 'hero-fashion';
+}
+
 const AREA_BY_KEY = Object.fromEntries(AREAS.map(a => [a.key, a]));
 STORES.forEach(s => { s.googleMapsUrl = `https://www.google.com/maps/dir/?api=1&destination=${s.lat},${s.lng}`; });
 
@@ -144,7 +154,7 @@ Pages.storeDetail = function (slug, query) {
     <div class="store-page">
       <div class="wrap">
         <a class="mx-back" href="/stores" data-link>← All stores</a>
-        <div class="store-hero-image">Image not yet available</div>
+        <div class="store-hero-image"><img src="/img/${heroImage(s)}.png" alt="Illustration representing ${s.sourceCategory}" width="1200" height="800" loading="lazy"></div>
         <span class="mx-eyebrow-light">${(s.categories || []).join(' · ')}</span>
         <h1>${s.name}</h1>
         <div class="store-sub">${s.area} · ${s.sourceCategory}</div>

@@ -64,6 +64,20 @@ function schemaType(s) {
   return 'ClothingStore';
 }
 
+// No real per-store photos exist in the dataset (see content audit) -- rather than a bare
+// "Image not yet available" placeholder, use one of 3 illustrated category hero images
+// (real files in /img, on-brand hand-drawn line art) keyed off sourceCategory/tags. This
+// also gives schema.org `image` something honest to point at (a real hosted illustration,
+// not a fabricated photo of the specific store).
+function heroImage(s) {
+  const src = (s.sourceCategory || '').toLowerCase();
+  const tags = s.tags || [];
+  // \bmen's\b (not \bwo-men's\b -- "women's" has no word boundary before "men's")
+  if (/\bmen's\b/.test(src) || src.includes('tailor') || tags.includes('sherwani') || tags.includes('groom')) return 'hero-menswear';
+  if (src.includes('bridal') || src.includes('wedding') || tags.includes('bridal') || tags.includes('lehenga')) return 'hero-bridal';
+  return 'hero-fashion';
+}
+
 function starRow(s) {
   return s.publicRating ? `★ ${s.publicRating.toFixed(1)} <span class="mx-rc">(${s.publicReviewCount} public rating${s.publicReviewCount === 1 ? '' : 's'})</span>` : '<span class="mx-rc">No public rating on file</span>';
 }
@@ -182,7 +196,7 @@ function storeDetailHtml(s) {
     <div class="store-page">
       <div class="wrap">
         <a class="mx-back" href="/stores" data-link>← All stores</a>
-        <div class="store-hero-image">Image not yet available</div>
+        <div class="store-hero-image"><img src="/img/${heroImage(s)}.png" alt="Illustration representing ${esc(s.sourceCategory)}" width="1200" height="800" loading="lazy"></div>
         <span class="mx-eyebrow-light">${esc((s.categories || []).join(' · '))}</span>
         <h1>${esc(s.name)}</h1>
         <div class="store-sub">${esc(s.area)} · ${esc(s.sourceCategory)}</div>
@@ -267,6 +281,7 @@ for (const s of STORES) {
   const ld = [
     {
       '@context': 'https://schema.org', '@type': schemaType(s), name: s.name, url: canonical,
+      image: `${BASE_URL}/img/${heroImage(s)}.png`,
       address: { '@type': 'PostalAddress', streetAddress: s.address, addressLocality: 'Mumbai', addressRegion: 'Maharashtra', addressCountry: 'IN' },
       ...(toE164India(s.phone) ? { telephone: toE164India(s.phone) } : {}),
       geo: { '@type': 'GeoCoordinates', latitude: s.lat, longitude: s.lng },
@@ -405,9 +420,10 @@ for (const post of BLOG_POSTS) {
       {
         '@context': 'https://schema.org', '@type': 'BlogPosting',
         headline: post.title, description: post.excerpt, url: canonical,
+        image: `${BASE_URL}/og-image.png`,
         datePublished: post.date, dateModified: post.date,
         author: { '@type': 'Organization', name: 'Bombay Bride', url: BASE_URL },
-        publisher: { '@type': 'Organization', name: 'Bombay Bride', url: BASE_URL },
+        publisher: { '@type': 'Organization', name: 'Bombay Bride', url: BASE_URL, logo: { '@type': 'ImageObject', url: `${BASE_URL}/og-image.png` } },
         mainEntityOfPage: canonical,
       },
     ],
