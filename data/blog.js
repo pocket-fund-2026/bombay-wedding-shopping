@@ -14,7 +14,7 @@ const BLOG_POSTS = [
       <h2>Aug&ndash;Oct: pre-Diwali firming</h2>
       <p>Gold prices tend to firm up through this stretch as lanes fill early for Navratri buying, and jewellers get busier by the week. If you want a shopkeeper's full, unhurried attention while you compare hallmark stamps and karat weights, a weekday morning in this window is close to ideal &mdash; before the pre-Diwali rush properly sets in.</p>
       <h2>Nov&ndash;Feb: peak wedding season</h2>
-      <p>This is when Mumbai's wedding quarters run at full capacity. Crowds build everywhere &mdash; bazaar lanes in <a href="/#areas" data-link>Zaveri Bazaar</a> and Kalbadevi can be standing-room only after 5pm, and appointment-only ateliers in Bandra book out weeks in advance. If a <a href="/categories/wedding" data-link>bridal lehenga</a> or a made-to-measure sherwani is on the list, lock in a fitting appointment at least three weeks ahead of when you actually need it, and budget extra time for every stop.</p>
+      <p>This is when Mumbai's wedding quarters run at full capacity. Crowds build everywhere &mdash; bazaar lanes in <a href="/markets/zaveri-bazaar" data-link>Zaveri Bazaar</a> and <a href="/markets/mulji-jetha-kalbadevi" data-link>Kalbadevi</a> can be standing-room only after 5pm, and appointment-only ateliers in Bandra book out weeks in advance. If a <a href="/categories/wedding" data-link>bridal lehenga</a> or a made-to-measure sherwani is on the list, lock in a fitting appointment at least three weeks ahead of when you actually need it, and budget extra time for every stop.</p>
       <h2>Mar&ndash;May: the best negotiation window</h2>
       <p>This is the quiet season, and it shows in how a trip actually goes: shopkeepers are hungrier for footfall, unsold stock from the last wedding season is still moving, and there's real room to negotiate in the open-lane bazaars. If your list is flexible on dates, this is when a rupee goes furthest &mdash; especially for <a href="/categories/indian-wear" data-link>sarees and fabric</a> bought by the metre in Kalbadevi.</p>
       <h2>Jun&ndash;Jul: monsoon</h2>
@@ -28,7 +28,7 @@ const BLOG_POSTS = [
       </ul>
       <p>For how each of the six shopping quarters actually handles a crowd, see the <a href="/#method" data-link>Buyer Score</a> methodology &mdash; "crowd &amp; timing tolerance" is one of its six weighted factors.</p>
     `,
-    related: ['zaveri-bazaar-gold-buying-guide', 'six-market-mumbai-wedding-shopping-checklist'],
+    related: ['zaveri-bazaar-gold-buying-guide', 'six-market-mumbai-wedding-shopping-checklist', 'mumbai-wedding-shopping-budget-splits'],
   },
   {
     slug: 'zaveri-bazaar-gold-buying-guide',
@@ -57,9 +57,9 @@ const BLOG_POSTS = [
       </ul>
       <h2>When to go</h2>
       <p>See the full <a href="/blog/when-to-shop-mumbai-wedding-season-guide" data-link>season-by-season guide</a>, but the short version for Zaveri Bazaar specifically: weekday mornings outside of Nov&ndash;Feb wedding season get you the most unhurried attention from a shopkeeper who has time to actually walk you through hallmark and purity.</p>
-      <p>Browse the full <a href="/#areas" data-link>Zaveri Bazaar</a> writeup, or head straight to the <a href="/map" data-link>map</a> to see every listed store in the bazaar plotted with directions.</p>
+      <p>Browse the full <a href="/markets/zaveri-bazaar" data-link>Zaveri Bazaar</a> writeup, or head straight to the <a href="/map" data-link>map</a> to see every listed store in the bazaar plotted with directions.</p>
     `,
-    related: ['when-to-shop-mumbai-wedding-season-guide', 'six-market-mumbai-wedding-shopping-checklist'],
+    related: ['when-to-shop-mumbai-wedding-season-guide', 'six-market-mumbai-wedding-shopping-checklist', 'mumbai-wedding-shopping-budget-splits'],
   },
   {
     slug: 'saree-or-lehenga-where-to-shop-mumbai',
@@ -70,16 +70,16 @@ const BLOG_POSTS = [
     body: `
       <p>The bridal saree and the bridal lehenga pull from two genuinely different parts of Mumbai's wedding-shopping map &mdash; different quarters, different buying logic, and different kinds of trip. Neither is the "right" answer; it depends on what the rest of the wedding looks like.</p>
       <h2>The case for a saree: Mulji Jetha &amp; Kalbadevi</h2>
-      <p>Mumbai's wholesale saree and fabric core sits one lane over from Zaveri Bazaar's gold, in <strong>Mulji Jetha &amp; Kalbadevi</strong> &mdash; textile halls stacked floor to ceiling with Banarasi, Paithani and Kanjeevaram silk, sold by people who've been measuring out zari for decades. <strong>Mulji Jetha Cloth Market</strong> is the wholesale hall itself, hundreds of stalls under one roof; <strong>Kimatrai Fabrics</strong> specialises in bridal fabric and dupattas. This is a fabric-by-the-metre, blouse-piece-haggling kind of trip &mdash; it rewards knowing roughly what you want and having room in the schedule to compare.</p>
-      <p>For a more curated, temple-jewellery-adjacent saree trip, <strong>Dadar&ndash;Matunga</strong> is the other real option &mdash; Nalli Silk Sarees' Matunga branch (the Mumbai outpost of the Chennai Kanjeevaram flagship) anchors a cluster of Kanjeevaram and nauvari-drape specialists.</p>
+      <p>Mumbai's wholesale saree and fabric core sits one lane over from Zaveri Bazaar's gold, in <a href="/markets/mulji-jetha-kalbadevi" data-link><strong>Mulji Jetha &amp; Kalbadevi</strong></a> &mdash; textile halls stacked floor to ceiling with Banarasi, Paithani and Kanjeevaram silk, sold by people who've been measuring out zari for decades. <strong>Mulji Jetha Cloth Market</strong> is the wholesale hall itself, hundreds of stalls under one roof; <strong>Kimatrai Fabrics</strong> specialises in bridal fabric and dupattas. This is a fabric-by-the-metre, blouse-piece-haggling kind of trip &mdash; it rewards knowing roughly what you want and having room in the schedule to compare.</p>
+      <p>For a more curated, temple-jewellery-adjacent saree trip, <a href="/markets/dadar-matunga" data-link><strong>Dadar&ndash;Matunga</strong></a> is the other real option &mdash; Nalli Silk Sarees' Matunga branch (the Mumbai outpost of the Chennai Kanjeevaram flagship) anchors a cluster of Kanjeevaram and nauvari-drape specialists.</p>
       <h2>The case for a lehenga: Bandra's Hill &amp; Linking Road</h2>
-      <p>Designer ateliers and boutique lehenga studios cluster in <strong>Bandra</strong> rather than open bazaar lanes &mdash; fixed prices, an appointment culture, and the shortest tailoring turnaround in the city if you're paying for it. It's the strongest quarter for a styled, made-to-measure lehenga fitting, though it means booking ahead rather than walking in, especially in wedding season.</p>
+      <p>Designer ateliers and boutique lehenga studios cluster in <a href="/markets/bandra-hill-linking-road" data-link><strong>Bandra</strong></a> rather than open bazaar lanes &mdash; fixed prices, an appointment culture, and the shortest tailoring turnaround in the city if you're paying for it. It's the strongest quarter for a styled, made-to-measure lehenga fitting, though it means booking ahead rather than walking in, especially in wedding season.</p>
       <p>Individual bridal-wear stores worth knowing across the city's lehenga-focused listings include <a href="/stores/manpasand-bridal" data-link>Manpasand Bridal</a> and <a href="/stores/chamee-and-palak" data-link>Chamee and Palak</a> in Dadar&ndash;Matunga, and <a href="/stores/zarkash-bridals" data-link>Zarkash Bridals</a> and <a href="/stores/sony-bridals" data-link>Sony Bridals</a> in Kalbadevi for a more bazaar-adjacent option at a different price point than Bandra's ateliers.</p>
       <h2>Why not both?</h2>
       <p>Most real wedding shopping lists don't pick one lane and stay there &mdash; a bride buying her reception lehenga in Bandra might still make the trip to Kalbadevi for a mother's or sister's saree, where the wholesale pricing makes more sense for a guest outfit. The two quarters are a 20&ndash;30 minute drive apart depending on traffic, which makes a combined trip realistic if you plan the order (bazaar first, while you're fresh and have patience for negotiation; boutique appointment second, once you know your budget).</p>
       <p>See the full <a href="/categories/indian-wear" data-link>Indian Wear directory</a> (70 stores) or the <a href="/categories/wedding" data-link>Wedding category</a> for the complete list, each with address, hours and public ratings.</p>
     `,
-    related: ['six-market-mumbai-wedding-shopping-checklist', 'zaveri-bazaar-gold-buying-guide'],
+    related: ['six-market-mumbai-wedding-shopping-checklist', 'zaveri-bazaar-gold-buying-guide', 'groom-sherwani-shopping-guide-mumbai'],
   },
   {
     slug: 'six-market-mumbai-wedding-shopping-checklist',
@@ -104,7 +104,58 @@ const BLOG_POSTS = [
       <h2>Putting it together</h2>
       <p>A realistic version of this trip runs 3&ndash;4 days if the list is genuinely full: gold and sarees on day one (they're a short drive apart), Dadar&ndash;Matunga and Crawford Market on day two, the Bandra appointment on whichever day it's booked, and Colaba worked in whenever there's a spare afternoon near South Mumbai. See <a href="/#season" data-link>when to go</a> for how the calendar changes all of this, or jump straight to the <a href="/map" data-link>interactive map</a> to plot your own route across all 99 listed stores.</p>
     `,
-    related: ['when-to-shop-mumbai-wedding-season-guide', 'saree-or-lehenga-where-to-shop-mumbai'],
+    related: ['when-to-shop-mumbai-wedding-season-guide', 'saree-or-lehenga-where-to-shop-mumbai', 'groom-sherwani-shopping-guide-mumbai'],
+  },
+  {
+    slug: 'groom-sherwani-shopping-guide-mumbai',
+    title: "A Groom's Guide to Sherwani Shopping in Mumbai",
+    date: '2026-09-03',
+    excerpt: "Most Mumbai wedding-shopping coverage skews bridal. Here's the groom's side of the list — sherwani, suiting, and where made-to-measure actually beats off-the-rack.",
+    tags: ['Groom', 'Sherwani'],
+    body: `
+      <p>Most of what gets written about Mumbai wedding shopping — including a fair bit of this site — skews toward the bride's list. The groom's list is shorter, but it isn't simpler: a sherwani that fits badly is exactly as visible in photos as a lehenga that does, and the made-to-measure-versus-off-the-rack decision matters more here than almost anywhere else on the list.</p>
+      <h2>Off-the-rack vs. made-to-measure</h2>
+      <p>An off-the-rack sherwani can be altered — taken in at the waist, hemmed, sleeves adjusted — but the shoulder line and the drape of the coat itself are much harder to fix after the fact. If the budget and timeline allow it, made-to-measure is the safer bet for the actual wedding-day outfit; off-the-rack works better for sangeet or reception looks where a slightly less exact fit matters less and the turnaround is same-week rather than same-month.</p>
+      <h2>Where to go: <a href="/markets/bandra-hill-linking-road" data-link>Bandra's Hill &amp; Linking Road</a></h2>
+      <p>This is the same quarter that anchors the site's designer-lehenga coverage, and for the same reason: fixed prices, an appointment culture, and the shortest tailoring turnaround in the city if you're paying for it. It's the strongest pick specifically for a made-to-measure sherwani or suiting with a styled fitting. Book the appointment before you land in the city, not after — three weeks' lead time or more in Nov&ndash;Feb wedding season, per the <a href="/blog/when-to-shop-mumbai-wedding-season-guide" data-link>season guide</a>.</p>
+      <h2>Tailoring and made-to-measure, beyond Bandra</h2>
+      <p>Bandra isn't the only option for tailoring work specifically. <a href="/stores/nikhaar-creations" data-link>Nikhaar Creations</a>, also in Bandra, is listed in our directory as a tailor with a 4.7/5 public rating from 218 reviews and is tagged for custom and made-to-measure work. Further south, <a href="/stores/stylein-studio" data-link>Stylein Studio</a> in Kalbadevi and <a href="/stores/indian-art-ethnic-wear" data-link>Indian Art Ethnic Wear</a> are both listed men's clothing stores, worth checking if the trip already has a Kalbadevi leg for saree or fabric shopping and a menswear stop makes sense on the same day.</p>
+      <h2>Renting instead of buying</h2>
+      <p>Not every groom's sherwani needs to be bought outright, especially for a single wear. <a href="/stores/jain-collection" data-link>Jain Collection</a> is listed in our directory specifically as a wedding dress rental service, tagged for both bride and groom, with a 4.5/5 rating from 2,900 public reviews — one public reviewer specifically noted it "provide[s] wedding clothes on rent for bride and groom." Worth a look before committing to a made-to-measure purchase, particularly for a sangeet or reception outfit rather than the main ceremony.</p>
+      <h2>The short version</h2>
+      <ul>
+        <li>Wedding-day sherwani: made-to-measure if the budget and timeline allow it — book Bandra 3+ weeks out in season</li>
+        <li>Sangeet/reception looks: off-the-rack or rental is a reasonable trade-off for a faster turnaround</li>
+        <li>Already doing a Kalbadevi saree run? Stylein Studio and Indian Art Ethnic Wear are both menswear stops on the same map</li>
+      </ul>
+      <p>See the full <a href="/categories/wedding" data-link>Wedding category</a> directory or the <a href="/map" data-link>interactive map</a> for every listed store with address, hours and directions.</p>
+    `,
+    related: ['saree-or-lehenga-where-to-shop-mumbai', 'when-to-shop-mumbai-wedding-season-guide'],
+  },
+  {
+    slug: 'mumbai-wedding-shopping-budget-splits',
+    title: 'How to Split a Mumbai Wedding Shopping Budget Across the Six Quarters',
+    date: '2026-09-05',
+    excerpt: "The bazaars and the boutiques reward completely different budgeting logic. Here's how to decide what goes where before you've spent a rupee.",
+    tags: ['Planning', 'Budget'],
+    body: `
+      <p>We don't publish rupee figures on this site — real prices move with the gold rate, the season and the specific piece, and a number printed today is stale by next wedding season. What's more durable is the logic of <em>where</em> a given budget stretches furthest, because that comes down to how each quarter is actually structured, not what things cost this month.</p>
+      <h2>Wholesale bazaars: budget stretches furthest with patience</h2>
+      <p><a href="/markets/zaveri-bazaar" data-link>Zaveri Bazaar</a> and <a href="/markets/mulji-jetha-kalbadevi" data-link>Mulji Jetha &amp; Kalbadevi</a> are both rated highest on the Buyer Score's "negotiation room" factor (28% weight, the single biggest of the six) — and that's because the density of competing counters is what creates the room to negotiate in the first place. A budget that has to cover bridal gold and a saree or lehenga fabric will generally go further here than anywhere else on the list, but only if there's time in the schedule to compare two or three counters rather than committing at the first one. Rushed bazaar shopping gives up the exact advantage that makes the bazaar worth visiting.</p>
+      <h2>Designer boutiques: budget buys certainty, not room</h2>
+      <p><a href="/markets/bandra-hill-linking-road" data-link>Bandra's Hill &amp; Linking Road</a> quarter runs on fixed prices and an appointment culture — what a budget buys here is certainty (a known price, a known turnaround, a styled fitting) rather than negotiation room. That's the right trade-off for a piece where fit and turnaround matter more than getting the best possible price — a wedding-day lehenga or sherwani, for instance — and the wrong one for a guest outfit or something more replaceable.</p>
+      <h2>The small stuff adds up faster than it looks</h2>
+      <p><a href="/markets/crawford-market-lalbaug" data-link>Crawford Market &amp; Lalbaug</a> covers décor, invitation cards and gifting — individually cheap line items that multiply fast once the guest count is locked. It's worth budgeting for this quarter as its own line item rather than an afterthought, precisely because "small and cheap per unit" becomes a real number at wedding-list scale.</p>
+      <h2>A practical split</h2>
+      <ul>
+        <li><strong>Biggest single-item spend (bridal gold, main lehenga/sherwani):</strong> decide fixed-price-boutique vs. negotiate-at-the-bazaar first — this decision shapes the rest of the budget more than any other.</li>
+        <li><strong>Fabric and sarees:</strong> bazaar pricing (Kalbadevi) almost always beats a fixed-price equivalent, if there's time to shop it properly.</li>
+        <li><strong>Guest and accessory jewellery:</strong> <a href="/markets/colaba-causeway" data-link>Colaba Causeway</a> is the lowest-cost-per-rupee quarter on the Buyer Score for exactly this — not the place for the main list, but the right place for volume.</li>
+        <li><strong>Décor, cards, gifting:</strong> budget it as its own category, not a rounding error on top of the rest.</li>
+      </ul>
+      <p>See the <a href="/#method" data-link>full Buyer Score methodology</a> for how negotiation room, stock depth and the other four factors are weighted, or browse the <a href="/markets" data-link>six shopping quarters</a> individually to see which one actually matches a given line item on the list.</p>
+    `,
+    related: ['zaveri-bazaar-gold-buying-guide', 'six-market-mumbai-wedding-shopping-checklist'],
   },
 ];
 
