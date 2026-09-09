@@ -165,7 +165,7 @@ function crumbsHtml(crumbs) {
   // (http...) href is treated as external by router.js's click handler and forces a full
   // page reload instead of a client-side nav -- strip BASE_URL back to a relative path here.
   const rel = (url) => url.startsWith(BASE_URL) ? (url.slice(BASE_URL.length) || '/') : url;
-  return `<nav class="crumbs" aria-label="Breadcrumb"><div class="wrap">${crumbs.map((c, i) => i === crumbs.length - 1
+  return `<nav id="crumbs-nav" class="crumbs" aria-label="Breadcrumb"><div class="wrap">${crumbs.map((c, i) => i === crumbs.length - 1
     ? `<span aria-current="page">${esc(c.name)}</span>`
     : `<a href="${rel(c.url)}" data-link>${esc(c.name)}</a><span class="crumb-sep" aria-hidden="true">/</span>`).join('')}</div></nav>`;
 }
@@ -379,7 +379,17 @@ for (const s of STORES) {
   // which itself runs up to ~67 chars) stays close to Google's practical
   // display budget instead of running 150-190 chars.
   const title = `${truncate(s.name, 42)} — ${s.sourceCategory} in ${s.area}, Mumbai | Bombay Bride`;
-  const description = truncate(`${s.name}, a ${s.sourceCategory.toLowerCase()} in ${s.area}, Mumbai for wedding shopping.${s.publicRating ? ` Rated ${s.publicRating}/5 from ${s.publicReviewCount} public ratings.` : ''} Address, phone, hours and directions.`, 160);
+  // Stores sharing an area + category otherwise produce near-identical descriptions since only
+  // 3-4 variables differ; rotate through a few sentence shapes (deterministic by slug, not
+  // random, so rebuilds are stable) to reduce templated-duplicate risk across the 99 pages.
+  const ratingClause = s.publicRating ? ` Rated ${s.publicRating}/5 from ${s.publicReviewCount} public ratings.` : '';
+  const descTemplates = [
+    () => `${s.name}, a ${s.sourceCategory.toLowerCase()} in ${s.area}, Mumbai for wedding shopping.${ratingClause} Address, phone, hours and directions.`,
+    () => `Wedding shopping at ${s.name} in ${s.area}, Mumbai — a ${s.sourceCategory.toLowerCase()}.${ratingClause} See address, phone and opening hours.`,
+    () => `${s.name} is a ${s.sourceCategory.toLowerCase()} in ${s.area}, Mumbai.${ratingClause} Find its address, contact number and directions here.`,
+  ];
+  const templateIndex = [...s.slug].reduce((h, c) => (h + c.charCodeAt(0)) % descTemplates.length, 0);
+  const description = truncate(descTemplates[templateIndex](), 160);
   const crumbItems = [{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Stores', url: `${BASE_URL}/stores` }, { name: s.name, url: canonical }];
   const ld = [
     {
@@ -388,7 +398,7 @@ for (const s of STORES) {
       address: { '@type': 'PostalAddress', streetAddress: s.address, addressLocality: 'Mumbai', addressRegion: 'Maharashtra', addressCountry: 'IN' },
       ...(toE164India(s.phone) ? { telephone: toE164India(s.phone) } : {}),
       geo: { '@type': 'GeoCoordinates', latitude: s.lat, longitude: s.lng },
-      ...(s.publicRating ? { aggregateRating: { '@type': 'AggregateRating', ratingValue: s.publicRating, reviewCount: s.publicReviewCount } } : {}),
+      ...(s.publicRating ? { aggregateRating: { '@type': 'AggregateRating', ratingValue: s.publicRating, reviewCount: s.publicReviewCount, bestRating: 5, worstRating: 1 } } : {}),
       areaServed: s.area,
     },
     breadcrumbLd(crumbItems),
@@ -402,6 +412,7 @@ for (const s of STORES) {
 function itemListLd(canonical, name, list) {
   return {
     '@context': 'https://schema.org', '@type': 'ItemList', name,
+    numberOfItems: list.length,
     itemListElement: list.map((s, i) => ({ '@type': 'ListItem', position: i + 1, name: s.name, url: `${BASE_URL}/stores/${s.slug}` })),
   };
 }
