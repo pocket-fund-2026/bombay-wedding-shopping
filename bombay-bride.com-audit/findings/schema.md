@@ -81,3 +81,33 @@ of the `bombay-bride.com` cutover, unlike sitemap.xml/robots.txt/canonicals/OG t
 action tied to the rename is verification: re-diff JSON-LD output after running
 `tools/build-static.js https://bombay-bride.com` to confirm the regeneration doesn't disturb the
 already-correct schema URLs.
+
+---
+
+## 2026-09-09 update — re-audit and fixes applied
+
+Re-checked against the current repo (post domain-migration, post rebrand). Most of the
+2026-09-02 gaps above were already closed in commits between then and now:
+`Organization.logo` added, `BlogPosting.publisher.logo` added, per-store `image` added
+(3 illustrated category heroes, since real per-store photography isn't available),
+`schemaType()` now maps store tags to `JewelryStore`/`BeautySalon`/`HomeGoodsStore`/
+`ClothingStore` instead of one blanket type (gap #6 above), domain fully migrated to
+`bombay-bride.com` in every JSON-LD block (0 `vercel.app` references, confirmed by grep).
+
+Fixed in this pass:
+- **`AggregateRating.bestRating`/`worstRating`** (gap #8) — added `bestRating: 5, worstRating: 1`
+  to all 99 `ClothingStore`/`JewelryStore`/etc. blocks that carry a rating.
+- **`ItemList.numberOfItems`** (gap #7) — added to the stores-index, category, and market
+  `ItemList` blocks (verified: 99 on `/stores`, 70/70/54/3 on the four categories).
+
+Still open, deliberately not fixed (would require fabricating data):
+- **`priceRange`** — no price-tier data exists anywhere in the source dataset
+  (`data/stores.js`); adding a `priceRange` would mean inventing a number Google could
+  penalize as inaccurate structured data. Leave unset until real pricing data exists.
+- **`Organization.sameAs`** — no social profiles (Instagram/Facebook/etc.) exist for this
+  brand yet; `sameAs` should only be added once real profiles exist to link to.
+- **3 stores missing `telephone`** — not re-verified this pass; still flagged as a
+  data-pipeline question, not a schema-generation bug.
+
+All 246 JSON-LD blocks site-wide re-validated as syntactically valid JSON after these changes
+(`python3 json.loads` round-trip on every `<script type="application/ld+json">` block, 0 failures).

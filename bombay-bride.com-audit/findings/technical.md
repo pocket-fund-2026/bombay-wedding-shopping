@@ -96,3 +96,22 @@ title tags on scraped store pages, a total absence of images site-wide, and a fe
   to inspect; would need a live `curl -I` against bombay-bride.com.
 - Structured-data validation against Google's Rich Results Test (JSON-LD was reviewed for
   presence/shape only, not live-validated).
+
+---
+
+## 2026-09-09 update — visual/UX bug found and fixed
+
+Live-rendered the site (Playwright screenshots, homepage + a store page, desktop + mobile)
+rather than just reading source, since prior passes were source-only. Found one real,
+site-wide defect not caught by the source-only audits:
+
+**Duplicate breadcrumb nav on every store/category/blog page load.** `tools/build-static.js`'s
+`crumbsHtml()` rendered `<nav class="crumbs">` (no `id`); `js/app.js`'s `renderCrumbs()` looks
+for `#crumbs-nav` on load to reuse the server-rendered breadcrumb for later SPA navs, didn't
+find it (id mismatch), and created a second one — so every fresh page load showed the same
+breadcrumb trail twice, stacked. Fixed by adding `id="crumbs-nav"` to the static markup so the
+client reuses it instead of duplicating it. Confirmed fixed via before/after screenshot.
+
+Also improved: the "Shop by category" homepage grid had 7 cards in a grid that renders 4 per
+row at desktop widths, leaving one visibly empty cell in the last row. Replaced the empty gap
+with an 8th tile linking to `/stores` ("Browse all 99 stores") instead of leaving dead space.
