@@ -101,7 +101,7 @@ const GTAG_SNIPPET = `<!-- Google tag (gtag.js) -->
 
   gtag('config', 'G-RN0KYGG4V5');
 </script>`;
-const FAVICON_HREF = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23FF8FC0'/%3E%3Cstop offset='1' stop-color='%23B92E68'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M32 47 C17 36 12 25 21 19 C27 15 32 19.5 32 24 C32 19.5 37 15 43 19 C52 25 47 36 32 47 Z' fill='%23FFFFFF'/%3E%3C/svg%3E";
+const FAVICON_HREF = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23E888AA'/%3E%3Cstop offset='1' stop-color='%239E2C5C'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M32 47 C17 36 12 25 21 19 C27 15 32 19.5 32 24 C32 19.5 37 15 43 19 C52 25 47 36 32 47 Z' fill='%23FFFFFF'/%3E%3C/svg%3E";
 const WORDMARK_ICON_SVG = `<svg class="wordmark-icon" viewBox="0 0 64 64" fill="none" stroke="var(--maroon)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="20" y1="44" x2="20" y2="54"/><line x1="44" y1="44" x2="44" y2="54"/><line x1="14" y1="54" x2="50" y2="54"/><path d="M20,44 Q24,24 32,9 Q40,24 44,44"/><circle cx="32" cy="9" r="3.2" fill="var(--maroon)" stroke="none"/></svg>`;
 
 const FONT_HREF = 'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Work+Sans:wght@400;500;600;700&display=swap';
@@ -183,7 +183,7 @@ ${GTAG_SNIPPET}
 <meta name="description" content="${escAttr(description)}">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="${canonical}">
-<meta name="theme-color" content="#D6407F">
+<meta name="theme-color" content="#C43873">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bombay Bride">
 <meta property="og:title" content="${escAttr(title)}">
