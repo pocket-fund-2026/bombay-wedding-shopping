@@ -16,9 +16,19 @@
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
+const crypto = require('crypto');
 
 const ROOT = path.join(__dirname, '..');
 const BASE_URL = process.argv[2] || process.env.BASE_URL || 'https://bombay-bride.com';
+
+// /css/site.css is cached by vercel.json as `immutable, max-age=31536000` (a year) at a fixed
+// URL -- a returning visitor's browser won't even revalidate, so a CSS-only redesign can go
+// live on the server while everyone who's been here before keeps seeing the old stylesheet for
+// up to a year. Appending a content hash as a query string changes the *URL* on every real CSS
+// change, which busts that cache correctly (an unchanged file keeps the same URL, so caching
+// still works for repeat visits within a deploy). Update index.html's manually-written
+// <link> to match after every build that changes css/site.css.
+const CSS_HASH = crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, 'css/site.css'))).digest('hex').slice(0, 10);
 
 function loadData() {
   const sandbox = {};
@@ -113,7 +123,7 @@ const SITE_CSS_JS_HEAD = `<link rel="preconnect" href="https://fonts.googleapis.
 <link rel="preload" as="style" href="${FONT_HREF}" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="${FONT_HREF}"></noscript>
 <link rel="icon" href="${FAVICON_HREF}">
-<link rel="stylesheet" href="/css/site.css">`;
+<link rel="stylesheet" href="/css/site.css?v=${CSS_HASH}">`;
 
 const HEADER = `<header>
   <div class="nav-row">
