@@ -434,6 +434,15 @@
   }
   .cat p { margin: 0; font-size: 0.86rem; color: var(--ink-soft); }
   .cat .where { font-size: 0.78rem; color: var(--maroon); font-weight: 600; }
+  .cat.cat-more {
+    background: var(--surface-sunk);
+    justify-content: center;
+    text-decoration: none;
+    color: inherit;
+    transition: background-color .15s ease;
+  }
+  .cat.cat-more:hover { background: var(--line); }
+  .cat.cat-more h4 { color: var(--maroon-deep); }
 
   .cat-browse {
     margin-top: 20px;
