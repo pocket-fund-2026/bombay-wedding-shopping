@@ -274,12 +274,20 @@ ${SCRIPTS}
 </html>`;
 }
 
-function findMarketForArea(area) { return MARKETS.find(m => m.areaKeys.includes(area)); }
+// Some areas (Kalbadevi) host two editorially-distinct quarters -- Zaveri Bazaar (jewellery)
+// and Mulji Jetha & Kalbadevi (textiles) -- so area alone can't disambiguate; prefer a market
+// whose categoryKeys also matches the store's own categories/tags before falling back to the
+// first area match.
+function findMarketForStore(s) {
+  const areaMatches = MARKETS.filter(m => m.areaKeys.includes(s.area));
+  const byCategory = areaMatches.find(m => m.categoryKeys && m.categoryKeys.some(c => (s.categories || []).includes(c) || (s.tags || []).includes(c)));
+  return byCategory || areaMatches[0];
+}
 
 /* ---------- templates (mirrors js/app.js so pre-render == client render) ---------- */
 function storeDetailHtml(s) {
   const nearby = STORES.filter(x => x.id !== s.id).map(x => ({ x, d: haversine(s, x) })).sort((a, b) => a.d - b.d).slice(0, 4);
-  const market = findMarketForArea(s.area);
+  const market = findMarketForStore(s);
   return `
     <div class="store-page">
       <div class="wrap">
@@ -388,7 +396,7 @@ function marketHubHtml(markets) {
 }
 
 function marketDetailHtml(m) {
-  const matches = STORES.filter(s => m.areaKeys.includes(s.area));
+  const matches = STORES.filter(s => m.areaKeys.includes(s.area) && (!m.categoryKeys || m.categoryKeys.some(c => (s.categories || []).includes(c) || (s.tags || []).includes(c))));
   return `
     <div class="market-page">
       <div class="wrap">
@@ -421,7 +429,7 @@ function marketDetailHtml(m) {
               <div class="dir-row-rate">${starRow(s)}</div>
               <a class="mx-iconbtn" href="/map?store=${s.id}" data-link>View on map</a>
             </div>`).join('')}
-        </div>` : `<p class="store-desc">Our scraped dataset doesn't have a listing from this exact quarter yet. Browse the <a href="/stores" data-link>full 99-store directory</a> or the <a href="/map" data-link>map</a> instead.</p>`}
+        </div>` : `<p class="store-desc">Our scraped dataset doesn't have a listing from this exact quarter yet. Browse the <a href="/stores" data-link>full ${STORES.length}-store directory</a> or the <a href="/map" data-link>map</a> instead.</p>`}
       </div>
     </div>`;
 }
@@ -521,7 +529,7 @@ function blogIndexHtml(posts) {
         <div class="blog-head">
           <span class="mx-eyebrow-light">Bombay Bride guides</span>
           <h1>The Mumbai Wedding Shopping Blog</h1>
-          <p class="blog-sub">Season-by-season timing, market-by-market buying guides, and practical checklists for shopping a Bombay wedding &mdash; grounded in the same six quarters and 99 stores as the rest of the site.</p>
+          <p class="blog-sub">Season-by-season timing, market-by-market buying guides, and practical checklists for shopping a Bombay wedding &mdash; grounded in the same six quarters and ${STORES.length} stores as the rest of the site.</p>
         </div>
         <div class="blog-grid">
           ${posts.map(p => `
@@ -567,7 +575,8 @@ const CATEGORY_INTRO = {
   'indian-wear': "Lehengas, sarees, sherwanis, anarkalis and the rest of the Indian-wear list — the single biggest category on the site, and the one most wedding shopping trips are actually built around. Cross-reference with the Buyer Score's six shopping quarters if you're deciding wholesale (Kalbadevi) versus fixed-price designer (Bandra).",
   wedding: "Everything tagged specifically for a wedding role — bride, groom, bridesmaid or guest — plus custom/bespoke and tailoring services. If you're outfitting more than one person on the list, this is the fastest way to see who covers which role.",
   fashion: "Designer, luxury and contemporary labels that show up on a wedding list even though they're not exclusively bridal — reception outfits, sangeet looks, and going-away wear. Skews toward Bandra and Santacruz studios with faster turnaround than the wholesale bazaars.",
-  markets: "The three listings tagged specifically as wholesale markets or bazaars, rather than individual boutiques. For the full editorial picture of Mumbai's six shopping quarters (bazaars included), see the <a href=\"/markets\" data-link>Markets guide</a>.",
+  jewellery: "Gold, diamond, kundan and polki houses, from century-old Zaveri Bazaar names to individual boutique jewellers. If you're set on hallmark trust over price, start here rather than a mixed clothing-and-jewellery boutique — see the <a href=\"/markets/zaveri-bazaar\" data-link>Zaveri Bazaar guide</a> for how to actually shop the lane.",
+  markets: "The listings tagged specifically as wholesale markets or bazaars, rather than individual boutiques. For the full editorial picture of Mumbai's six shopping quarters (bazaars included), see the <a href=\"/markets\" data-link>Markets guide</a>.",
 };
 for (const c of PRIMARY_CATEGORIES) {
   if (c.key === 'all') continue;
@@ -596,7 +605,7 @@ for (const c of PRIMARY_CATEGORIES) {
   write('blog/index.html', page({
     routeClass: 'route-blog',
     title: `The Mumbai Wedding Shopping Blog — Guides & Checklists | Bombay Bride`,
-    description: `Season-by-season timing, market-by-market buying guides and practical checklists for shopping a Bombay (Mumbai) wedding, from the team behind Bombay Bride's 99-store directory.`,
+    description: `Season-by-season timing, market-by-market buying guides and practical checklists for shopping a Bombay (Mumbai) wedding, from the team behind Bombay Bride's ${STORES.length}-store directory.`,
     canonical,
     extraLd: [
       breadcrumbLd(crumbItems),
@@ -667,7 +676,7 @@ for (const post of BLOG_POSTS) {
 }
 for (const m of MARKETS) {
   const canonical = `${BASE_URL}/markets/${m.slug}`;
-  const matches = STORES.filter(s => m.areaKeys.includes(s.area));
+  const matches = STORES.filter(s => m.areaKeys.includes(s.area) && (!m.categoryKeys || m.categoryKeys.some(c => (s.categories || []).includes(c) || (s.tags || []).includes(c))));
   const crumbItems = [{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Markets', url: `${BASE_URL}/markets` }, { name: m.name, url: canonical }];
   const extraLd = [
     breadcrumbLd(crumbItems),
@@ -723,10 +732,11 @@ applied only at the market/quarter level, not to individual stores.
 - ${BASE_URL}/ — the six rated shopping quarters, category overview, rating methodology, seasonal timing guide, FAQ
 - ${BASE_URL}/markets — the six rated shopping quarters as standalone guides, each with real matching store listings
 - ${BASE_URL}/stores — full directory of all ${STORES.length} stores
-- ${BASE_URL}/categories/indian-wear — sarees, lehengas, sherwanis and related Indian wear (70 stores)
-- ${BASE_URL}/categories/wedding — bridal, groom, guest and bespoke wedding wear (70 stores)
-- ${BASE_URL}/categories/fashion — designer, luxury and contemporary fashion (54 stores)
-- ${BASE_URL}/categories/markets — dedicated wholesale/bazaar market listings (3 stores)
+- ${BASE_URL}/categories/indian-wear — sarees, lehengas, sherwanis and related Indian wear (${STORES.filter(s => (s.categories || []).includes('indian-wear') || (s.tags || []).includes('indian-wear')).length} stores)
+- ${BASE_URL}/categories/wedding — bridal, groom, guest and bespoke wedding wear (${STORES.filter(s => (s.categories || []).includes('wedding') || (s.tags || []).includes('wedding')).length} stores)
+- ${BASE_URL}/categories/fashion — designer, luxury and contemporary fashion (${STORES.filter(s => (s.categories || []).includes('fashion') || (s.tags || []).includes('fashion')).length} stores)
+- ${BASE_URL}/categories/jewellery — bridal gold, diamond, kundan and polki jewellers (${STORES.filter(s => (s.categories || []).includes('jewellery') || (s.tags || []).includes('jewellery')).length} stores)
+- ${BASE_URL}/categories/markets — dedicated wholesale/bazaar market listings (${STORES.filter(s => (s.categories || []).includes('markets') || (s.tags || []).includes('markets')).length} stores)
 - ${BASE_URL}/map — interactive map of every store
 - ${BASE_URL}/sitemap.xml — full URL list
 

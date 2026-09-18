@@ -8,6 +8,21 @@ blocks = [b.strip() for b in RAW.split('\n\n') if b.strip()]
 
 AREA_KEYWORDS = [
     # specific landmarks first -- these must win over the broader road-name matches below
+    # (Borivali has its own "Mini Zaveri Bazaar" market nickname -- must be checked before the
+    # real Zaveri Bazaar/Kalbadevi keywords below or it wrongly matches on that substring)
+    ('Borivali', 'Borivali West', 'western-mumbai'),
+    ('Zaveri Bazaar', 'Kalbadevi', 'south-mumbai'),
+    ('Zaveri Bazar', 'Kalbadevi', 'south-mumbai'),
+    ('Kalbadevi', 'Kalbadevi', 'south-mumbai'),
+    ('Girgaon', 'Girgaon', 'south-mumbai'),
+    ('J.S.S. Road', 'Girgaon', 'south-mumbai'),
+    ('Prabhadevi', 'Prabhadevi', 'central-mumbai'),
+    ('Shankar Ghanekar', 'Prabhadevi', 'central-mumbai'),
+    ('Juhu', 'Juhu', 'western-mumbai'),
+    ('Mahim', 'Mahim', 'central-mumbai'),
+    ('Breach Candy', 'Breach Candy', 'south-mumbai'),
+    ('Cumballa Hill', 'Breach Candy', 'south-mumbai'),
+    ('Bhulabhai Desai', 'Breach Candy', 'south-mumbai'),
     ('Phoenix', 'Lower Parel', 'central-mumbai'),
     ('Palladium', 'Lower Parel', 'central-mumbai'),
     ('Raghuvanshi Mills', 'Lower Parel', 'central-mumbai'),
@@ -116,6 +131,12 @@ for b in blocks:
         if l.startswith('"') and quote is None:
             quote = l.strip('"')
             continue
+        # No public rating found for this store (we don't fabricate one) -- 'Category: X' is
+        # a category-only line for exactly that case, since the normal 'rating(count) · category'
+        # line is the only place category is otherwise parsed from.
+        if l.startswith('Category:') and category is None:
+            category = l[len('Category:'):].strip()
+            continue
         rest.append(l)
     # address/phone line: first of `rest` that isn't an amenities-only line
     for l in rest:
@@ -183,6 +204,8 @@ AREA_FALLBACK = {
     'Fort': (18.9339, 72.8347), 'Crawford Market': (18.9470, 72.8342), 'Kalbadevi': (18.9518, 72.8270),
     'Malabar Hill': (18.9548, 72.7969), 'Govandi': (19.0546, 72.9169), 'Thane': (19.2183, 72.9781),
     'Vile Parle': (19.0996, 72.8461),
+    'Girgaon': (18.9515, 72.8226), 'Prabhadevi': (19.0176, 72.8296), 'Borivali West': (19.2307, 72.8567),
+    'Juhu': (19.1075, 72.8263), 'Mahim': (19.0410, 72.8397), 'Breach Candy': (18.9677, 72.8081),
     'Mumbai': (19.0760, 72.8777),
 }
 

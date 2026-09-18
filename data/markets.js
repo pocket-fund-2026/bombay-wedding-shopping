@@ -16,7 +16,11 @@ const MARKETS = [
     blurb: "The city's jewellery spine since the 18th century — deepest stock of bridal gold, kundan and diamond anywhere.",
     description: "Zaveri Bazaar, Mumbai's gold and diamond spine since the 18th century, rated 4.3/5 on the Bombay Bride Buyer Score. It has the deepest stock of bridal gold sets, kundan and diamond in the city — bring someone who can read a hallmark, and expect the first quote to move.",
     bestFor: 'bridal gold sets, kundan, diamond',
-    areaKeys: ['Zaveri Bazaar'],
+    // Real stores here are classified under the same 'Kalbadevi' area value as the Mulji Jetha
+    // quarter below (no finer-grained sub-area exists in the scraped data) -- categoryKeys
+    // disambiguates the two by store type (jewellery vs. textile/clothing) instead.
+    areaKeys: ['Kalbadevi'],
+    categoryKeys: ['jewellery'],
     notableNames: [
       { name: 'Tribhovandas Bhimji Zaveri (TBZ)', note: 'the flagship most brides start with' },
       { name: 'Waman Hari Pethe Jewellers', note: 'old-guard gold, trading since 1909' },
@@ -31,6 +35,7 @@ const MARKETS = [
     description: "For wholesale bridal sarees, fabric and dupattas, Mulji Jetha & Kalbadevi is the city's textile core — Banarasi, Paithani and Kanjeevaram, sold by the metre, with the widest range of blouse-piece haggling in Mumbai.",
     bestFor: 'bridal sarees, fabric by the metre, dupattas',
     areaKeys: ['Kalbadevi'],
+    categoryKeys: ['indian-wear', 'fashion'],
     notableNames: [
       { name: 'Mulji Jetha Cloth Market', note: 'the wholesale hall itself' },
       { name: 'Kimatrai Fabrics', note: 'bridal fabric and dupatta specialists' },

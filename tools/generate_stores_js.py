@@ -1,7 +1,7 @@
 import json, re, os
 
 records = json.load(open('parsed-stores.json', encoding='utf-8'))
-for extra in ['parsed-stores-2.json']:
+for extra in ['parsed-stores-2.json', 'parsed-stores-3.json']:
     if os.path.exists(extra):
         records += json.load(open(extra, encoding='utf-8'))
 
@@ -24,7 +24,8 @@ def slugify(s):
     return s[:60].rstrip('-')
 
 CATEGORY_MAP = {
-    'bridal shop': (['jewellery' if False else 'indian-wear', 'wedding'], ['indian-wear', 'wedding', 'bridal']),
+    'bridal shop': (['indian-wear', 'wedding'], ['indian-wear', 'wedding', 'bridal']),
+    'jewellery store': (['jewellery', 'wedding'], ['jewellery', 'wedding', 'bridal']),
     'wedding store': (['indian-wear', 'wedding'], ['indian-wear', 'wedding', 'bridal']),
     'wedding dress rental service': (['indian-wear', 'wedding'], ['indian-wear', 'wedding', 'bridal', 'custom']),
     'clothing shop': (['fashion'], ['fashion']),
@@ -46,6 +47,8 @@ KEYWORD_TAGS = [
     ('anarkali', 'anarkali'), ('kurta', 'kurta'), ('salwar', 'salwar'), ('indo western', 'indo-western'),
     ('indo-western', 'indo-western'), ('chaniya choli', 'sharara'), ('rent', 'custom'), ('hire', 'custom'),
     ('bridal', 'bridal'), ('designer', 'designer'), ('couture', 'designer'), ('groom', 'groom'),
+    ('jewellers', 'gold'), ('jewellery', 'gold'), ('gold', 'gold'), ('diamond', 'diamond'),
+    ('kundan', 'kundan'), ('polki', 'polki'), ('jadau', 'jadau'), ('meenakari', 'meenakari'),
 ]
 
 from collections import defaultdict

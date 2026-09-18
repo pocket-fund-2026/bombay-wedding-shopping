@@ -205,31 +205,6 @@
     position: relative;
     overflow: hidden;
   }
-  /* Two faint arch motifs (echoing the wordmark mark) bleeding off the hero edges --
-     the flat gradient alone read as an empty wash rather than a designed surface. */
-  .hero::before, .hero::after {
-    content: "";
-    position: absolute;
-    width: 620px;
-    height: 620px;
-    background-repeat: no-repeat;
-    background-size: contain;
-    pointer-events: none;
-    opacity: 0.07;
-  }
-  .hero::before {
-    top: -18%;
-    right: -8%;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M20,44 Q24,24 32,9 Q40,24 44,44' fill='none' stroke='%23C43873' stroke-width='2.2' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='9' r='2' fill='%23C43873'/%3E%3C/svg%3E");
-  }
-  .hero::after {
-    bottom: -30%;
-    left: -10%;
-    width: 460px;
-    height: 460px;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M20,44 Q24,24 32,9 Q40,24 44,44' fill='none' stroke='%238C6A1F' stroke-width='2.2' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='9' r='2' fill='%238C6A1F'/%3E%3C/svg%3E");
-    transform: rotate(-14deg);
-  }
   .hero-inner { position: relative; }
 
   .coords {
@@ -279,17 +254,15 @@
     transition: transform .15s ease, background .15s ease, border-color .15s ease;
   }
   .btn-primary {
-    background: linear-gradient(180deg, var(--maroon) 0%, var(--maroon-deep) 100%);
+    background: var(--maroon);
     color: #FFFFFF;
-    box-shadow: 0 14px 28px -14px rgba(196, 56, 115, 0.55);
   }
-  .btn-primary:hover { background: var(--maroon-deep); transform: translateY(-2px); box-shadow: 0 18px 32px -14px rgba(196, 56, 115, 0.65); }
+  .btn-primary:hover { background: var(--maroon-deep); transform: translateY(-1px); }
   .btn-ghost {
     border-color: var(--line);
     color: var(--ink);
-    background: var(--surface);
   }
-  .btn-ghost:hover { border-color: var(--maroon); color: var(--maroon); transform: translateY(-2px); }
+  .btn-ghost:hover { border-color: var(--maroon); color: var(--maroon); }
 
   .hero-stats {
     display: flex;
@@ -328,16 +301,6 @@
     max-width: 40ch;
     color: var(--ink-soft);
     font-size: 0.95rem;
-  }
-  .section-label {
-    display: block;
-    font-family: "Work Sans", sans-serif;
-    font-size: 0.74rem;
-    font-weight: 700;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
-    color: var(--gold);
-    margin-bottom: 10px;
   }
 
   /* ---------- area cards ---------- */
@@ -521,38 +484,7 @@
   @media (max-width: 820px) { .method-layout { grid-template-columns: 1fr; } }
 
   .method-intro p { color: var(--ink-soft); }
-  .method-intro blockquote {
-    margin: 22px 0 0;
-    padding: 4px 0 4px 18px;
-    border-left: 3px solid var(--gold);
-    font-family: "Cormorant Garamond", Georgia, serif;
-    font-style: italic;
-    font-size: 1.18rem;
-    color: var(--ink);
-  }
-  .method-trust {
-    display: flex;
-    gap: clamp(22px, 4vw, 40px);
-    margin-top: clamp(32px, 5vw, 52px);
-    padding-top: 24px;
-    border-top: 1px solid var(--line);
-    flex-wrap: wrap;
-  }
-  .method-trust .mt-num {
-    font-family: "Cormorant Garamond", Georgia, serif;
-    font-weight: 700;
-    font-size: 1.9rem;
-    color: var(--maroon);
-    line-height: 1;
-    font-variant-numeric: tabular-nums;
-  }
-  .method-trust .mt-cap {
-    display: block;
-    margin-top: 6px;
-    font-size: 0.72rem;
-    letter-spacing: 0.04em;
-    color: var(--ink-soft);
-  }
+  .method-intro p + p { margin-top: 16px; }
 
   .factor-list { display: flex; flex-direction: column; gap: 0; border-top: 1px solid var(--line); }
   .factor {

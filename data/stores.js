@@ -5,7 +5,9 @@
    confirmed against the storefront -- treat as approximate. Neither we nor the user has
    independently re-verified these are current (hours/phone/stock can change); no curated
    editorial score is attached to these -- see the site's own six-quarter Buyer Score for
-   that. */
+   that. The last 10 (from tools/parsed-stores-3.json) were researched via web search
+   against public directory/review sites rather than pasted Google Maps results -- same
+   honesty rules apply: no rating/review count/quote invented where none was found. */
 const STORES = [
   {
     "id": "aza-fashions-bandra-mumbai",
@@ -121,8 +123,8 @@ const STORES = [
     "region": "south-mumbai",
     "address": "Shop No. 8, Vikram Apartments, New",
     "phone": "098339 89897",
-    "lat": 19.070000,
-    "lng": 72.872900,
+    "lat": 19.07,
+    "lng": 72.8729,
     "categories": [
       "indian-wear",
       "wedding"
@@ -376,8 +378,8 @@ const STORES = [
     "region": "south-mumbai",
     "address": "Maharashtra",
     "phone": "098334 78956",
-    "lat": 19.074800,
-    "lng": 72.878900,
+    "lat": 19.0748,
+    "lng": 72.8789,
     "categories": [
       "indian-wear",
       "wedding"
@@ -845,8 +847,8 @@ const STORES = [
     "region": "south-mumbai",
     "address": "Maharashtra",
     "phone": "099304 07588",
-    "lat": 19.080800,
-    "lng": 72.881300,
+    "lat": 19.0808,
+    "lng": 72.8813,
     "categories": [
       "indian-wear",
       "wedding"
@@ -928,8 +930,8 @@ const STORES = [
     "region": "south-mumbai",
     "address": "Maharashtra",
     "phone": "098334 78956",
-    "lat": 19.084400,
-    "lng": 72.876500,
+    "lat": 19.0844,
+    "lng": 72.8765,
     "categories": [
       "indian-wear",
       "wedding"
@@ -1092,8 +1094,8 @@ const STORES = [
     "region": "south-mumbai",
     "address": "B-11, Ground Floor, Aidun Building, Plot 12, opp. David & Company",
     "phone": "098336 02168",
-    "lat": 19.072400,
-    "lng": 72.875300,
+    "lat": 19.0724,
+    "lng": 72.8753,
     "categories": [
       "indian-wear",
       "wedding"
@@ -1147,8 +1149,8 @@ const STORES = [
     "region": "south-mumbai",
     "address": "Mumbai",
     "phone": "073733 53573",
-    "lat": 19.077200,
-    "lng": 72.872900,
+    "lat": 19.0772,
+    "lng": 72.8729,
     "categories": [
       "fashion"
     ],
@@ -2015,8 +2017,8 @@ const STORES = [
     "region": "south-mumbai",
     "address": "Shop no 5, Makwabi Bldg 3, opp. Tilak Bhavan",
     "phone": "096645 55878",
-    "lat": 19.082000,
-    "lng": 72.882500,
+    "lat": 19.082,
+    "lng": 72.8825,
     "categories": [
       "fashion"
     ],
@@ -2067,8 +2069,8 @@ const STORES = [
     "region": "south-mumbai",
     "address": "Building Plot no 22, 24 Samant, Shop no-3, City Arcade, Samantbhai Nanji Marg",
     "phone": "098336 80923",
-    "lat": 19.076000,
-    "lng": 72.883700,
+    "lat": 19.076,
+    "lng": 72.8837,
     "categories": [
       "fashion"
     ],
@@ -2252,8 +2254,8 @@ const STORES = [
     "region": "south-mumbai",
     "address": "Mumbai, Maharashtra",
     "phone": "089288 66110",
-    "lat": 19.083200,
-    "lng": 72.880100,
+    "lat": 19.0832,
+    "lng": 72.8801,
     "categories": [
       "fashion"
     ],
@@ -2647,8 +2649,8 @@ const STORES = [
     "region": "south-mumbai",
     "address": "Mumbai, Maharashtra",
     "phone": "098331 15000",
-    "lat": 19.072400,
-    "lng": 72.872900,
+    "lat": 19.0724,
+    "lng": 72.8729,
     "categories": [
       "fashion",
       "indian-wear"
@@ -2664,6 +2666,277 @@ const STORES = [
     "publicReviewCount": 91,
     "sourceCategory": "Fashion designer",
     "openingHoursNote": "Open · Closes 8 pm",
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level"
+  },
+  {
+    "id": "tribhovandas-bhimji-zaveri-tbz-the-original",
+    "slug": "tribhovandas-bhimji-zaveri-tbz-the-original",
+    "name": "Tribhovandas Bhimji Zaveri (TBZ) - The Original",
+    "area": "Kalbadevi",
+    "region": "south-mumbai",
+    "address": "241, 243 Sheikh Memon St, near Mangaldas Market, Zaveri Bazaar, Kalbadevi, Mumbai 400002",
+    "phone": null,
+    "lat": 18.9542,
+    "lng": 72.8282,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal",
+      "gold"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level"
+  },
+  {
+    "id": "kewalram-ghanshamdas-popley-jewellers",
+    "slug": "kewalram-ghanshamdas-popley-jewellers",
+    "name": "Kewalram Ghanshamdas Popley Jewellers",
+    "area": "Kalbadevi",
+    "region": "south-mumbai",
+    "address": "82-84 Zaveri Bazar, Opposite Mumbadevi Temple, Kalbadevi Road, Mumbai 400002",
+    "phone": null,
+    "lat": 18.948431,
+    "lng": 72.828853,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal",
+      "gold"
+    ],
+    "publicRating": 4.1,
+    "publicReviewCount": 23,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "waman-hari-pethe-jewellers-girgaon",
+    "slug": "waman-hari-pethe-jewellers-girgaon",
+    "name": "Waman Hari Pethe Jewellers, Girgaon",
+    "area": "Girgaon",
+    "region": "south-mumbai",
+    "address": "Pethe Building, First Floor, J.S.S. Road, Girgaon, Mumbai 400004",
+    "phone": "93214 08989",
+    "lat": 18.965968,
+    "lng": 72.823856,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal",
+      "gold"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "manubhai-jewellers",
+    "slug": "manubhai-jewellers",
+    "name": "Manubhai Jewellers",
+    "area": "Borivali West",
+    "region": "western-mumbai",
+    "address": "Lokmanya Tilak Rd, Mini Zaveri Bazaar, Mhatre Wadi, Borivali West, Mumbai 400092",
+    "phone": "88281 00222",
+    "lat": 19.2331,
+    "lng": 72.8615,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal",
+      "gold"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level"
+  },
+  {
+    "id": "p-n-gadgil-sons-prabhadevi",
+    "slug": "p-n-gadgil-sons-prabhadevi",
+    "name": "P N Gadgil & Sons, Prabhadevi",
+    "area": "Prabhadevi",
+    "region": "central-mumbai",
+    "address": "1-2, Sanskruti Building, Opp. Rachana Sansad, Shankar Ghanekar Road, Prabhadevi, Mumbai 400025",
+    "phone": null,
+    "lat": 19.0116,
+    "lng": 72.8368,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal",
+      "gold"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level"
+  },
+  {
+    "id": "sabyasachi-kala-ghoda",
+    "slug": "sabyasachi-kala-ghoda",
+    "name": "Sabyasachi, Kala Ghoda",
+    "area": "Fort",
+    "region": "south-mumbai",
+    "address": "Ador House, 6 K Dubash Marg, Kala Ghoda, Fort, Mumbai 400001",
+    "phone": null,
+    "lat": 18.926593,
+    "lng": 72.833548,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "pernia-s-pop-up-studio-juhu",
+    "slug": "pernia-s-pop-up-studio-juhu",
+    "name": "Pernia's Pop-Up Studio, Juhu",
+    "area": "Juhu",
+    "region": "western-mumbai",
+    "address": "30B, High Tide, Juhu Tara Rd, Juhu, Mumbai 400049",
+    "phone": "91360 91163",
+    "lat": 19.087569,
+    "lng": 72.827304,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "kimaya-juhu",
+    "slug": "kimaya-juhu",
+    "name": "Kimaya, Juhu",
+    "area": "Juhu",
+    "region": "western-mumbai",
+    "address": "B-2, Asha Colony, Opp. Hotel Sea Princess, Juhu Tara Road, Juhu, Mumbai 400049",
+    "phone": null,
+    "lat": 19.087569,
+    "lng": 72.827304,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level"
+  },
+  {
+    "id": "dmode",
+    "slug": "dmode",
+    "name": "DMODE",
+    "area": "Mahim",
+    "region": "central-mumbai",
+    "address": "84 Kakad Udyog Bhavan, Off Lady Jamshedji Rd, BN Bhavan, Mahim, Mumbai 400016",
+    "phone": null,
+    "lat": 19.0362,
+    "lng": 72.8445,
+    "categories": [
+      "fashion"
+    ],
+    "tags": [
+      "fashion"
+    ],
+    "publicRating": 5.0,
+    "publicReviewCount": 20,
+    "sourceCategory": "Men's clothing store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level"
+  },
+  {
+    "id": "benzer-for-men",
+    "slug": "benzer-for-men",
+    "name": "Benzer for Men",
+    "area": "Breach Candy",
+    "region": "south-mumbai",
+    "address": "49, Bhulabhai Desai Marg, Breach Candy, Cumballa Hill, Mumbai 400026",
+    "phone": null,
+    "lat": 18.9593,
+    "lng": 72.8081,
+    "categories": [
+      "fashion"
+    ],
+    "tags": [
+      "fashion"
+    ],
+    "publicRating": 4.3,
+    "publicReviewCount": 1600,
+    "sourceCategory": "Men's clothing store",
+    "openingHoursNote": null,
     "reviewQuote": null,
     "approxLocation": true,
     "geocodeConfidence": "area-level"

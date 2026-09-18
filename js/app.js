@@ -176,7 +176,7 @@ Pages.marketDetail = function (slug) {
   if (!m) { setPageMeta('Market Not Found', null); renderCrumbs(null); root.innerHTML = `<div class="wrap" style="padding:80px 0"><p>Not found. <a href="/markets" data-link>Back to the six quarters</a></p></div>`; return; }
   setPageMeta(`${m.name} — Mumbai Wedding Shopping Guide (${m.score.toFixed(1)}/5)`, m.description);
   renderCrumbs([{ name: 'Home', url: '/' }, { name: 'Markets', url: '/markets' }, { name: m.name, url: `/markets/${m.slug}` }]);
-  const matches = STORES.filter(s => m.areaKeys.includes(s.area));
+  const matches = STORES.filter(s => m.areaKeys.includes(s.area) && (!m.categoryKeys || m.categoryKeys.some(c => (s.categories || []).includes(c) || (s.tags || []).includes(c))));
   root.innerHTML = `
     <div class="market-page">
       <div class="wrap">
@@ -260,7 +260,8 @@ Pages.storeDetail = function (slug, query) {
   setPageMeta(`${s.name} — ${s.sourceCategory} in ${s.area}, Mumbai`, `${s.name}, a ${s.sourceCategory.toLowerCase()} in ${s.area}, Mumbai for wedding shopping.${s.publicRating ? ` Rated ${s.publicRating}/5 from ${s.publicReviewCount} public ratings.` : ''} Address, phone, hours and directions.`);
   renderCrumbs([{ name: 'Home', url: '/' }, { name: 'Stores', url: '/stores' }, { name: s.name, url: `/stores/${s.slug}` }]);
   const nearby = STORES.filter(x => x.id !== s.id).map(x => ({ x, d: haversine(s, x) })).sort((a, b) => a.d - b.d).slice(0, 4);
-  const market = MARKETS.find(m => m.areaKeys.includes(s.area));
+  const areaMatches = MARKETS.filter(m => m.areaKeys.includes(s.area));
+  const market = areaMatches.find(m => m.categoryKeys && m.categoryKeys.some(c => (s.categories || []).includes(c) || (s.tags || []).includes(c))) || areaMatches[0];
   root.innerHTML = `
     <div class="store-page">
       <div class="wrap">
