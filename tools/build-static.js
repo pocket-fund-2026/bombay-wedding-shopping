@@ -62,6 +62,59 @@ function truncate(str, n) {
   return clean.trimEnd() + '…';
 }
 
+// Raw scraped Google-Maps names sometimes glue marketing copy onto the real business
+// name after a dash ("3M Fashion - Wedding Collection Bridal Wear Lehenga Choli Indo
+// Western Chaniya Choli Pre Wedding Gown on hire on rent in Mumbai, Mumbai"). Search
+// Console data (2026-09-18) shows these exact stores getting real impressions on
+// branded queries (people searching the store's own name) but ~0% CTR -- the listing
+// looks broken/spammy next to Google's own accurate Knowledge Panel for the business.
+// Prefer the clean name before the dash when there is one; otherwise hard-truncate
+// without appending an ellipsis (an ellipsis mid-title/description reads as a cut-off
+// error, which is worse for CTR than a shorter but complete string).
+function cleanStoreName(name) {
+  const m = name.match(/^(.{3,55}?)\s+[-–—]\s+\S/);
+  if (m) return m[1].trim();
+  return name.length > 55 ? truncate(name, 55).replace(/…$/, '') : name;
+}
+
+// Join description clauses left-to-right, dropping trailing clauses that would push
+// past budget instead of hard-truncating mid-sentence -- the essential clause (name +
+// category + area + rating) always comes first and comfortably fits within budget, so
+// only the expendable boilerplate tail ("Address, phone, hours and directions.") ever
+// gets cut, and it gets cut whole rather than mid-word.
+function composeWithinBudget(parts, budget) {
+  let out = '';
+  for (const p of parts) {
+    if ((out + p).length <= budget) { out += p; continue; }
+    // The essential first clause must always render something, even on the rare store
+    // whose name/category/area combination alone overflows budget -- fall back to a
+    // word-boundary truncation of just that clause instead of an empty description.
+    if (out === '') out = truncate(p.trimStart(), budget);
+    break;
+  }
+  return out.trimEnd();
+}
+
+// Build a store <title> that fits Google's practical SERP display budget (~60-65
+// chars) by dropping suffix clauses in order of least-important-first, instead of the
+// old approach of just hard-capping the name -- which still left the full suffix
+// (category + area + ", Mumbai") pushing many titles to 100-190 chars regardless.
+function buildStoreTitle(name, category, area) {
+  const brand = ' | Bombay Bride';
+  const budget = 65;
+  const variants = [
+    `${name} — ${category} in ${area}, Mumbai${brand}`,
+    `${name} — ${category} in ${area}${brand}`,
+    `${name} — ${category}${brand}`,
+    `${name}${brand}`,
+  ];
+  for (const v of variants) {
+    if (v.length <= budget) return v;
+  }
+  const room = Math.max(10, budget - brand.length);
+  return `${truncate(name, room).replace(/…$/, '')}${brand}`;
+}
+
 const { AREAS, REGIONS, PRIMARY_CATEGORIES, STORES, BLOG_POSTS, MARKETS } = loadData();
 const REGION_LABEL = Object.fromEntries(REGIONS.map(r => [r.key, r.label]));
 
@@ -384,22 +437,26 @@ const sitemapUrls = [{ loc: `${BASE_URL}/`, priority: '1.0', changefreq: 'weekly
 // store pages
 for (const s of STORES) {
   const canonical = `${BASE_URL}/stores/${s.slug}`;
-  // Raw scraped Google-Maps business names run long (some 100+ chars on their own);
-  // cap the name portion so the full title (name + category/area/brand suffix,
-  // which itself runs up to ~67 chars) stays close to Google's practical
-  // display budget instead of running 150-190 chars.
-  const title = `${truncate(s.name, 42)} — ${s.sourceCategory} in ${s.area}, Mumbai | Bombay Bride`;
+  const cleanName = cleanStoreName(s.name);
+  const title = buildStoreTitle(cleanName, s.sourceCategory, s.area);
   // Stores sharing an area + category otherwise produce near-identical descriptions since only
   // 3-4 variables differ; rotate through a few sentence shapes (deterministic by slug, not
   // random, so rebuilds are stable) to reduce templated-duplicate risk across the 99 pages.
-  const ratingClause = s.publicRating ? ` Rated ${s.publicRating}/5 from ${s.publicReviewCount} public ratings.` : '';
-  const descTemplates = [
-    () => `${s.name}, a ${s.sourceCategory.toLowerCase()} in ${s.area}, Mumbai for wedding shopping.${ratingClause} Address, phone, hours and directions.`,
-    () => `Wedding shopping at ${s.name} in ${s.area}, Mumbai — a ${s.sourceCategory.toLowerCase()}.${ratingClause} See address, phone and opening hours.`,
-    () => `${s.name} is a ${s.sourceCategory.toLowerCase()} in ${s.area}, Mumbai.${ratingClause} Find its address, contact number and directions here.`,
+  const ratingClause = s.publicRating ? ` Rated ${s.publicRating}/5 from ${s.publicReviewCount} ratings.` : '';
+  // When a real customer review quote exists (38/99 stores), lead the description with it --
+  // it's the one thing a plain NAP snippet can't offer that Google's own Knowledge Panel for
+  // the business doesn't already show, which is what a searcher gets for free on a branded
+  // query without ever clicking through.
+  const quote = s.reviewQuote ? truncate(s.reviewQuote.replace(/^"|"$/g, ''), 70) : null;
+  const descTemplates = quote ? [
+    () => [`"${quote}" — a real review of ${cleanName}, a ${s.sourceCategory.toLowerCase()} in ${s.area}, Mumbai.`, ratingClause],
+  ] : [
+    () => [`${cleanName}, a ${s.sourceCategory.toLowerCase()} in ${s.area}, Mumbai for wedding shopping.`, ratingClause, ' Address, phone, hours and directions.'],
+    () => [`Wedding shopping at ${cleanName} in ${s.area}, Mumbai — a ${s.sourceCategory.toLowerCase()}.`, ratingClause, ' See address, phone and opening hours.'],
+    () => [`${cleanName} is a ${s.sourceCategory.toLowerCase()} in ${s.area}, Mumbai.`, ratingClause, ' Find its address, contact number and directions here.'],
   ];
   const templateIndex = [...s.slug].reduce((h, c) => (h + c.charCodeAt(0)) % descTemplates.length, 0);
-  const description = truncate(descTemplates[templateIndex](), 160);
+  const description = composeWithinBudget(descTemplates[templateIndex](), 155);
   const crumbItems = [{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Stores', url: `${BASE_URL}/stores` }, { name: s.name, url: canonical }];
   const ld = [
     {

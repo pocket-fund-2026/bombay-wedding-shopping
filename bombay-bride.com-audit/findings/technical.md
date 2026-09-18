@@ -115,3 +115,37 @@ client reuses it instead of duplicating it. Confirmed fixed via before/after scr
 Also improved: the "Shop by category" homepage grid had 7 cards in a grid that renders 4 per
 row at desktop widths, leaving one visibly empty cell in the last row. Replaced the empty gap
 with an 8th tile linking to `/stores` ("Browse all 99 stores") instead of leaving dead space.
+
+## 2026-09-18 update — CTR fix (issue #1 resolved), driven by real GSC data
+
+Pulled live Search Console data (last 28 days): 3,234 impressions, 21 clicks, **0.65% CTR**,
+avg position 9.3. That average position should produce a CTR several times higher — this is a
+clicks problem, not a rankings problem, confirming the user's framing. The clearest tell: store
+pages ranking position 7-10 on **branded queries** (searchers typing the store's own name, e.g.
+"aza fashions altamount road mumbai", "aisha rao, kala ghoda, mumbai") were getting 0 clicks
+despite 100-350 impressions each — these searchers already know the business and get its
+address/phone for free from Google's Knowledge Panel, so a snippet that just repeats NAP data
+gives them no reason to click through.
+
+Fixed in `tools/build-static.js`:
+- **Title tags** (issue #1, was High/unresolved — the 2026-09-09 partial fix still left many
+  titles at 84-190 chars). New `cleanStoreName()` peels marketing copy glued onto raw
+  Google-Maps names after a dash (e.g. "3M Fashion - Wedding Collection Bridal Wear Lehenga
+  Choli..." → "3M Fashion") instead of hard-truncating mid-name. New `buildStoreTitle()`
+  cascades through shorter variants (dropping ", Mumbai", then area, then category) to fit a
+  65-char budget with zero ellipsis. Result: 99/99 store titles now ≤65 chars (was up to 190).
+- **Meta descriptions**: same clean-name fix removes the mid-sentence "…" cutoffs that hit 33
+  pages (e.g. descriptions ending "...on hire on rent in Mumbai, Mumbai —…"). New
+  `composeWithinBudget()` builds descriptions clause-by-clause, dropping only the expendable
+  boilerplate tail ("Address, phone, hours and directions.") when tight, instead of truncating
+  mid-word. **New**: 38/99 stores have a real, unused customer review quote in
+  `data/stores.js` (`reviewQuote`, sourced from `tools/parsed-stores*.json`) — these now lead
+  the description with the quote instead of generic NAP text, since it's the one thing the
+  Knowledge Panel doesn't already show a branded-query searcher.
+
+Not yet done: /stores directory page (124 impressions, 0 clicks, position 24.7) and homepage
+(13 impressions, position 16) look like ranking problems more than CTR problems given their
+position — separate follow-up, not addressed in this pass. Category/market/blog page titles
+(6 market pages 68-83 chars, ~9 blog posts 74-106 chars) are also over the practical SERP
+budget but carry far less current impression volume than the 99 store pages — lower priority,
+flagged for a future pass if their impressions grow.
