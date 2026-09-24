@@ -157,5 +157,117 @@ const BLOG_POSTS = [
     `,
     related: ['zaveri-bazaar-gold-buying-guide', 'six-market-mumbai-wedding-shopping-checklist'],
   },
+  {
+    slug: 'dadar-matunga-nauvari-temple-jewellery-designer-guide',
+    title: 'Dadar–Matunga: Mumbai\'s Quarter for Nauvari, Temple Jewellery and Designer Lehengas',
+    date: '2026-09-08',
+    excerpt: "Twelve listed stores, a flower market that opens before dawn, and the widest spread of Maharashtrian and South Indian bridal wear in the city — here's how to actually shop Dadar–Matunga.",
+    tags: ['Dadar-Matunga', 'Maharashtrian', 'Designer'],
+    body: `
+      <p>Dadar&ndash;Matunga rates 4.0 out of 5 on the <a href="/#method" data-link>Buyer Score</a>, and it's the one quarter on this site that doesn't fit neatly into "bazaar" or "boutique." It's both at once &mdash; nauvari and Kanjeevaram silk specialists a few doors down from fixed-price designer studios, plus Kabutar Khana's flower stalls for whatever the mandap still needs the morning of.</p>
+      <h2>The designer cluster</h2>
+      <p>Our directory lists 12 stores in Dadar&ndash;Matunga, and the density of designer-labelled bridal wear here is real, not padding. <a href="/stores/aari" data-link>Aari</a> carries the area's biggest public review count by far &mdash; 8,600 reviews at a 4.6 rating &mdash; alongside smaller, equally well-rated studios like <a href="/stores/sandhya-shah-designer-clothing-store" data-link>Sandhya Shah Designer Clothing Store</a> (4.8/5, 370 reviews) and <a href="/stores/novelty-exclusive-lehenga-store" data-link>Novelty &ndash; Exclusive Lehenga Store</a> (4.8/5). If Bandra's ateliers feel priced beyond the budget, this is the quarter worth checking before assuming a designer lehenga is out of reach entirely.</p>
+      <h2>Nauvari, Kanjeevaram and temple jewellery</h2>
+      <p>For the traditional Maharashtrian nauvari drape specifically, or a Kanjeevaram silk saree, Matunga is the stronger half of the quarter &mdash; Nalli Silk Sarees' Matunga branch, the Mumbai outpost of the Chennai flagship, anchors a cluster of South Indian bridal specialists along and around Ranade Road. <a href="/stores/kulswamini-paithani" data-link>Kulswamini Paithani</a> (4.9/5, 111 reviews) is listed here too, for Paithani specifically rather than Kanjeevaram or nauvari cotton.</p>
+      <h2>Kabutar Khana: the morning-of flower run</h2>
+      <p>Kabutar Khana's flower stalls are a Dadar institution for gajra, garlands and mandap phool, and they're a morning-of errand by design &mdash; flowers bought a day ahead wilt before the ceremony. If Dadar&ndash;Matunga is already on the shopping itinerary for saree or jewellery, it's worth timing the trip so a flower run can happen the same morning as the wedding, not days before.</p>
+      <h2>Renting instead of buying, right here in the quarter</h2>
+      <p><a href="/stores/wear-it-once-store" data-link>Wear It Once Store</a>, also in Dadar&ndash;Matunga, is listed in our directory as a bridal shop with a 4.9/5 rating from 607 reviews &mdash; the name alone signals what it's for. Worth a look on the same trip if a sangeet or reception outfit doesn't need to be a permanent purchase; see our full <a href="/blog/renting-vs-buying-wedding-outfits-mumbai" data-link>renting-versus-buying guide</a> for how that decision plays out across the rest of the city.</p>
+      <h2>How it fits the rest of the trip</h2>
+      <p>Dadar&ndash;Matunga sits between Zaveri Bazaar/Kalbadevi to the south and Bandra to the north, which makes it a reasonable midpoint stop rather than a dedicated day &mdash; see the <a href="/blog/six-market-mumbai-wedding-shopping-checklist" data-link>six-market checklist</a> for where it slots into a multi-day plan. Browse the full <a href="/markets/dadar-matunga" data-link>Dadar&ndash;Matunga</a> writeup or the <a href="/map" data-link>map</a> to see all 12 listed stores plotted with directions.</p>
+    `,
+    related: ['saree-or-lehenga-where-to-shop-mumbai', 'renting-vs-buying-wedding-outfits-mumbai', 'six-market-mumbai-wedding-shopping-checklist'],
+  },
+  {
+    slug: 'crawford-market-lalbaug-bridal-decor-guide',
+    title: 'Crawford Market & Lalbaug: Bridal Boutiques, Décor and the Hundred Small Things',
+    date: '2026-09-10',
+    excerpt: "The least glamorous of the six quarters and, for the same reason, often the most necessary — here's what actually gets shopped in Crawford Market and Lalbaug.",
+    tags: ['Crawford Market', 'Lalbaug', 'Décor'],
+    body: `
+      <p>Crawford Market & Lalbaug rates 3.6 out of 5 on the <a href="/#method" data-link>Buyer Score</a> &mdash; the lowest of the six quarters, and honestly, that's less a mark against it than a reflection of what it's for. Nobody plans a wedding around this quarter the way they might around Zaveri Bazaar's gold or Bandra's designer fittings. It's where a list gets <em>finished</em>: décor, invitation cards, dry fruit for gifting, and a small but real cluster of bridal-wear boutiques most itineraries skip past on the way to South Mumbai's bigger names.</p>
+      <h2>The bridal boutiques nobody mentions</h2>
+      <p>Three bridal shops cluster within a few doors of each other near G.T. Hospital on Lokmanya Tilak Road: <a href="/stores/brides-r-us" data-link>Brides R Us</a> (4.4/5, 224 reviews), <a href="/stores/queenie-bridal-shoppe" data-link>Queenie Bridal Shoppe</a> (4.0/5, 69 reviews), and <a href="/stores/brides-laaces" data-link>Brides &amp; Laaces</a> (4.4/5, 57 reviews). None of them carry Bandra's price tag or appointment culture &mdash; they're walk-in bridal shops in the older, denser part of the market district, worth a look if the budget doesn't stretch to a Hill Road atelier but a wholesale bazaar counter feels like too much of a gamble for a bridal piece specifically.</p>
+      <h2>Décor, cards and the small stuff</h2>
+      <p>We're honest about where our directory's coverage is thin, and it's thin here: our scraped listings don't yet include dedicated décor wholesalers or invitation-card printers in Crawford Market or Lalbaug by name, even though the quarter's reputation for both is well established. If that's specifically what's on the list, plan for an in-person scouting trip rather than relying on this directory to name a shop &mdash; card printers cluster toward Bhuleshwar and most offer same-week proofing once a guest count is locked, and Crawford Market itself is the city's standing wholesale source for dry fruit and gifting trays.</p>
+      <h2>Why it's still worth a day</h2>
+      <p>Individually, none of these line items &mdash; a garland ribbon, a box of dry fruit, a hundred invitation cards &mdash; costs much. At full wedding-list scale they add up faster than they look, which is exactly the point made in our <a href="/blog/mumbai-wedding-shopping-budget-splits" data-link>budget-split guide</a>: this quarter deserves its own line item, not a rounding error tacked onto the gold or lehenga budget.</p>
+      <h2>When to go</h2>
+      <p>Best scheduled once the guest count and mandap plan are locked, since décor and card quantities depend on both &mdash; see the <a href="/blog/six-market-mumbai-wedding-shopping-checklist" data-link>six-market checklist</a> for where this fits relative to the rest of the trip. Browse the full <a href="/markets/crawford-market-lalbaug" data-link>Crawford Market &amp; Lalbaug</a> writeup or the <a href="/map" data-link>map</a> for directions to what's listed.</p>
+    `,
+    related: ['six-market-mumbai-wedding-shopping-checklist', 'mumbai-wedding-shopping-budget-splits', 'colaba-causeway-guest-jewellery-mehendi-guide'],
+  },
+  {
+    slug: 'renting-vs-buying-wedding-outfits-mumbai',
+    title: 'Renting vs. Buying: What Actually Makes Sense for a Mumbai Wedding Wardrobe',
+    date: '2026-09-12',
+    excerpt: "A wedding wardrobe is rarely one purchase decision — it's several, and the right call changes by occasion. Here's how to think about renting versus buying, occasion by occasion.",
+    tags: ['Rental', 'Planning', 'Budget'],
+    body: `
+      <p>A full wedding wardrobe &mdash; bride, groom, sangeet looks, reception looks, guest outfits for the rest of the family &mdash; is rarely a single buy-or-rent decision. It's several smaller ones, and the right call tends to change by occasion rather than by person.</p>
+      <h2>What's worth owning outright</h2>
+      <p>The main-ceremony bridal lehenga or the groom's wedding-day sherwani are the pieces most people choose to buy rather than rent, and for good reason: these are the outfits that get worn the longest single day, photographed the most, and often kept afterward for sentimental reasons that have nothing to do with cost-per-wear math. If fit matters more than anything else on the list, a made-to-measure purchase &mdash; not a rental &mdash; is the safer bet, per our <a href="/blog/groom-sherwani-shopping-guide-mumbai" data-link>groom's sherwani guide</a>.</p>
+      <h2>What's worth renting</h2>
+      <p>Sangeet and reception looks are the classic rental case: worn once, photographed heavily but briefly, and a genuinely good candidate for a rental service rather than a full purchase. <a href="/stores/jain-collection" data-link>Jain Collection</a> is listed in our directory specifically as a wedding dress rental service, tagged for both bride and groom, with a 4.5/5 rating from 2,900 public reviews &mdash; a reviewer specifically credited it for providing "wedding clothes on rent for bride and groom." <a href="/stores/wear-it-once-store" data-link>Wear It Once Store</a> in Dadar&ndash;Matunga carries the same idea in its name, and is separately listed at a 4.9/5 rating from 607 reviews. Guest outfits for the wider family are the other obvious rental case &mdash; nobody needs to own five different aunt-of-the-groom outfits.</p>
+      <h2>The middle ground: buy once, wear twice</h2>
+      <p>Not every outfit has to be strictly rented or strictly bought-and-shelved. A well-chosen saree bought in <a href="/markets/mulji-jetha-kalbadevi" data-link>Kalbadevi</a> for a sister's or mother's wedding-guest outfit gets a second life as a festival or anniversary saree afterward &mdash; which changes the buy-versus-rent math in favour of buying, since the cost amortises over more than one wear. This logic tends to favour bazaar-bought pieces over boutique ones, simply because the bazaar price point makes "buy it and wear it again someday" a realistic plan rather than a stretch.</p>
+      <h2>A practical way to split it</h2>
+      <ul>
+        <li><strong>Buy:</strong> main bridal lehenga, main groom sherwani, anything made-to-measure and photograph-heavy for the primary ceremony</li>
+        <li><strong>Rent:</strong> sangeet/reception looks, guest outfits for extended family, anything worn once and unlikely to be worn again</li>
+        <li><strong>Buy, expect a second wear:</strong> bazaar-priced sarees and fabric for close family, where the cost-per-wear math works out even without a wedding on the calendar</li>
+      </ul>
+      <p>See the full <a href="/categories/wedding" data-link>Wedding category</a> directory for every listed rental and bridal-wear store, or the <a href="/map" data-link>map</a> for directions to what's covered here.</p>
+    `,
+    related: ['groom-sherwani-shopping-guide-mumbai', 'dadar-matunga-nauvari-temple-jewellery-designer-guide', 'mumbai-wedding-shopping-budget-splits'],
+  },
+  {
+    slug: 'colaba-causeway-guest-jewellery-mehendi-guide',
+    title: "Colaba Causeway: Guest Jewellery, Mehendi and the Trip's Last Stop",
+    date: '2026-09-14',
+    excerpt: "Not the place for the main list, and that's exactly what makes it useful — here's how to shop Colaba Causeway for accessories, guest jewellery and last-minute mehendi.",
+    tags: ['Colaba', 'Mehendi', 'Accessories'],
+    body: `
+      <p>Colaba Causeway rates 3.3 out of 5 on the <a href="/#method" data-link>Buyer Score</a> &mdash; the lowest of the six quarters &mdash; and that number tells the real story: it's not competing with Zaveri Bazaar for bridal gold or Bandra for a styled lehenga fitting. It's built for something else entirely, and worth visiting on those terms rather than expecting bazaar-grade negotiation room on a big-ticket item.</p>
+      <h2>What Colaba is actually good for</h2>
+      <p>Export-surplus stalls and street jewellery counters line the Causeway, and this is where the widest range of guest-outfit jewellery per rupee in the city lives &mdash; costume pieces for the ten or fifteen family members who need <em>something</em> on for a sangeet or reception without anyone spending real bridal-gold money on it. It's volume shopping, not centrepiece shopping, and that's a feature, not a limitation.</p>
+      <h2>A disclosure worth being upfront about</h2>
+      <p>Our scraped store dataset has no verified listings for Colaba specifically &mdash; the quarter's real strength is street-stall and export-surplus commerce that doesn't show up the same way individually-listed boutiques do elsewhere in this directory. We'd rather say that plainly than force a match that isn't there; see the <a href="/markets/colaba-causeway" data-link>Colaba Causeway</a> market page for the same note. Treat this guide as editorial orientation for the area, not a directory of specific stores the way our Zaveri Bazaar or Dadar&ndash;Matunga guides are.</p>
+      <h2>Mehendi, seasonally</h2>
+      <p>Independent mehendi artists work the Cusrow Baug corner of Colaba on a seasonal basis, busiest in exactly the same Nov&ndash;Feb window that packs out the rest of the city's wedding quarters &mdash; see our <a href="/blog/when-to-shop-mumbai-wedding-season-guide" data-link>season-by-season guide</a> for the full calendar. If mehendi is being booked for the wedding day itself rather than a smaller sangeet function, book well ahead in peak season rather than assuming a walk-up artist will be free.</p>
+      <h2>Where it fits in the trip</h2>
+      <p>Treat Colaba as the last stop, not the first &mdash; it's low-stakes in a way gold or a bridal fitting isn't, which makes it a good use of a spare afternoon near the end of a South Mumbai leg rather than a dedicated day of its own. See the full <a href="/blog/six-market-mumbai-wedding-shopping-checklist" data-link>six-market checklist</a> for how it sequences against the other five quarters.</p>
+    `,
+    related: ['six-market-mumbai-wedding-shopping-checklist', 'when-to-shop-mumbai-wedding-season-guide', 'crawford-market-lalbaug-bridal-decor-guide'],
+  },
+  {
+    slug: 'mumbai-wedding-shopping-itinerary-out-of-towners',
+    title: "Flying in for the Shopping? A Mumbai Wedding-Shopping Itinerary for Out-of-Towners and NRIs",
+    date: '2026-09-16',
+    excerpt: "A short, dedicated trip to shop for a Mumbai wedding needs a different plan than a local's weekend-by-weekend approach. Here's how many days to budget and what to book before you land.",
+    tags: ['NRI', 'Planning', 'Itinerary'],
+    body: `
+      <p>Most of this site's other guides assume the shopper lives in or near Mumbai and can spread a wedding list across several weekends. That's not the trip most out-of-town and NRI brides and grooms are planning &mdash; the real question is usually "how many days do I actually need, and what has to be booked before I land."</p>
+      <h2>How many days to budget</h2>
+      <p>Our <a href="/blog/six-market-mumbai-wedding-shopping-checklist" data-link>six-market checklist</a> lays out a realistic 3&ndash;4 day version of a genuinely full list, and that's a reasonable floor for a dedicated shopping trip rather than a trip with shopping worked in around other things. Compress it further than that and something usually gets rushed &mdash; most often the bazaar negotiation that gold and fabric buying reward, which needs unhurried time to actually pay off.</p>
+      <h2>Book these before you land, not after</h2>
+      <ul>
+        <li><strong>Bandra atelier appointments</strong> for a designer lehenga or made-to-measure sherwani &mdash; three weeks' lead time or more in Nov&ndash;Feb wedding season, per our <a href="/blog/groom-sherwani-shopping-guide-mumbai" data-link>sherwani guide</a>. This is the single most common thing an out-of-town trip gets wrong: showing up without an appointment and discovering the fitting slots are gone.</li>
+        <li><strong>Hotel location</strong> matters more than it seems &mdash; South Mumbai puts Zaveri Bazaar, Kalbadevi and Crawford Market within a short drive of each other, while Bandra's designer quarter is a separate leg entirely. Staying somewhere between the two (Dadar&ndash;Matunga area, for instance) can cut real time off the trip.</li>
+      </ul>
+      <h2>Sequencing a short trip</h2>
+      <p>With only 3&ndash;4 days, the order matters more than it would on a longer, locally-paced trip:</p>
+      <ul>
+        <li><strong>Day 1:</strong> Zaveri Bazaar (gold) and Kalbadevi (sarees, fabric) &mdash; they're a short drive apart and both reward a fresh, unhurried morning start.</li>
+        <li><strong>Day 2:</strong> Dadar&ndash;Matunga for nauvari, Kanjeevaram or a designer lehenga at a lower price point than Bandra, plus a flower-stall stop at Kabutar Khana if the trip lines up with the ceremony date. See our <a href="/blog/dadar-matunga-nauvari-temple-jewellery-designer-guide" data-link>Dadar&ndash;Matunga guide</a>.</li>
+        <li><strong>Day 3:</strong> The Bandra appointment booked before landing, plus Crawford Market & Lalbaug for décor, cards and gifting if the guest count is already locked.</li>
+        <li><strong>Day 4 (buffer):</strong> Colaba for guest jewellery and mehendi booking, plus a second pass at any bazaar counter where the first quote didn't feel right &mdash; a short trip still benefits from the bazaar's "compare two or three counters" rule, it just has to happen on a tighter clock.</li>
+      </ul>
+      <h2>What a short trip should skip</h2>
+      <p>Don't try to fit monsoon-season timing advantages or open-ended negotiation browsing into a 3&ndash;4 day trip &mdash; those benefit from slack in the schedule that a dedicated shopping trip usually doesn't have. See the full <a href="/blog/when-to-shop-mumbai-wedding-season-guide" data-link>season-by-season guide</a> for how the calendar affects a longer, more flexible trip instead.</p>
+      <p>Browse the <a href="/map" data-link>interactive map</a> to plot a route across all 99 listed stores before the trip, so the days above are a starting point rather than something worked out on the ground.</p>
+    `,
+    related: ['six-market-mumbai-wedding-shopping-checklist', 'groom-sherwani-shopping-guide-mumbai', 'dadar-matunga-nauvari-temple-jewellery-designer-guide'],
+  },
 ];
 
