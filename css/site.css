@@ -264,7 +264,34 @@
     position: relative;
     overflow: hidden;
   }
-  .hero-inner { position: relative; }
+  /* Fine grain over the hero wash -- a print-like texture instead of a flat gradient,
+     the kind of detail that reads as "designed" rather than "CSS gradient default". */
+  .hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='140'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+    opacity: 0.05;
+    mix-blend-mode: multiply;
+    pointer-events: none;
+  }
+  .hero-inner { position: relative; z-index: 1; }
+  /* Decorative arch motif echoing the logo mark -- fills the empty right half of the hero
+     on wide viewports instead of leaving it blank. Hidden below ~960px, where that space
+     collapses under the stacked hero text anyway. */
+  .hero-motif { display: none; }
+  @media (min-width: 960px) {
+    .hero-motif {
+      display: block;
+      position: absolute;
+      right: clamp(-20px, 4vw, 60px);
+      top: 50%;
+      transform: translateY(-52%);
+      width: clamp(260px, 24vw, 380px);
+      height: auto;
+      pointer-events: none;
+    }
+  }
 
   .coords {
     font-family: "Work Sans", sans-serif;
