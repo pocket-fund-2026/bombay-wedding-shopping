@@ -96,6 +96,20 @@ function filteredStores() { return STORES.filter(matchesStore); }
 function starRow(s) {
   return s.publicRating ? `★ ${s.publicRating.toFixed(1)} <span class="mx-rc">(${s.publicReviewCount} public rating${s.publicReviewCount === 1 ? '' : 's'})</span>` : '<span class="mx-rc">No public rating on file</span>';
 }
+// Mirrors tools/build-static.js's relevanceText -- see its comment there (why: store pages
+// sharing the same tags+area used to render byte-identical body copy).
+function relevanceText(s, market, regionLabel) {
+  const tags = (s.tags || []).join(', ');
+  const marketClause = market ? ` It sits within the <a href="/markets/${market.slug}" data-link>${market.name}</a> shopping quarter, rated ${market.score.toFixed(1)}/5 on the Buyer Score.` : '';
+  const ratingClause = s.publicRating ? ` It carries a ${s.publicRating.toFixed(1)}/5 public rating from ${s.publicReviewCount} review${s.publicReviewCount === 1 ? '' : 's'}.` : '';
+  const templates = [
+    () => `${s.name} is tagged for ${tags}, based in ${s.area} (${regionLabel}).${marketClause}${ratingClause}`,
+    () => `In ${s.area} (${regionLabel}), ${s.name} lists under ${tags}.${ratingClause}${marketClause}`,
+    () => `${s.name}'s listing on Bombay Bride covers ${tags}, out of ${s.area} (${regionLabel}).${marketClause}${ratingClause}`,
+  ];
+  const i = [...s.slug].reduce((h, c) => (h + c.charCodeAt(0)) % templates.length, 0);
+  return templates[i]();
+}
 // Mirrors tools/build-static.js's storeCardHtml so a client-side directory render (search/
 // filter) looks identical to the pre-rendered page it replaces.
 function storeCardHtml(s) {
@@ -212,13 +226,13 @@ Pages.marketDetail = function (slug) {
         <p class="store-desc" style="font-size:1.05rem;margin:14px 0 22px;">${m.description}</p>
         <div class="best-for" style="margin-bottom:24px;">Best for: ${m.bestFor}</div>
 
-        <h3>Notable names to know</h3>
+        <h2>Notable names to know</h2>
         <p class="store-desc">Editorial picks, not independently verified or drawn from our scraped store dataset below — call ahead, especially in season.</p>
         <div class="stores" style="margin:10px 0 30px;">
           <ul>${m.notableNames.map(n => `<li><strong>${n.name}</strong> — ${n.note}</li>`).join('')}</ul>
         </div>
 
-        <h3>Real stores in our directory${matches.length ? ` (${matches.length})` : ''}</h3>
+        <h2>Real stores in our directory${matches.length ? ` (${matches.length})` : ''}</h2>
         ${matches.length ? `
         <div class="dir-grid">
           ${matches.map(s => `
@@ -289,7 +303,7 @@ Pages.storeDetail = function (slug, query) {
 
         <div class="store-body">
           <div class="store-main">
-            <h3>Details</h3>
+            <h2>Details</h2>
             <div class="mx-meta-grid-light">
               <div><div class="mx-mk">Address</div>${s.address}</div>
               <div><div class="mx-mk">Phone</div>${s.phone ? `<a href="tel:${s.phone.replace(/\s+/g, '')}">${s.phone}</a>` : 'Not listed'}</div>
@@ -297,12 +311,12 @@ Pages.storeDetail = function (slug, query) {
               <div><div class="mx-mk">Category</div>${s.sourceCategory}</div>
             </div>
 
-            <h3>Shopping relevance</h3>
-            <p class="store-desc">Tagged for: ${(s.tags || []).join(', ')}. Listed in ${s.area} (${(REGIONS.find(r => r.key === s.region) || {}).label || s.region}).${market ? ` Part of the <a href="/markets/${market.slug}" data-link>${market.name}</a> shopping quarter — rated ${market.score.toFixed(1)}/5 on the Buyer Score.` : ''}</p>
+            <h2>Shopping relevance</h2>
+            <p class="store-desc">${relevanceText(s, market, (REGIONS.find(r => r.key === s.region) || {}).label || s.region)}</p>
 
-            ${s.reviewQuote ? `<h3>What a public review said</h3><p class="store-quote">"${s.reviewQuote}"</p>` : ''}
+            ${s.reviewQuote ? `<h2>What a public review said</h2><p class="store-quote">"${s.reviewQuote}"</p>` : ''}
 
-            <h3>Evidence &amp; sourcing</h3>
+            <h2>Evidence &amp; sourcing</h2>
             <p class="store-desc">Name, address, phone, category, and the public rating (${s.publicRating ?? '—'} / 5 from ${s.publicReviewCount ?? 0} ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are ${s.geocodeConfidence === 'road-level' ? 'geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate' : "placed at the general area center because the address text didn't resolve to a specific street match — treat the pin as approximate only"}. No curated/editorial score is attached to individual stores in this dataset — see the site's own <a href="/#method" data-link>Buyer Score</a> for how we rate the six shopping quarters editorially.</p>
 
             <div class="mx-links" style="margin-top:20px;">

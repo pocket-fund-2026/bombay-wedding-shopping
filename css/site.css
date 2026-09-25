@@ -832,7 +832,7 @@
   .market-hub-page .dir-head h1, .market-page h1 { font-size: clamp(2rem, 4vw, 3rem); margin: 8px 0 10px; }
   .market-hub-page .dir-sub { font-size: 0.9rem; color: var(--mx-ivory-dim); max-width: 60ch; margin: 0 0 28px; }
   .market-page { padding-top: 40px; }
-  .market-page h3 { font-size: 1rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--mx-gold); margin: 26px 0 10px; }
+  .market-page h2 { font-size: 1rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--mx-gold); margin: 26px 0 10px; }
 
   /* ---------- /stores/[slug] : store page ---------- */
   .store-page { background: var(--mx-bg); color: var(--mx-ivory); min-height: 100vh; padding: 40px 0 80px; }
@@ -846,8 +846,8 @@
   .store-sub { font-size: 0.9rem; color: var(--mx-ivory-dim); margin-bottom: 10px; }
   .store-rate { font-size: 0.9rem; color: var(--mx-gold); margin-bottom: 30px; }
   .store-body { display: grid; grid-template-columns: 1fr 300px; gap: 40px; }
-  .store-main h3 { font-size: 1rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--mx-gold); margin: 26px 0 10px; }
-  .store-main h3:first-child { margin-top: 0; }
+  .store-main h2 { font-size: 1rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--mx-gold); margin: 26px 0 10px; }
+  .store-main h2:first-child { margin-top: 0; }
   .store-desc { font-size: 0.92rem; color: var(--mx-ivory-dim); line-height: 1.7; margin: 0; }
   .store-quote { font-size: 0.94rem; font-style: italic; color: var(--mx-ivory); border-left: 2px solid var(--mx-gold); padding-left: 14px; line-height: 1.6; }
   .mx-meta-grid-light { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 20px; font-size: 0.86rem; }

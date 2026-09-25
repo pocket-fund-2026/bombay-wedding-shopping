@@ -164,6 +164,26 @@ function starRow(s) {
   return s.publicRating ? `★ ${s.publicRating.toFixed(1)} <span class="mx-rc">(${s.publicReviewCount} public rating${s.publicReviewCount === 1 ? '' : 's'})</span>` : '<span class="mx-rc">No public rating on file</span>';
 }
 
+// A GEO/SEO fix, not a cosmetic one: this sentence used to be a bare "Tagged for: X. Listed
+// in Y." with no mention of the store's own name, so stores sharing the same tags + area
+// (common -- many South Mumbai fashion boutiques share both) produced byte-for-byte
+// identical paragraphs across multiple pages. Leading with the store's own name makes every
+// page's body text unique by construction, and hash-picking one of a few real-data-only
+// phrasings (same technique as the meta-description rotation below) adds variety without
+// inventing any fact not already in data/stores.js.
+function relevanceText(s, market, regionLabel) {
+  const name = esc(s.name), area = esc(s.area), tags = esc((s.tags || []).join(', '));
+  const marketClause = market ? ` It sits within the <a href="/markets/${market.slug}" data-link>${esc(market.name)}</a> shopping quarter, rated ${market.score.toFixed(1)}/5 on the Buyer Score.` : '';
+  const ratingClause = s.publicRating ? ` It carries a ${s.publicRating.toFixed(1)}/5 public rating from ${s.publicReviewCount} review${s.publicReviewCount === 1 ? '' : 's'}.` : '';
+  const templates = [
+    () => `${name} is tagged for ${tags}, based in ${area} (${regionLabel}).${marketClause}${ratingClause}`,
+    () => `In ${area} (${regionLabel}), ${name} lists under ${tags}.${ratingClause}${marketClause}`,
+    () => `${name}'s listing on Bombay Bride covers ${tags}, out of ${area} (${regionLabel}).${marketClause}${ratingClause}`,
+  ];
+  const i = [...s.slug].reduce((h, c) => (h + c.charCodeAt(0)) % templates.length, 0);
+  return templates[i]();
+}
+
 // Directory listing card: a shared category illustration thumbnail (only 3 distinct source
 // images across all 109 stores -- see heroImage() -- so alt="" here, the name/category text
 // right below already carries the information and an alt like "illustration representing
@@ -350,17 +370,17 @@ function storeDetailHtml(s) {
         <div class="store-rate">${starRow(s)}</div>
         <div class="store-body">
           <div class="store-main">
-            <h3>Details</h3>
+            <h2>Details</h2>
             <div class="mx-meta-grid-light">
               <div><div class="mx-mk">Address</div>${esc(s.address)}</div>
               <div><div class="mx-mk">Phone</div>${s.phone ? `<a href="tel:${s.phone.replace(/\s+/g, '')}">${esc(s.phone)}</a>` : 'Not listed'}</div>
               <div><div class="mx-mk">Hours (as listed)</div>${esc(s.openingHoursNote || 'Not listed')}</div>
               <div><div class="mx-mk">Category</div>${esc(s.sourceCategory)}</div>
             </div>
-            <h3>Shopping relevance</h3>
-            <p class="store-desc">Tagged for: ${esc((s.tags || []).join(', '))}. Listed in ${esc(s.area)} (${esc(REGION_LABEL[s.region] || s.region)}).${market ? ` Part of the <a href="/markets/${market.slug}" data-link>${esc(market.name)}</a> shopping quarter — rated ${market.score.toFixed(1)}/5 on the Buyer Score.` : ''}</p>
-            ${s.reviewQuote ? `<h3>What a public review said</h3><p class="store-quote">"${esc(s.reviewQuote)}"</p>` : ''}
-            <h3>Evidence &amp; sourcing</h3>
+            <h2>Shopping relevance</h2>
+            <p class="store-desc">${relevanceText(s, market, esc(REGION_LABEL[s.region] || s.region))}</p>
+            ${s.reviewQuote ? `<h2>What a public review said</h2><p class="store-quote">"${esc(s.reviewQuote)}"</p>` : ''}
+            <h2>Evidence &amp; sourcing</h2>
             <p class="store-desc">Name, address, phone, category, and the public rating (${s.publicRating ?? '—'} / 5 from ${s.publicReviewCount ?? 0} ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are ${s.geocodeConfidence === 'road-level' ? 'geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate' : "placed at the general area center because the address text didn't resolve to a specific street match — treat the pin as approximate only"}. No curated/editorial score is attached to individual stores in this dataset — see the site's own <a href="/#method" data-link>Buyer Score</a> for how we rate the six shopping quarters editorially.</p>
             <div class="mx-links" style="margin-top:20px;">
               <a href="https://www.google.com/maps/dir/?api=1&destination=${s.lat},${s.lng}" target="_blank" rel="noopener">Open in Google Maps</a>
@@ -452,7 +472,7 @@ function marketDetailHtml(m) {
         <p class="store-desc" style="font-size:1.05rem;margin:14px 0 22px;">${esc(m.description)}</p>
         <div class="best-for" style="margin-bottom:24px;">Best for: ${esc(m.bestFor)}</div>
 
-        <h3>Notable names to know</h3>
+        <h2>Notable names to know</h2>
         <p class="store-desc">Editorial picks, not independently verified or drawn from our scraped store dataset below — call ahead, especially in season.</p>
         <div class="stores" style="margin:10px 0 30px;">
           <ul>
@@ -460,7 +480,7 @@ function marketDetailHtml(m) {
           </ul>
         </div>
 
-        <h3>Real stores in our directory${matches.length ? ` (${matches.length})` : ''}</h3>
+        <h2>Real stores in our directory${matches.length ? ` (${matches.length})` : ''}</h2>
         ${matches.length ? `
         <div class="dir-grid">
           ${matches.map(storeCardHtml).join('')}
