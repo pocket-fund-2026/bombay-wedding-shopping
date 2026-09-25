@@ -181,18 +181,29 @@ const SITE_CSS_JS_HEAD = `<link rel="preconnect" href="https://fonts.googleapis.
 <link rel="icon" href="${FAVICON_HREF}">
 <link rel="stylesheet" href="/css/site.css?v=${CSS_HASH}">`;
 
-const HEADER = `<header>
-  <div class="nav-row">
-    <a class="wordmark" href="/" data-link>${WORDMARK_ICON_SVG}bombay <em>bride</em></a>
-    <nav class="links">
-      <a href="/stores" data-link>Stores</a>
+const NAV_LINKS_HTML = `<a href="/stores" data-link>Stores</a>
       <a href="/map" data-link>Map</a>
       <a href="/markets" data-link>Markets</a>
       <a href="/#method" data-link>How we rate</a>
       <a href="/#season" data-link>Timing</a>
       <a href="/#faq" data-link>FAQ</a>
-      <a href="/blog" data-link>Blog</a>
+      <a href="/blog" data-link>Blog</a>`;
+
+const HEADER = `<header>
+  <div class="nav-row">
+    <a class="wordmark" href="/" data-link>${WORDMARK_ICON_SVG}bombay <em>bride</em></a>
+    <nav class="links">
+      ${NAV_LINKS_HTML}
     </nav>
+    <details class="nav-mobile">
+      <summary class="nav-mobile-toggle" aria-label="Menu">
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="5" y1="5" x2="19" y2="19"/><line x1="19" y1="5" x2="5" y2="19"/></svg>
+      </summary>
+      <nav class="nav-mobile-panel">
+        ${NAV_LINKS_HTML}
+      </nav>
+    </details>
   </div>
 </header>`;
 

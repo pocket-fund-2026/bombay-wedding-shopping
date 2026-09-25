@@ -64,6 +64,8 @@ function navigate(path, opts = {}) {
 document.addEventListener('click', (e) => {
   const a = e.target.closest('a[data-link], a[data-nav]');
   if (!a) return;
+  const navMobile = a.closest('.nav-mobile-panel')?.closest('.nav-mobile');
+  if (navMobile) navMobile.open = false;
   const href = a.getAttribute('href');
   if (!href || href.startsWith('http') || e.metaKey || e.ctrlKey || e.shiftKey) return;
   e.preventDefault();

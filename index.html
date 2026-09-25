@@ -123,6 +123,21 @@
       <a href="/#faq" data-link>FAQ</a>
       <a href="/blog" data-link>Blog</a>
     </nav>
+    <details class="nav-mobile">
+      <summary class="nav-mobile-toggle" aria-label="Menu">
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="5" y1="5" x2="19" y2="19"/><line x1="19" y1="5" x2="5" y2="19"/></svg>
+      </summary>
+      <nav class="nav-mobile-panel">
+        <a href="/stores" data-link>Stores</a>
+        <a href="/map" data-link>Map</a>
+        <a href="/markets" data-link>Markets</a>
+        <a href="/#method" data-link>How we rate</a>
+        <a href="/#season" data-link>Timing</a>
+        <a href="/#faq" data-link>FAQ</a>
+        <a href="/blog" data-link>Blog</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -133,10 +148,9 @@
       <h1>Find the market that actually has <em>your</em> gold, your zari, your size.</h1>
       <p class="hero-sub">Six wedding-shopping quarters of Bombay, rated on how they actually treat a buyer.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="/stores" data-link>Browse stores</a>
-        <a class="btn btn-primary" href="/map" data-link>Explore map →</a>
+        <a class="btn btn-primary" href="/map" data-link>Explore the map →</a>
+        <a class="btn btn-ghost" href="/stores" data-link>Browse stores</a>
         <a class="btn btn-ghost" id="hero-near-me" href="/map?nearme=1" data-link>Near me</a>
-        <a class="btn btn-ghost" href="/#categories" data-link>Categories</a>
       </div>
       <div class="hero-stats">
         <div class="stat"><div class="num">6</div><div class="cap">wedding quarters mapped</div></div>
@@ -366,34 +380,34 @@
         <p class="cap">The questions that come up before every trip.</p>
       </div>
       <div class="faq-list">
-        <div class="faq-item">
-          <h3>Where is the best place to buy bridal jewellery in Mumbai?</h3>
+        <details class="faq-item" open>
+          <summary>Where is the best place to buy bridal jewellery in Mumbai?</summary>
           <p>Zaveri Bazaar, Mumbai's gold and diamond spine since the 18th century, rated 4.3/5 on our Buyer Score. It has the deepest stock of bridal gold sets, kundan and diamond in the city — start with long-standing houses like <a href="/stores/tribhovandas-bhimji-zaveri-tbz-the-original" data-link>TBZ</a>, <a href="/stores/p-n-gadgil-sons-prabhadevi" data-link>P N Gadgil &amp; Sons</a> or <a href="/stores/waman-hari-pethe-jewellers-girgaon" data-link>Waman Hari Pethe</a>, and bring someone who can read a hallmark.</p>
-        </div>
-        <div class="faq-item">
-          <h3>Where can I find bridal sarees and lehengas in Mumbai?</h3>
+        </details>
+        <details class="faq-item">
+          <summary>Where can I find bridal sarees and lehengas in Mumbai?</summary>
           <p>For wholesale bridal sarees, fabric and dupattas, Mulji Jetha &amp; Kalbadevi is the city's textile core. For designer lehengas with fixed prices and faster tailoring turnaround, Bandra's Hill &amp; Linking Road studios are the stronger pick — see the <a href="/categories/indian-wear" data-link>full Indian Wear directory</a> for 73 real listings.</p>
-        </div>
-        <div class="faq-item">
-          <h3>When is the best time to go wedding shopping in Mumbai?</h3>
+        </details>
+        <details class="faq-item">
+          <summary>When is the best time to go wedding shopping in Mumbai?</summary>
           <p>March–May (off-season) has the best negotiation room, since shopkeepers are hungry and last season's stock is still moving. November–February is peak wedding season with the biggest crowds — book Bandra fittings at least 3 weeks out and expect bazaar lanes to be standing-room only after 5pm.</p>
-        </div>
-        <div class="faq-item">
-          <h3>Which Mumbai market is best for a groom's sherwani?</h3>
+        </details>
+        <details class="faq-item">
+          <summary>Which Mumbai market is best for a groom's sherwani?</summary>
           <p>Bandra's Hill &amp; Linking Road quarter, for made-to-measure sherwanis and suiting with the shortest tailoring turnaround in the city if you're paying for it. Lalbaug is a budget-friendlier alternative.</p>
-        </div>
-        <div class="faq-item">
-          <h3>How does Bombay Bride rate each shopping market?</h3>
+        </details>
+        <details class="faq-item">
+          <summary>How does Bombay Bride rate each shopping market?</summary>
           <p>Every quarter gets a Buyer Score out of 5, weighted across six factors: negotiation room (28%), hallmark &amp; authenticity trust (24%), range &amp; depth of stock (20%), tailoring turnaround (14%), crowd &amp; timing tolerance (9%) and access &amp; parking (5%). See the <a href="/#method" data-link>full methodology</a>.</p>
-        </div>
-        <div class="faq-item">
-          <h3>Is Colaba Causeway good for wedding shopping?</h3>
+        </details>
+        <details class="faq-item">
+          <summary>Is Colaba Causeway good for wedding shopping?</summary>
           <p>Best treated as accessory shopping, not the main list — export-surplus stalls, mehendi artists and the widest range of guest-outfit jewellery per rupee in the city, rated 3.3/5 on our Buyer Score.</p>
-        </div>
-        <div class="faq-item">
-          <h3>Is Bombay wedding shopping the same as Mumbai wedding shopping?</h3>
+        </details>
+        <details class="faq-item">
+          <summary>Is Bombay wedding shopping the same as Mumbai wedding shopping?</summary>
           <p>Yes — Bombay is the city's former name, still used colloquially and by the diaspora, and Mumbai is its official name today. Bombay Bride covers the same six wedding-shopping quarters and 109 real stores under either name.</p>
-        </div>
+        </details>
       </div>
     </div>
   </section>

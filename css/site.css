@@ -174,16 +174,6 @@
     transition: color .15s, border-color .15s;
     white-space: nowrap;
   }
-  @media (max-width: 640px) {
-    nav.links {
-      overflow-x: auto;
-      -webkit-overflow-scrolling: touch;
-      gap: 18px;
-      mask-image: linear-gradient(to right, transparent, #000 12px, #000 calc(100% - 4px), transparent);
-      scrollbar-width: none;
-    }
-    nav.links::-webkit-scrollbar { display: none; }
-  }
   nav.links a:hover, nav.links a:focus-visible {
     color: var(--maroon);
     border-color: var(--maroon);
@@ -193,6 +183,60 @@
     font-weight: 700;
     border-color: var(--maroon);
   }
+
+  /* ---------- mobile nav (disclosure, no JS required to open/close) ---------- */
+  /* Replaces the old horizontal-scroll nav.links on narrow screens -- a scrolling row of
+     7 links hid most of the menu off-screen with no affordance that more existed. A native
+     <details> disclosure needs no client JS, stays keyboard/screen-reader operable for free,
+     and only a couple of lines in router.js close it after a same-page link is chosen. */
+  .nav-mobile { display: none; }
+  @media (max-width: 640px) {
+    nav.links { display: none; }
+    .nav-mobile { display: block; position: relative; }
+  }
+  .nav-mobile-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    cursor: pointer;
+    list-style: none;
+    color: var(--ink);
+  }
+  .nav-mobile-toggle::-webkit-details-marker { display: none; }
+  .nav-mobile-toggle svg { width: 18px; height: 18px; }
+  .nav-mobile-toggle .icon-close { display: none; }
+  .nav-mobile[open] .nav-mobile-toggle .icon-open { display: none; }
+  .nav-mobile[open] .nav-mobile-toggle .icon-close { display: block; }
+  .nav-mobile-toggle:hover, .nav-mobile[open] .nav-mobile-toggle { border-color: var(--maroon); color: var(--maroon); }
+  .nav-mobile-panel {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    min-width: 200px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    z-index: 30;
+  }
+  .nav-mobile-panel a {
+    display: block;
+    padding: 11px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: var(--ink);
+    font-size: 0.92rem;
+    font-weight: 500;
+  }
+  .nav-mobile-panel a:hover, .nav-mobile-panel a[aria-current="page"] { background: var(--surface-sunk); color: var(--maroon); }
 
   /* ---------- hero ---------- */
   /* The pink wash used to be the whole page's <body> background (every section, however far
@@ -464,15 +508,37 @@
   .cat-browse a:hover { border-bottom-color: var(--maroon); }
 
   /* ---------- faq ---------- */
+  /* <details>/<summary> instead of always-open text: a 7-question, multi-sentence-answer
+     list read as a wall of text on first load. Collapsed by default lets a visitor scan
+     all seven questions in one glance and open only the one they came for; no JS needed. */
   .faq-list { display: flex; flex-direction: column; gap: 0; border-top: 1px solid var(--line); max-width: 78ch; }
-  .faq-item { padding: 18px 0; border-bottom: 1px solid var(--line); }
-  .faq-item h3 {
+  .faq-item { border-bottom: 1px solid var(--line); }
+  .faq-item summary {
+    padding: 18px 30px 18px 0;
+    cursor: pointer;
+    list-style: none;
+    position: relative;
     font-family: "Cormorant Garamond", Georgia, serif;
     font-size: 1.2rem;
     font-weight: 600;
-    margin: 0 0 6px;
+    color: var(--ink);
+    transition: color .15s ease;
   }
-  .faq-item p { margin: 0; color: var(--ink-soft); font-size: 0.92rem; }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-item summary:hover { color: var(--maroon); }
+  .faq-item summary::after {
+    content: "+";
+    position: absolute;
+    top: 15px;
+    right: 4px;
+    font-family: "Work Sans", sans-serif;
+    font-size: 1.4rem;
+    font-weight: 400;
+    color: var(--maroon);
+    transition: transform .18s ease;
+  }
+  .faq-item[open] summary::after { transform: rotate(45deg); }
+  .faq-item p { margin: 0 0 20px; color: var(--ink-soft); font-size: 0.92rem; }
 
   /* ---------- methodology ---------- */
   .method-layout {
