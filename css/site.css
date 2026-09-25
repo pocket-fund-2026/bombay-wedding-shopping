@@ -751,22 +751,37 @@
   .dir-search { display: flex; align-items: center; gap: 8px; background: var(--mx-panel-2); border: 1px solid var(--mx-line); border-radius: 2px; padding: 10px 14px; max-width: 420px; }
   .dir-search input { border: none; background: none; outline: none; font: inherit; color: var(--mx-ivory); width: 100%; }
   .dir-count { font-size: 0.78rem; color: var(--mx-ivory-dim); margin-bottom: 12px; }
-  .dir-grid { display: flex; flex-direction: column; }
-  .dir-row { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--mx-line); }
+
+  /* Directory listing: a uniform card grid (thumbnail + name + meta + rating, whole card a
+     single link to the store page) instead of the old dense text-only row list -- gives a
+     109-item directory the same browsable, scannable rhythm as the rest of the site's card
+     grids (.area-card, .cat) rather than reading as a plain data table. */
+  .dir-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; }
+  .dir-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--mx-panel);
+    border: 1px solid var(--mx-line);
+    border-radius: 14px;
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    transition: transform .18s ease, border-color .18s ease;
+  }
+  .dir-card:hover { transform: translateY(-3px); border-color: var(--mx-gold); }
+  .dir-card-thumb { aspect-ratio: 3 / 2; background: var(--mx-panel-2); overflow: hidden; }
+  .dir-card-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .dir-card-body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 4px; }
+  .dir-card-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.15rem; font-weight: 600; color: var(--mx-ivory); line-height: 1.25; }
+  .dir-card:hover .dir-card-name { color: var(--mx-gold); }
+  .dir-card-meta { font-size: 0.78rem; color: var(--mx-ivory-dim); }
+  .dir-card-rate { font-size: 0.8rem; color: var(--mx-gold); margin-top: 6px; }
+
+  /* .dir-row-name/-meta stay in use for the store-page "nearby stores" sidebar list, which
+     is a compact text list, not a card grid. */
   .dir-row-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.2rem; font-weight: 600; color: var(--mx-ivory); text-decoration: none; }
   .dir-row-name:hover { color: var(--mx-gold); }
   .dir-row-meta { font-size: 0.78rem; color: var(--mx-ivory-dim); margin-top: 2px; }
-  .dir-row-rate { font-size: 0.82rem; color: var(--mx-gold); white-space: nowrap; }
-  @media (max-width: 560px) {
-    .dir-row {
-      grid-template-columns: 1fr auto;
-      grid-template-areas: "main main" "rate btn";
-      row-gap: 10px;
-    }
-    .dir-row-main { grid-area: main; }
-    .dir-row-rate { grid-area: rate; }
-    .mx-iconbtn { grid-area: btn; justify-self: end; }
-  }
 
   /* ---------- /markets and /markets/[slug] : shopping-quarter pages ---------- */
   .market-hub-page, .market-page { background: var(--mx-bg); color: var(--mx-ivory); min-height: 100vh; padding: 100px 0 80px; }

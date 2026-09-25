@@ -144,6 +144,24 @@ function heroImage(s) {
 function starRow(s) {
   return s.publicRating ? `★ ${s.publicRating.toFixed(1)} <span class="mx-rc">(${s.publicReviewCount} public rating${s.publicReviewCount === 1 ? '' : 's'})</span>` : '<span class="mx-rc">No public rating on file</span>';
 }
+
+// Directory listing card: a shared category illustration thumbnail (only 3 distinct source
+// images across all 109 stores -- see heroImage() -- so alt="" here, the name/category text
+// right below already carries the information and an alt like "illustration representing
+// X" read aloud 109 times would be pure noise, not signal). Whole card is one link (the
+// store page) rather than a row with two competing links -- simpler tap target, matches
+// the single-destination-per-card pattern of a browsable directory grid.
+function storeCardHtml(s) {
+  return `
+    <a class="dir-card" href="/stores/${s.slug}" data-link>
+      <div class="dir-card-thumb"><img src="/img/${heroImage(s)}.png" alt="" width="1200" height="800" loading="lazy"></div>
+      <div class="dir-card-body">
+        <div class="dir-card-name">${esc(s.name)}</div>
+        <div class="dir-card-meta">${esc(s.sourceCategory)} · ${esc(s.area)}</div>
+        <div class="dir-card-rate">${starRow(s)}</div>
+      </div>
+    </a>`;
+}
 function haversine(a, b) {
   const R = 6371, toRad = d => d * Math.PI / 180;
   const dLat = toRad(b.lat - a.lat), dLng = toRad(b.lng - a.lng);
@@ -351,15 +369,7 @@ function directoryHtml(list, { title, eyebrow, intro, introIsHtml = false }) {
         </div>
         <div class="dir-count">${list.length} store${list.length === 1 ? '' : 's'}</div>
         <div class="dir-grid">
-          ${list.map(s => `
-            <div class="dir-row">
-              <div class="dir-row-main">
-                <a class="dir-row-name" href="/stores/${s.slug}" data-link>${esc(s.name)}</a>
-                <div class="dir-row-meta">${esc(s.sourceCategory)} · ${esc(s.area)}</div>
-              </div>
-              <div class="dir-row-rate">${starRow(s)}</div>
-              <a class="mx-iconbtn" href="/map?store=${s.id}" data-link>View on map</a>
-            </div>`).join('')}
+          ${list.map(storeCardHtml).join('')}
         </div>
       </div>
     </div>`;
@@ -431,15 +441,7 @@ function marketDetailHtml(m) {
         <h3>Real stores in our directory${matches.length ? ` (${matches.length})` : ''}</h3>
         ${matches.length ? `
         <div class="dir-grid">
-          ${matches.map(s => `
-            <div class="dir-row">
-              <div class="dir-row-main">
-                <a class="dir-row-name" href="/stores/${s.slug}" data-link>${esc(s.name)}</a>
-                <div class="dir-row-meta">${esc(s.sourceCategory)} · ${esc(s.area)}</div>
-              </div>
-              <div class="dir-row-rate">${starRow(s)}</div>
-              <a class="mx-iconbtn" href="/map?store=${s.id}" data-link>View on map</a>
-            </div>`).join('')}
+          ${matches.map(storeCardHtml).join('')}
         </div>` : `<p class="store-desc">Our scraped dataset doesn't have a listing from this exact quarter yet. Browse the <a href="/stores" data-link>full ${STORES.length}-store directory</a> or the <a href="/map" data-link>map</a> instead.</p>`}
       </div>
     </div>`;

@@ -86,6 +86,19 @@ function filteredStores() { return STORES.filter(matchesStore); }
 function starRow(s) {
   return s.publicRating ? `★ ${s.publicRating.toFixed(1)} <span class="mx-rc">(${s.publicReviewCount} public rating${s.publicReviewCount === 1 ? '' : 's'})</span>` : '<span class="mx-rc">No public rating on file</span>';
 }
+// Mirrors tools/build-static.js's storeCardHtml so a client-side directory render (search/
+// filter) looks identical to the pre-rendered page it replaces.
+function storeCardHtml(s) {
+  return `
+    <a class="dir-card" href="/stores/${s.slug}" data-link>
+      <div class="dir-card-thumb"><img src="/img/${heroImage(s)}.png" alt="" width="1200" height="800" loading="lazy"></div>
+      <div class="dir-card-body">
+        <div class="dir-card-name">${s.name}</div>
+        <div class="dir-card-meta">${s.sourceCategory} · ${s.area}</div>
+        <div class="dir-card-rate">${starRow(s)}</div>
+      </div>
+    </a>`;
+}
 function chipsHtml(idPrefix) {
   return `<div class="mx-chip-row" id="${idPrefix}-primary"></div><div class="mx-chip-row" id="${idPrefix}-secondary"></div>`;
 }
@@ -241,15 +254,7 @@ function renderDirectory({ title, eyebrow, intro }) {
 function renderDirList() {
   const list = filteredStores();
   document.getElementById('dir-count').textContent = `${list.length} store${list.length === 1 ? '' : 's'}`;
-  document.getElementById('dir-grid').innerHTML = list.map(s => `
-    <div class="dir-row">
-      <div class="dir-row-main">
-        <a class="dir-row-name" href="/stores/${s.slug}" data-link>${s.name}</a>
-        <div class="dir-row-meta">${s.sourceCategory} · ${s.area}</div>
-      </div>
-      <div class="dir-row-rate">${starRow(s)}</div>
-      <a class="mx-iconbtn" href="/map?store=${s.id}" data-link>View on map</a>
-    </div>`).join('') || `<div class="mx-empty">No stores match. This batch of real listings skews toward bridal/fashion boutiques — try "All".</div>`;
+  document.getElementById('dir-grid').innerHTML = list.map(storeCardHtml).join('') || `<div class="mx-empty">No stores match. This batch of real listings skews toward bridal/fashion boutiques — try "All".</div>`;
 }
 
 /* ================= STORE DETAIL ================= */
