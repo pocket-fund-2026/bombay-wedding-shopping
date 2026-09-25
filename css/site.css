@@ -636,7 +636,8 @@
   /* ---------- footer ---------- */
   footer {
     border-top: 1px solid var(--line);
-    padding: 32px clamp(20px, 4vw, 48px) 40px;
+    background: var(--surface-sunk);
+    padding: 36px clamp(20px, 4vw, 48px) 40px;
   }
   .footer-row {
     max-width: 1120px;
@@ -645,10 +646,12 @@
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
-    gap: 14px;
+    gap: 18px;
     font-size: 0.82rem;
     color: var(--ink-soft);
   }
+  .footer-brand { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+  .footer-brand .wordmark { font-size: 1.1rem; }
   .footer-links { display: flex; gap: 20px; }
   .footer-links a { text-decoration: none; color: var(--ink-soft); }
   .footer-links a:hover { color: var(--maroon); }

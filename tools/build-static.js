@@ -246,7 +246,10 @@ const HEADER = `<header>
 
 const FOOTER = `<footer>
   <div class="footer-row">
-    <span>A shopper's guide to Mumbai's wedding markets, and a map of real stores.</span>
+    <div class="footer-brand">
+      <a class="wordmark" href="/" data-link>${WORDMARK_ICON_SVG}bombay <em>bride</em></a>
+      <span>A shopper's guide to Mumbai's wedding markets, and a map of real stores.</span>
+    </div>
     <div class="footer-links">
       <a href="/stores" data-link>Stores</a>
       <a href="/map" data-link>Map</a>
