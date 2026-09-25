@@ -29,6 +29,15 @@ const BASE_URL = process.argv[2] || process.env.BASE_URL || 'https://bombay-brid
 // still works for repeat visits within a deploy). Update index.html's manually-written
 // <link> to match after every build that changes css/site.css.
 const CSS_HASH = crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, 'css/site.css'))).digest('hex').slice(0, 10);
+// /img/(.*) is served with Cache-Control: immutable (see vercel.json) -- a query-string hash
+// on the 3 shared category illustrations lets us redraw them later without every past
+// visitor's browser holding onto a stale copy forever. js/app.js's client-side re-render
+// hardcodes this same value; update both after regenerating img/hero-*.png.
+const IMG_HASH = crypto.createHash('sha256')
+  .update(fs.readFileSync(path.join(ROOT, 'img/hero-bridal.png')))
+  .update(fs.readFileSync(path.join(ROOT, 'img/hero-fashion.png')))
+  .update(fs.readFileSync(path.join(ROOT, 'img/hero-menswear.png')))
+  .digest('hex').slice(0, 10);
 
 function loadData() {
   const sandbox = {};
@@ -164,7 +173,7 @@ function starRow(s) {
 function storeCardHtml(s) {
   return `
     <a class="dir-card" href="/stores/${s.slug}" data-link>
-      <div class="dir-card-thumb"><img src="/img/${heroImage(s)}.png" alt="" width="1200" height="800" loading="lazy"></div>
+      <div class="dir-card-thumb"><img src="/img/${heroImage(s)}.png?v=${IMG_HASH}" alt="" width="1200" height="800" loading="lazy"></div>
       <div class="dir-card-body">
         <div class="dir-card-name">${esc(s.name)}</div>
         <div class="dir-card-meta">${esc(s.sourceCategory)} · ${esc(s.area)}</div>
@@ -331,7 +340,7 @@ function storeDetailHtml(s) {
     <div class="store-page">
       <div class="wrap">
         <a class="mx-back" href="/stores" data-link>← All stores</a>
-        <div class="store-hero-image"><img src="/img/${heroImage(s)}.png" alt="Illustration representing ${esc(s.sourceCategory)}" width="1200" height="800" loading="lazy"></div>
+        <div class="store-hero-image"><img src="/img/${heroImage(s)}.png?v=${IMG_HASH}" alt="Illustration representing ${esc(s.sourceCategory)}" width="1200" height="800" loading="lazy"></div>
         <span class="mx-eyebrow-light">${esc((s.categories || []).join(' · '))}</span>
         <h1>${esc(s.name)}</h1>
         <div class="store-sub">${esc(s.area)} · ${esc(s.sourceCategory)}</div>
@@ -495,7 +504,7 @@ for (const s of STORES) {
   const ld = [
     {
       '@context': 'https://schema.org', '@type': schemaType(s), name: s.name, url: canonical,
-      image: `${BASE_URL}/img/${heroImage(s)}.png`,
+      image: `${BASE_URL}/img/${heroImage(s)}.png?v=${IMG_HASH}`,
       address: { '@type': 'PostalAddress', streetAddress: s.address, addressLocality: 'Mumbai', addressRegion: 'Maharashtra', addressCountry: 'IN' },
       ...(toE164India(s.phone) ? { telephone: toE164India(s.phone) } : {}),
       geo: { '@type': 'GeoCoordinates', latitude: s.lat, longitude: s.lng },
@@ -557,7 +566,7 @@ function blogIndexHtml(posts) {
         <div class="blog-grid">
           ${posts.map(p => `
             <a class="blog-card" href="/blog/${p.slug}" data-link>
-              <div class="blog-card-thumb"><img src="/img/${blogHeroImage(p)}.png" alt="" width="1200" height="800" loading="lazy"></div>
+              <div class="blog-card-thumb"><img src="/img/${blogHeroImage(p)}.png?v=${IMG_HASH}" alt="" width="1200" height="800" loading="lazy"></div>
               <div class="blog-card-body">
                 <span class="blog-card-date">${formatDate(p.date)}</span>
                 <span class="blog-card-title">${esc(p.title)}</span>

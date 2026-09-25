@@ -5,6 +5,9 @@
 
 const Pages = {};
 const SITE_TITLE = 'Bombay Bride';
+// Mirrors tools/build-static.js's IMG_HASH (img/(.*) is served immutable -- see its comment
+// there). Update this after regenerating img/hero-*.png.
+const IMG_HASH = '7248b8fb3a';
 
 /* Keeps the tab title (and, for real browsers, the meta description) correct after a
    client-side SPA navigation -- the pre-rendered HTML already has the right ones on a
@@ -98,7 +101,7 @@ function starRow(s) {
 function storeCardHtml(s) {
   return `
     <a class="dir-card" href="/stores/${s.slug}" data-link>
-      <div class="dir-card-thumb"><img src="/img/${heroImage(s)}.png" alt="" width="1200" height="800" loading="lazy"></div>
+      <div class="dir-card-thumb"><img src="/img/${heroImage(s)}.png?v=${IMG_HASH}" alt="" width="1200" height="800" loading="lazy"></div>
       <div class="dir-card-body">
         <div class="dir-card-name">${s.name}</div>
         <div class="dir-card-meta">${s.sourceCategory} · ${s.area}</div>
@@ -278,7 +281,7 @@ Pages.storeDetail = function (slug, query) {
     <div class="store-page">
       <div class="wrap">
         <a class="mx-back" href="/stores" data-link>← All stores</a>
-        <div class="store-hero-image"><img src="/img/${heroImage(s)}.png" alt="Illustration representing ${s.sourceCategory}" width="1200" height="800" loading="lazy"></div>
+        <div class="store-hero-image"><img src="/img/${heroImage(s)}.png?v=${IMG_HASH}" alt="Illustration representing ${s.sourceCategory}" width="1200" height="800" loading="lazy"></div>
         <span class="mx-eyebrow-light">${(s.categories || []).join(' · ')}</span>
         <h1>${s.name}</h1>
         <div class="store-sub">${s.area} · ${s.sourceCategory}</div>
@@ -341,7 +344,7 @@ Pages.blog = function (query) {
         <div class="blog-grid">
           ${BLOG_POSTS.map(p => `
             <a class="blog-card" href="/blog/${p.slug}" data-link>
-              <div class="blog-card-thumb"><img src="/img/${blogHeroImage(p)}.png" alt="" width="1200" height="800" loading="lazy"></div>
+              <div class="blog-card-thumb"><img src="/img/${blogHeroImage(p)}.png?v=${IMG_HASH}" alt="" width="1200" height="800" loading="lazy"></div>
               <div class="blog-card-body">
                 <span class="blog-card-date">${formatBlogDate(p.date)}</span>
                 <span class="blog-card-title">${p.title}</span>
