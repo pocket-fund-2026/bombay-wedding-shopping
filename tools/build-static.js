@@ -141,6 +141,16 @@ function heroImage(s) {
   return 'hero-fashion';
 }
 
+// Same 3 illustrations as heroImage(), bucketed by a blog post's topic tags instead of a
+// store's category -- decorative motifs, not a literal claim about the post's content, so a
+// "Timing/Planning" post defaulting to the general hero-fashion illustration is fine.
+function blogHeroImage(post) {
+  const t = (post.tags || []).join(' ').toLowerCase();
+  if (t.includes('groom') || t.includes('sherwani') || t.includes('menswear')) return 'hero-menswear';
+  if (t.includes('jewellery') || t.includes('saree') || t.includes('lehenga') || t.includes('bridal') || t.includes('zaveri') || t.includes('maharashtrian') || t.includes('indian wear')) return 'hero-bridal';
+  return 'hero-fashion';
+}
+
 function starRow(s) {
   return s.publicRating ? `★ ${s.publicRating.toFixed(1)} <span class="mx-rc">(${s.publicReviewCount} public rating${s.publicReviewCount === 1 ? '' : 's'})</span>` : '<span class="mx-rc">No public rating on file</span>';
 }
@@ -547,10 +557,13 @@ function blogIndexHtml(posts) {
         <div class="blog-grid">
           ${posts.map(p => `
             <a class="blog-card" href="/blog/${p.slug}" data-link>
-              <span class="blog-card-date">${formatDate(p.date)}</span>
-              <span class="blog-card-title">${esc(p.title)}</span>
-              <span class="blog-card-excerpt">${esc(p.excerpt)}</span>
-              <span class="blog-card-read">Read the guide &rarr;</span>
+              <div class="blog-card-thumb"><img src="/img/${blogHeroImage(p)}.png" alt="" width="1200" height="800" loading="lazy"></div>
+              <div class="blog-card-body">
+                <span class="blog-card-date">${formatDate(p.date)}</span>
+                <span class="blog-card-title">${esc(p.title)}</span>
+                <span class="blog-card-excerpt">${esc(p.excerpt)}</span>
+                <span class="blog-card-read">Read the guide &rarr;</span>
+              </div>
             </a>`).join('')}
         </div>
       </div>

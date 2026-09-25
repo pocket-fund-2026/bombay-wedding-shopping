@@ -47,6 +47,13 @@ function heroImage(s) {
   if (src.includes('bridal') || src.includes('wedding') || tags.includes('bridal') || tags.includes('lehenga')) return 'hero-bridal';
   return 'hero-fashion';
 }
+// Mirrors tools/build-static.js's blogHeroImage() -- see comment there.
+function blogHeroImage(post) {
+  const t = (post.tags || []).join(' ').toLowerCase();
+  if (t.includes('groom') || t.includes('sherwani') || t.includes('menswear')) return 'hero-menswear';
+  if (t.includes('jewellery') || t.includes('saree') || t.includes('lehenga') || t.includes('bridal') || t.includes('zaveri') || t.includes('maharashtrian') || t.includes('indian wear')) return 'hero-bridal';
+  return 'hero-fashion';
+}
 
 const AREA_BY_KEY = Object.fromEntries(AREAS.map(a => [a.key, a]));
 STORES.forEach(s => { s.googleMapsUrl = `https://www.google.com/maps/dir/?api=1&destination=${s.lat},${s.lng}`; });
@@ -334,10 +341,13 @@ Pages.blog = function (query) {
         <div class="blog-grid">
           ${BLOG_POSTS.map(p => `
             <a class="blog-card" href="/blog/${p.slug}" data-link>
-              <span class="blog-card-date">${formatBlogDate(p.date)}</span>
-              <span class="blog-card-title">${p.title}</span>
-              <span class="blog-card-excerpt">${p.excerpt}</span>
-              <span class="blog-card-read">Read the guide →</span>
+              <div class="blog-card-thumb"><img src="/img/${blogHeroImage(p)}.png" alt="" width="1200" height="800" loading="lazy"></div>
+              <div class="blog-card-body">
+                <span class="blog-card-date">${formatBlogDate(p.date)}</span>
+                <span class="blog-card-title">${p.title}</span>
+                <span class="blog-card-excerpt">${p.excerpt}</span>
+                <span class="blog-card-read">Read the guide →</span>
+              </div>
             </a>`).join('')}
         </div>
       </div>
