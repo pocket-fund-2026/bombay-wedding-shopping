@@ -669,7 +669,7 @@ for (const c of PRIMARY_CATEGORIES) {
       breadcrumbLd(crumbItems),
       { '@context': 'https://schema.org', '@type': 'Blog', name: 'The Mumbai Wedding Shopping Blog', url: canonical, publisher: { '@type': 'Organization', name: 'Bombay Bride' } },
     ],
-    bodyHtml: blogIndexHtml(BLOG_POSTS),
+    bodyHtml: blogIndexHtml([...BLOG_POSTS].sort((a, b) => b.date.localeCompare(a.date))),
     crumbs: crumbItems,
   }));
   sitemapUrls.push({ loc: canonical, priority: '0.8', changefreq: 'weekly' });

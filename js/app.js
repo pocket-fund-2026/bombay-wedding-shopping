@@ -356,7 +356,7 @@ Pages.blog = function (query) {
           <p class="blog-sub">Season-by-season timing, market-by-market buying guides, and practical checklists for shopping a Bombay wedding — grounded in the same six quarters and 99 stores as the rest of the site.</p>
         </div>
         <div class="blog-grid">
-          ${BLOG_POSTS.map(p => `
+          ${[...BLOG_POSTS].sort((a, b) => b.date.localeCompare(a.date)).map(p => `
             <a class="blog-card" href="/blog/${p.slug}" data-link>
               <div class="blog-card-thumb"><img src="/img/${blogHeroImage(p)}.png?v=${IMG_HASH}" alt="" width="1200" height="800" loading="lazy"></div>
               <div class="blog-card-body">
