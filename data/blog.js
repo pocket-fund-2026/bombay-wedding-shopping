@@ -269,5 +269,40 @@ const BLOG_POSTS = [
     `,
     related: ['six-market-mumbai-wedding-shopping-checklist', 'groom-sherwani-shopping-guide-mumbai', 'dadar-matunga-nauvari-temple-jewellery-designer-guide'],
   },
+  {
+    slug: 'mulji-jetha-kalbadevi-bridal-saree-fabric-guide',
+    title: "Mulji Jetha & Kalbadevi: How to Shop Mumbai's Wholesale Saree and Fabric Quarter",
+    date: '2026-10-12',
+    excerpt: "Banarasi, Paithani and Kanjeevaram sold by the metre, plus a dense run of bridal shops around Kalbadevi — here is how to work the quarter, and which listed stores to start with.",
+    tags: ['Kalbadevi', 'Sarees', 'Fabric'],
+    body: `
+      <p>Mulji Jetha &amp; Kalbadevi is Mumbai's wholesale textile core, and it rates 3.9 out of 5 on the <a href="/#method" data-link>Buyer Score</a>. It is the quarter to visit for bridal sarees, fabric sold by the metre and dupattas &mdash; Banarasi, Paithani and Kanjeevaram &mdash; with, as the <a href="/markets/mulji-jetha-kalbadevi" data-link>market page</a> puts it, the widest range of blouse-piece haggling in the city. It sits a short distance from <a href="/blog/zaveri-bazaar-gold-buying-guide" data-link>Zaveri Bazaar</a>, which is why the two are usually shopped together.</p>
+      <h2>What the quarter is for</h2>
+      <p>Mulji Jetha Cloth Market is the wholesale hall itself, and Kimatrai Fabrics is known for bridal fabric and dupattas. Buying here is a different exercise from walking into a boutique: you are choosing cloth first and deciding what it becomes second, which suits a bride who already knows the saree, blouse or dupatta she wants and would rather spend the savings on tailoring.</p>
+      <h2>Listed bridal shops around Kalbadevi</h2>
+      <p>Alongside the cloth market, our directory lists a cluster of bridal shops and designer studios in the Kalbadevi lanes. Ratings below are the public Google ratings as collected for this site, not Bombay Bride scores, and none of these stores has been independently re-verified &mdash; confirm hours and stock before you travel.</p>
+      <ul>
+        <li><strong>Sony Bridals</strong> (Atmaram Merchant Rd, near Kabutar Khana) &mdash; bridal shop, 4.9 from about 1,100 reviews; the most-reviewed bridal listing in the quarter.</li>
+        <li><strong>Zarkash Bridals</strong> (4th Marine St) &mdash; bridal shop, 4.8 from 141 reviews.</li>
+        <li><strong>Ayesha Designer Studio</strong> (ME Sarang Marg) &mdash; women's designer clothing, 4.8 from 221 reviews.</li>
+        <li><strong>Pravi Collection</strong> (Kumbharwada Rd) &mdash; listed for silk sarees, 4.6, though from only 16 reviews, so treat the rating as thin.</li>
+        <li><strong>Khan's Collection</strong> and <strong>Ghazali Bridals</strong> &mdash; bridal shops, both 4.3.</li>
+        <li><strong>The Wedding Knot</strong> (near CP Tank) &mdash; designer and custom wear, 4.1.</li>
+        <li><strong>Stylein Studio</strong> (New Kazi St) &mdash; a men's clothing store, 4.5 from 354 reviews, useful if the groom's side is shopping the same trip.</li>
+      </ul>
+      <p>See all of them plotted on the <a href="/map" data-link>map</a>. Coordinates are geocoded from address text, so allow for a short walk to find the exact door.</p>
+      <h2>How to shop it</h2>
+      <ul>
+        <li><strong>Decide the cloth before you go.</strong> Know whether you want Banarasi, Paithani or Kanjeevaram, and in what colour, so you are comparing like with like across counters.</li>
+        <li><strong>Compare at least two or three counters</strong> before buying. The density of the quarter is what makes this practical.</li>
+        <li><strong>Ask about blouse pieces and fall-and-pico</strong> separately; bundling everything into one price makes it harder to see where the negotiation room is.</li>
+        <li><strong>Line up a tailor first.</strong> Fabric bought by the metre only becomes an outfit once someone stitches it, and wedding-season tailors fill up &mdash; see the <a href="/blog/when-to-shop-mumbai-wedding-season-guide" data-link>season-by-season guide</a>.</li>
+      </ul>
+      <h2>When to go</h2>
+      <p>Weekday mornings are the easiest time to get a shopkeeper's attention. Heavy monsoon downpours can flood some lanes near Kalbadevi, so June&ndash;July is a poor window for a first big trip, and November&ndash;February crowds build quickly after 5pm.</p>
+      <p>Pair the day with Zaveri Bazaar for jewellery, and use the <a href="/blog/six-market-mumbai-wedding-shopping-checklist" data-link>six-market checklist</a> to see where Kalbadevi sits in the wider trip.</p>
+    `,
+    related: ['zaveri-bazaar-gold-buying-guide', 'saree-or-lehenga-where-to-shop-mumbai', 'six-market-mumbai-wedding-shopping-checklist'],
+  },
 ];
 
