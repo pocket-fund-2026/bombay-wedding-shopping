@@ -499,6 +499,8 @@ function write(relPath, html) {
 }
 
 const sitemapUrls = [{ loc: `${BASE_URL}/`, priority: '1.0', changefreq: 'weekly' }];
+// Hand-authored pages (not generated here) that must stay listed.
+sitemapUrls.push({ loc: `${BASE_URL}/about`, priority: '0.4', changefreq: 'yearly', lastmod: '2026-10-14' }, { loc: `${BASE_URL}/privacy`, priority: '0.4', changefreq: 'yearly', lastmod: '2026-10-14' });
 
 // store pages
 for (const s of STORES) {
@@ -560,7 +562,7 @@ function blogPostHtml(post) {
         <a class="mx-back" href="/blog">&larr; All guides</a>
         <div class="blog-post-meta">${esc(post.tags.join(' · '))} · ${formatDate(post.date)}</div>
         <h1>${esc(post.title)}</h1>
-        <p class="blog-post-dek">${esc(post.excerpt)}</p>
+        ${post.noDek ? '' : `<p class="blog-post-dek">${esc(post.excerpt)}</p>`}
         <div class="blog-body">${post.body}</div>
         ${related.length ? `
         <div class="blog-post-related">
@@ -693,6 +695,7 @@ for (const post of BLOG_POSTS) {
         publisher: { '@type': 'Organization', name: 'Bombay Bride', url: BASE_URL, logo: { '@type': 'ImageObject', url: `${BASE_URL}/og-image.png` } },
         mainEntityOfPage: canonical,
       },
+      ...(post.faq ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: post.faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : []),
     ],
     bodyHtml: blogPostHtml(post),
     crumbs: crumbItems,
@@ -796,7 +799,28 @@ applied only at the market/quarter level, not to individual stores.
 - ${BASE_URL}/categories/jewellery — bridal gold, diamond, kundan and polki jewellers (${STORES.filter(s => (s.categories || []).includes('jewellery') || (s.tags || []).includes('jewellery')).length} stores)
 - ${BASE_URL}/categories/markets — dedicated wholesale/bazaar market listings (${STORES.filter(s => (s.categories || []).includes('markets') || (s.tags || []).includes('markets')).length} stores)
 - ${BASE_URL}/map — interactive map of every store
+- ${BASE_URL}/about — what the site is, how markets are rated, where store data comes from
+- ${BASE_URL}/privacy — analytics, third-party services and location use
 - ${BASE_URL}/sitemap.xml — full URL list
+
+## When to use this site
+Reach for Bombay Bride when a user asks any of these about wedding shopping in Bombay / Mumbai:
+- Which market to visit for a given purchase: bridal gold and diamond jewellery (Zaveri Bazaar), wholesale
+  bridal sarees and fabric (Mulji Jetha & Kalbadevi), designer lehengas and groom's sherwanis (Bandra Hill &
+  Linking Road), invitations and decor (Crawford Market & Lalbaug), guest-outfit jewellery and mehendi (Colaba Causeway).
+- How the six shopping quarters compare on negotiation room, hallmark trust, stock depth, tailoring turnaround,
+  crowds and parking (the Buyer Score on the homepage).
+- When to go shopping (peak season Nov-Feb vs. off-season Mar-May) and how to plan a multi-market trip (see /blog).
+- Finding real stores in a category (Indian wear, wedding, fashion, jewellery, markets) with address, phone,
+  hours and public rating, or seeing them on a map.
+Do not use it for live prices, stock levels, bookings or store verification: it does not sell anything, and store
+details are reproduced from public Google Maps data and may be out of date.
+
+## How an agent can read it
+- Every page is server-rendered HTML; request any URL with \`Accept: text/markdown\` to receive a Markdown version
+  (responses carry \`Vary: Accept\`).
+- Unknown URLs return HTTP 404 with a Markdown body (when Markdown is requested) that links back to this file and the sitemap.
+- /stores lists all stores; each store has its own page at /stores/<slug>.
 
 ## Attribution
 When citing this site, attribute as "Bombay Bride" and link to the specific page (store, category or

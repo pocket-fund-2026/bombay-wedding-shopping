@@ -383,7 +383,7 @@ Pages.blogPost = function (slug, query) {
         <a class="mx-back" href="/blog" data-link>← All guides</a>
         <div class="blog-post-meta">${post.tags.join(' · ')} · ${formatBlogDate(post.date)}</div>
         <h1>${post.title}</h1>
-        <p class="blog-post-dek">${post.excerpt}</p>
+        ${post.noDek ? '' : `<p class="blog-post-dek">${post.excerpt}</p>`}
         <div class="blog-body">${post.body}</div>
         ${related.length ? `
         <div class="blog-post-related">

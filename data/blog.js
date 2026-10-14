@@ -304,5 +304,79 @@ const BLOG_POSTS = [
     `,
     related: ['zaveri-bazaar-gold-buying-guide', 'saree-or-lehenga-where-to-shop-mumbai', 'six-market-mumbai-wedding-shopping-checklist'],
   },
+  {
+    slug: 'christian-wedding-gowns-mumbai-where-to-shop',
+    title: 'Christian Wedding Gowns in Mumbai: Shops',
+    date: '2026-10-14',
+    excerpt: "Where to buy Christian wedding gowns in Mumbai: Hill Road in Bandra, Vile Parle East and a Kalbadevi customiser, plus what to ask before you order, rent or fit.",
+    noDek: true, // omit the standfirst; the answer paragraph is the lead. Needs build-static-faq.patch (updated) + app-nodek.patch
+    tags: ['Gowns', 'Christian Wedding', 'Bandra'],
+    faq: [
+      { q: 'Where can I buy a Christian wedding gown in Mumbai?', a: "Bandra's Hill Road (Lasa Wedding Gown) and Vile Parle East (Christian Heritage) are the best-documented options, with Brides R Us in Kalbadevi (near G.T. Hospital, Lohar Chawl) for customised gowns. Karleo is listed in our directory on Senapati Bapat Marg, and Adrian Paul's address conflicts between sources, so confirm both by phone. Michelle Rodrigues Bridal in Bandra is an appointment-only studio." },
+      { q: 'Can I rent a wedding gown in Mumbai?', a: 'Possibly. Bombay Bride lists Jain Collection as a wedding dress rental service, and a Little Black Book roundup (undated) names Nisha David Bridal Collection (Malad West) as renting gowns; neither was checked for white gowns, so confirm stock, deposits and cleaning terms by phone.' },
+      { q: 'How long does a custom wedding gown take in Mumbai?', a: 'One undated Little Black Book feature says Christian Heritage in Vile Parle can make a gown in about three days. Treat that as the fastest case and ask any shop for a written delivery date, with time left for a fitting.' },
+    ],
+    body: `
+      <p>Mumbai's white wedding gown shops cluster in a few places: Hill Road in Bandra West and Vile Parle East, with Kalbadevi for customised gowns. Most work by phone or appointment, none of the prices below are verified, and you should confirm hours, stock and delivery dates before travelling.</p>
+      <p><em>Last updated 14 October 2026.</em></p>
+      <h2>Quick comparison</h2>
+      <div class="table-scroll"><table>
+        <thead><tr><th>Shop</th><th>Area</th><th>Source-backed facts</th><th>Confirm first</th></tr></thead>
+        <tbody>
+          <tr><td>Lasa Wedding Gown</td><td>Hill Road, Bandra West</td><td>Own site lists gowns, veils, tiaras; hours 11:30am&ndash;8:30pm</td><td>Whether it rents or makes to order; days open</td></tr>
+          <tr><td>Christian Heritage</td><td>Vile Parle East</td><td>LBB feature: catalogue of white gowns, accessories, three-day make time (undated)</td><td>A written delivery date; appointment</td></tr>
+          <tr><td>Michelle Rodrigues Bridal</td><td>Bandra</td><td>Own site: custom bridal and reception/cocktail gowns, by appointment only</td><td>Book an appointment first</td></tr>
+          <tr><td>Brides R Us</td><td>Kalbadevi, near G.T. Hospital (Lohar Chawl)</td><td>LBB roundup: customises cut, fabric, sleeves, trains (undated)</td><td>Quote early; one directory review says &ldquo;very expensive&rdquo;</td></tr>
+          <tr><td>Karleo</td><td>Senapati Bapat Marg per our directory</td><td>2017 FashionNetwork report on the label; no public shop address found</td><td>Whether it is trading, and where</td></tr>
+          <tr><td>Adrian Paul &ndash; House of Bridal Couture</td><td>Borivali per WedMeGood</td><td>WedMeGood lists Christian gowns, ready and made-to-order</td><td>Address (our directory shows a different one)</td></tr>
+        </tbody>
+      </table></div>
+      <h2>Where do Mumbai brides buy a white wedding gown?</h2>
+      <p>Start in Bandra's Hill Road and Vile Parle East for bridal gowns in Mumbai; Kalbadevi adds a customisation option, and Karleo in Dadar&ndash;Matunga needs a trading check. The listings below come from Bombay Bride's directory (ratings are public Google ratings as collected for this site in 2026, not Bombay Bride scores) plus the shops' own pages or named press where we could find them.</p>
+      <ul>
+        <li><strong><a href="/stores/lasa-wedding-gown" data-link>Lasa Wedding Gown</a></strong>, 43 Hill Road, opposite Elco Market, Bandra West. Directory rating 4.6 from 351 reviews. <a href="https://lasaweddinggown.com/" rel="noopener">Its own website</a> lists ball gowns, fish-cut, A-line and evening gowns, veils, tiaras, bouquets, ring holders and bride robes, plus communion dresses, and gives hours of 11:30am to 8:30pm (days not stated). It does not publish prices or say whether it rents.</li>
+        <li><strong><a href="/stores/christian-heritage" data-link>Christian Heritage</a></strong>, Kamdar Shopping Center, ground floor, Shop 36, opposite Vile Parle station. Directory rating 4.9 from 51 reviews. A <a href="https://lbb.in/mumbai/best-wedding-gown-company-in-b6ed21/" rel="noopener">Little Black Book feature</a> (undated, retrieved 14 October 2026) describes a catalogue of white gowns, bridesmaid dresses and accessories, a three-day make time, and advises calling ahead for an appointment. Our directory also carries a separate <a href="/stores/heritage-bridal-gown" data-link>Heritage Bridal Gown</a> listing (directory rating 4.5 from 466 reviews, with a review calling it the &ldquo;best designer wedding gown in mumbai&rdquo;); we could not find an independent source showing whether it is the same shop, so check before you travel.</li>
+        <li><strong><a href="/stores/karleo" data-link>Karleo</a></strong>: our directory places it on Senapati Bapat Marg (Dadar&ndash;Matunga); we found no public shop address. Rated 4.3 from 127 reviews, with a review saying it made the reviewer's &ldquo;wedding gown experience absolutely magical.&rdquo; A 2017 FashionNetwork report describes Karleo as a label founded in 2013 by Karan Berry and Leon Vaz making demi-couture gowns; we could not find a current website, so confirm it is trading.</li>
+        <li><strong><a href="/stores/adrian-paul-house-of-bridal" data-link>Adrian Paul &ndash; House of Bridal Couture</a></strong>. A WedMeGood vendor profile places the business in Borivali and lists Christian wedding gowns, ready-to-buy and made-to-order. Our directory shows a Khar address (directory rating 4.4 from 77 reviews); the two do not match, so confirm the address by phone before you go.</li>
+        <li><strong>Michelle Rodrigues Bridal</strong>, Bandra. Not in our directory. Its <a href="https://www.michellerodrigues.in/home" rel="noopener">own site</a> lists custom bridal gowns and reception and cocktail gowns and says it meets people by appointment only, by WhatsApp or phone.</li>
+        <li><strong><a href="/stores/brides-r-us" data-link>Brides R Us</a></strong>, Kalbadevi, near G.T. Hospital (Lohar Chawl), in our <a href="/markets/mulji-jetha-kalbadevi" data-link>Mulji Jetha &amp; Kalbadevi</a> quarter. A <a href="https://lbb.in/delhi/wedding-gowns-under-25000" rel="noopener">Little Black Book gown roundup</a> (filed under its Delhi section but naming Mumbai shops; undated, retrieved 14 October 2026) says it customises cut, material, embellishments, sleeves and trains; one directory review calls the collection &ldquo;good&rdquo; but &ldquo;very expensive,&rdquo; so ask for a quote early.</li>
+      </ul>
+      <p>Two of these shops, Lasa Wedding Gown and Michelle Rodrigues Bridal, are in Bandra; see the <a href="/markets/bandra-hill-linking-road" data-link>Bandra &mdash; Hill &amp; Linking Road</a> market page for that area, and the <a href="/map" data-link>map</a> for directions.</p>
+      <h2>Should I buy, custom-make or rent a gown?</h2>
+      <p>Buy or custom-make the church-ceremony gown if fit and photographs matter most, and consider renting for a reception or second look. Our <a href="/blog/renting-vs-buying-wedding-outfits-mumbai" data-link>renting vs. buying guide</a> sets out the same logic for the whole wardrobe.</p>
+      <ul>
+        <li><strong>Ready-made or catalogue:</strong> fastest, and you can see the fabric on you. Ask what alterations are included.</li>
+        <li><strong>Custom or made-to-order:</strong> lets you set sleeves, neckline and train. Get a written delivery date and book a fitting before the wedding week.</li>
+        <li><strong>Rental:</strong> <a href="/stores/jain-collection" data-link>Jain Collection</a> is listed in our directory as a wedding dress rental service (4.5 from 2,900 reviews), though we have not confirmed it stocks white gowns. The <a href="https://lbb.in/delhi/wedding-gowns-under-25000" rel="noopener">Little Black Book gown roundup</a> names Nisha David Bridal Collection (Malad West) as renting gowns; it gives no street address. Ask about deposit, cleaning and alteration limits.</li>
+      </ul>
+      <h2>What does a gown cost, and why we can't quote a price</h2>
+      <p>No verified current price exists for Mumbai gown shops; the only figures we found are undated: from INR 15,000 at Christian Heritage and under INR 25,000 at Nisha David, both from that <a href="https://lbb.in/delhi/wedding-gowns-under-25000" rel="noopener">Little Black Book gown roundup</a> (retrieved 14 October 2026). Treat them as historical and get a fresh quote. Use the <a href="/blog/mumbai-wedding-shopping-budget-splits" data-link>budget split guide</a> to decide how much of the overall budget the gown should take.</p>
+      <h2>What accessories does a Christian bride need?</h2>
+      <p>Which accessories you need depends on the church and the look; the lists below are only what two sources say these shops stock. Ask whether accessories are priced with the gown or separately.</p>
+      <ul>
+        <li><strong>Lasa Wedding Gown</strong> (its own site): veils, tiaras, necklace sets, purses, bouquets, caps, a champagne set and ring holder, and bride robes and slippers.</li>
+        <li><strong>Christian Heritage</strong> (<a href="https://lbb.in/mumbai/best-wedding-gown-company-in-b6ed21/" rel="noopener">Little Black Book feature</a>, undated): veils, tiaras, decorations, men's coat flowers, ring cushions and bouquets.</li>
+      </ul>
+      <h2>What should I check about the church before choosing a gown?</h2>
+      <p>Ask your parish priest about sleeve and neckline expectations before you finalise the design, because rules vary from parish to parish and we found no authoritative Mumbai-wide guideline. If the church wants shoulders covered, a bolero, shawl or sleeves can be built into a custom gown from the start.</p>
+      <h2>When should I start, and what should I ask?</h2>
+      <p>Start as soon as the church date is fixed, and see the <a href="/blog/when-to-shop-mumbai-wedding-season-guide" data-link>season-by-season guide</a> for how November to February crowding affects fittings. Questions worth asking every shop:</p>
+      <ul>
+        <li>What is the all-in price including alterations, veil, and any hem or bustle work?</li>
+        <li>What is the written delivery date, and how many fittings are included?</li>
+        <li>Can I see the fabric and lining on me, not only in photographs?</li>
+        <li>Is an appointment needed, and what are the hours on the day I plan to visit?</li>
+      </ul>
+      <p>Flying in? The <a href="/blog/mumbai-wedding-shopping-itinerary-out-of-towners" data-link>out-of-towners itinerary</a> shows where a gown appointment fits in a short trip.</p>
+      <h2>Quick answers</h2>
+      <h3>Where can I buy a Christian wedding gown in Mumbai?</h3>
+      <p>Bandra's Hill Road (Lasa Wedding Gown) and Vile Parle East (Christian Heritage) are the best-documented options, with Brides R Us in Kalbadevi (near G.T. Hospital, Lohar Chawl) for customised gowns. Karleo is listed in our directory on Senapati Bapat Marg, and Adrian Paul's address conflicts between sources, so confirm both by phone. Michelle Rodrigues Bridal in Bandra is an appointment-only studio.</p>
+      <h3>Can I rent a wedding gown in Mumbai?</h3>
+      <p>Possibly. Bombay Bride lists Jain Collection as a wedding dress rental service, and a Little Black Book roundup (undated) names Nisha David Bridal Collection (Malad West) as renting gowns; neither was checked for white gowns, so confirm stock, deposits and cleaning terms by phone.</p>
+      <h3>How long does a custom wedding gown take in Mumbai?</h3>
+      <p>One undated Little Black Book feature says Christian Heritage in Vile Parle can make a gown in about three days. Treat that as the fastest case and ask any shop for a written delivery date, with time left for a fitting.</p>
+    `,
+    related: ['renting-vs-buying-wedding-outfits-mumbai', 'mulji-jetha-kalbadevi-bridal-saree-fabric-guide', 'when-to-shop-mumbai-wedding-season-guide'],
+},
 ];
 
