@@ -1,0 +1,67 @@
+---
+title: "VaibhavLaxmi Designer Saree & Dresses | Bombay Bride"
+url: https://bombay-bride.com/stores/vaibhavlaxmi-designer-saree-dresses
+---
+
+> VaibhavLaxmi Designer Saree & Dresses, a bridal shop in Govandi, Mumbai for wedding shopping. Rated 5/5 from 56 ratings.
+
+Skip to content
+
+← All stores
+
+indian-wear · wedding
+
+# VaibhavLaxmi Designer Saree & Dresses
+
+Govandi · Bridal shop
+
+★ 5.0 (56 public ratings)
+
+## Details
+
+Address
+
+Shop No. 2, Rajaput, Kori Dnyati Mahal, Govandi Station Rd
+
+Phone
+
+092209 80780
+
+Hours (as listed)
+
+Open · Closes 9 pm
+
+Category
+
+Bridal shop
+
+## Shopping relevance
+
+VaibhavLaxmi Designer Saree & Dresses is tagged for indian-wear, wedding, bridal, saree, designer, based in Govandi (Eastern Mumbai). It carries a 5.0/5 public rating from 56 reviews.
+
+## Evidence & sourcing
+
+Name, address, phone, category, and the public rating (5 / 5 from 56 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
+
+[Open in Google Maps](https://www.google.com/maps/dir/?api=1&destination=19.048351,72.918121) [View on map](https://bombay-bride.com/map?store=vaibhavlaxmi-designer-saree-dresses)
+
+##### Nearby stores
+
+Nishly Fashion House
+
+Mumbai · 2.1 km
+
+Insha's Fashion Hub
+
+Mumbai · 4.7 km
+
+Heritage Bridal Gown
+
+Mumbai · 5.1 km
+
+Q's bridal
+
+Mumbai · 5.2 km
+
+---
+Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

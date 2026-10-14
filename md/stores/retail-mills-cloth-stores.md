@@ -1,0 +1,67 @@
+---
+title: "Retail Mills Cloth Stores — Women's clothing store | Bombay Bride"
+url: https://bombay-bride.com/stores/retail-mills-cloth-stores
+---
+
+> Retail Mills Cloth Stores is a women's clothing store in Dadar-Matunga, Mumbai. Rated 4.2/5 from 791 ratings.
+
+Skip to content
+
+← All stores
+
+fashion
+
+# Retail Mills Cloth Stores
+
+Dadar-Matunga · Women's clothing store
+
+★ 4.2 (791 public ratings)
+
+## Details
+
+Address
+
+1, Ram Niwas Bldg, Jerbai Wadia Road, Hindamata Flyover
+
+Phone
+
+093219 85124
+
+Hours (as listed)
+
+Open · Closes 8:30 pm
+
+Category
+
+Women's clothing store
+
+## Shopping relevance
+
+Retail Mills Cloth Stores's listing on Bombay Bride covers fashion, out of Dadar-Matunga (Central Mumbai). It sits within the [Dadar–Matunga](https://bombay-bride.com/markets/dadar-matunga) shopping quarter, rated 4.0/5 on the Buyer Score. It carries a 4.2/5 public rating from 791 reviews.
+
+## Evidence & sourcing
+
+Name, address, phone, category, and the public rating (4.2 / 5 from 791 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
+
+[Open in Google Maps](https://www.google.com/maps/dir/?api=1&destination=19.029925,72.841337) [View on map](https://bombay-bride.com/map?store=retail-mills-cloth-stores)
+
+##### Nearby stores
+
+Kulswamini Paithani
+
+Dadar-Matunga · 0.0 km
+
+SDS SATYAM DESIGNER STUDIO
+
+Dadar-Matunga · 0.0 km
+
+Aari
+
+Dadar-Matunga · 0.1 km
+
+MANPASAND BRIDAL
+
+Dadar-Matunga · 0.1 km
+
+---
+Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

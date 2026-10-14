@@ -511,7 +511,7 @@
     color: var(--gold);
     font-variant-numeric: tabular-nums;
   }
-  .cat h4 {
+  .cat h3 {
     font-family: "Cormorant Garamond", Georgia, serif;
     font-size: 1.28rem;
     font-weight: 600;
@@ -527,7 +527,7 @@
     transition: background-color .15s ease;
   }
   .cat.cat-more:hover { background: var(--line); }
-  .cat.cat-more h4 { color: var(--maroon-deep); }
+  .cat.cat-more h3 { color: var(--maroon-deep); }
 
   .cat-browse {
     margin-top: 20px;
@@ -626,7 +626,7 @@
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     gap: 22px;
   }
-  .season-strip h4 {
+  .season-strip h3 {
     font-family: "Cormorant Garamond", Georgia, serif;
     font-size: 1.15rem;
     margin: 0 0 6px;

@@ -1,0 +1,67 @@
+---
+title: "Lasa wedding gown — Wedding store in Bandra | Bombay Bride"
+url: https://bombay-bride.com/stores/lasa-wedding-gown
+---
+
+> Lasa wedding gown is a wedding store in Bandra, Mumbai. Rated 4.6/5 from 351 ratings. Find its address, contact number and directions here.
+
+Skip to content
+
+← All stores
+
+indian-wear · wedding
+
+# Lasa wedding gown
+
+Bandra · Wedding store
+
+★ 4.6 (351 public ratings)
+
+## Details
+
+Address
+
+43, Hill Rd, opp. Elco Market
+
+Phone
+
+098205 88827
+
+Hours (as listed)
+
+Open · Closes 8:30 pm
+
+Category
+
+Wedding store
+
+## Shopping relevance
+
+Lasa wedding gown's listing on Bombay Bride covers indian-wear, wedding, bridal, gown, out of Bandra (Western Mumbai). It sits within the [Bandra — Hill & Linking Road](https://bombay-bride.com/markets/bandra-hill-linking-road) shopping quarter, rated 4.1/5 on the Buyer Score. It carries a 4.6/5 public rating from 351 reviews.
+
+## Evidence & sourcing
+
+Name, address, phone, category, and the public rating (4.6 / 5 from 351 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
+
+[Open in Google Maps](https://www.google.com/maps/dir/?api=1&destination=19.05499,72.83596) [View on map](https://bombay-bride.com/map?store=lasa-wedding-gown)
+
+##### Nearby stores
+
+Shobhna Designer Wear - Womens Anarkali Gowns, Salwar Kameez, Wedding Wear, Gharara with kurta's, Casuals cottons n muslin
+
+Bandra · 0.1 km
+
+7aatrang
+
+Bandra · 0.4 km
+
+Aza Fashions, Bandra, Mumbai.
+
+Bandra · 0.5 km
+
+Mehr by Pretty
+
+Bandra · 0.5 km
+
+---
+Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -1,0 +1,34 @@
+---
+title: "Dadar–Matunga — Mumbai Wedding Shopping Guide (4.0/5) | Bombay Bride"
+url: https://bombay-bride.com/markets/dadar-matunga
+---
+
+> Dadar–Matunga is Mumbai's quarter for Maharashtrian and South Indian bridal wear — nauvari and Kanjeevaram silk, temple jewellery, and Kabutar Khana's flower stalls for a last-minute garland or mandap phool run.
+
+Skip to content
+
+← All six quarters
+
+Shopping quarter
+
+4.0/5
+
+# Dadar–Matunga
+
+Dadar–Matunga is Mumbai's quarter for Maharashtrian and South Indian bridal wear — nauvari and Kanjeevaram silk, temple jewellery, and Kabutar Khana's flower stalls for a last-minute garland or mandap phool run.
+
+Best for: nauvari & Kanjeevaram silk, temple jewellery, phool
+
+## Notable names to know
+
+Editorial picks, not independently verified or drawn from our scraped store dataset below — call ahead, especially in season.
+
+- **Nalli Silk Sarees, Matunga** — the Chennai Kanjeevaram flagship's Mumbai branch
+- **Kabutar Khana's flower stalls** — garlands and mandap phool
+
+## Real stores in our directory (12)
+
+[MANPASAND BRIDAL Bridal shop · Dadar-Matunga ★ 4.7 (640 public ratings)](https://bombay-bride.com/stores/manpasand-bridal) [Chamee and Palak Designer Clothing Store · Dadar-Matunga ★ 4.6 (647 public ratings)](https://bombay-bride.com/stores/chamee-and-palak) [Wear It Once Store Bridal shop · Dadar-Matunga ★ 4.9 (607 public ratings)](https://bombay-bride.com/stores/wear-it-once-store) [Aari Bridal shop · Dadar-Matunga ★ 4.6 (8600 public ratings)](https://bombay-bride.com/stores/aari) [Karleo Bridal shop · Dadar-Matunga ★ 4.3 (127 public ratings)](https://bombay-bride.com/stores/karleo) [Novelty - Exclusive Lehenga Store Bridal shop · Dadar-Matunga ★ 4.8 (33 public ratings)](https://bombay-bride.com/stores/novelty-exclusive-lehenga-store) [Kulswamini Paithani Women's clothing store · Dadar-Matunga ★ 4.9 (111 public ratings)](https://bombay-bride.com/stores/kulswamini-paithani) [Retail Mills Cloth Stores Women's clothing store · Dadar-Matunga ★ 4.2 (791 public ratings)](https://bombay-bride.com/stores/retail-mills-cloth-stores) [Sandhya Shah Designer clothing store Designer Clothing Store · Dadar-Matunga ★ 4.8 (370 public ratings)](https://bombay-bride.com/stores/sandhya-shah-designer-clothing-store) [Mogra Mumbai Clothing store · Dadar-Matunga ★ 3.6 (58 public ratings)](https://bombay-bride.com/stores/mogra-mumbai) [SDS SATYAM DESIGNER STUDIO Designer Clothing Store · Dadar-Matunga ★ 4.7 (96 public ratings)](https://bombay-bride.com/stores/sds-satyam-designer-studio) [Simran Designer Clothing Store · Dadar-Matunga ★ 4.6 (208 public ratings)](https://bombay-bride.com/stores/simran)
+
+---
+Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -25,7 +25,28 @@ applied only at the market/quarter level, not to individual stores.
 - https://bombay-bride.com/categories/jewellery — bridal gold, diamond, kundan and polki jewellers (5 stores)
 - https://bombay-bride.com/categories/markets — dedicated wholesale/bazaar market listings (3 stores)
 - https://bombay-bride.com/map — interactive map of every store
+- https://bombay-bride.com/about — what the site is, how markets are rated, where store data comes from
+- https://bombay-bride.com/privacy — analytics, third-party services and location use
 - https://bombay-bride.com/sitemap.xml — full URL list
+
+## When to use this site
+Reach for Bombay Bride when a user asks any of these about wedding shopping in Bombay / Mumbai:
+- Which market to visit for a given purchase: bridal gold and diamond jewellery (Zaveri Bazaar), wholesale
+  bridal sarees and fabric (Mulji Jetha & Kalbadevi), designer lehengas and groom's sherwanis (Bandra Hill &
+  Linking Road), invitations and decor (Crawford Market & Lalbaug), guest-outfit jewellery and mehendi (Colaba Causeway).
+- How the six shopping quarters compare on negotiation room, hallmark trust, stock depth, tailoring turnaround,
+  crowds and parking (the Buyer Score on the homepage).
+- When to go shopping (peak season Nov-Feb vs. off-season Mar-May) and how to plan a multi-market trip (see /blog).
+- Finding real stores in a category (Indian wear, wedding, fashion, jewellery, markets) with address, phone,
+  hours and public rating, or seeing them on a map.
+Do not use it for live prices, stock levels, bookings or store verification: it does not sell anything, and store
+details are reproduced from public Google Maps data and may be out of date.
+
+## How an agent can read it
+- Every page is server-rendered HTML; request any URL with `Accept: text/markdown` to receive a Markdown version
+  (responses carry `Vary: Accept`).
+- Unknown URLs return HTTP 404 with a Markdown body (when Markdown is requested) that links back to this file and the sitemap.
+- /stores lists all stores; each store has its own page at /stores/<slug>.
 
 ## Attribution
 When citing this site, attribute as "Bombay Bride" and link to the specific page (store, category or

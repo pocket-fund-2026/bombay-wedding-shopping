@@ -1,0 +1,71 @@
+---
+title: "Asbaab by Madiha farooq — Bridal shop | Bombay Bride"
+url: https://bombay-bride.com/stores/asbaab-by-madiha-farooq
+---
+
+> "Perfect place for wedding shopping ❤️ Love their collection!" — a real review of Asbaab by Madiha farooq, a bridal shop in Vile Parle, Mumbai.
+
+Skip to content
+
+← All stores
+
+indian-wear · wedding
+
+# Asbaab by Madiha farooq
+
+Vile Parle · Bridal shop
+
+★ 4.8 (1900 public ratings)
+
+## Details
+
+Address
+
+Pandit Jawaharlal Nehru Rd
+
+Phone
+
+098199 54540
+
+Hours (as listed)
+
+Open · Closes 8:30 pm
+
+Category
+
+Bridal shop
+
+## Shopping relevance
+
+Asbaab by Madiha farooq's listing on Bombay Bride covers indian-wear, wedding, bridal, out of Vile Parle (Western Mumbai). It carries a 4.8/5 public rating from 1900 reviews.
+
+## What a public review said
+
+"Perfect place for wedding shopping ❤️ Love their collection!"
+
+## Evidence & sourcing
+
+Name, address, phone, category, and the public rating (4.8 / 5 from 1900 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
+
+[Open in Google Maps](https://www.google.com/maps/dir/?api=1&destination=19.09991,72.844004) [View on map](https://bombay-bride.com/map?store=asbaab-by-madiha-farooq)
+
+##### Nearby stores
+
+Beautiful Bride
+
+Andheri West · 1.6 km
+
+Eliperi Fashion (India) Pvt. Ltd.
+
+Andheri West · 2.2 km
+
+Tirumala Shopping Centre
+
+Andheri West · 2.2 km
+
+Pernia's Pop-Up Studio, Juhu
+
+Juhu · 2.2 km
+
+---
+Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

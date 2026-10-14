@@ -1,0 +1,67 @@
+---
+title: "Pravi Collection — Clothing store in Kalbadevi | Bombay Bride"
+url: https://bombay-bride.com/stores/pravi-collection
+---
+
+> Pravi Collection, a clothing store in Kalbadevi, Mumbai for wedding shopping. Rated 4.6/5 from 16 ratings. Address, phone, hours and directions.
+
+Skip to content
+
+← All stores
+
+fashion
+
+# Pravi Collection
+
+Kalbadevi · Clothing store
+
+★ 4.6 (16 public ratings)
+
+## Details
+
+Address
+
+silk saree, Laxmi Chawl, Kumbharwada Rd
+
+Phone
+
+096881 91527
+
+Hours (as listed)
+
+Open · Closes 10:30 pm
+
+Category
+
+Clothing store
+
+## Shopping relevance
+
+Pravi Collection is tagged for fashion, based in Kalbadevi (South Mumbai). It sits within the [Mulji Jetha & Kalbadevi](https://bombay-bride.com/markets/mulji-jetha-kalbadevi) shopping quarter, rated 3.9/5 on the Buyer Score. It carries a 4.6/5 public rating from 16 reviews.
+
+## Evidence & sourcing
+
+Name, address, phone, category, and the public rating (4.6 / 5 from 16 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
+
+[Open in Google Maps](https://www.google.com/maps/dir/?api=1&destination=18.960782,72.828155) [View on map](https://bombay-bride.com/map?store=pravi-collection)
+
+##### Nearby stores
+
+Lp designer studio
+
+Mumbai · 0.4 km
+
+Stylein Studio
+
+Kalbadevi · 0.7 km
+
+Tribhovandas Bhimji Zaveri (TBZ) - The Original
+
+Kalbadevi · 0.7 km
+
+Waman Hari Pethe Jewellers, Girgaon
+
+Girgaon · 0.7 km
+
+---
+Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml
