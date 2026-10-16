@@ -281,13 +281,19 @@ const FOOTER = `<footer>
   </div>
 </footer>`;
 
-const SCRIPTS = `<script src="/data/areas.js"></script>
-<script src="/data/categories.js"></script>
-<script src="/data/stores.js"></script>
-<script src="/data/blog.js"></script>
-<script src="/data/markets.js"></script>
-<script src="/js/app.js"></script>
-<script src="/js/router.js"></script>`;
+// /data and /js are served with a 1-year immutable Cache-Control, so every script URL must carry a
+// content hash or returning visitors keep rendering stale data (e.g. a blog list missing new posts).
+const SCRIPT_FILES = ['data/areas.js', 'data/categories.js', 'data/stores.js', 'data/blog.js', 'data/markets.js', 'js/app.js', 'js/router.js'];
+const fileHash = (rel) => crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, rel))).digest('hex').slice(0, 10);
+const SCRIPTS = SCRIPT_FILES.map((f) => `<script src="/${f}?v=${fileHash(f)}"></script>`).join('\n');
+
+// index.html is hand-written, so keep its script tags in sync with the same hashes.
+{
+  const idx = path.join(ROOT, 'index.html');
+  let html = fs.readFileSync(idx, 'utf8');
+  for (const f of SCRIPT_FILES) html = html.replace(new RegExp(`<script src="/${f.replace('.', '\\.')}(\\?v=[0-9a-f]+)?"></script>`), `<script src="/${f}?v=${fileHash(f)}"></script>`);
+  fs.writeFileSync(idx, html);
+}
 
 function breadcrumbLd(items) {
   return {
