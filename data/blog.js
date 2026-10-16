@@ -378,5 +378,54 @@ const BLOG_POSTS = [
     `,
     related: ['renting-vs-buying-wedding-outfits-mumbai', 'mulji-jetha-kalbadevi-bridal-saree-fabric-guide', 'when-to-shop-mumbai-wedding-season-guide'],
 },
+  {
+    slug: 'designer-bridal-studios-bandra-kala-ghoda-mumbai',
+    title: 'Designer Bridal Studios in Bandra and Kala Ghoda',
+    date: '2026-10-16',
+    excerpt: "Sixteen designer and bridal studios in Bandra and Kala Ghoda/Fort from our directory, with public ratings, closing times and what to confirm before you book a trial.",
+    tags: ['Designer', 'Bandra', 'Kala Ghoda'],
+    faq: [
+      { q: 'Where are the designer bridal studios in Mumbai?', a: "Two clusters dominate our directory: Bandra (Hill Road, Linking Road, Turner Road) and Kala Ghoda/Fort (Ador House, Forbes Street, Military Square Lane). Between them they account for 16 of our listings, including Sabyasachi, Gaurav Gupta, Aashni + Co, Pernia's Pop-Up Studio and Manish Malhotra." },
+      { q: 'Which designer studio in Bandra or Kala Ghoda has the highest public rating?', a: "Among listings with a rating, Shobhna Designer Wear (Bandra) shows 4.9 from 267 reviews and Pernia's Pop-Up Studio (Fort) shows 4.8 from 2,200 reviews. These are public Google ratings as captured in our directory, not our own scores, and they can change." },
+      { q: 'Do I need an appointment at a Mumbai designer studio?', a: "Our directory records opening hours only, not appointment policies, so call ahead. Designer flagships in Kala Ghoda and Bandra are the kind of shops where a fitting slot is worth securing before you travel." },
+    ],
+    body: `
+      <p>Our directory lists 16 designer and bridal studios across two neighbourhoods: Bandra on the western line and Kala Ghoda/Fort in the south. Ratings below are public Google ratings as captured in the directory, closing times are the listing note and may be out of date, and we have not verified prices, so confirm hours and book a slot before you go.</p>
+      <p><em>Last updated 16 October 2026.</em></p>
+      <h2>Kala Ghoda and Fort</h2>
+      <p>The Fort listings cluster around Ador House, Forbes Street and Military Square Lane, so a single afternoon can cover most of them on foot. Most close between 7pm and 8pm.</p>
+      <ul>
+        <li><a href="/stores/sabyasachi-kala-ghoda" data-link>Sabyasachi, Kala Ghoda</a>: Ador House, 6 K Dubash Marg. No public rating or hours are captured in our directory.</li>
+        <li><a href="/stores/aashni-co" data-link>Aashni + Co</a>: also at Ador House. Rated 4.3 from 224 reviews; one reviewer calls it &ldquo;the best luxury fashion boutique for designer Indian wear.&rdquo; Closes 7pm per the listing.</li>
+        <li><a href="/stores/gaurav-gupta-couture-mumbai-kala-ghoda" data-link>Gaurav Gupta Couture</a>: rated 4.7 from 87 reviews; closes 7pm per the listing.</li>
+        <li><a href="/stores/pernia-s-pop-up-studio-fort-mumbai" data-link>Pernia's Pop-Up Studio, Fort</a>: rated 4.8 from 2,200 reviews, the most-reviewed listing in this guide; closes 9pm per the listing.</li>
+        <li><a href="/stores/bombaim" data-link>Bombaim</a> (4.7, 46 reviews), <a href="/stores/le-mill" data-link>Le Mill</a> (4.5, 69), <a href="/stores/aisha-rao-kala-ghoda-mumbai" data-link>Aisha Rao</a> (4.5, 25) and <a href="/stores/kunal-rawal" data-link>Kunal Rawal</a> (4.3, 21) round out the cluster.</li>
+      </ul>
+      <h2>Bandra</h2>
+      <p>Bandra's listings are more spread out, across Hill Road, Linking Road and Turner Road, and several stay open until 8:30pm or 9pm, which helps if you are fitting a trial around work.</p>
+      <ul>
+        <li><a href="/stores/manish-malhotra-flagship-bridal-store" data-link>Manish Malhotra flagship</a>: rated 4.0 from 172 reviews; closes 7pm per the listing.</li>
+        <li><a href="/stores/shobhna-designer-wear-womens-anarkali-gowns-salwar-kameez-we" data-link>Shobhna Designer Wear</a> (Hill Road): 4.9 from 267 reviews, the highest rating of any listing here with more than 100 reviews.</li>
+        <li><a href="/stores/aza-fashions-bandra-mumbai" data-link>Aza Fashions, Bandra</a> (Turner Road): 4.5 from 1,500 reviews; closes 8pm per the listing.</li>
+        <li><a href="/stores/tausha-design-s" data-link>Tausha design's</a> (4.6, 81 reviews), <a href="/stores/7aatrang" data-link>7aatrang</a> (4.5, 33; one reviewer says the collection is &ldquo;very nice but its expensive&rdquo;) and <a href="/stores/mehr-by-pretty" data-link>Mehr by Pretty</a> (4.4, 14).</li>
+        <li><a href="/stores/lasa-wedding-gown" data-link>Lasa Wedding Gown</a> (4.6, 351 reviews) is the white-gown option; see our <a href="/blog/christian-wedding-gowns-mumbai-where-to-shop" data-link>Christian wedding gowns guide</a>.</li>
+        <li>For alterations, <a href="/stores/nikhaar-creations" data-link>Nikhaar Creations</a> is listed as a tailor, rated 4.7 from 218 reviews.</li>
+      </ul>
+      <h2>How to use this list</h2>
+      <ul>
+        <li>Treat ratings with few reviews (under about 30) as weak signals.</li>
+        <li>Call before travelling: the directory holds hours, not appointment policies or prices.</li>
+        <li>Pair Kala Ghoda with a Zaveri Bazaar or Colaba trip; see the <a href="/blog/six-market-mumbai-wedding-shopping-checklist" data-link>six-market checklist</a> and the <a href="/blog/mumbai-wedding-shopping-budget-splits" data-link>budget split guide</a>.</li>
+      </ul>
+      <h2>Frequently asked questions</h2>
+      <h3>Where are the designer bridal studios in Mumbai?</h3>
+      <p>Two clusters dominate our directory: Bandra (Hill Road, Linking Road, Turner Road) and Kala Ghoda/Fort (Ador House, Forbes Street, Military Square Lane). Between them they account for 16 of our listings.</p>
+      <h3>Which designer studio in Bandra or Kala Ghoda has the highest public rating?</h3>
+      <p>Among listings with a rating, Shobhna Designer Wear (Bandra) shows 4.9 from 267 reviews and Pernia's Pop-Up Studio (Fort) shows 4.8 from 2,200 reviews. These are public Google ratings as captured in our directory, not our own scores.</p>
+      <h3>Do I need an appointment at a Mumbai designer studio?</h3>
+      <p>Our directory records opening hours only, not appointment policies, so call ahead and secure a fitting slot before you travel.</p>
+    `,
+    related: ['saree-or-lehenga-where-to-shop-mumbai', 'renting-vs-buying-wedding-outfits-mumbai', 'christian-wedding-gowns-mumbai-where-to-shop'],
+  },
 ];
 

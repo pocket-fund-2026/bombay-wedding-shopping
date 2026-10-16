@@ -25,3 +25,6 @@ would be publicly readable at bombay-bride.com. Dot-folders are not served.
 
 Note: keyword targets per post are not recorded here yet; the topics above are the post tags. New entries
 record a post's primary and secondary keywords when the post source provides them.
+
+## 2026-10-12 — New post
+- `/blog/mulji-jetha-kalbadevi-bridal-saree-fabric-guide`: Mulji Jetha & Kalbadevi saree/fabric guide. Primary: Kalbadevi bridal saree shopping Mumbai; secondary: Mulji Jetha cloth market, wholesale fabric Mumbai.
