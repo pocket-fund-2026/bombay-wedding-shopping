@@ -1,5 +1,5 @@
 ---
-title: "Bombay Bride Wedding Guide — Bombay (Mumbai) Wedding Shopping, Mapped"
+title: "Bombay Bride — Mumbai Wedding Shopping, Mapped"
 url: https://bombay-bride.com/
 ---
 
