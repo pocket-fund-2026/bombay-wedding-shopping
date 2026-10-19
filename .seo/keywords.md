@@ -7,6 +7,14 @@ Posts published from the SEO dashboard add an entry here automatically (a follow
 This file lives in `.seo/` on purpose: the site is served straight from the repo root, so a normal folder
 would be publicly readable at bombay-bride.com. Dot-folders are not served.
 
+## 2026-10-19 — 1 new blog post published
+
+Published from the SEO dashboard: imported from a Google Doc where applicable, optimized for SEO and GEO with the Claude SEO skills, and approved by the site owner before it went live.
+
+- `/blog/best-reviewed-bridal-stores-mumbai-public-ratings`: Best-Reviewed Bridal Stores in Mumbai: 10 Shops With 4.7+ Public Ratings. Primary: "Bridal Stores"; secondary: Directory, Planning
+
+Verification note: claims and figures are as written in the source document; anything the optimizer could not verify was flagged for the owner at approval.
+
 ## 2026-09-29 — Log started; blog inventory at this date
 
 11 blog posts are live, each at `/blog/<slug>` (source: `data/blog.js`):
