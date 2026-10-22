@@ -477,5 +477,59 @@ const BLOG_POSTS = [
     `,
     related: ["designer-bridal-studios-bandra-kala-ghoda-mumbai","renting-vs-buying-wedding-outfits-mumbai","saree-or-lehenga-where-to-shop-mumbai"],
   },
+  {
+    slug: 'santacruz-sv-road-natraj-market-wedding-shopping-mumbai',
+    title: 'Wedding Shopping on Santacruz\'s SV Road and Natraj Market',
+    date: '2026-10-22',
+    excerpt: "Fourteen bridal and designer stores along Swami Vivekanand Road in Santacruz and Vile Parle, plus Natraj Market, with public ratings, closing times and how to plan one evening there.",
+    tags: ['Bridal', 'Santacruz', 'Indian wear'],
+    faq: [
+      { q: 'Where is the best place for wedding shopping in Santacruz, Mumbai?', a: "Swami Vivekanand (SV) Road is the spine: our directory lists Bmby Wear, Feathership Design Couture, Roopkala Heritage, RISA by Rinkesh and Sanchi, Ayra Bridal Couture, KALKI and ARHA on or beside it, with Natraj Market for lower-priced lehengas. Pernia's Pop-up Studio is a short distance away on Linking Road." },
+      { q: 'Which Santacruz bridal shop has the highest public rating?', a: "Among listings with at least 100 public ratings, Feathership Design Couture shows 4.9 from 334 ratings, and Bmby Wear, Styleyug and Pernia's Pop-up Studio show 4.8. These are public Google ratings as captured in our directory, not our own scores, and they change." },
+      { q: 'How late are Santacruz wedding stores open?', a: "Per the listing notes, most close between 8pm and 9:30pm, and Natraj Market is listed as open 24 hours. Hours may be out of date, so call before travelling." },
+      { q: 'Is Santacruz cheaper than Bandra or Kala Ghoda for bridal wear?', a: "Our directory does not record prices. One reviewer says lehengas at Natraj Market start from Rs 1,500 and another calls Roopkala Heritage affordable for wedding outfits, but treat those as individual opinions and confirm prices in store." },
+    ],
+    body: `
+      <p>Santacruz is where a lot of Mumbai's suburban wedding shopping happens: our directory lists 13 stores here and one more in neighbouring Vile Parle, most of them on or just off Swami Vivekanand (SV) Road. Ratings are public Google ratings as captured in the directory, closing times are the listing note and may be out of date, and we have not verified prices or stock.</p>
+      <p><em>Last updated 22 October 2026.</em></p>
+      <h2>Bridal wear on SV Road</h2>
+      <p>The stores below are the ones our directory tags as bridal shops. Most are on upper floors, so look for the building name rather than a street-level sign.</p>
+      <ul>
+        <li><a href="/stores/bmby-wear" data-link>Bmby Wear</a> (Prabhu Plaza): 4.8 from 2,500 ratings, the most-rated bridal shop here; closes 9pm. One reviewer says the service made wedding shopping &ldquo;quick, smooth, and stress-free.&rdquo;</li>
+        <li><a href="/stores/feathership-design-couture-best-bridal-store-in-santacruz-mu" data-link>Feathership Design Couture</a> (Le Magasin): 4.9 from 334 ratings, the highest rating of any bridal shop in this guide with more than 100 ratings; closes 8pm.</li>
+        <li><a href="/stores/roopkala-heritage" data-link>Roopkala Heritage</a>: 4.3 from 2,200 ratings; a reviewer recommends it for &ldquo;affordable wedding outfits.&rdquo; Closes 8pm.</li>
+        <li><a href="/stores/fashion-designer-studio-x-risa-by-rinkesh-and-sanchi" data-link>RISA by Rinkesh and Sanchi</a> (Kothari Milestone): 4.6 from 588 ratings; a reviewer mentions &ldquo;timely delivery.&rdquo; Closes 9pm.</li>
+        <li><a href="/stores/ayra-bridal-couture" data-link>Ayra Bridal Couture</a> (4.6, 357 ratings; closes 8:30pm) and <a href="/stores/styleyug-bridal-wear-lehengas-sarees-salwar-suits-and-gowns" data-link>Styleyug</a> (4.8, 262 ratings; closes 9:30pm, the latest of the group).</li>
+        <li><a href="/stores/shan-wedding-designer-clothes" data-link>Shan Wedding &amp; Designer Clothes</a> is on CST Road rather than SV Road: 4.3 from 711 ratings; closes 8pm.</li>
+      </ul>
+      <h2>Designer labels</h2>
+      <ul>
+        <li><a href="/stores/kalki-flagship-store-santacruz" data-link>KALKI Flagship Store</a>: 4.5 from 6,200 ratings, the most-rated listing in the area apart from Natraj Market; closes 9pm.</li>
+        <li><a href="/stores/arha-world-designer-studio" data-link>ARHA world</a>: 4.7 from 158 ratings; closes 7:30pm, the earliest of the group.</li>
+        <li><a href="/stores/pernia-s-pop-up-studio-linking-road-santacruz-west" data-link>Pernia's Pop-up Studio, Linking Road</a>: 4.8 from 1,600 ratings; closes 9pm. For the other designer studios, see our <a href="/blog/designer-bridal-studios-bandra-kala-ghoda-mumbai" data-link>Bandra and Kala Ghoda guide</a>.</li>
+        <li><a href="/stores/seasons" data-link>Seasons</a> is listed as a women's clothing store rather than a bridal shop: 4.1 from 4,100 ratings.</li>
+      </ul>
+      <h2>Natraj Market and Vivaaha</h2>
+      <p><a href="/stores/natraj-market" data-link>Natraj Market</a> is listed as open 24 hours and has 4.2 from 8,700 ratings, the most of any listing in this guide. One reviewer says lehengas there &ldquo;start from rs 1500.&rdquo; Inside the market, <a href="/stores/vivaaha" data-link>Vivaaha</a> (shop 30, first floor) is rated 4.2 from 562 ratings and closes at 9pm. Treat the quoted price as one person's experience, not a rate card.</p>
+      <h2>Just over the border in Vile Parle</h2>
+      <p><a href="/stores/asbaab-by-madiha-farooq" data-link>Asbaab by Madiha Farooq</a> is rated 4.8 from 1,900 ratings and closes at 8:30pm. A reviewer calls it a &ldquo;perfect place for wedding shopping.&rdquo; It sits on Pandit Jawaharlal Nehru Road, so plan it as a separate stop.</p>
+      <h2>How to plan one evening</h2>
+      <ul>
+        <li>Start the stores with the earliest closing times (ARHA at 7:30pm, Feathership and Roopkala at 8pm) and finish with Styleyug (9:30pm) or Natraj Market.</li>
+        <li>Treat ratings under about 30 reviews as weak signals; the stores above all have more than 100.</li>
+        <li>The directory holds hours, not appointment policies or prices, so call ahead for a bridal trial slot.</li>
+        <li>If you are comparing against the old bazaars, read the <a href="/blog/six-market-mumbai-wedding-shopping-checklist" data-link>six-market checklist</a> and the <a href="/blog/mumbai-wedding-shopping-budget-splits" data-link>budget split guide</a>, and browse every listing on the <a href="/map" data-link>map</a>.</li>
+      </ul>
+      <h2>Frequently asked questions</h2>
+      <h3>Where is the best place for wedding shopping in Santacruz, Mumbai?</h3>
+      <p>Swami Vivekanand (SV) Road is the spine: our directory lists Bmby Wear, Feathership Design Couture, Roopkala Heritage, RISA by Rinkesh and Sanchi, Ayra Bridal Couture, KALKI and ARHA on or beside it, with Natraj Market for lower-priced lehengas. Pernia's Pop-up Studio is a short distance away on Linking Road.</p>
+      <h3>Which Santacruz bridal shop has the highest public rating?</h3>
+      <p>Among listings with at least 100 public ratings, Feathership Design Couture shows 4.9 from 334 ratings, and Bmby Wear, Styleyug and Pernia's Pop-up Studio show 4.8. These are public Google ratings as captured in our directory, not our own scores.</p>
+      <h3>How late are Santacruz wedding stores open?</h3>
+      <p>Per the listing notes, most close between 8pm and 9:30pm, and Natraj Market is listed as open 24 hours. Hours may be out of date, so call before travelling.</p>
+      <h3>Is Santacruz cheaper than Bandra or Kala Ghoda for bridal wear?</h3>
+      <p>Our directory does not record prices. One reviewer says lehengas at Natraj Market start from Rs 1,500 and another calls Roopkala Heritage affordable for wedding outfits, but treat those as individual opinions and confirm prices in store.</p>
+    `,
+    related: ['designer-bridal-studios-bandra-kala-ghoda-mumbai', 'saree-or-lehenga-where-to-shop-mumbai', 'mumbai-wedding-shopping-budget-splits'],
+  },
 ];
-

@@ -220,6 +220,14 @@ const GTAG_SNIPPET = `<!-- Google tag (gtag.js) -->
   gtag('js', new Date());
 
   gtag('config', 'G-RN0KYGG4V5');
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var h = a.getAttribute('href');
+    if (h.indexOf('tel:') === 0) gtag('event', 'call_store', { page: location.pathname });
+    else if (h.indexOf('google.com/maps') > -1) gtag('event', 'get_directions', { page: location.pathname });
+    else if (/^https?:/.test(h) && a.hostname !== location.hostname) gtag('event', 'outbound_click', { link_domain: a.hostname, page: location.pathname });
+  });
 </script>`;
 // Matches the header wordmark's arch/mandap mark (see .wordmark-icon in index.html) --
 // the favicon used to be an unrelated heart glyph, a silent brand mismatch between the
