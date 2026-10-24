@@ -288,7 +288,7 @@ Pages.storeDetail = function (slug, query) {
   if (!s) { setPageMeta('Store Not Found', null); renderCrumbs(null); root.innerHTML = `<div class="wrap" style="padding:80px 0"><p>Store not found. <a href="/stores" data-link>Back to directory</a></p></div>`; return; }
   setPageMeta(`${s.name} — ${s.sourceCategory} in ${s.area}, Mumbai`, `${s.name}, a ${s.sourceCategory.toLowerCase()} in ${s.area}, Mumbai for wedding shopping.${s.publicRating ? ` Rated ${s.publicRating}/5 from ${s.publicReviewCount} public ratings.` : ''} Address, phone, hours and directions.`);
   renderCrumbs([{ name: 'Home', url: '/' }, { name: 'Stores', url: '/stores' }, { name: s.name, url: `/stores/${s.slug}` }]);
-  const nearby = STORES.filter(x => x.id !== s.id).map(x => ({ x, d: haversine(s, x) })).sort((a, b) => a.d - b.d).slice(0, 4);
+  const nearby = STORES.filter(x => x.id !== s.id).map(x => ({ x, d: haversine(s, x) })).sort((a, b) => a.d - b.d).slice(0, 6);
   const areaMatches = MARKETS.filter(m => m.areaKeys.includes(s.area));
   const market = areaMatches.find(m => m.categoryKeys && m.categoryKeys.some(c => (s.categories || []).includes(c) || (s.tags || []).includes(c))) || areaMatches[0];
   root.innerHTML = `
@@ -330,7 +330,7 @@ Pages.storeDetail = function (slug, query) {
             ${nearby.map(({ x, d }) => `
               <a class="nearby-row" href="/stores/${x.slug}" data-link>
                 <div class="dir-row-name" style="font-size:1rem;">${x.name}</div>
-                <div class="dir-row-meta">${x.area} · ${d.toFixed(1)} km</div>
+                <div class="dir-row-meta">${x.area} · ${x.sourceCategory} · ${d.toFixed(1)} km from ${s.name}${x.publicRating ? ` · ★ ${x.publicRating.toFixed(1)} (${x.publicReviewCount} public ratings)` : ''}</div>
               </a>`).join('')}
           </div>
         </div>

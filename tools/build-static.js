@@ -371,7 +371,7 @@ function findMarketForStore(s) {
 
 /* ---------- templates (mirrors js/app.js so pre-render == client render) ---------- */
 function storeDetailHtml(s) {
-  const nearby = STORES.filter(x => x.id !== s.id).map(x => ({ x, d: haversine(s, x) })).sort((a, b) => a.d - b.d).slice(0, 4);
+  const nearby = STORES.filter(x => x.id !== s.id).map(x => ({ x, d: haversine(s, x) })).sort((a, b) => a.d - b.d).slice(0, 6);
   const market = findMarketForStore(s);
   return `
     <div class="store-page">
@@ -398,7 +398,7 @@ function storeDetailHtml(s) {
             <p class="store-desc">Name, address, phone, category, and the public rating (${s.publicRating ?? '—'} / 5 from ${s.publicReviewCount ?? 0} ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are ${s.geocodeConfidence === 'road-level' ? 'geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate' : "placed at the general area center because the address text didn't resolve to a specific street match — treat the pin as approximate only"}. No curated/editorial score is attached to individual stores in this dataset — see the site's own <a href="/#method" data-link>Buyer Score</a> for how we rate the six shopping quarters editorially.</p>
             <div class="mx-links" style="margin-top:20px;">
               <a href="https://www.google.com/maps/dir/?api=1&destination=${s.lat},${s.lng}" target="_blank" rel="noopener">Open in Google Maps</a>
-              <a href="/map?store=${s.id}" data-link>View on map</a>
+              <a href="/map?store=${s.id}" rel="nofollow" data-link>View on map</a>
             </div>
           </div>
           <div class="store-nearby">
@@ -406,7 +406,7 @@ function storeDetailHtml(s) {
             ${nearby.map(({ x, d }) => `
               <a class="nearby-row" href="/stores/${x.slug}" data-link>
                 <div class="dir-row-name" style="font-size:1rem;">${esc(x.name)}</div>
-                <div class="dir-row-meta">${esc(x.area)} · ${d.toFixed(1)} km</div>
+                <div class="dir-row-meta">${esc(x.area)} · ${esc(x.sourceCategory)} · ${d.toFixed(1)} km from ${esc(s.name)}${x.publicRating ? ` · ★ ${x.publicRating.toFixed(1)} (${x.publicReviewCount} public ratings)` : ''}</div>
               </a>`).join('')}
           </div>
         </div>
@@ -728,7 +728,7 @@ for (const post of BLOG_POSTS) {
     description: `Interactive map of ${STORES.length} real Mumbai wedding-shopping stores. Pan the city, filter by category, and get directions to bridal, jewellery and designer stores.`,
     canonical,
     extraLd: [breadcrumbLd(crumbItems)],
-    bodyHtml: noscript,
+    bodyHtml: `<div class="sr-only">${noscript.replace(/^<noscript>|<\/noscript>$/g, '')}</div>`,
     crumbs: crumbItems,
   }));
   sitemapUrls.push({ loc: canonical, priority: '0.8', changefreq: 'weekly' });
