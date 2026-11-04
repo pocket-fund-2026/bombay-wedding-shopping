@@ -49,19 +49,27 @@ Name, address, phone, category, and the public rating (4.8 / 5 from 141 ratings)
 
 Kewalram Ghanshamdas Popley Jewellers
 
-Kalbadevi · 0.5 km
+Kalbadevi · Jewellery Store · 0.5 km from Zarkash bridals · ★ 4.1 (23 public ratings)
 
 The Wedding Knot
 
-Kalbadevi · 0.6 km
+Kalbadevi · Fashion designer · 0.6 km from Zarkash bridals · ★ 4.1 (51 public ratings)
 
 Ayesha Designer Studio
 
-Kalbadevi · 0.6 km
+Kalbadevi · Women's clothing store · 0.6 km from Zarkash bridals · ★ 4.8 (221 public ratings)
 
 Ghazali bridals
 
-Kalbadevi · 0.6 km
+Kalbadevi · Bridal shop · 0.6 km from Zarkash bridals · ★ 4.3 (43 public ratings)
+
+Ziaaz Designs
+
+Kalbadevi · Women's clothing store · 0.6 km from Zarkash bridals · ★ 3.0 (77 public ratings)
+
+Khan`s Collection
+
+Kalbadevi · Bridal shop · 0.6 km from Zarkash bridals · ★ 4.3 (60 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -49,19 +49,27 @@ Name, address, phone, category, and the public rating (4.1 / 5 from 23 ratings) 
 
 Ghazali bridals
 
-Kalbadevi · 0.1 km
+Kalbadevi · Bridal shop · 0.1 km from Kewalram Ghanshamdas Popley Jewellers · ★ 4.3 (43 public ratings)
 
 The Wedding Knot
 
-Kalbadevi · 0.1 km
+Kalbadevi · Fashion designer · 0.1 km from Kewalram Ghanshamdas Popley Jewellers · ★ 4.1 (51 public ratings)
 
 Khan`s Collection
 
-Kalbadevi · 0.1 km
+Kalbadevi · Bridal shop · 0.1 km from Kewalram Ghanshamdas Popley Jewellers · ★ 4.3 (60 public ratings)
 
 Ayesha Designer Studio
 
-Kalbadevi · 0.1 km
+Kalbadevi · Women's clothing store · 0.1 km from Kewalram Ghanshamdas Popley Jewellers · ★ 4.8 (221 public ratings)
+
+Sony Bridals
+
+Kalbadevi · Bridal shop · 0.2 km from Kewalram Ghanshamdas Popley Jewellers · ★ 4.9 (1100 public ratings)
+
+Ziaaz Designs
+
+Kalbadevi · Women's clothing store · 0.2 km from Kewalram Ghanshamdas Popley Jewellers · ★ 3.0 (77 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

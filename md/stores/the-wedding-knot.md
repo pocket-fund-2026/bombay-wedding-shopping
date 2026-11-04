@@ -49,19 +49,27 @@ Name, address, phone, category, and the public rating (4.1 / 5 from 51 ratings) 
 
 Ghazali bridals
 
-Kalbadevi · 0.0 km
+Kalbadevi · Bridal shop · 0.0 km from The Wedding Knot · ★ 4.3 (43 public ratings)
 
 Ayesha Designer Studio
 
-Kalbadevi · 0.0 km
+Kalbadevi · Women's clothing store · 0.0 km from The Wedding Knot · ★ 4.8 (221 public ratings)
 
 Khan`s Collection
 
-Kalbadevi · 0.1 km
+Kalbadevi · Bridal shop · 0.1 km from The Wedding Knot · ★ 4.3 (60 public ratings)
 
 Ziaaz Designs
 
-Kalbadevi · 0.1 km
+Kalbadevi · Women's clothing store · 0.1 km from The Wedding Knot · ★ 3.0 (77 public ratings)
+
+Sony Bridals
+
+Kalbadevi · Bridal shop · 0.1 km from The Wedding Knot · ★ 4.9 (1100 public ratings)
+
+Kewalram Ghanshamdas Popley Jewellers
+
+Kalbadevi · Jewellery Store · 0.1 km from The Wedding Knot · ★ 4.1 (23 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

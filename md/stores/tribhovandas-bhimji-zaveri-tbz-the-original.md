@@ -49,19 +49,27 @@ Name, address, phone, category, and the public rating (— / 5 from 0 ratings) w
 
 Stylein Studio
 
-Kalbadevi · 0.3 km
+Kalbadevi · Men's clothing store · 0.3 km from Tribhovandas Bhimji Zaveri (TBZ) - The Original · ★ 4.5 (354 public ratings)
 
 Sony Bridals
 
-Kalbadevi · 0.5 km
+Kalbadevi · Bridal shop · 0.5 km from Tribhovandas Bhimji Zaveri (TBZ) - The Original · ★ 4.9 (1100 public ratings)
 
 Khan`s Collection
 
-Kalbadevi · 0.5 km
+Kalbadevi · Bridal shop · 0.5 km from Tribhovandas Bhimji Zaveri (TBZ) - The Original · ★ 4.3 (60 public ratings)
 
 Ziaaz Designs
 
-Kalbadevi · 0.5 km
+Kalbadevi · Women's clothing store · 0.5 km from Tribhovandas Bhimji Zaveri (TBZ) - The Original · ★ 3.0 (77 public ratings)
+
+Ghazali bridals
+
+Kalbadevi · Bridal shop · 0.6 km from Tribhovandas Bhimji Zaveri (TBZ) - The Original · ★ 4.3 (43 public ratings)
+
+Ayesha Designer Studio
+
+Kalbadevi · Women's clothing store · 0.6 km from Tribhovandas Bhimji Zaveri (TBZ) - The Original · ★ 4.8 (221 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

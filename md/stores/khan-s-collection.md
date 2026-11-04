@@ -49,19 +49,27 @@ Name, address, phone, category, and the public rating (4.3 / 5 from 60 ratings) 
 
 Sony Bridals
 
-Kalbadevi · 0.0 km
+Kalbadevi · Bridal shop · 0.0 km from Khan`s Collection · ★ 4.9 (1100 public ratings)
 
 Ghazali bridals
 
-Kalbadevi · 0.0 km
+Kalbadevi · Bridal shop · 0.0 km from Khan`s Collection · ★ 4.3 (43 public ratings)
 
 Ziaaz Designs
 
-Kalbadevi · 0.1 km
+Kalbadevi · Women's clothing store · 0.1 km from Khan`s Collection · ★ 3.0 (77 public ratings)
 
 The Wedding Knot
 
-Kalbadevi · 0.1 km
+Kalbadevi · Fashion designer · 0.1 km from Khan`s Collection · ★ 4.1 (51 public ratings)
+
+Ayesha Designer Studio
+
+Kalbadevi · Women's clothing store · 0.1 km from Khan`s Collection · ★ 4.8 (221 public ratings)
+
+Kewalram Ghanshamdas Popley Jewellers
+
+Kalbadevi · Jewellery Store · 0.1 km from Khan`s Collection · ★ 4.1 (23 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

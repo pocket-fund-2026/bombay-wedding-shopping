@@ -43,6 +43,10 @@ Aari's listing on Bombay Bride covers indian-wear, wedding, bridal, out of Dadar
 
 "Amazing collection, especially for wedding wear."
 
+##### Ranked guides featuring this store
+
+[Best Bridal Shops in Dadar & Matunga, Mumbai](https://bombay-bride.com/guides/bridal-shops-dadar)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.6 / 5 from 8600 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
@@ -53,19 +57,27 @@ Name, address, phone, category, and the public rating (4.6 / 5 from 8600 ratings
 
 Kulswamini Paithani
 
-Dadar-Matunga · 0.0 km
+Dadar-Matunga · Women's clothing store · 0.0 km from Aari · ★ 4.9 (111 public ratings)
 
 Chamee and Palak
 
-Dadar-Matunga · 0.0 km
+Dadar-Matunga · Designer Clothing Store · 0.0 km from Aari · ★ 4.6 (647 public ratings)
 
 Retail Mills Cloth Stores
 
-Dadar-Matunga · 0.1 km
+Dadar-Matunga · Women's clothing store · 0.1 km from Aari · ★ 4.2 (791 public ratings)
 
 MANPASAND BRIDAL
 
-Dadar-Matunga · 0.1 km
+Dadar-Matunga · Bridal shop · 0.1 km from Aari · ★ 4.7 (640 public ratings)
+
+SDS SATYAM DESIGNER STUDIO
+
+Dadar-Matunga · Designer Clothing Store · 0.1 km from Aari · ★ 4.7 (96 public ratings)
+
+DMODE
+
+Mahim · Men's clothing store · 0.7 km from Aari · ★ 5.0 (20 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

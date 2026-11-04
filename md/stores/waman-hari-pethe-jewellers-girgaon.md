@@ -49,19 +49,27 @@ Name, address, phone, category, and the public rating (— / 5 from 0 ratings) w
 
 Lp designer studio
 
-Mumbai · 0.3 km
+Mumbai · Clothing store · 0.3 km from Waman Hari Pethe Jewellers, Girgaon · ★ 4.9 (120 public ratings)
 
 Pravi Collection
 
-Kalbadevi · 0.7 km
+Kalbadevi · Clothing store · 0.7 km from Waman Hari Pethe Jewellers, Girgaon · ★ 4.6 (16 public ratings)
 
 Tribhovandas Bhimji Zaveri (TBZ) - The Original
 
-Kalbadevi · 1.4 km
+Kalbadevi · Jewellery Store · 1.4 km from Waman Hari Pethe Jewellers, Girgaon
 
 Stylein Studio
 
-Kalbadevi · 1.4 km
+Kalbadevi · Men's clothing store · 1.4 km from Waman Hari Pethe Jewellers, Girgaon · ★ 4.5 (354 public ratings)
+
+Payal Singhal
+
+Malabar Hill · Designer Clothing Store · 1.7 km from Waman Hari Pethe Jewellers, Girgaon · ★ 4.3 (94 public ratings)
+
+Aza Fashions, Altamount Road, Mumbai.
+
+Malabar Hill · Designer Clothing Store · 1.7 km from Waman Hari Pethe Jewellers, Girgaon · ★ 4.6 (824 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

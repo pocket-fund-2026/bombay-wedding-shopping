@@ -53,19 +53,27 @@ Name, address, phone, category, and the public rating (4.3 / 5 from 429 ratings)
 
 Forever Pretty
 
-Mumbai · 0.1 km
+Mumbai · Women's clothing store · 0.1 km from Rajkumari by Richa Haware · ★ 4.9 (1200 public ratings)
 
 Label Bhavik
 
-Mumbai · 5.0 km
+Mumbai · Designer Clothing Store · 5.0 km from Rajkumari by Richa Haware · ★ 5.0 (26 public ratings)
 
 Nishly Fashion House
 
-Mumbai · 12.4 km
+Mumbai · Women's clothing store · 12.4 km from Rajkumari by Richa Haware · ★ 4.4 (323 public ratings)
 
 VaibhavLaxmi Designer Saree & Dresses
 
-Govandi · 14.3 km
+Govandi · Bridal shop · 14.3 km from Rajkumari by Richa Haware · ★ 5.0 (56 public ratings)
+
+Indian Art Ethnic Wear
+
+Mumbai · Men's clothing store · 14.5 km from Rajkumari by Richa Haware · ★ 5.0 (31 public ratings)
+
+Desi India
+
+Mumbai · Clothing store · 14.7 km from Rajkumari by Richa Haware · ★ 4.9 (23 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

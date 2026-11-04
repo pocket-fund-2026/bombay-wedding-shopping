@@ -49,19 +49,27 @@ Name, address, phone, category, and the public rating (4.4 / 5 from 46 ratings) 
 
 Mulmul - Mumbai Lower Parel
 
-Lower Parel · 0.0 km
+Lower Parel · Designer Clothing Store · 0.0 km from House of Masaba - Palladium Mall · ★ 4.7 (214 public ratings)
 
 Rareism, Senapati Bapat Marg
 
-Lower Parel · 0.0 km
+Lower Parel · Designer Clothing Store · 0.0 km from House of Masaba - Palladium Mall · ★ 4.7 (233 public ratings)
 
 Ritu Kumar
 
-Lower Parel · 0.1 km
+Lower Parel · Women's clothing store · 0.1 km from House of Masaba - Palladium Mall · ★ 3.5 (13 public ratings)
 
 Jaypore Store, HSP Mumbai
 
-Lower Parel · 0.1 km
+Lower Parel · Clothing store · 0.1 km from House of Masaba - Palladium Mall · ★ 4.3 (33 public ratings)
+
+Deepika Arora
+
+Lower Parel · Designer Clothing Store · 0.1 km from House of Masaba - Palladium Mall · ★ 4.5 (26 public ratings)
+
+MITESH LODHA
+
+Lower Parel · Designer Clothing Store · 0.1 km from House of Masaba - Palladium Mall · ★ 4.6 (44 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -43,6 +43,10 @@ NATRAJ MARKET is tagged for markets, lehenga, based in Santacruz (Western Mumbai
 
 "Good place for wedding shopping lehenga starts from rs 1500"
 
+##### Ranked guides featuring this store
+
+[Best Bridal Lehenga Shops in Mumbai](https://bombay-bride.com/guides/bridal-lehenga-shops-mumbai)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.2 / 5 from 8700 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
@@ -53,19 +57,27 @@ Name, address, phone, category, and the public rating (4.2 / 5 from 8700 ratings
 
 Shan Wedding & Designer Clothes
 
-Santacruz · 0.0 km
+Santacruz · Bridal shop · 0.0 km from NATRAJ MARKET · ★ 4.3 (711 public ratings)
 
 Pernia's Pop-up Studio, Linking Road, Santacruz West
 
-Santacruz · 0.0 km
+Santacruz · Bridal shop · 0.0 km from NATRAJ MARKET · ★ 4.8 (1600 public ratings)
 
 Seasons
 
-Santacruz · 0.1 km
+Santacruz · Women's clothing store · 0.1 km from NATRAJ MARKET · ★ 4.1 (4100 public ratings)
 
 Styleyug - Bridal Wear Lehengas, Sarees, Salwar Suits And Gowns Store In Santacruz
 
-Santacruz · 0.1 km
+Santacruz · Bridal shop · 0.1 km from NATRAJ MARKET · ★ 4.8 (262 public ratings)
+
+Feathership Design Couture: Best Bridal Store in Santacruz, Mumbai
+
+Santacruz · Bridal shop · 0.7 km from NATRAJ MARKET · ★ 4.9 (334 public ratings)
+
+Roopkala Heritage
+
+Santacruz · Bridal shop · 0.7 km from NATRAJ MARKET · ★ 4.3 (2200 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

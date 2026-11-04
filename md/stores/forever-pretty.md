@@ -49,19 +49,27 @@ Name, address, phone, category, and the public rating (4.9 / 5 from 1200 ratings
 
 Rajkumari by Richa Haware
 
-Mumbai · 0.1 km
+Mumbai · Bridal shop · 0.1 km from Forever Pretty · ★ 4.3 (429 public ratings)
 
 Label Bhavik
 
-Mumbai · 5.0 km
+Mumbai · Designer Clothing Store · 5.0 km from Forever Pretty · ★ 5.0 (26 public ratings)
 
 Nishly Fashion House
 
-Mumbai · 12.3 km
+Mumbai · Women's clothing store · 12.3 km from Forever Pretty · ★ 4.4 (323 public ratings)
 
 VaibhavLaxmi Designer Saree & Dresses
 
-Govandi · 14.2 km
+Govandi · Bridal shop · 14.2 km from Forever Pretty · ★ 5.0 (56 public ratings)
+
+Indian Art Ethnic Wear
+
+Mumbai · Men's clothing store · 14.5 km from Forever Pretty · ★ 5.0 (31 public ratings)
+
+Desi India
+
+Mumbai · Clothing store · 14.6 km from Forever Pretty · ★ 4.9 (23 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

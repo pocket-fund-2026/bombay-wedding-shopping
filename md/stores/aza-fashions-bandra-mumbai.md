@@ -49,19 +49,27 @@ Name, address, phone, category, and the public rating (4.5 / 5 from 1500 ratings
 
 Mehr by Pretty
 
-Bandra · 0.3 km
+Bandra · Bridal shop · 0.3 km from Aza Fashions, Bandra, Mumbai. · ★ 4.4 (14 public ratings)
 
 Shobhna Designer Wear - Womens Anarkali Gowns, Salwar Kameez, Wedding Wear, Gharara with kurta's, Casuals cottons n muslin
 
-Bandra · 0.4 km
+Bandra · Women's clothing store · 0.4 km from Aza Fashions, Bandra, Mumbai. · ★ 4.9 (267 public ratings)
 
 Lasa wedding gown
 
-Bandra · 0.5 km
+Bandra · Wedding store · 0.5 km from Aza Fashions, Bandra, Mumbai. · ★ 4.6 (351 public ratings)
 
 7aatrang
 
-Bandra · 0.6 km
+Bandra · Bridal shop · 0.6 km from Aza Fashions, Bandra, Mumbai. · ★ 4.5 (33 public ratings)
+
+Nikhaar Creations
+
+Bandra · Tailor · 0.8 km from Aza Fashions, Bandra, Mumbai. · ★ 4.7 (218 public ratings)
+
+Raj Gharana
+
+Khar · Bridal shop · 1.0 km from Aza Fashions, Bandra, Mumbai. · ★ 4.4 (870 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

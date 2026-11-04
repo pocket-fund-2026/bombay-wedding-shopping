@@ -37,6 +37,10 @@ Not every outfit has to be strictly rented or strictly bought-and-shelved. A wel
 
 See the full [Wedding category](https://bombay-bride.com/categories/wedding) directory for every listed rental and bridal-wear store, or the [map](https://bombay-bride.com/map) for directions to what's covered here.
 
+##### Shop the ranked lists
+
+[Best Bridal Lehenga Shops in Mumbai](https://bombay-bride.com/guides/bridal-lehenga-shops-mumbai)[Best Wedding Gown Shops in Mumbai](https://bombay-bride.com/guides/wedding-gown-shops-mumbai)
+
 ##### Related reading
 
 [A Groom's Guide to Sherwani Shopping in Mumbai Groom · Sherwani](https://bombay-bride.com/blog/groom-sherwani-shopping-guide-mumbai) [Dadar–Matunga: Mumbai's Quarter for Nauvari, Temple Jewellery and Designer Lehengas Dadar-Matunga · Maharashtrian · Designer](https://bombay-bride.com/blog/dadar-matunga-nauvari-temple-jewellery-designer-guide) [How to Split a Mumbai Wedding Shopping Budget Across the Six Quarters Planning · Budget](https://bombay-bride.com/blog/mumbai-wedding-shopping-budget-splits)

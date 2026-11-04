@@ -43,6 +43,10 @@ In Khar (Western Mumbai), Raj Gharana lists under indian-wear, wedding, bridal. 
 
 "Amazing collection, did all my wedding shopping from here."
 
+##### Ranked guides featuring this store
+
+[Best Bridal Shops in Bandra & Khar, Mumbai](https://bombay-bride.com/guides/bridal-shops-bandra)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.4 / 5 from 870 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
@@ -53,19 +57,27 @@ Name, address, phone, category, and the public rating (4.4 / 5 from 870 ratings)
 
 White Maison de Couture
 
-Mumbai · 0.7 km
+Mumbai · Bridal shop · 0.7 km from Raj Gharana · ★ 4.5 (60 public ratings)
 
 Nikhaar Creations
 
-Bandra · 0.9 km
+Bandra · Tailor · 0.9 km from Raj Gharana · ★ 4.7 (218 public ratings)
 
 Vivaaha
 
-Santacruz · 0.9 km
+Santacruz · Outlet mall · 0.9 km from Raj Gharana · ★ 4.2 (562 public ratings)
 
 Fashion Designer Studio x RISA BY RINKESH AND SANCHI
 
-Santacruz · 0.9 km
+Santacruz · Bridal shop · 0.9 km from Raj Gharana · ★ 4.6 (588 public ratings)
+
+Ayra Bridal Couture
+
+Santacruz · Bridal shop · 0.9 km from Raj Gharana · ★ 4.6 (357 public ratings)
+
+Roopkala Heritage
+
+Santacruz · Bridal shop · 0.9 km from Raj Gharana · ★ 4.3 (2200 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

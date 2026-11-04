@@ -43,6 +43,10 @@ Karleo's listing on Bombay Bride covers indian-wear, wedding, bridal, gown, out 
 
 "Karleo made my wedding gown experience absolutely magical!"
 
+##### Ranked guides featuring this store
+
+[Best Bridal Shops in Dadar & Matunga, Mumbai](https://bombay-bride.com/guides/bridal-shops-dadar)[Best Wedding Gown Shops in Mumbai](https://bombay-bride.com/guides/wedding-gown-shops-mumbai)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.3 / 5 from 127 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
@@ -53,19 +57,27 @@ Name, address, phone, category, and the public rating (4.3 / 5 from 127 ratings)
 
 Mogra Mumbai
 
-Dadar-Matunga · 0.1 km
+Dadar-Matunga · Clothing store · 0.1 km from Karleo · ★ 3.6 (58 public ratings)
 
 Simran
 
-Dadar-Matunga · 0.1 km
+Dadar-Matunga · Designer Clothing Store · 0.1 km from Karleo · ★ 4.6 (208 public ratings)
 
 Kulswamini Paithani
 
-Dadar-Matunga · 1.0 km
+Dadar-Matunga · Women's clothing store · 1.0 km from Karleo · ★ 4.9 (111 public ratings)
 
 Aari
 
-Dadar-Matunga · 1.0 km
+Dadar-Matunga · Bridal shop · 1.0 km from Karleo · ★ 4.6 (8600 public ratings)
+
+Retail Mills Cloth Stores
+
+Dadar-Matunga · Women's clothing store · 1.1 km from Karleo · ★ 4.2 (791 public ratings)
+
+Chamee and Palak
+
+Dadar-Matunga · Designer Clothing Store · 1.1 km from Karleo · ★ 4.6 (647 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

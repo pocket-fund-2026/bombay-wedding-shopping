@@ -49,19 +49,27 @@ Name, address, phone, category, and the public rating (4.3 / 5 from 94 ratings) 
 
 Aza Fashions, Altamount Road, Mumbai.
 
-Malabar Hill · 0.1 km
+Malabar Hill · Designer Clothing Store · 0.1 km from Payal Singhal · ★ 4.6 (824 public ratings)
 
 Benzer for Men
 
-Breach Candy · 0.6 km
+Breach Candy · Men's clothing store · 0.6 km from Payal Singhal · ★ 4.3 (1600 public ratings)
 
 Jajobaa
 
-Malabar Hill · 0.8 km
+Malabar Hill · Designer Clothing Store · 0.8 km from Payal Singhal · ★ 4.8 (138 public ratings)
 
 RIYAZ GANGJI LIBAS - Designer Clothes Shworoon in Mumbai
 
-Malabar Hill · 0.8 km
+Malabar Hill · Designer Clothing Store · 0.8 km from Payal Singhal · ★ 4.4 (126 public ratings)
+
+Fuel The Fashion Store
+
+Malabar Hill · Boutique · 0.9 km from Payal Singhal · ★ 4.4 (395 public ratings)
+
+Waman Hari Pethe Jewellers, Girgaon
+
+Girgaon · Jewellery Store · 1.7 km from Payal Singhal
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

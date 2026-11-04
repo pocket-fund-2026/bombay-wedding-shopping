@@ -49,19 +49,27 @@ Name, address, phone, category, and the public rating (3.5 / 5 from 13 ratings) 
 
 Deepika Arora
 
-Lower Parel · 0.0 km
+Lower Parel · Designer Clothing Store · 0.0 km from Ritu Kumar · ★ 4.5 (26 public ratings)
 
 Mulmul - Mumbai Lower Parel
 
-Lower Parel · 0.0 km
+Lower Parel · Designer Clothing Store · 0.0 km from Ritu Kumar · ★ 4.7 (214 public ratings)
 
 MITESH LODHA
 
-Lower Parel · 0.1 km
+Lower Parel · Designer Clothing Store · 0.1 km from Ritu Kumar · ★ 4.6 (44 public ratings)
 
 House of Masaba - Palladium Mall
 
-Lower Parel · 0.1 km
+Lower Parel · Designer Clothing Store · 0.1 km from Ritu Kumar · ★ 4.4 (46 public ratings)
+
+Jaypore Store, HSP Mumbai
+
+Lower Parel · Clothing store · 0.1 km from Ritu Kumar · ★ 4.3 (33 public ratings)
+
+Rareism, Senapati Bapat Marg
+
+Lower Parel · Designer Clothing Store · 0.1 km from Ritu Kumar · ★ 4.7 (233 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

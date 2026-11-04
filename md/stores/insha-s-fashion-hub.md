@@ -49,19 +49,27 @@ Name, address, phone, category, and the public rating (5 / 5 from 58 ratings) we
 
 Heritage Bridal Gown
 
-Mumbai · 0.5 km
+Mumbai · Bridal shop · 0.5 km from Insha's Fashion Hub · ★ 4.5 (466 public ratings)
 
 Tulsi Studio
 
-Mumbai · 0.6 km
+Mumbai · Bridal shop · 0.6 km from Insha's Fashion Hub · ★ 4.8 (12000 public ratings)
 
 Indian Art Ethnic Wear
 
-Mumbai · 0.7 km
+Mumbai · Men's clothing store · 0.7 km from Insha's Fashion Hub · ★ 5.0 (31 public ratings)
 
 Desi India
 
-Mumbai · 0.9 km
+Mumbai · Clothing store · 0.9 km from Insha's Fashion Hub · ★ 4.9 (23 public ratings)
+
+Q's bridal
+
+Mumbai · Bridal shop · 1.0 km from Insha's Fashion Hub · ★ 4.3 (93 public ratings)
+
+Janamaakshar
+
+Mumbai · Clothing store · 1.1 km from Insha's Fashion Hub · ★ 4.3 (377 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

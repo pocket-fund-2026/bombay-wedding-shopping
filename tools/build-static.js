@@ -42,12 +42,12 @@ const IMG_HASH = crypto.createHash('sha256')
 function loadData() {
   const sandbox = {};
   vm.createContext(sandbox);
-  for (const f of ['data/areas.js', 'data/categories.js', 'data/stores.js', 'data/blog.js', 'data/markets.js']) {
+  for (const f of ['data/areas.js', 'data/categories.js', 'data/stores.js', 'data/blog.js', 'data/markets.js', 'data/hubs.js']) {
     vm.runInContext(fs.readFileSync(path.join(ROOT, f), 'utf8'), sandbox, { filename: f });
   }
   // top-level `const` in a vm script doesn't attach to the context object -- pull the
   // known names out explicitly via one more statement evaluated in the same context.
-  const names = ['AREAS', 'REGIONS', 'PRIMARY_CATEGORIES', 'SECONDARY_CATEGORIES', 'FILTER_DRAWER', 'STORES', 'BLOG_POSTS', 'MARKETS'];
+  const names = ['AREAS', 'REGIONS', 'PRIMARY_CATEGORIES', 'SECONDARY_CATEGORIES', 'FILTER_DRAWER', 'STORES', 'BLOG_POSTS', 'MARKETS', 'HUBS', 'hubStores', 'hubsForStore', 'hubBodyHtml', 'hubLinksHtml'];
   return vm.runInContext(`({ ${names.join(', ')} })`, sandbox, { filename: 'extract' });
 }
 
@@ -124,7 +124,7 @@ function buildStoreTitle(name, category, area) {
   return `${truncate(name, room).replace(/…$/, '')}${brand}`;
 }
 
-const { AREAS, REGIONS, PRIMARY_CATEGORIES, STORES, BLOG_POSTS, MARKETS } = loadData();
+const { AREAS, REGIONS, PRIMARY_CATEGORIES, STORES, BLOG_POSTS, MARKETS, HUBS, hubStores, hubsForStore, hubBodyHtml, hubLinksHtml } = loadData();
 const REGION_LABEL = Object.fromEntries(REGIONS.map(r => [r.key, r.label]));
 
 const SCHEMA_TYPE_BY_TAG = [
@@ -291,7 +291,7 @@ const FOOTER = `<footer>
 
 // /data and /js are served with a 1-year immutable Cache-Control, so every script URL must carry a
 // content hash or returning visitors keep rendering stale data (e.g. a blog list missing new posts).
-const SCRIPT_FILES = ['data/areas.js', 'data/categories.js', 'data/stores.js', 'data/blog.js', 'data/markets.js', 'js/app.js', 'js/router.js'];
+const SCRIPT_FILES = ['data/areas.js', 'data/categories.js', 'data/stores.js', 'data/blog.js', 'data/markets.js', 'data/hubs.js', 'js/app.js', 'js/router.js'];
 const fileHash = (rel) => crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, rel))).digest('hex').slice(0, 10);
 const SCRIPTS = SCRIPT_FILES.map((f) => `<script src="/${f}?v=${fileHash(f)}"></script>`).join('\n');
 
@@ -394,6 +394,7 @@ function storeDetailHtml(s) {
             <h2>Shopping relevance</h2>
             <p class="store-desc">${relevanceText(s, market, esc(REGION_LABEL[s.region] || s.region))}</p>
             ${s.reviewQuote ? `<h2>What a public review said</h2><p class="store-quote">"${esc(s.reviewQuote)}"</p>` : ''}
+            ${hubLinksHtml(hubsForStore(s), 'Ranked guides featuring this store')}
             <h2>Evidence &amp; sourcing</h2>
             <p class="store-desc">Name, address, phone, category, and the public rating (${s.publicRating ?? '—'} / 5 from ${s.publicReviewCount ?? 0} ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are ${s.geocodeConfidence === 'road-level' ? 'geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate' : "placed at the general area center because the address text didn't resolve to a specific street match — treat the pin as approximate only"}. No curated/editorial score is attached to individual stores in this dataset — see the site's own <a href="/#method" data-link>Buyer Score</a> for how we rate the six shopping quarters editorially.</p>
             <div class="mx-links" style="margin-top:20px;">
@@ -414,7 +415,22 @@ function storeDetailHtml(s) {
     </div>`;
 }
 
-function directoryHtml(list, { title, eyebrow, intro, introIsHtml = false }) {
+// Data-derived FAQ (counts/ratings computed from the list, so it can't drift from the cards).
+function categoryFaq(label, list) {
+  const byArea = {};
+  list.forEach(s => { byArea[s.area] = (byArea[s.area] || 0) + 1; });
+  const top = Object.entries(byArea).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([a, n]) => `${a} (${n})`).join(', ');
+  const rated = list.filter(s => s.publicRating && s.publicReviewCount >= 50).sort((a, b) => b.publicRating - a.publicRating || b.publicReviewCount - a.publicReviewCount).slice(0, 3);
+  const faq = [
+    { q: `How many ${label.toLowerCase()} stores are there in Mumbai?`, a: `Bombay Bride lists ${list.length} ${label.toLowerCase()} stores across ${Object.keys(byArea).length} Mumbai areas. The most are in ${top}.` },
+    { q: `Where do the ratings on these ${label.toLowerCase()} stores come from?`, a: 'They are public Google Maps ratings supplied by the site operator and reproduced as given, not independently re-verified. Each store page shows the rating and the number of public ratings behind it.' },
+  ];
+  if (rated.length) faq.push({ q: `Which ${label.toLowerCase()} stores have the highest public ratings?`, a: `Among stores with at least 50 public ratings: ${rated.map(s => `${s.name} (${s.publicRating.toFixed(1)}, ${s.publicReviewCount} ratings)`).join('; ')}.` });
+  return faq;
+}
+const faqLd = faq => ({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
+
+function directoryHtml(list, { title, eyebrow, intro, introIsHtml = false, faq = [] }) {
   return `
     <div class="dir-page">
       <div class="wrap">
@@ -423,10 +439,12 @@ function directoryHtml(list, { title, eyebrow, intro, introIsHtml = false }) {
           <h1>${esc(title)}</h1>
           <p class="dir-sub">${introIsHtml ? intro : esc(intro)}</p>
         </div>
+        ${hubLinksHtml(HUBS, 'Best-of guides')}
         <div class="dir-count">${list.length} store${list.length === 1 ? '' : 's'}</div>
         <div class="dir-grid">
           ${list.map(storeCardHtml).join('')}
         </div>
+        ${faq.length ? `<div class="hub-links"><h5>Frequently asked questions</h5>${faq.map(f => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}</div>` : ''}
       </div>
     </div>`;
 }
@@ -578,6 +596,7 @@ function blogPostHtml(post) {
         <h1>${esc(post.title)}</h1>
         ${post.noDek ? '' : `<p class="blog-post-dek">${esc(post.excerpt)}</p>`}
         <div class="blog-body">${post.body}</div>
+        ${hubLinksHtml(HUBS.filter(h => h.blogs.includes(post.slug)), 'Shop the ranked lists')}
         ${related.length ? `
         <div class="blog-post-related">
           <h5>Related reading</h5>
@@ -659,14 +678,15 @@ for (const c of PRIMARY_CATEGORIES) {
   const titleLabel = TITLE_LABEL[c.key] || c.label;
   const canonical = `${BASE_URL}/categories/${c.key}`;
   const intro = CATEGORY_INTRO[c.key] || `${c.label} stores from Bombay Bride's real Bombay (Mumbai) wedding-shopping directory.`;
+  const faq = categoryFaq(c.label, list);
   const crumbItems = [{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Stores', url: `${BASE_URL}/stores` }, { name: c.label, url: canonical }];
   write(`categories/${c.key}/index.html`, page({
     routeClass: 'route-category',
     title: `${list.length} Real ${titleLabel} Stores in Mumbai (Bombay) | Bombay Bride`,
     description: `${list.length} real ${c.label.toLowerCase()} stores for Bombay (Mumbai) wedding shopping, mapped with address, hours and public ratings.`,
     canonical,
-    extraLd: [breadcrumbLd(crumbItems), itemListLd(canonical, `${c.label} wedding shopping in Bombay (Mumbai)`, list)],
-    bodyHtml: directoryHtml(list, { title: `${list.length} ${titleLabel} Stores`, eyebrow: 'Category', intro, introIsHtml: c.key === 'markets' }),
+    extraLd: [breadcrumbLd(crumbItems), itemListLd(canonical, `${c.label} wedding shopping in Bombay (Mumbai)`, list), faqLd(faq)],
+    bodyHtml: directoryHtml(list, { title: `${list.length} ${titleLabel} Stores`, eyebrow: 'Category', intro, introIsHtml: c.key === 'markets', faq }),
     crumbs: crumbItems,
   }));
   sitemapUrls.push({ loc: canonical, priority: '0.6', changefreq: 'monthly' });
@@ -771,6 +791,28 @@ for (const m of MARKETS) {
   sitemapUrls.push({ loc: canonical, priority: '0.7', changefreq: 'monthly' });
 }
 
+// ranked "best of" hubs at /guides/<slug>
+{
+  const crumbBase = [{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Stores', url: `${BASE_URL}/stores` }];
+  for (const h of HUBS) {
+    const list = hubStores(h);
+    if (list.length < 5) { console.warn(`skipping thin hub ${h.slug} (${list.length} stores)`); continue; }
+    const canonical = `${BASE_URL}/guides/${h.slug}`;
+    const crumbItems = [...crumbBase, { name: h.h1, url: canonical }];
+    const description = composeWithinBudget([`${list.length} ${h.kind} in ${h.place}, ranked by public rating.`, ' Address, phone and directions for each.'], 155);
+    write(`guides/${h.slug}/index.html`, page({
+      routeClass: 'route-hub',
+      title: `${h.title} | Bombay Bride`,
+      description,
+      canonical,
+      extraLd: [breadcrumbLd(crumbItems), itemListLd(canonical, h.h1, list)],
+      bodyHtml: hubBodyHtml(h, storeCardHtml),
+      crumbs: crumbItems,
+    }));
+    sitemapUrls.push({ loc: canonical, priority: '0.8', changefreq: 'monthly' });
+  }
+}
+
 // sitemap.xml + robots.txt
 const LASTMOD = new Date().toISOString().slice(0, 10);
 const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
@@ -812,7 +854,7 @@ applied only at the market/quarter level, not to individual stores.
 - ${BASE_URL}/categories/fashion — designer, luxury and contemporary fashion (${STORES.filter(s => (s.categories || []).includes('fashion') || (s.tags || []).includes('fashion')).length} stores)
 - ${BASE_URL}/categories/jewellery — bridal gold, diamond, kundan and polki jewellers (${STORES.filter(s => (s.categories || []).includes('jewellery') || (s.tags || []).includes('jewellery')).length} stores)
 - ${BASE_URL}/categories/markets — dedicated wholesale/bazaar market listings (${STORES.filter(s => (s.categories || []).includes('markets') || (s.tags || []).includes('markets')).length} stores)
-- ${BASE_URL}/map — interactive map of every store
+${HUBS.map(h => `- ${BASE_URL}/guides/${h.slug} — ${h.h1}, ranked by public rating (${hubStores(h).length} stores)`).join('\n')}\n- ${BASE_URL}/map — interactive map of every store
 - ${BASE_URL}/about — what the site is, how markets are rated, where store data comes from
 - ${BASE_URL}/privacy — analytics, third-party services and location use
 - ${BASE_URL}/sitemap.xml — full URL list

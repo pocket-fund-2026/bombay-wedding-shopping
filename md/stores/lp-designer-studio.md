@@ -49,19 +49,27 @@ Name, address, phone, category, and the public rating (4.9 / 5 from 120 ratings)
 
 Waman Hari Pethe Jewellers, Girgaon
 
-Girgaon · 0.3 km
+Girgaon · Jewellery Store · 0.3 km from Lp designer studio
 
 Pravi Collection
 
-Kalbadevi · 0.4 km
+Kalbadevi · Clothing store · 0.4 km from Lp designer studio · ★ 4.6 (16 public ratings)
 
 Stylein Studio
 
-Kalbadevi · 1.1 km
+Kalbadevi · Men's clothing store · 1.1 km from Lp designer studio · ★ 4.5 (354 public ratings)
 
 Tribhovandas Bhimji Zaveri (TBZ) - The Original
 
-Kalbadevi · 1.1 km
+Kalbadevi · Jewellery Store · 1.1 km from Lp designer studio
+
+Sony Bridals
+
+Kalbadevi · Bridal shop · 1.6 km from Lp designer studio · ★ 4.9 (1100 public ratings)
+
+Ziaaz Designs
+
+Kalbadevi · Women's clothing store · 1.7 km from Lp designer studio · ★ 3.0 (77 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

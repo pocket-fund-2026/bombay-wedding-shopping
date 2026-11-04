@@ -53,19 +53,27 @@ Name, address, phone, category, and the public rating (4.9 / 5 from 248 ratings)
 
 Status India Fashion
 
-Lower Parel · 0.1 km
+Lower Parel · Clothing Accessories Store · 0.1 km from VEERA · ★ 4.4 (37 public ratings)
 
 Label Ritu Kumar
 
-Lower Parel · 0.1 km
+Lower Parel · Women's clothing store · 0.1 km from VEERA · ★ 3.7 (73 public ratings)
 
 Krish Sanghvi
 
-Lower Parel · 0.1 km
+Lower Parel · Designer Clothing Store · 0.1 km from VEERA · ★ 5.0 (7 public ratings)
 
 Deepika Arora
 
-Lower Parel · 0.4 km
+Lower Parel · Designer Clothing Store · 0.4 km from VEERA · ★ 4.5 (26 public ratings)
+
+Ritu Kumar
+
+Lower Parel · Women's clothing store · 0.4 km from VEERA · ★ 3.5 (13 public ratings)
+
+MITESH LODHA
+
+Lower Parel · Designer Clothing Store · 0.4 km from VEERA · ★ 4.6 (44 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

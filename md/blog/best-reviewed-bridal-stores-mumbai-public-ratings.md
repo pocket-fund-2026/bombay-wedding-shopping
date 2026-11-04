@@ -75,6 +75,10 @@ We did not verify what each store stocks beyond its bridal listing. For groom's 
 
 Browse every wedding-category listing in the [wedding directory](https://bombay-bride.com/categories/wedding), or open the [map](https://bombay-bride.com/map) to see where each store sits.
 
+##### Shop the ranked lists
+
+[Best Bridal Shops in Santacruz, Mumbai](https://bombay-bride.com/guides/bridal-shops-santacruz)[Best Bridal Shops in Bandra & Khar, Mumbai](https://bombay-bride.com/guides/bridal-shops-bandra)
+
 ##### Related reading
 
 [Designer Bridal Studios in Bandra and Kala Ghoda Designer · Bandra · Kala Ghoda](https://bombay-bride.com/blog/designer-bridal-studios-bandra-kala-ghoda-mumbai) [Renting vs. Buying: What Actually Makes Sense for a Mumbai Wedding Wardrobe Rental · Planning · Budget](https://bombay-bride.com/blog/renting-vs-buying-wedding-outfits-mumbai) [Saree or Lehenga? Where to Shop for Each in Mumbai Sarees · Lehengas · Indian Wear](https://bombay-bride.com/blog/saree-or-lehenga-where-to-shop-mumbai)

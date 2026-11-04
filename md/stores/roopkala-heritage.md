@@ -43,6 +43,10 @@ Roopkala Heritage is tagged for indian-wear, wedding, bridal, based in Santacruz
 
 "Highly recommend this store for affordable wedding outfits."
 
+##### Ranked guides featuring this store
+
+[Best Bridal Shops in Santacruz, Mumbai](https://bombay-bride.com/guides/bridal-shops-santacruz)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.3 / 5 from 2200 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
@@ -53,19 +57,27 @@ Name, address, phone, category, and the public rating (4.3 / 5 from 2200 ratings
 
 Feathership Design Couture: Best Bridal Store in Santacruz, Mumbai
 
-Santacruz · 0.0 km
+Santacruz · Bridal shop · 0.0 km from Roopkala Heritage · ★ 4.9 (334 public ratings)
 
 Fashion Designer Studio x RISA BY RINKESH AND SANCHI
 
-Santacruz · 0.0 km
+Santacruz · Bridal shop · 0.0 km from Roopkala Heritage · ★ 4.6 (588 public ratings)
 
 Bmby Wear
 
-Santacruz · 0.1 km
+Santacruz · Bridal shop · 0.1 km from Roopkala Heritage · ★ 4.8 (2500 public ratings)
 
 Vivaaha
 
-Santacruz · 0.1 km
+Santacruz · Outlet mall · 0.1 km from Roopkala Heritage · ★ 4.2 (562 public ratings)
+
+KALKI Flagship Store Santacruz
+
+Santacruz · Designer Clothing Store · 0.1 km from Roopkala Heritage · ★ 4.5 (6200 public ratings)
+
+Ayra Bridal Couture
+
+Santacruz · Bridal shop · 0.1 km from Roopkala Heritage · ★ 4.6 (357 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

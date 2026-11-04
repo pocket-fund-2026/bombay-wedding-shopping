@@ -53,19 +53,27 @@ Name, address, phone, category, and the public rating (4.8 / 5 from 1900 ratings
 
 Beautiful Bride
 
-Andheri West · 1.6 km
+Andheri West · Bridal shop · 1.6 km from Asbaab by Madiha farooq · ★ 4.7 (105 public ratings)
 
 Eliperi Fashion (India) Pvt. Ltd.
 
-Andheri West · 2.2 km
+Andheri West · Clothing store · 2.2 km from Asbaab by Madiha farooq · ★ 4.4 (399 public ratings)
 
 Tirumala Shopping Centre
 
-Andheri West · 2.2 km
+Andheri West · Clothing store · 2.2 km from Asbaab by Madiha farooq · ★ 4.1 (5200 public ratings)
 
 Pernia's Pop-Up Studio, Juhu
 
-Juhu · 2.2 km
+Juhu · Bridal shop · 2.2 km from Asbaab by Madiha farooq
+
+Kimaya, Juhu
+
+Juhu · Designer Clothing Store · 2.2 km from Asbaab by Madiha farooq
+
+Tajore
+
+Andheri West · Bridal shop · 2.2 km from Asbaab by Madiha farooq · ★ 4.8 (167 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

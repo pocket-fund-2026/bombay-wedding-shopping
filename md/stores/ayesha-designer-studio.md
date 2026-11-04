@@ -49,19 +49,27 @@ Name, address, phone, category, and the public rating (4.8 / 5 from 221 ratings)
 
 The Wedding Knot
 
-Kalbadevi · 0.0 km
+Kalbadevi · Fashion designer · 0.0 km from Ayesha Designer Studio · ★ 4.1 (51 public ratings)
 
 Ziaaz Designs
 
-Kalbadevi · 0.0 km
+Kalbadevi · Women's clothing store · 0.0 km from Ayesha Designer Studio · ★ 3.0 (77 public ratings)
 
 Ghazali bridals
 
-Kalbadevi · 0.1 km
+Kalbadevi · Bridal shop · 0.1 km from Ayesha Designer Studio · ★ 4.3 (43 public ratings)
 
 Sony Bridals
 
-Kalbadevi · 0.1 km
+Kalbadevi · Bridal shop · 0.1 km from Ayesha Designer Studio · ★ 4.9 (1100 public ratings)
+
+Khan`s Collection
+
+Kalbadevi · Bridal shop · 0.1 km from Ayesha Designer Studio · ★ 4.3 (60 public ratings)
+
+Kewalram Ghanshamdas Popley Jewellers
+
+Kalbadevi · Jewellery Store · 0.1 km from Ayesha Designer Studio · ★ 4.1 (23 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

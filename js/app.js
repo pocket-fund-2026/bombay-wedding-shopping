@@ -170,6 +170,17 @@ Pages.category = function (categoryKey, query) {
   renderDirectory({ title: `${count} ${titleLabel} Stores`, eyebrow: 'Category', intro: CATEGORY_INTRO[categoryKey] });
 };
 
+/* ================= RANKED HUBS ================= */
+Pages.hub = function (slug) {
+  const h = HUBS.find(x => x.slug === slug);
+  const root = document.getElementById('app-root');
+  if (!h) return Pages.notFound();
+  const list = hubStores(h);
+  setPageMeta(h.title, `${list.length} ${h.kind} in ${h.place}, ranked by public rating. Address, phone and directions for each.`);
+  renderCrumbs([{ name: 'Home', url: '/' }, { name: 'Stores', url: '/stores' }, { name: h.h1, url: `/guides/${h.slug}` }]);
+  root.innerHTML = hubBodyHtml(h, storeCardHtml);
+};
+
 /* ================= MARKETS (the six shopping quarters) ================= */
 function scorePill(score) { return `<div class="score-pill"><span class="val">${score.toFixed(1)}</span><span class="max">/5</span></div>`; }
 
@@ -263,6 +274,7 @@ function renderDirectory({ title, eyebrow, intro }) {
           <div class="dir-search"><span aria-hidden="true">⌕</span><label for="dir-search-input" class="sr-only">Search stores, brands, areas</label><input id="dir-search-input" type="text" placeholder="Search stores, brands, areas…" value="${mapState.query || ''}"></div>
           ${chipsHtml('dir')}
         </div>
+        ${hubLinksHtml(HUBS, 'Best-of guides')}
         <div class="dir-count" id="dir-count"></div>
         <div class="dir-grid" id="dir-grid"></div>
       </div>
@@ -316,6 +328,7 @@ Pages.storeDetail = function (slug, query) {
 
             ${s.reviewQuote ? `<h2>What a public review said</h2><p class="store-quote">"${s.reviewQuote}"</p>` : ''}
 
+            ${hubLinksHtml(hubsForStore(s), 'Ranked guides featuring this store')}
             <h2>Evidence &amp; sourcing</h2>
             <p class="store-desc">Name, address, phone, category, and the public rating (${s.publicRating ?? '—'} / 5 from ${s.publicReviewCount ?? 0} ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are ${s.geocodeConfidence === 'road-level' ? 'geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate' : "placed at the general area center because the address text didn't resolve to a specific street match — treat the pin as approximate only"}. No curated/editorial score is attached to individual stores in this dataset — see the site's own <a href="/#method" data-link>Buyer Score</a> for how we rate the six shopping quarters editorially.</p>
 
@@ -385,6 +398,7 @@ Pages.blogPost = function (slug, query) {
         <h1>${post.title}</h1>
         ${post.noDek ? '' : `<p class="blog-post-dek">${post.excerpt}</p>`}
         <div class="blog-body">${post.body}</div>
+        ${hubLinksHtml(HUBS.filter(h => h.blogs.includes(post.slug)), 'Shop the ranked lists')}
         ${related.length ? `
         <div class="blog-post-related">
           <h5>Related reading</h5>

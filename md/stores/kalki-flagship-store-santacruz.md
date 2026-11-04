@@ -49,19 +49,27 @@ Name, address, phone, category, and the public rating (4.5 / 5 from 6200 ratings
 
 Bmby Wear
 
-Santacruz · 0.0 km
+Santacruz · Bridal shop · 0.0 km from KALKI Flagship Store Santacruz · ★ 4.8 (2500 public ratings)
 
 ARHA world - Designer Studio
 
-Santacruz · 0.0 km
+Santacruz · Designer Clothing Store · 0.0 km from KALKI Flagship Store Santacruz · ★ 4.7 (158 public ratings)
 
 Feathership Design Couture: Best Bridal Store in Santacruz, Mumbai
 
-Santacruz · 0.1 km
+Santacruz · Bridal shop · 0.1 km from KALKI Flagship Store Santacruz · ★ 4.9 (334 public ratings)
 
 Ayra Bridal Couture
 
-Santacruz · 0.1 km
+Santacruz · Bridal shop · 0.1 km from KALKI Flagship Store Santacruz · ★ 4.6 (357 public ratings)
+
+Roopkala Heritage
+
+Santacruz · Bridal shop · 0.1 km from KALKI Flagship Store Santacruz · ★ 4.3 (2200 public ratings)
+
+Vivaaha
+
+Santacruz · Outlet mall · 0.1 km from KALKI Flagship Store Santacruz · ★ 4.2 (562 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

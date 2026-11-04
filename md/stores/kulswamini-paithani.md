@@ -49,19 +49,27 @@ Name, address, phone, category, and the public rating (4.9 / 5 from 111 ratings)
 
 Aari
 
-Dadar-Matunga · 0.0 km
+Dadar-Matunga · Bridal shop · 0.0 km from Kulswamini Paithani · ★ 4.6 (8600 public ratings)
 
 Retail Mills Cloth Stores
 
-Dadar-Matunga · 0.0 km
+Dadar-Matunga · Women's clothing store · 0.0 km from Kulswamini Paithani · ★ 4.2 (791 public ratings)
 
 Chamee and Palak
 
-Dadar-Matunga · 0.1 km
+Dadar-Matunga · Designer Clothing Store · 0.1 km from Kulswamini Paithani · ★ 4.6 (647 public ratings)
 
 SDS SATYAM DESIGNER STUDIO
 
-Dadar-Matunga · 0.1 km
+Dadar-Matunga · Designer Clothing Store · 0.1 km from Kulswamini Paithani · ★ 4.7 (96 public ratings)
+
+MANPASAND BRIDAL
+
+Dadar-Matunga · Bridal shop · 0.1 km from Kulswamini Paithani · ★ 4.7 (640 public ratings)
+
+DMODE
+
+Mahim · Men's clothing store · 0.8 km from Kulswamini Paithani · ★ 5.0 (20 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

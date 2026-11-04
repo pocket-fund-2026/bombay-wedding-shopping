@@ -37,6 +37,10 @@ Kabutar Khana's flower stalls are a Dadar institution for gajra, garlands and ma
 
 Dadar–Matunga sits between Zaveri Bazaar/Kalbadevi to the south and Bandra to the north, which makes it a reasonable midpoint stop rather than a dedicated day — see the [six-market checklist](https://bombay-bride.com/blog/six-market-mumbai-wedding-shopping-checklist) for where it slots into a multi-day plan. Browse the full [Dadar–Matunga](https://bombay-bride.com/markets/dadar-matunga) writeup or the [map](https://bombay-bride.com/map) to see all 12 listed stores plotted with directions.
 
+##### Shop the ranked lists
+
+[Best Bridal Shops in Dadar & Matunga, Mumbai](https://bombay-bride.com/guides/bridal-shops-dadar)
+
 ##### Related reading
 
 [Saree or Lehenga? Where to Shop for Each in Mumbai Sarees · Lehengas · Indian Wear](https://bombay-bride.com/blog/saree-or-lehenga-where-to-shop-mumbai) [Renting vs. Buying: What Actually Makes Sense for a Mumbai Wedding Wardrobe Rental · Planning · Budget](https://bombay-bride.com/blog/renting-vs-buying-wedding-outfits-mumbai) [The Six-Market Mumbai Wedding Shopping Checklist Planning · Checklist](https://bombay-bride.com/blog/six-market-mumbai-wedding-shopping-checklist)

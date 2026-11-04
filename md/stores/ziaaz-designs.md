@@ -49,19 +49,27 @@ Name, address, phone, category, and the public rating (3 / 5 from 77 ratings) we
 
 Sony Bridals
 
-Kalbadevi · 0.0 km
+Kalbadevi · Bridal shop · 0.0 km from Ziaaz Designs · ★ 4.9 (1100 public ratings)
 
 Ayesha Designer Studio
 
-Kalbadevi · 0.0 km
+Kalbadevi · Women's clothing store · 0.0 km from Ziaaz Designs · ★ 4.8 (221 public ratings)
 
 Khan`s Collection
 
-Kalbadevi · 0.1 km
+Kalbadevi · Bridal shop · 0.1 km from Ziaaz Designs · ★ 4.3 (60 public ratings)
 
 The Wedding Knot
 
-Kalbadevi · 0.1 km
+Kalbadevi · Fashion designer · 0.1 km from Ziaaz Designs · ★ 4.1 (51 public ratings)
+
+Ghazali bridals
+
+Kalbadevi · Bridal shop · 0.1 km from Ziaaz Designs · ★ 4.3 (43 public ratings)
+
+Kewalram Ghanshamdas Popley Jewellers
+
+Kalbadevi · Jewellery Store · 0.2 km from Ziaaz Designs · ★ 4.1 (23 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

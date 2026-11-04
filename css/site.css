@@ -901,3 +901,14 @@
   .blog-body table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 0.88rem; line-height: 1.5; }
   .blog-body th, .blog-body td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--mx-line); }
   .blog-body th { font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--mx-gold); border-bottom-color: var(--mx-line-strong, var(--mx-line)); }
+
+  /* ranked best-of hubs */
+  .hub-links { margin: 28px 0; }
+  .hub-links h5 { margin: 0 0 10px; }
+  .hub-link-row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .hub-link-row a { border: 1px solid var(--mx-line); border-radius: 999px; padding: 6px 14px; font-size: 0.85rem; text-decoration: none; color: inherit; }
+  .hub-link-row a:hover { border-color: currentColor; }
+  .hub-rank { list-style: none; margin: 0 0 32px; padding: 0; display: grid; gap: 18px; }
+  .hub-rank li { display: grid; grid-template-columns: 2rem 1fr; gap: 4px 12px; align-items: start; }
+  .hub-pos { font-size: 1.4rem; font-weight: 600; opacity: 0.6; }
+  .hub-quote { grid-column: 2; margin: 0; font-size: 0.88rem; font-style: italic; opacity: 0.8; }

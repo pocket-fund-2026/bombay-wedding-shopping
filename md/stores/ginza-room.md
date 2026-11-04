@@ -49,19 +49,27 @@ Name, address, phone, category, and the public rating (4.9 / 5 from 16 ratings) 
 
 Rareism, Senapati Bapat Marg
 
-Lower Parel · 1.7 km
+Lower Parel · Designer Clothing Store · 1.7 km from GINZA ROOM · ★ 4.7 (233 public ratings)
 
 House of Masaba - Palladium Mall
 
-Lower Parel · 1.7 km
+Lower Parel · Designer Clothing Store · 1.7 km from GINZA ROOM · ★ 4.4 (46 public ratings)
 
 HS SARA Fashion Boutique
 
-Mumbai · 1.7 km
+Mumbai · Boutique · 1.7 km from GINZA ROOM · ★ 5.0 (4 public ratings)
 
 Jaypore Store, HSP Mumbai
 
-Lower Parel · 1.7 km
+Lower Parel · Clothing store · 1.7 km from GINZA ROOM · ★ 4.3 (33 public ratings)
+
+Mulmul - Mumbai Lower Parel
+
+Lower Parel · Designer Clothing Store · 1.7 km from GINZA ROOM · ★ 4.7 (214 public ratings)
+
+MITESH LODHA
+
+Lower Parel · Designer Clothing Store · 1.8 km from GINZA ROOM · ★ 4.6 (44 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

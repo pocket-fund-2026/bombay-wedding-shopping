@@ -39,6 +39,10 @@ Designer Clothing Store
 
 Sandhya Shah Designer clothing store is tagged for fashion, designer, indian-wear, wedding, based in Dadar-Matunga (Central Mumbai). It sits within the [Dadar–Matunga](https://bombay-bride.com/markets/dadar-matunga) shopping quarter, rated 4.0/5 on the Buyer Score. It carries a 4.8/5 public rating from 370 reviews.
 
+##### Ranked guides featuring this store
+
+[Best Bridal Shops in Dadar & Matunga, Mumbai](https://bombay-bride.com/guides/bridal-shops-dadar)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.8 / 5 from 370 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
@@ -49,19 +53,27 @@ Name, address, phone, category, and the public rating (4.8 / 5 from 370 ratings)
 
 Wear It Once Store
 
-Dadar-Matunga · 0.2 km
+Dadar-Matunga · Bridal shop · 0.2 km from Sandhya Shah Designer clothing store · ★ 4.9 (607 public ratings)
 
 Novelty - Exclusive Lehenga Store
 
-Dadar-Matunga · 0.2 km
+Dadar-Matunga · Bridal shop · 0.2 km from Sandhya Shah Designer clothing store · ★ 4.8 (33 public ratings)
 
 Karleo
 
-Dadar-Matunga · 1.2 km
+Dadar-Matunga · Bridal shop · 1.2 km from Sandhya Shah Designer clothing store · ★ 4.3 (127 public ratings)
 
 Mogra Mumbai
 
-Dadar-Matunga · 1.2 km
+Dadar-Matunga · Clothing store · 1.2 km from Sandhya Shah Designer clothing store · ★ 3.6 (58 public ratings)
+
+Simran
+
+Dadar-Matunga · Designer Clothing Store · 1.3 km from Sandhya Shah Designer clothing store · ★ 4.6 (208 public ratings)
+
+Aari
+
+Dadar-Matunga · Bridal shop · 1.5 km from Sandhya Shah Designer clothing store · ★ 4.6 (8600 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

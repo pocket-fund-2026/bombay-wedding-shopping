@@ -49,19 +49,27 @@ Name, address, phone, category, and the public rating (5 / 5 from 4 ratings) wer
 
 Jaypore Store, HSP Mumbai
 
-Lower Parel · 0.7 km
+Lower Parel · Clothing store · 0.7 km from HS SARA Fashion Boutique · ★ 4.3 (33 public ratings)
 
 MITESH LODHA
 
-Lower Parel · 0.7 km
+Lower Parel · Designer Clothing Store · 0.7 km from HS SARA Fashion Boutique · ★ 4.6 (44 public ratings)
 
 Rareism, Senapati Bapat Marg
 
-Lower Parel · 0.7 km
+Lower Parel · Designer Clothing Store · 0.7 km from HS SARA Fashion Boutique · ★ 4.7 (233 public ratings)
 
 Deepika Arora
 
-Lower Parel · 0.7 km
+Lower Parel · Designer Clothing Store · 0.7 km from HS SARA Fashion Boutique · ★ 4.5 (26 public ratings)
+
+House of Masaba - Palladium Mall
+
+Lower Parel · Designer Clothing Store · 0.7 km from HS SARA Fashion Boutique · ★ 4.4 (46 public ratings)
+
+Ritu Kumar
+
+Lower Parel · Women's clothing store · 0.7 km from HS SARA Fashion Boutique · ★ 3.5 (13 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

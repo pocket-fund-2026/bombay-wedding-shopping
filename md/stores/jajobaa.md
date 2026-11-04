@@ -49,19 +49,27 @@ Name, address, phone, category, and the public rating (4.8 / 5 from 138 ratings)
 
 RIYAZ GANGJI LIBAS - Designer Clothes Shworoon in Mumbai
 
-Malabar Hill · 0.1 km
+Malabar Hill · Designer Clothing Store · 0.1 km from Jajobaa · ★ 4.4 (126 public ratings)
 
 Fuel The Fashion Store
 
-Malabar Hill · 0.1 km
+Malabar Hill · Boutique · 0.1 km from Jajobaa · ★ 4.4 (395 public ratings)
 
 Benzer for Men
 
-Breach Candy · 0.5 km
+Breach Candy · Men's clothing store · 0.5 km from Jajobaa · ★ 4.3 (1600 public ratings)
 
 Aza Fashions, Altamount Road, Mumbai.
 
-Malabar Hill · 0.7 km
+Malabar Hill · Designer Clothing Store · 0.7 km from Jajobaa · ★ 4.6 (824 public ratings)
+
+Payal Singhal
+
+Malabar Hill · Designer Clothing Store · 0.8 km from Jajobaa · ★ 4.3 (94 public ratings)
+
+Waman Hari Pethe Jewellers, Girgaon
+
+Girgaon · Jewellery Store · 2.3 km from Jajobaa
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -43,6 +43,10 @@ In Khar (Western Mumbai), Adrian Paul - House of Bridal lists under indian-wear,
 
 "I had a great experience shopping for my wedding gown from here!"
 
+##### Ranked guides featuring this store
+
+[Best Bridal Shops in Bandra & Khar, Mumbai](https://bombay-bride.com/guides/bridal-shops-bandra)[Best Wedding Gown Shops in Mumbai](https://bombay-bride.com/guides/wedding-gown-shops-mumbai)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.4 / 5 from 77 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
@@ -53,19 +57,27 @@ Name, address, phone, category, and the public rating (4.4 / 5 from 77 ratings) 
 
 Tausha design's
 
-Bandra · 1.0 km
+Bandra · Designer Clothing Store · 1.0 km from Adrian Paul - House of Bridal · ★ 4.6 (81 public ratings)
 
 Manish Malhotra Flagship Bridal Store
 
-Bandra · 1.0 km
+Bandra · Bridal shop · 1.0 km from Adrian Paul - House of Bridal · ★ 4.0 (172 public ratings)
 
 White Maison de Couture
 
-Mumbai · 1.1 km
+Mumbai · Bridal shop · 1.1 km from Adrian Paul - House of Bridal · ★ 4.5 (60 public ratings)
 
 Nikhaar Creations
 
-Bandra · 1.2 km
+Bandra · Tailor · 1.2 km from Adrian Paul - House of Bridal · ★ 4.7 (218 public ratings)
+
+ARHA world - Designer Studio
+
+Santacruz · Designer Clothing Store · 1.2 km from Adrian Paul - House of Bridal · ★ 4.7 (158 public ratings)
+
+Ayra Bridal Couture
+
+Santacruz · Bridal shop · 1.2 km from Adrian Paul - House of Bridal · ★ 4.6 (357 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

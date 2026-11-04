@@ -39,6 +39,10 @@ Bridal shop
 
 In Dadar-Matunga (Central Mumbai), Wear It Once Store lists under indian-wear, wedding, bridal. It carries a 4.9/5 public rating from 607 reviews. It sits within the [Dadar–Matunga](https://bombay-bride.com/markets/dadar-matunga) shopping quarter, rated 4.0/5 on the Buyer Score.
 
+##### Ranked guides featuring this store
+
+[Best Bridal Shops in Dadar & Matunga, Mumbai](https://bombay-bride.com/guides/bridal-shops-dadar)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.9 / 5 from 607 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
@@ -49,19 +53,27 @@ Name, address, phone, category, and the public rating (4.9 / 5 from 607 ratings)
 
 Novelty - Exclusive Lehenga Store
 
-Dadar-Matunga · 0.0 km
+Dadar-Matunga · Bridal shop · 0.0 km from Wear It Once Store · ★ 4.8 (33 public ratings)
 
 Sandhya Shah Designer clothing store
 
-Dadar-Matunga · 0.2 km
+Dadar-Matunga · Designer Clothing Store · 0.2 km from Wear It Once Store · ★ 4.8 (370 public ratings)
 
 Karleo
 
-Dadar-Matunga · 1.1 km
+Dadar-Matunga · Bridal shop · 1.1 km from Wear It Once Store · ★ 4.3 (127 public ratings)
 
 Mogra Mumbai
 
-Dadar-Matunga · 1.1 km
+Dadar-Matunga · Clothing store · 1.1 km from Wear It Once Store · ★ 3.6 (58 public ratings)
+
+Simran
+
+Dadar-Matunga · Designer Clothing Store · 1.2 km from Wear It Once Store · ★ 4.6 (208 public ratings)
+
+Aari
+
+Dadar-Matunga · Bridal shop · 1.3 km from Wear It Once Store · ★ 4.6 (8600 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

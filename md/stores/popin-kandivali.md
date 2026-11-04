@@ -49,19 +49,27 @@ Name, address, phone, category, and the public rating (4.4 / 5 from 3200 ratings
 
 Aliishadliima - The Bridal Studio
 
-Mumbai · 2.3 km
+Mumbai · Bridal shop · 2.3 km from POPIN - KANDIVALI · ★ 4.8 (77 public ratings)
 
 Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
 
-Malad East · 2.4 km
+Malad East · Bridal shop · 2.4 km from POPIN - KANDIVALI · ★ 4.4 (242 public ratings)
 
 Manubhai Jewellers
 
-Borivali West · 3.3 km
+Borivali West · Jewellery Store · 3.3 km from POPIN - KANDIVALI
 
 Tajore
 
-Andheri West · 9.9 km
+Andheri West · Bridal shop · 9.9 km from POPIN - KANDIVALI · ★ 4.8 (167 public ratings)
+
+Eliperi Fashion (India) Pvt. Ltd.
+
+Andheri West · Clothing store · 10.0 km from POPIN - KANDIVALI · ★ 4.4 (399 public ratings)
+
+Tirumala Shopping Centre
+
+Andheri West · Clothing store · 10.0 km from POPIN - KANDIVALI · ★ 4.1 (5200 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

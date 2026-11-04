@@ -70,6 +70,10 @@ Per the listing notes, most close between 8pm and 9:30pm, and Natraj Market is l
 
 Our directory does not record prices. One reviewer says lehengas at Natraj Market start from Rs 1,500 and another calls Roopkala Heritage affordable for wedding outfits, but treat those as individual opinions and confirm prices in store.
 
+##### Shop the ranked lists
+
+[Best Bridal Shops in Santacruz, Mumbai](https://bombay-bride.com/guides/bridal-shops-santacruz)
+
 ##### Related reading
 
 [Designer Bridal Studios in Bandra and Kala Ghoda Designer · Bandra · Kala Ghoda](https://bombay-bride.com/blog/designer-bridal-studios-bandra-kala-ghoda-mumbai) [Saree or Lehenga? Where to Shop for Each in Mumbai Sarees · Lehengas · Indian Wear](https://bombay-bride.com/blog/saree-or-lehenga-where-to-shop-mumbai) [How to Split a Mumbai Wedding Shopping Budget Across the Six Quarters Planning · Budget](https://bombay-bride.com/blog/mumbai-wedding-shopping-budget-splits)

@@ -53,19 +53,27 @@ Name, address, phone, category, and the public rating (4.8 / 5 from 77 ratings) 
 
 Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
 
-Malad East · 2.0 km
+Malad East · Bridal shop · 2.0 km from Aliishadliima - The Bridal Studio · ★ 4.4 (242 public ratings)
 
 POPIN - KANDIVALI
 
-Kandivali · 2.3 km
+Kandivali · Bridal shop · 2.3 km from Aliishadliima - The Bridal Studio · ★ 4.4 (3200 public ratings)
 
 Manubhai Jewellers
 
-Borivali West · 5.5 km
+Borivali West · Jewellery Store · 5.5 km from Aliishadliima - The Bridal Studio
 
 Tajore
 
-Andheri West · 8.0 km
+Andheri West · Bridal shop · 8.0 km from Aliishadliima - The Bridal Studio · ★ 4.8 (167 public ratings)
+
+Eliperi Fashion (India) Pvt. Ltd.
+
+Andheri West · Clothing store · 8.0 km from Aliishadliima - The Bridal Studio · ★ 4.4 (399 public ratings)
+
+Tirumala Shopping Centre
+
+Andheri West · Clothing store · 8.0 km from Aliishadliima - The Bridal Studio · ★ 4.1 (5200 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

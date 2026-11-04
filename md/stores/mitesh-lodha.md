@@ -49,19 +49,27 @@ Name, address, phone, category, and the public rating (4.6 / 5 from 44 ratings) 
 
 Deepika Arora
 
-Lower Parel · 0.0 km
+Lower Parel · Designer Clothing Store · 0.0 km from MITESH LODHA · ★ 4.5 (26 public ratings)
 
 Jaypore Store, HSP Mumbai
 
-Lower Parel · 0.0 km
+Lower Parel · Clothing store · 0.0 km from MITESH LODHA · ★ 4.3 (33 public ratings)
 
 Ritu Kumar
 
-Lower Parel · 0.1 km
+Lower Parel · Women's clothing store · 0.1 km from MITESH LODHA · ★ 3.5 (13 public ratings)
 
 Rareism, Senapati Bapat Marg
 
-Lower Parel · 0.1 km
+Lower Parel · Designer Clothing Store · 0.1 km from MITESH LODHA · ★ 4.7 (233 public ratings)
+
+Mulmul - Mumbai Lower Parel
+
+Lower Parel · Designer Clothing Store · 0.1 km from MITESH LODHA · ★ 4.7 (214 public ratings)
+
+House of Masaba - Palladium Mall
+
+Lower Parel · Designer Clothing Store · 0.1 km from MITESH LODHA · ★ 4.4 (46 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

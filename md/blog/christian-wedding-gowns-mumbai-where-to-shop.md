@@ -89,6 +89,10 @@ Possibly. Bombay Bride lists Jain Collection as a wedding dress rental service, 
 
 One undated Little Black Book feature says Christian Heritage in Vile Parle can make a gown in about three days. Treat that as the fastest case and ask any shop for a written delivery date, with time left for a fitting.
 
+##### Shop the ranked lists
+
+[Best Bridal Shops in Bandra & Khar, Mumbai](https://bombay-bride.com/guides/bridal-shops-bandra)[Best Wedding Gown Shops in Mumbai](https://bombay-bride.com/guides/wedding-gown-shops-mumbai)
+
 ##### Related reading
 
 [Renting vs. Buying: What Actually Makes Sense for a Mumbai Wedding Wardrobe Rental · Planning · Budget](https://bombay-bride.com/blog/renting-vs-buying-wedding-outfits-mumbai) [Mulji Jetha & Kalbadevi: How to Shop Mumbai's Wholesale Saree and Fabric Quarter Kalbadevi · Sarees · Fabric](https://bombay-bride.com/blog/mulji-jetha-kalbadevi-bridal-saree-fabric-guide) [When to Shop for a Mumbai Wedding: A Season-by-Season Guide Timing · Planning](https://bombay-bride.com/blog/when-to-shop-mumbai-wedding-season-guide)

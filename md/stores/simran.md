@@ -39,6 +39,10 @@ Designer Clothing Store
 
 Simran's listing on Bombay Bride covers fashion, designer, indian-wear, wedding, out of Dadar-Matunga (Central Mumbai). It sits within the [Dadar–Matunga](https://bombay-bride.com/markets/dadar-matunga) shopping quarter, rated 4.0/5 on the Buyer Score. It carries a 4.6/5 public rating from 208 reviews.
 
+##### Ranked guides featuring this store
+
+[Best Bridal Shops in Dadar & Matunga, Mumbai](https://bombay-bride.com/guides/bridal-shops-dadar)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.6 / 5 from 208 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
@@ -49,19 +53,27 @@ Name, address, phone, category, and the public rating (4.6 / 5 from 208 ratings)
 
 Mogra Mumbai
 
-Dadar-Matunga · 0.1 km
+Dadar-Matunga · Clothing store · 0.1 km from Simran · ★ 3.6 (58 public ratings)
 
 Karleo
 
-Dadar-Matunga · 0.1 km
+Dadar-Matunga · Bridal shop · 0.1 km from Simran · ★ 4.3 (127 public ratings)
 
 P N Gadgil & Sons, Prabhadevi
 
-Prabhadevi · 1.1 km
+Prabhadevi · Jewellery Store · 1.1 km from Simran
 
 Kulswamini Paithani
 
-Dadar-Matunga · 1.2 km
+Dadar-Matunga · Women's clothing store · 1.2 km from Simran · ★ 4.9 (111 public ratings)
+
+Aari
+
+Dadar-Matunga · Bridal shop · 1.2 km from Simran · ★ 4.6 (8600 public ratings)
+
+Retail Mills Cloth Stores
+
+Dadar-Matunga · Women's clothing store · 1.2 km from Simran · ★ 4.2 (791 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

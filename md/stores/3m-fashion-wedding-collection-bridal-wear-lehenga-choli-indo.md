@@ -39,6 +39,10 @@ Bridal shop
 
 In Mumbai (South Mumbai), 3M Fashion - Wedding Collection Bridal Wear Lehenga Choli Indo Western Chaniya Choli Pre Wedding Gown on hire on rent lists under indian-wear, wedding, bridal, lehenga, gown, indo-western, sharara, custom. It carries a 4.9/5 public rating from 541 reviews.
 
+##### Ranked guides featuring this store
+
+[Best Bridal Lehenga Shops in Mumbai](https://bombay-bride.com/guides/bridal-lehenga-shops-mumbai)[Best Wedding Gown Shops in Mumbai](https://bombay-bride.com/guides/wedding-gown-shops-mumbai)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.9 / 5 from 541 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are placed at the general area center because the address text didn't resolve to a specific street match — treat the pin as approximate only. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
@@ -49,19 +53,27 @@ Name, address, phone, category, and the public rating (4.9 / 5 from 541 ratings)
 
 JADE by Monica and Karishma
 
-Mumbai · 0.3 km
+Mumbai · Fashion designer · 0.3 km from 3M Fashion - Wedding Collection Bridal Wear Lehenga Choli Indo Western Chaniya Choli Pre Wedding Gown on hire on rent · ★ 4.4 (91 public ratings)
 
 Q's bridal
 
-Mumbai · 0.4 km
+Mumbai · Bridal shop · 0.4 km from 3M Fashion - Wedding Collection Bridal Wear Lehenga Choli Indo Western Chaniya Choli Pre Wedding Gown on hire on rent · ★ 4.3 (93 public ratings)
 
 Janamaakshar
 
-Mumbai · 0.8 km
+Mumbai · Clothing store · 0.8 km from 3M Fashion - Wedding Collection Bridal Wear Lehenga Choli Indo Western Chaniya Choli Pre Wedding Gown on hire on rent · ★ 4.3 (377 public ratings)
 
 Heritage Bridal Gown
 
-Mumbai · 0.8 km
+Mumbai · Bridal shop · 0.8 km from 3M Fashion - Wedding Collection Bridal Wear Lehenga Choli Indo Western Chaniya Choli Pre Wedding Gown on hire on rent · ★ 4.5 (466 public ratings)
+
+Insha's Fashion Hub
+
+Mumbai · Clothing store · 1.3 km from 3M Fashion - Wedding Collection Bridal Wear Lehenga Choli Indo Western Chaniya Choli Pre Wedding Gown on hire on rent · ★ 5.0 (58 public ratings)
+
+Tulsi Studio
+
+Mumbai · Bridal shop · 1.5 km from 3M Fashion - Wedding Collection Bridal Wear Lehenga Choli Indo Western Chaniya Choli Pre Wedding Gown on hire on rent · ★ 4.8 (12000 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

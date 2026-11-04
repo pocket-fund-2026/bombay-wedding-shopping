@@ -35,6 +35,10 @@ Most real wedding shopping lists don't pick one lane and stay there — a bride 
 
 See the full [Indian Wear directory](https://bombay-bride.com/categories/indian-wear) (70 stores) or the [Wedding category](https://bombay-bride.com/categories/wedding) for the complete list, each with address, hours and public ratings.
 
+##### Shop the ranked lists
+
+[Best Bridal Shops in Dadar & Matunga, Mumbai](https://bombay-bride.com/guides/bridal-shops-dadar)[Best Bridal Lehenga Shops in Mumbai](https://bombay-bride.com/guides/bridal-lehenga-shops-mumbai)
+
 ##### Related reading
 
 [The Six-Market Mumbai Wedding Shopping Checklist Planning · Checklist](https://bombay-bride.com/blog/six-market-mumbai-wedding-shopping-checklist) [Zaveri Bazaar Gold Buying Guide: How to Shop Mumbai's Oldest Jewellery Bazaar Jewellery · Zaveri Bazaar](https://bombay-bride.com/blog/zaveri-bazaar-gold-buying-guide) [A Groom's Guide to Sherwani Shopping in Mumbai Groom · Sherwani](https://bombay-bride.com/blog/groom-sherwani-shopping-guide-mumbai)

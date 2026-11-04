@@ -24,6 +24,11 @@ applied only at the market/quarter level, not to individual stores.
 - https://bombay-bride.com/categories/fashion — designer, luxury and contemporary fashion (58 stores)
 - https://bombay-bride.com/categories/jewellery — bridal gold, diamond, kundan and polki jewellers (5 stores)
 - https://bombay-bride.com/categories/markets — dedicated wholesale/bazaar market listings (3 stores)
+- https://bombay-bride.com/guides/bridal-shops-santacruz — Best Bridal Shops in Santacruz, Mumbai, ranked by public rating (8 stores)
+- https://bombay-bride.com/guides/bridal-shops-bandra — Best Bridal Shops in Bandra & Khar, Mumbai, ranked by public rating (8 stores)
+- https://bombay-bride.com/guides/bridal-shops-dadar — Best Bridal Shops in Dadar & Matunga, Mumbai, ranked by public rating (9 stores)
+- https://bombay-bride.com/guides/bridal-lehenga-shops-mumbai — Best Bridal Lehenga Shops in Mumbai, ranked by public rating (6 stores)
+- https://bombay-bride.com/guides/wedding-gown-shops-mumbai — Best Wedding Gown Shops in Mumbai, ranked by public rating (8 stores)
 - https://bombay-bride.com/map — interactive map of every store
 - https://bombay-bride.com/about — what the site is, how markets are rated, where store data comes from
 - https://bombay-bride.com/privacy — analytics, third-party services and location use

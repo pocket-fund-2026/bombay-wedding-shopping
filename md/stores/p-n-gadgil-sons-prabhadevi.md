@@ -49,19 +49,27 @@ Name, address, phone, category, and the public rating (— / 5 from 0 ratings) w
 
 Simran
 
-Dadar-Matunga · 1.1 km
+Dadar-Matunga · Designer Clothing Store · 1.1 km from P N Gadgil & Sons, Prabhadevi · ★ 4.6 (208 public ratings)
 
 Mogra Mumbai
 
-Dadar-Matunga · 1.1 km
+Dadar-Matunga · Clothing store · 1.1 km from P N Gadgil & Sons, Prabhadevi · ★ 3.6 (58 public ratings)
 
 Karleo
 
-Dadar-Matunga · 1.2 km
+Dadar-Matunga · Bridal shop · 1.2 km from P N Gadgil & Sons, Prabhadevi · ★ 4.3 (127 public ratings)
 
 Mulmul - Mumbai Lower Parel
 
-Lower Parel · 1.6 km
+Lower Parel · Designer Clothing Store · 1.6 km from P N Gadgil & Sons, Prabhadevi · ★ 4.7 (214 public ratings)
+
+House of Masaba - Palladium Mall
+
+Lower Parel · Designer Clothing Store · 1.6 km from P N Gadgil & Sons, Prabhadevi · ★ 4.4 (46 public ratings)
+
+Ritu Kumar
+
+Lower Parel · Women's clothing store · 1.6 km from P N Gadgil & Sons, Prabhadevi · ★ 3.5 (13 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

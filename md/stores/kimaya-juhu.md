@@ -49,19 +49,27 @@ Name, address, phone, category, and the public rating (— / 5 from 0 ratings) w
 
 Pernia's Pop-Up Studio, Juhu
 
-Juhu · 0.0 km
+Juhu · Bridal shop · 0.0 km from Kimaya, Juhu
 
 Manish Malhotra Flagship Bridal Store
 
-Bandra · 1.3 km
+Bandra · Bridal shop · 1.3 km from Kimaya, Juhu · ★ 4.0 (172 public ratings)
 
 Tausha design's
 
-Bandra · 1.3 km
+Bandra · Designer Clothing Store · 1.3 km from Kimaya, Juhu · ★ 4.6 (81 public ratings)
 
 Adrian Paul - House of Bridal
 
-Khar · 1.6 km
+Khar · Bridal shop · 1.6 km from Kimaya, Juhu · ★ 4.4 (77 public ratings)
+
+KALKI Flagship Store Santacruz
+
+Santacruz · Designer Clothing Store · 1.6 km from Kimaya, Juhu · ★ 4.5 (6200 public ratings)
+
+Bmby Wear
+
+Santacruz · Bridal shop · 1.6 km from Kimaya, Juhu · ★ 4.8 (2500 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

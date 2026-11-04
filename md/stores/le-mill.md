@@ -49,19 +49,27 @@ Name, address, phone, category, and the public rating (4.5 / 5 from 69 ratings) 
 
 Aashni + Co
 
-Fort · 0.2 km
+Fort · Designer Clothing Store · 0.2 km from Le Mill · ★ 4.3 (224 public ratings)
 
 Sabyasachi, Kala Ghoda
 
-Fort · 0.3 km
+Fort · Designer Clothing Store · 0.3 km from Le Mill
 
 Gaurav Gupta Couture - Mumbai, Kala Ghoda
 
-Fort · 0.3 km
+Fort · Designer Clothing Store · 0.3 km from Le Mill · ★ 4.7 (87 public ratings)
 
 Aisha Rao, Kala Ghoda, Mumbai
 
-Fort · 0.3 km
+Fort · Designer Clothing Store · 0.3 km from Le Mill · ★ 4.5 (25 public ratings)
+
+Bombaim
+
+Fort · Designer Clothing Store · 0.3 km from Le Mill · ★ 4.7 (46 public ratings)
+
+Kunal Rawal
+
+Fort · Fashion designer · 0.4 km from Le Mill · ★ 4.3 (21 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

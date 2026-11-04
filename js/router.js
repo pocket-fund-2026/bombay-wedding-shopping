@@ -9,6 +9,7 @@ const ROUTES = [
   { name: 'stores', re: /^\/stores\/?$/ },
   { name: 'store', re: /^\/stores\/([a-z0-9-]+)\/?$/ },
   { name: 'category', re: /^\/categories\/([a-z0-9-]+)\/?$/ },
+  { name: 'hub', re: /^\/guides\/([a-z0-9-]+)\/?$/ },
   { name: 'markets', re: /^\/markets\/?$/ },
   { name: 'market', re: /^\/markets\/([a-z0-9-]+)\/?$/ },
   { name: 'blog', re: /^\/blog\/?$/ },
@@ -25,7 +26,7 @@ function matchRoute(pathname) {
 
 // Maps a route to the header/footer nav link it should highlight (sub-routes highlight
 // their parent section -- e.g. an individual store page highlights "Stores").
-const NAV_HIGHLIGHT = { stores: '/stores', store: '/stores', category: '/stores', markets: '/markets', market: '/markets', blog: '/blog', 'blog-post': '/blog', map: '/map' };
+const NAV_HIGHLIGHT = { stores: '/stores', store: '/stores', category: '/stores', hub: '/stores', markets: '/markets', market: '/markets', blog: '/blog', 'blog-post': '/blog', map: '/map' };
 function updateNavActive(routeName) {
   document.querySelectorAll('.links a[aria-current]').forEach(a => a.removeAttribute('aria-current'));
   const href = NAV_HIGHLIGHT[routeName];
@@ -46,6 +47,7 @@ function render(pathname, search) {
     case 'stores': Pages.stores(query); break;
     case 'store': Pages.storeDetail(params[0], query); break;
     case 'category': Pages.category(params[0], query); break;
+    case 'hub': Pages.hub(params[0], query); break;
     case 'markets': Pages.marketHub(query); break;
     case 'market': Pages.marketDetail(params[0], query); break;
     case 'blog': Pages.blog(query); break;

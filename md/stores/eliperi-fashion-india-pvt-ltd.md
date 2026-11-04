@@ -53,19 +53,27 @@ Name, address, phone, category, and the public rating (4.4 / 5 from 399 ratings)
 
 Tirumala Shopping Centre
 
-Andheri West · 0.1 km
+Andheri West · Clothing store · 0.1 km from Eliperi Fashion (India) Pvt. Ltd. · ★ 4.1 (5200 public ratings)
 
 Tajore
 
-Andheri West · 0.1 km
+Andheri West · Bridal shop · 0.1 km from Eliperi Fashion (India) Pvt. Ltd. · ★ 4.8 (167 public ratings)
 
 Beautiful Bride
 
-Andheri West · 0.8 km
+Andheri West · Bridal shop · 0.8 km from Eliperi Fashion (India) Pvt. Ltd. · ★ 4.7 (105 public ratings)
 
 Asbaab by Madiha farooq
 
-Vile Parle · 2.2 km
+Vile Parle · Bridal shop · 2.2 km from Eliperi Fashion (India) Pvt. Ltd. · ★ 4.8 (1900 public ratings)
+
+Pernia's Pop-Up Studio, Juhu
+
+Juhu · Bridal shop · 3.4 km from Eliperi Fashion (India) Pvt. Ltd.
+
+Kimaya, Juhu
+
+Juhu · Designer Clothing Store · 3.4 km from Eliperi Fashion (India) Pvt. Ltd.
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

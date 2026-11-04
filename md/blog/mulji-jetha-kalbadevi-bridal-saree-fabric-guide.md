@@ -48,6 +48,10 @@ Weekday mornings are the easiest time to get a shopkeeper's attention. Heavy mon
 
 Pair the day with Zaveri Bazaar for jewellery, and use the [six-market checklist](https://bombay-bride.com/blog/six-market-mumbai-wedding-shopping-checklist) to see where Kalbadevi sits in the wider trip.
 
+##### Shop the ranked lists
+
+[Best Bridal Lehenga Shops in Mumbai](https://bombay-bride.com/guides/bridal-lehenga-shops-mumbai)
+
 ##### Related reading
 
 [Zaveri Bazaar Gold Buying Guide: How to Shop Mumbai's Oldest Jewellery Bazaar Jewellery · Zaveri Bazaar](https://bombay-bride.com/blog/zaveri-bazaar-gold-buying-guide) [Saree or Lehenga? Where to Shop for Each in Mumbai Sarees · Lehengas · Indian Wear](https://bombay-bride.com/blog/saree-or-lehenga-where-to-shop-mumbai) [The Six-Market Mumbai Wedding Shopping Checklist Planning · Checklist](https://bombay-bride.com/blog/six-market-mumbai-wedding-shopping-checklist)

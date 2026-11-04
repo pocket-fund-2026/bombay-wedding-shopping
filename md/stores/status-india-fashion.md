@@ -49,19 +49,27 @@ Name, address, phone, category, and the public rating (4.4 / 5 from 37 ratings) 
 
 VEERA
 
-Lower Parel · 0.1 km
+Lower Parel · Shopping mall · 0.1 km from Status India Fashion · ★ 4.9 (248 public ratings)
 
 Krish Sanghvi
 
-Lower Parel · 0.1 km
+Lower Parel · Designer Clothing Store · 0.1 km from Status India Fashion · ★ 5.0 (7 public ratings)
 
 Label Ritu Kumar
 
-Lower Parel · 0.1 km
+Lower Parel · Women's clothing store · 0.1 km from Status India Fashion · ★ 3.7 (73 public ratings)
 
 Deepika Arora
 
-Lower Parel · 0.5 km
+Lower Parel · Designer Clothing Store · 0.5 km from Status India Fashion · ★ 4.5 (26 public ratings)
+
+Ritu Kumar
+
+Lower Parel · Women's clothing store · 0.5 km from Status India Fashion · ★ 3.5 (13 public ratings)
+
+MITESH LODHA
+
+Lower Parel · Designer Clothing Store · 0.5 km from Status India Fashion · ★ 4.6 (44 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

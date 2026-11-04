@@ -53,19 +53,27 @@ Name, address, phone, category, and the public rating (4.8 / 5 from 12000 rating
 
 Indian Art Ethnic Wear
 
-Mumbai · 0.2 km
+Mumbai · Men's clothing store · 0.2 km from Tulsi Studio · ★ 5.0 (31 public ratings)
 
 Desi India
 
-Mumbai · 0.3 km
+Mumbai · Clothing store · 0.3 km from Tulsi Studio · ★ 4.9 (23 public ratings)
 
 Insha's Fashion Hub
 
-Mumbai · 0.6 km
+Mumbai · Clothing store · 0.6 km from Tulsi Studio · ★ 5.0 (58 public ratings)
 
 Christian Heritage
 
-Mumbai · 0.6 km
+Mumbai · Bridal shop · 0.6 km from Tulsi Studio · ★ 4.9 (51 public ratings)
+
+Heritage Bridal Gown
+
+Mumbai · Bridal shop · 0.7 km from Tulsi Studio · ★ 4.5 (466 public ratings)
+
+Janamaakshar
+
+Mumbai · Clothing store · 1.0 km from Tulsi Studio · ★ 4.3 (377 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -53,19 +53,27 @@ Name, address, phone, category, and the public rating (4.9 / 5 from 1100 ratings
 
 Khan`s Collection
 
-Kalbadevi · 0.0 km
+Kalbadevi · Bridal shop · 0.0 km from Sony Bridals · ★ 4.3 (60 public ratings)
 
 Ziaaz Designs
 
-Kalbadevi · 0.0 km
+Kalbadevi · Women's clothing store · 0.0 km from Sony Bridals · ★ 3.0 (77 public ratings)
 
 Ghazali bridals
 
-Kalbadevi · 0.1 km
+Kalbadevi · Bridal shop · 0.1 km from Sony Bridals · ★ 4.3 (43 public ratings)
 
 Ayesha Designer Studio
 
-Kalbadevi · 0.1 km
+Kalbadevi · Women's clothing store · 0.1 km from Sony Bridals · ★ 4.8 (221 public ratings)
+
+The Wedding Knot
+
+Kalbadevi · Fashion designer · 0.1 km from Sony Bridals · ★ 4.1 (51 public ratings)
+
+Kewalram Ghanshamdas Popley Jewellers
+
+Kalbadevi · Jewellery Store · 0.2 km from Sony Bridals · ★ 4.1 (23 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

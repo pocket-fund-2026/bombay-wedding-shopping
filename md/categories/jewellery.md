@@ -13,6 +13,10 @@ Category
 
 Gold, diamond, kundan and polki houses, from century-old Zaveri Bazaar names to individual boutique jewellers. If you're set on hallmark trust over price, start here rather than a mixed clothing-and-jewellery boutique — see the <a href="/markets/zaveri-bazaar" data-link>Zaveri Bazaar guide</a> for how to actually shop the lane.
 
+##### Best-of guides
+
+[Best Bridal Shops in Santacruz, Mumbai](https://bombay-bride.com/guides/bridal-shops-santacruz)[Best Bridal Shops in Bandra & Khar, Mumbai](https://bombay-bride.com/guides/bridal-shops-bandra)[Best Bridal Shops in Dadar & Matunga, Mumbai](https://bombay-bride.com/guides/bridal-shops-dadar)[Best Bridal Lehenga Shops in Mumbai](https://bombay-bride.com/guides/bridal-lehenga-shops-mumbai)[Best Wedding Gown Shops in Mumbai](https://bombay-bride.com/guides/wedding-gown-shops-mumbai)
+
 5 stores
 
 [Tribhovandas Bhimji Zaveri (TBZ) - The Original Jewellery Store · Kalbadevi No public rating on file](https://bombay-bride.com/stores/tribhovandas-bhimji-zaveri-tbz-the-original) [Kewalram Ghanshamdas Popley Jewellers Jewellery Store · Kalbadevi ★ 4.1 (23 public ratings)](https://bombay-bride.com/stores/kewalram-ghanshamdas-popley-jewellers) [Waman Hari Pethe Jewellers, Girgaon Jewellery Store · Girgaon No public rating on file](https://bombay-bride.com/stores/waman-hari-pethe-jewellers-girgaon) [Manubhai Jewellers Jewellery Store · Borivali West No public rating on file](https://bombay-bride.com/stores/manubhai-jewellers) [P N Gadgil & Sons, Prabhadevi Jewellery Store · Prabhadevi No public rating on file](https://bombay-bride.com/stores/p-n-gadgil-sons-prabhadevi)

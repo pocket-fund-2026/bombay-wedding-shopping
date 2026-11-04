@@ -39,6 +39,10 @@ Bridal shop
 
 In Bandra (Western Mumbai), Mehr by Pretty lists under indian-wear, wedding, bridal. It carries a 4.4/5 public rating from 14 reviews. It sits within the [Bandra — Hill & Linking Road](https://bombay-bride.com/markets/bandra-hill-linking-road) shopping quarter, rated 4.1/5 on the Buyer Score.
 
+##### Ranked guides featuring this store
+
+[Best Bridal Shops in Bandra & Khar, Mumbai](https://bombay-bride.com/guides/bridal-shops-bandra)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.4 / 5 from 14 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
@@ -49,19 +53,27 @@ Name, address, phone, category, and the public rating (4.4 / 5 from 14 ratings) 
 
 Aza Fashions, Bandra, Mumbai.
 
-Bandra · 0.3 km
+Bandra · Clothing Shop · 0.3 km from Mehr by Pretty · ★ 4.5 (1500 public ratings)
 
 Shobhna Designer Wear - Womens Anarkali Gowns, Salwar Kameez, Wedding Wear, Gharara with kurta's, Casuals cottons n muslin
 
-Bandra · 0.4 km
+Bandra · Women's clothing store · 0.4 km from Mehr by Pretty · ★ 4.9 (267 public ratings)
 
 Lasa wedding gown
 
-Bandra · 0.5 km
+Bandra · Wedding store · 0.5 km from Mehr by Pretty · ★ 4.6 (351 public ratings)
 
 Nikhaar Creations
 
-Bandra · 0.7 km
+Bandra · Tailor · 0.7 km from Mehr by Pretty · ★ 4.7 (218 public ratings)
+
+7aatrang
+
+Bandra · Bridal shop · 0.8 km from Mehr by Pretty · ★ 4.5 (33 public ratings)
+
+Raj Gharana
+
+Khar · Bridal shop · 1.2 km from Mehr by Pretty · ★ 4.4 (870 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

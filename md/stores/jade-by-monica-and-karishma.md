@@ -49,19 +49,27 @@ Name, address, phone, category, and the public rating (4.4 / 5 from 91 ratings) 
 
 Q's bridal
 
-Mumbai · 0.3 km
+Mumbai · Bridal shop · 0.3 km from JADE by Monica and Karishma · ★ 4.3 (93 public ratings)
 
 3M Fashion - Wedding Collection Bridal Wear Lehenga Choli Indo Western Chaniya Choli Pre Wedding Gown on hire on rent
 
-Mumbai · 0.3 km
+Mumbai · Bridal shop · 0.3 km from JADE by Monica and Karishma · ★ 4.9 (541 public ratings)
 
 Janamaakshar
 
-Mumbai · 0.5 km
+Mumbai · Clothing store · 0.5 km from JADE by Monica and Karishma · ★ 4.3 (377 public ratings)
 
 Heritage Bridal Gown
 
-Mumbai · 0.7 km
+Mumbai · Bridal shop · 0.7 km from JADE by Monica and Karishma · ★ 4.5 (466 public ratings)
+
+Insha's Fashion Hub
+
+Mumbai · Clothing store · 1.2 km from JADE by Monica and Karishma · ★ 5.0 (58 public ratings)
+
+Tulsi Studio
+
+Mumbai · Bridal shop · 1.3 km from JADE by Monica and Karishma · ★ 4.8 (12000 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

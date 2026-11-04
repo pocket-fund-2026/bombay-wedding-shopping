@@ -43,6 +43,10 @@ In Santacruz (Western Mumbai), Fashion Designer Studio x RISA BY RINKESH AND SAN
 
 "Perfect wedding shop .. high quality 👌 and timely delivery 👌"
 
+##### Ranked guides featuring this store
+
+[Best Bridal Shops in Santacruz, Mumbai](https://bombay-bride.com/guides/bridal-shops-santacruz)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.6 / 5 from 588 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
@@ -53,19 +57,27 @@ Name, address, phone, category, and the public rating (4.6 / 5 from 588 ratings)
 
 Vivaaha
 
-Santacruz · 0.0 km
+Santacruz · Outlet mall · 0.0 km from Fashion Designer Studio x RISA BY RINKESH AND SANCHI · ★ 4.2 (562 public ratings)
 
 Roopkala Heritage
 
-Santacruz · 0.0 km
+Santacruz · Bridal shop · 0.0 km from Fashion Designer Studio x RISA BY RINKESH AND SANCHI · ★ 4.3 (2200 public ratings)
 
 Ayra Bridal Couture
 
-Santacruz · 0.1 km
+Santacruz · Bridal shop · 0.1 km from Fashion Designer Studio x RISA BY RINKESH AND SANCHI · ★ 4.6 (357 public ratings)
 
 Feathership Design Couture: Best Bridal Store in Santacruz, Mumbai
 
-Santacruz · 0.1 km
+Santacruz · Bridal shop · 0.1 km from Fashion Designer Studio x RISA BY RINKESH AND SANCHI · ★ 4.9 (334 public ratings)
+
+ARHA world - Designer Studio
+
+Santacruz · Designer Clothing Store · 0.1 km from Fashion Designer Studio x RISA BY RINKESH AND SANCHI · ★ 4.7 (158 public ratings)
+
+Bmby Wear
+
+Santacruz · Bridal shop · 0.1 km from Fashion Designer Studio x RISA BY RINKESH AND SANCHI · ★ 4.8 (2500 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

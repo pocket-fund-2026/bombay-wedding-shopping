@@ -191,6 +191,8 @@ Every listing, filterable by category and area.
 
 Browse the directory by category: [Indian Wear (73)](https://bombay-bride.com/categories/indian-wear) [Wedding (78)](https://bombay-bride.com/categories/wedding) [Fashion (58)](https://bombay-bride.com/categories/fashion) [Jewellery (5)](https://bombay-bride.com/categories/jewellery) [Markets (3)](https://bombay-bride.com/categories/markets) [All 109 stores →](https://bombay-bride.com/stores)
 
+Ranked best-of guides: [Bridal shops in Santacruz](https://bombay-bride.com/guides/bridal-shops-santacruz) [Bridal shops in Bandra & Khar](https://bombay-bride.com/guides/bridal-shops-bandra) [Bridal shops in Dadar](https://bombay-bride.com/guides/bridal-shops-dadar) [Bridal lehenga shops](https://bombay-bride.com/guides/bridal-lehenga-shops-mumbai) [Wedding gown shops](https://bombay-bride.com/guides/wedding-gown-shops-mumbai)
+
 ## How we rate a market
 
 The Buyer Score, out of 5, weighted across six factors.

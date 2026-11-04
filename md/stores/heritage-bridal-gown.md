@@ -43,6 +43,10 @@ In Mumbai (South Mumbai), Heritage Bridal Gown lists under indian-wear, wedding,
 
 "Best designer wedding gown in mumbai the designer is polite and attentive."
 
+##### Ranked guides featuring this store
+
+[Best Wedding Gown Shops in Mumbai](https://bombay-bride.com/guides/wedding-gown-shops-mumbai)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.5 / 5 from 466 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are placed at the general area center because the address text didn't resolve to a specific street match — treat the pin as approximate only. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
@@ -53,19 +57,27 @@ Name, address, phone, category, and the public rating (4.5 / 5 from 466 ratings)
 
 Q's bridal
 
-Mumbai · 0.5 km
+Mumbai · Bridal shop · 0.5 km from Heritage Bridal Gown · ★ 4.3 (93 public ratings)
 
 Insha's Fashion Hub
 
-Mumbai · 0.5 km
+Mumbai · Clothing store · 0.5 km from Heritage Bridal Gown · ★ 5.0 (58 public ratings)
 
 Janamaakshar
 
-Mumbai · 0.7 km
+Mumbai · Clothing store · 0.7 km from Heritage Bridal Gown · ★ 4.3 (377 public ratings)
 
 JADE by Monica and Karishma
 
-Mumbai · 0.7 km
+Mumbai · Fashion designer · 0.7 km from Heritage Bridal Gown · ★ 4.4 (91 public ratings)
+
+Tulsi Studio
+
+Mumbai · Bridal shop · 0.7 km from Heritage Bridal Gown · ★ 4.8 (12000 public ratings)
+
+3M Fashion - Wedding Collection Bridal Wear Lehenga Choli Indo Western Chaniya Choli Pre Wedding Gown on hire on rent
+
+Mumbai · Bridal shop · 0.8 km from Heritage Bridal Gown · ★ 4.9 (541 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

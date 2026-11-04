@@ -53,19 +53,27 @@ Name, address, phone, category, and the public rating (4.8 / 5 from 167 ratings)
 
 Tirumala Shopping Centre
 
-Andheri West · 0.1 km
+Andheri West · Clothing store · 0.1 km from Tajore · ★ 4.1 (5200 public ratings)
 
 Eliperi Fashion (India) Pvt. Ltd.
 
-Andheri West · 0.1 km
+Andheri West · Clothing store · 0.1 km from Tajore · ★ 4.4 (399 public ratings)
 
 Beautiful Bride
 
-Andheri West · 0.9 km
+Andheri West · Bridal shop · 0.9 km from Tajore · ★ 4.7 (105 public ratings)
 
 Asbaab by Madiha farooq
 
-Vile Parle · 2.2 km
+Vile Parle · Bridal shop · 2.2 km from Tajore · ★ 4.8 (1900 public ratings)
+
+Pernia's Pop-Up Studio, Juhu
+
+Juhu · Bridal shop · 3.4 km from Tajore
+
+Kimaya, Juhu
+
+Juhu · Designer Clothing Store · 3.4 km from Tajore
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

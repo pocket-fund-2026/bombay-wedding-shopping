@@ -53,19 +53,27 @@ Name, address, phone, category, and the public rating (4.3 / 5 from 93 ratings) 
 
 JADE by Monica and Karishma
 
-Mumbai · 0.3 km
+Mumbai · Fashion designer · 0.3 km from Q's bridal · ★ 4.4 (91 public ratings)
 
 3M Fashion - Wedding Collection Bridal Wear Lehenga Choli Indo Western Chaniya Choli Pre Wedding Gown on hire on rent
 
-Mumbai · 0.4 km
+Mumbai · Bridal shop · 0.4 km from Q's bridal · ★ 4.9 (541 public ratings)
 
 Heritage Bridal Gown
 
-Mumbai · 0.5 km
+Mumbai · Bridal shop · 0.5 km from Q's bridal · ★ 4.5 (466 public ratings)
 
 Janamaakshar
 
-Mumbai · 0.6 km
+Mumbai · Clothing store · 0.6 km from Q's bridal · ★ 4.3 (377 public ratings)
+
+Insha's Fashion Hub
+
+Mumbai · Clothing store · 1.0 km from Q's bridal · ★ 5.0 (58 public ratings)
+
+Tulsi Studio
+
+Mumbai · Bridal shop · 1.1 km from Q's bridal · ★ 4.8 (12000 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

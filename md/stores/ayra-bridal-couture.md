@@ -39,6 +39,10 @@ Bridal shop
 
 Ayra Bridal Couture's listing on Bombay Bride covers indian-wear, wedding, bridal, designer, out of Santacruz (Western Mumbai). It sits within the [Bandra — Hill & Linking Road](https://bombay-bride.com/markets/bandra-hill-linking-road) shopping quarter, rated 4.1/5 on the Buyer Score. It carries a 4.6/5 public rating from 357 reviews.
 
+##### Ranked guides featuring this store
+
+[Best Bridal Shops in Santacruz, Mumbai](https://bombay-bride.com/guides/bridal-shops-santacruz)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.6 / 5 from 357 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
@@ -49,19 +53,27 @@ Name, address, phone, category, and the public rating (4.6 / 5 from 357 ratings)
 
 Vivaaha
 
-Santacruz · 0.0 km
+Santacruz · Outlet mall · 0.0 km from Ayra Bridal Couture · ★ 4.2 (562 public ratings)
 
 ARHA world - Designer Studio
 
-Santacruz · 0.0 km
+Santacruz · Designer Clothing Store · 0.0 km from Ayra Bridal Couture · ★ 4.7 (158 public ratings)
 
 Fashion Designer Studio x RISA BY RINKESH AND SANCHI
 
-Santacruz · 0.1 km
+Santacruz · Bridal shop · 0.1 km from Ayra Bridal Couture · ★ 4.6 (588 public ratings)
 
 KALKI Flagship Store Santacruz
 
-Santacruz · 0.1 km
+Santacruz · Designer Clothing Store · 0.1 km from Ayra Bridal Couture · ★ 4.5 (6200 public ratings)
+
+Roopkala Heritage
+
+Santacruz · Bridal shop · 0.1 km from Ayra Bridal Couture · ★ 4.3 (2200 public ratings)
+
+Bmby Wear
+
+Santacruz · Bridal shop · 0.1 km from Ayra Bridal Couture · ★ 4.8 (2500 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

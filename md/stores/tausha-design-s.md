@@ -39,6 +39,10 @@ Designer Clothing Store
 
 Tausha design's is tagged for fashion, designer, indian-wear, wedding, based in Bandra (Western Mumbai). It sits within the [Bandra — Hill & Linking Road](https://bombay-bride.com/markets/bandra-hill-linking-road) shopping quarter, rated 4.1/5 on the Buyer Score. It carries a 4.6/5 public rating from 81 reviews.
 
+##### Ranked guides featuring this store
+
+[Best Bridal Shops in Bandra & Khar, Mumbai](https://bombay-bride.com/guides/bridal-shops-bandra)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.6 / 5 from 81 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
@@ -49,19 +53,27 @@ Name, address, phone, category, and the public rating (4.6 / 5 from 81 ratings) 
 
 Manish Malhotra Flagship Bridal Store
 
-Bandra · 0.1 km
+Bandra · Bridal shop · 0.1 km from Tausha design's · ★ 4.0 (172 public ratings)
 
 KALKI Flagship Store Santacruz
 
-Santacruz · 0.4 km
+Santacruz · Designer Clothing Store · 0.4 km from Tausha design's · ★ 4.5 (6200 public ratings)
 
 ARHA world - Designer Studio
 
-Santacruz · 0.4 km
+Santacruz · Designer Clothing Store · 0.4 km from Tausha design's · ★ 4.7 (158 public ratings)
 
 Bmby Wear
 
-Santacruz · 0.4 km
+Santacruz · Bridal shop · 0.4 km from Tausha design's · ★ 4.8 (2500 public ratings)
+
+Ayra Bridal Couture
+
+Santacruz · Bridal shop · 0.4 km from Tausha design's · ★ 4.6 (357 public ratings)
+
+Feathership Design Couture: Best Bridal Store in Santacruz, Mumbai
+
+Santacruz · Bridal shop · 0.4 km from Tausha design's · ★ 4.9 (334 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

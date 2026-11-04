@@ -49,19 +49,27 @@ Name, address, phone, category, and the public rating (4.6 / 5 from 16 ratings) 
 
 Lp designer studio
 
-Mumbai · 0.4 km
+Mumbai · Clothing store · 0.4 km from Pravi Collection · ★ 4.9 (120 public ratings)
 
 Stylein Studio
 
-Kalbadevi · 0.7 km
+Kalbadevi · Men's clothing store · 0.7 km from Pravi Collection · ★ 4.5 (354 public ratings)
 
 Tribhovandas Bhimji Zaveri (TBZ) - The Original
 
-Kalbadevi · 0.7 km
+Kalbadevi · Jewellery Store · 0.7 km from Pravi Collection
 
 Waman Hari Pethe Jewellers, Girgaon
 
-Girgaon · 0.7 km
+Girgaon · Jewellery Store · 0.7 km from Pravi Collection
+
+Sony Bridals
+
+Kalbadevi · Bridal shop · 1.2 km from Pravi Collection · ★ 4.9 (1100 public ratings)
+
+Khan`s Collection
+
+Kalbadevi · Bridal shop · 1.3 km from Pravi Collection · ★ 4.3 (60 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

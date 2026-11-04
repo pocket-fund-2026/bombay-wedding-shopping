@@ -49,19 +49,27 @@ Name, address, phone, category, and the public rating (4.5 / 5 from 60 ratings) 
 
 Vivaaha
 
-Santacruz · 0.3 km
+Santacruz · Outlet mall · 0.3 km from White Maison de Couture · ★ 4.2 (562 public ratings)
 
 Ayra Bridal Couture
 
-Santacruz · 0.3 km
+Santacruz · Bridal shop · 0.3 km from White Maison de Couture · ★ 4.6 (357 public ratings)
 
 Fashion Designer Studio x RISA BY RINKESH AND SANCHI
 
-Santacruz · 0.3 km
+Santacruz · Bridal shop · 0.3 km from White Maison de Couture · ★ 4.6 (588 public ratings)
 
 ARHA world - Designer Studio
 
-Santacruz · 0.3 km
+Santacruz · Designer Clothing Store · 0.3 km from White Maison de Couture · ★ 4.7 (158 public ratings)
+
+Roopkala Heritage
+
+Santacruz · Bridal shop · 0.4 km from White Maison de Couture · ★ 4.3 (2200 public ratings)
+
+KALKI Flagship Store Santacruz
+
+Santacruz · Designer Clothing Store · 0.4 km from White Maison de Couture · ★ 4.5 (6200 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml
