@@ -21,5 +21,15 @@ Gold, diamond, kundan and polki houses, from century-old Zaveri Bazaar names to 
 
 [Tribhovandas Bhimji Zaveri (TBZ) - The Original Jewellery Store · Kalbadevi No public rating on file](https://bombay-bride.com/stores/tribhovandas-bhimji-zaveri-tbz-the-original) [Kewalram Ghanshamdas Popley Jewellers Jewellery Store · Kalbadevi ★ 4.1 (23 public ratings)](https://bombay-bride.com/stores/kewalram-ghanshamdas-popley-jewellers) [Waman Hari Pethe Jewellers, Girgaon Jewellery Store · Girgaon No public rating on file](https://bombay-bride.com/stores/waman-hari-pethe-jewellers-girgaon) [Manubhai Jewellers Jewellery Store · Borivali West No public rating on file](https://bombay-bride.com/stores/manubhai-jewellers) [P N Gadgil & Sons, Prabhadevi Jewellery Store · Prabhadevi No public rating on file](https://bombay-bride.com/stores/p-n-gadgil-sons-prabhadevi)
 
+##### Frequently asked questions
+
+### How many jewellery stores are there in Mumbai?
+
+Bombay Bride lists 5 jewellery stores across 4 Mumbai areas. The most are in Kalbadevi (2), Girgaon (1), Borivali West (1).
+
+### Where do the ratings on these jewellery stores come from?
+
+They are public Google Maps ratings supplied by the site operator and reproduced as given, not independently re-verified. Each store page shows the rating and the number of public ratings behind it.
+
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

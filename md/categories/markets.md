@@ -21,5 +21,19 @@ The listings tagged specifically as wholesale markets or bazaars, rather than in
 
 [Vivaaha Outlet mall · Santacruz ★ 4.2 (562 public ratings)](https://bombay-bride.com/stores/vivaaha) [NATRAJ MARKET Market · Santacruz ★ 4.2 (8700 public ratings)](https://bombay-bride.com/stores/natraj-market) [VEERA Shopping mall · Lower Parel ★ 4.9 (248 public ratings)](https://bombay-bride.com/stores/veera)
 
+##### Frequently asked questions
+
+### How many markets stores are there in Mumbai?
+
+Bombay Bride lists 3 markets stores across 2 Mumbai areas. The most are in Santacruz (2), Lower Parel (1).
+
+### Where do the ratings on these markets stores come from?
+
+They are public Google Maps ratings supplied by the site operator and reproduced as given, not independently re-verified. Each store page shows the rating and the number of public ratings behind it.
+
+### Which markets stores have the highest public ratings?
+
+Among stores with at least 50 public ratings: VEERA (4.9, 248 ratings); NATRAJ MARKET (4.2, 8700 ratings); Vivaaha (4.2, 562 ratings).
+
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

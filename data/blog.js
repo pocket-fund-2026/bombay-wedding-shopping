@@ -532,4 +532,59 @@ const BLOG_POSTS = [
     `,
     related: ['designer-bridal-studios-bandra-kala-ghoda-mumbai', 'saree-or-lehenga-where-to-shop-mumbai', 'mumbai-wedding-shopping-budget-splits'],
   },
+  {
+    slug: 'lower-parel-worli-designer-wedding-shopping-mumbai',
+    title: 'Wedding Shopping in Lower Parel and Worli: Designer Stores',
+    date: '2026-11-05',
+    excerpt: "Twelve designer and Indian wear stores around Phoenix Palladium, Raghuvanshi Mills and Sayani Road, with public ratings, closing times and a note on which have too few reviews to trust.",
+    tags: ['Designer', 'Lower Parel', 'Indian wear'],
+    faq: [
+      { q: 'Where can I shop for designer wedding wear in Lower Parel?', a: "Our directory lists 11 stores in Lower Parel and one in Worli. Five are in or beside Phoenix Palladium (House of Masaba, Rareism, Jaypore, Label Ritu Kumar and Ritu Kumar), two are at Raghuvanshi Mills (Mulmul and Deepika Arora), two are opposite the mall (Mitesh Lodha and Krish Sanghvi), and two are on Sayani Road (Veera and Status India Fashion)." },
+      { q: 'Which Lower Parel designer store has the most public ratings?', a: "Mulmul shows 4.7 from 214 ratings, Rareism shows 4.7 from 233 ratings and Veera shows 4.9 from 248 ratings. Every other store here has fewer than 100 ratings, so treat their scores as weak signals. These are public Google ratings as captured in our directory, not our own scores." },
+      { q: 'How late are Lower Parel stores open?', a: "Per the listing notes, the Palladium stores close at 9:30pm or 10pm, while the stores on Sayani Road and in the mill compounds close between 7pm and 8:30pm. Hours may be out of date, so call before travelling." },
+      { q: 'Are these bridal shops?', a: "Not by our directory's tags. They are listed as designer clothing, women's clothing or Indian wear stores. We have not checked which offer bridal lehengas or made-to-order, so ask about bridal availability before you travel." },
+    ],
+    body: `
+      <p>Lower Parel is where several designer Indian wear labels sit within walking distance of each other, mostly around Phoenix Palladium on Senapati Bapat Marg. Our directory lists 11 stores here and one more in Worli. Ratings are public Google ratings as captured in the directory, closing times are the listing note and may be out of date, and we have not verified prices, stock or bridal ranges. None of these is tagged as a bridal shop.</p>
+      <p><em>Last updated 5 November 2026.</em></p>
+      <h2>Inside and beside Phoenix Palladium</h2>
+      <p>The mall stores keep the longest hours in this guide, closing at 9:30pm or 10pm.</p>
+      <ul>
+        <li><a href="/stores/rareism-senapati-bapat-marg" data-link>Rareism</a> (lower ground floor): 4.7 from 233 ratings, the best-rated mall store with a meaningful number of reviews; closes 9:30pm.</li>
+        <li><a href="/stores/house-of-masaba-palladium-mall" data-link>House of Masaba</a> (second floor): 4.4 from 46 ratings; closes 9:30pm.</li>
+        <li><a href="/stores/jaypore-store-hsp-mumbai" data-link>Jaypore Store</a>: 4.3 from 33 ratings; closes 10pm.</li>
+        <li><a href="/stores/label-ritu-kumar" data-link>Label Ritu Kumar</a> (third floor): 3.7 from 73 ratings; closes 10pm. A second listing, <a href="/stores/ritu-kumar" data-link>Ritu Kumar</a>, is on the third floor near the Phoenix Mills Compound: 3.5 from 13 ratings; closes 10pm. These may be the same brand's overlapping listings, so check the store you are visiting.</li>
+      </ul>
+      <h2>Raghuvanshi Mills and Sun Mill compounds</h2>
+      <ul>
+        <li><a href="/stores/mulmul-mumbai-lower-parel" data-link>Mulmul</a> (Raghuvanshi Mills Compound): 4.7 from 214 ratings; closes 8:30pm.</li>
+        <li><a href="/stores/deepika-arora" data-link>Deepika Arora</a> (first floor, Raghuvanshi Mills): 4.5 from 26 ratings; closes 7pm.</li>
+        <li><a href="/stores/mitesh-lodha" data-link>Mitesh Lodha</a> (opposite the mall): 4.6 from 44 ratings; closes 8pm.</li>
+        <li><a href="/stores/krish-sanghvi" data-link>Krish Sanghvi</a> (Sun Mill Compound): 5.0 from only 7 ratings; closes 8pm. Too few ratings to rank.</li>
+      </ul>
+      <h2>Sayani Road and Worli</h2>
+      <ul>
+        <li><a href="/stores/veera" data-link>Veera</a> (Sigma Estate, Sayani Road): 4.9 from 248 ratings, the highest rating of any store here with more than 100 ratings; a reviewer says it has the &ldquo;best collection in kurtas to wedding.&rdquo; Closes 8pm.</li>
+        <li><a href="/stores/status-india-fashion" data-link>Status India Fashion</a> (third floor, Sigma Estate): 4.4 from 37 ratings; closes 7pm.</li>
+        <li><a href="/stores/ginza-room" data-link>Ginza Room</a> (Worli, Kakad Estate): 4.9 from 16 ratings; closes 8pm. Too few ratings to rank.</li>
+      </ul>
+      <h2>How to plan an afternoon</h2>
+      <ul>
+        <li>Start with the earliest-closing stores (Deepika Arora and Status India Fashion at 7pm) and finish in Palladium, open until 9:30 or 10pm.</li>
+        <li>Only Mulmul, Rareism and Veera have more than 200 ratings; ratings from fewer than about 30 reviews (Krish Sanghvi, Ginza Room, Ritu Kumar) are weak signals.</li>
+        <li>The directory holds hours, not appointment policies or prices, so call ahead and ask what bridal or wedding-guest ranges each store carries.</li>
+        <li>For bridal-tagged stores, see the <a href="/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai" data-link>Santacruz guide</a> and the <a href="/blog/designer-bridal-studios-bandra-kala-ghoda-mumbai" data-link>Bandra and Kala Ghoda guide</a>, and browse every listing on the <a href="/map" data-link>map</a>.</li>
+      </ul>
+      <h2>Frequently asked questions</h2>
+      <h3>Where can I shop for designer wedding wear in Lower Parel?</h3>
+      <p>Our directory lists 11 stores in Lower Parel and one in Worli. Five are in or beside Phoenix Palladium (House of Masaba, Rareism, Jaypore, Label Ritu Kumar and Ritu Kumar), two are at Raghuvanshi Mills (Mulmul and Deepika Arora), two are opposite the mall (Mitesh Lodha and Krish Sanghvi), and two are on Sayani Road (Veera and Status India Fashion).</p>
+      <h3>Which Lower Parel designer store has the most public ratings?</h3>
+      <p>Mulmul shows 4.7 from 214 ratings, Rareism shows 4.7 from 233 ratings and Veera shows 4.9 from 248 ratings. Every other store here has fewer than 100 ratings, so treat their scores as weak signals. These are public Google ratings as captured in our directory, not our own scores.</p>
+      <h3>How late are Lower Parel stores open?</h3>
+      <p>Per the listing notes, the Palladium stores close at 9:30pm or 10pm, while the stores on Sayani Road and in the mill compounds close between 7pm and 8:30pm. Hours may be out of date, so call before travelling.</p>
+      <h3>Are these bridal shops?</h3>
+      <p>Not by our directory's tags. They are listed as designer clothing, women's clothing or Indian wear stores. We have not checked which offer bridal lehengas or made-to-order, so ask about bridal availability before you travel.</p>
+    `,
+    related: ['designer-bridal-studios-bandra-kala-ghoda-mumbai', 'santacruz-sv-road-natraj-market-wedding-shopping-mumbai', 'saree-or-lehenga-where-to-shop-mumbai'],
+  },
 ];
