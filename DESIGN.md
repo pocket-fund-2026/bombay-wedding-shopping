@@ -1,109 +1,87 @@
 URL = https://bombay-bride.com
 
-All values below were captured from rendered/computed output (Playwright `getComputedStyle`
-on the live production site) or read directly from the site's own `css/site.css`, not
-inferred or guessed. Anything not directly verifiable is marked "unknown."
+Edition 6 "Noir" (2026-11-06). Black ink on white paper, in the manner of a fashion magazine.
+The previous edition (rose and gold, arch mark, Cormorant Garamond) is replaced. The full brand
+guideline, with the logo construction, colour, type, film and reel rules, is the Bombay Bride
+Brand Guideline artifact; this file is the short reference for coding agents.
 
-## 1. Visual Theme & Atmosphere
+## 1. Atmosphere
 
-Warm, editorial "luxury bridal" — a print-magazine feel, not a SaaS/app feel. Ivory-to-blush
-gradient grounds, a serif display face paired with a plain-spoken sans body, generous
-whitespace, thin hairline dividers instead of boxed panels. Accent color is a deep rose/maroon
-(not a bright "brand pink"), with a muted antique-gold secondary — evokes gold jewellery and
-Zari thread rather than a tech startup. Decorative touches (an arch/mandap motif, a thin
-top gradient bar, subtle grain texture on the hero) are restrained, used once or twice per
-page, not repeated as a pattern.
+Editorial, high contrast, sparing. Large Didone type against small grotesque text, hairline rules
+instead of boxes, no shadows, no gradients, no rounded corners. The identity has no colour at all:
+colour comes only from photography, and photographs are used in black and white.
 
-## 2. Color Palette & Roles (CSS variables)
+## 2. Colour (CSS variables in css/site.css)
+
+The old token names are kept (they are used all over the CSS and in js/app.js) but now hold black
+and grey. Do not add a hue.
 
 ```
---ink:         #2B1C24  /* primary text */
---ink-soft:    #7C6A72  /* secondary/muted text */
---ground:      #FFFDFB  /* page background */
---surface:     #FFFFFF  /* card background */
---surface-sunk:#FBF2ED  /* recessed panels, footer bg */
---line:        #EFDFDA  /* hairline borders/dividers */
---maroon:      #C43873  /* primary accent (CTAs, links, active states) */
---maroon-deep: #9E2C5C  /* primary accent hover/pressed */
---gold:        #8C6A1F  /* secondary accent (small labels/links; WCAG-AA-safe on white) */
---gold-bright: #C9A227  /* secondary accent for larger elements (dividers, dots) */
---jade:        #2E5C4E  /* tertiary accent, sparingly (e.g. "best for" text) */
+--ink:          #000000   text, rules, the logo
+--ink-soft:     #6B6B6B   secondary text (5.3:1 on white)
+--ground:       #FFFFFF   page
+--surface:      #FFFFFF   panels
+--surface-sunk: #F4F4F4   recessed panels, footer, crumbs
+--line:         #D6D6D6   hairlines (decorative, never text)
+--maroon:       #000000   primary accent: buttons, links, active state
+--maroon-deep:  #333333   hover / pressed
+--gold:         #6B6B6B   small labels
+--gold-bright:  #000000   dots, dividers
+--jade:         #000000
+--shadow:       none
 ```
-Rendered header/hero computed colors confirm: body bg `rgb(255,253,251)`, body text
-`rgb(43,28,36)`, primary button bg `rgb(196,56,115)`. A dark-mode variant exists (same
-variable names, inverted lightness) gated on `prefers-color-scheme` / `data-theme`.
+Dark mode (prefers-color-scheme or data-theme="dark") inverts: ground #000, ink #FFF, ink-soft
+#A3A3A3, line #333, maroon #FFF. Primary buttons use `color: var(--ground)` so they stay legible.
 
-## 3. Typography Rules (scale + stack)
+## 3. Type
 
-- Display/headings: `"Cormorant Garamond", Georgia, serif` — weight 600 (700 for the
-  wordmark), `letter-spacing: -0.01em` to `-0.832px` at hero size. Hero `<h1>` computed at
-  83.2px/86.5px line-height on desktop (source: `clamp(2.8rem, 7vw, 5.2rem)`).
-- Body/UI: `"Work Sans", ui-sans-serif, system-ui, sans-serif` — weight 400 body, 500 nav
-  links, 600 buttons/labels. Body computed at 17px/27.2px line-height.
-- Both are Google Fonts (SIL Open Font License), loaded via `<link>` with `preload` +
-  `onload` swap (non-blocking), not self-hosted.
-- Small labels use `text-transform: uppercase`, `letter-spacing: 0.12–0.16em`, `font-size`
-  ~0.7–0.85rem, in `--maroon` or `--gold`.
+- Display: `"Bodoni Moda"` (variable, optical size axis), weight 500 for headlines, 600 for the
+  hero and the wordmark. Italic for emphasis. Fallback Didot, Georgia.
+- Text and UI: `"Jost"`, 400 body, 500 labels/nav/buttons.
+- Labels, nav links and buttons are capitals, tracked +0.16em to +0.26em, 0.7 to 0.78rem.
+- Fonts are self-hosted in /fonts/*.woff2 and declared with @font-face at the top of css/site.css.
+  There is no Google Fonts request. If a font file changes, rename it (the cache rule is immutable).
+- Never add a third typeface or a bold sans headline. No Bodoni below 14px.
 
-## 4. Component Stylings (button, card, input, nav)
+## 4. Logo
 
-- **Button primary**: `background: var(--maroon)`, white text, `border-radius: 12px`,
-  `padding: 13px 24px`, `box-shadow: 0 12px 24px -12px rgba(158,44,92,.55)`; hover deepens
-  bg to `--maroon-deep`, adds `translateY(-1px)` and a stronger shadow.
-- **Button ghost**: `1px solid var(--line)` border, `var(--surface)` bg, `var(--ink)` text;
-  hover fills `var(--surface-sunk)` and border/text turn `--maroon`.
-- **Card** (`.area-card`/`.dir-card`): white surface, `1px solid var(--line)`,
-  `border-radius: 14px`, ambient shadow at rest (e.g. `0 22px 46px -30px rgba(196,56,115,.24)`),
-  hover lifts `translateY(-3px)` + border turns gold + deeper shadow.
-- **Input** (search): no visible border/background of its own — sits inside a bordered
-  wrapper (`border:1px solid var(--line)`, `border-radius:2px`, panel-2 bg); the `<input>`
-  itself is `border:none; background:none; font:inherit`.
-- **Nav link**: no underline by default, `1px solid transparent` bottom border; hover/active
-  turns `--maroon` text + border. Mobile nav is a native `<details>` disclosure, not a JS menu.
+- Mark: a Bb ligature built from Bodoni Moda outlines, roman B + italic b, drawn in one colour
+  (currentColor). Inlined as SVG in the header and footer (`.wordmark-icon`), small cut for sizes
+  under 40px. Followed by a hairline divider (`.wm-div`) and the wordmark BOMBAY BRIDE in capitals,
+  Bodoni Moda 600, tracking +0.03em.
+- `WORDMARK_ICON_SVG` in tools/build-static.js is the source for generated pages. index.html and
+  404.html carry the same markup. The favicon is the small-cut Bb in white on a black square.
+- Never recolour, outline, stretch, pull the letters apart, or retype the Bb in another font.
 
-## 5. Layout Principles (grid, max-width, spacing scale)
+## 5. Components
 
-- Content max-width: `1120px`, centered, side padding `clamp(20px, 4vw, 48px)` (`.wrap`).
-- No CSS grid framework — sections use `display:flex` or `display:grid` with
-  `repeat(auto-fit/auto-fill, minmax(Npx, 1fr))` per-component, not a fixed column count.
-- Vertical rhythm: section padding `clamp(64px, 9vw, 112px)` top/bottom; hairline
-  `border-top` between stacked `<section>`s instead of background color changes.
-- Card grid gaps: 16–20px. Card internal padding: ~28–32px.
+- Buttons: square, capitals, tracked. `.btn-primary` is black with white text; hover inverts it
+  (white with a black border). `.btn` ghost hover fills black. No translate or shadow on hover.
+- Cards and tiles: 1px --line border, radius 0, no shadow. Hover changes the border to --gold only.
+- Links are underlined; underline offset 3px.
+- Header: fixed, 76px, a 3px black bar along the top edge, nav links in tracked capitals.
+- Map: base map is desaturated with a CSS filter on `.maplibregl-canvas`; clusters and pins are
+  black with a white stroke, the selected pin is white with a black stroke.
 
-## 6. Depth & Elevation
+## 6. Imagery
 
-Flat by default (hairline borders do most of the separation work); shadows are reserved for
-interactive/floating elements only — buttons, card hover states, the fixed header
-(`0 10px 30px -22px rgba(43,28,36,.35)`), and popovers/dropdowns. No skeuomorphism, no heavy
-drop shadows on static content. A single thin gradient bar (`gold → maroon`, 3px) sits at the
-very top of the viewport as the one "loud" accent on an otherwise quiet page.
+- img/hero-bridal.png, hero-fashion.png, hero-menswear.png are typographic plates (a Bodoni italic
+  category name beside a hairline arch) on #F4F4F4. They are regenerated from HTML, not photographs.
+  If they change, update IMG_HASH in js/app.js (tools/build-static.js recomputes its own).
+- Photography, when added, is black and white, high contrast, tightly cropped, with fine grain.
+- og-image.png is rendered from tools/og-image.html at 1200x630. The meta tags reference it as
+  /og-image.png?v=noir because the file is served immutable; bump the query to refresh it.
 
-## 7. Do's and Don'ts
+## 7. Do / Don't
 
-**Do**: pair the serif display face with the sans body every time; keep accent color usage
-to maroon-primary/gold-secondary only; use hairlines before reaching for a shadow or filled
-panel; keep buttons to one visual primary per view; keep icons/illustrations line-art with
-rounded joins, not filled/solid icon sets.
-**Don't**: introduce a second display typeface; use pure black or pure white as body text/bg
-(use `--ink`/`--ground`); stack two `btn-primary` CTAs side by side; use square/sharp corners
-(everything is 8–16px radius); rely on saturated "app-y" flat colors — this palette is
-deliberately warm/muted.
+Do: hairlines before boxes; one filled button per view; Didone big, grotesque small; keep corners
+square; say where data comes from.
+Don't: introduce any colour, gradient, shadow or rounded corner; stack two filled buttons; use
+the old rose/gold values; open with a store or a rating in video.
 
-## 8. Responsive Behavior
+## 8. Build notes
 
-Single mobile breakpoint at `max-width: 640px` for nav (switches `nav.links` for a `<details>`
-hamburger disclosure); `960px` for hiding decorative hero art; `820px`/`760px` for collapsing
-two-column layouts (methodology, store detail) to one column. Type scales via `clamp()`
-throughout rather than discrete per-breakpoint font sizes. Header height is a fixed `76px`
-CSS var (`--header-h`) used to offset `body`'s `padding-top` since the header is
-`position: fixed`.
-
-## 9. Agent Prompt Guide
-
-When asked to build/extend a page in this brand: use `"Cormorant Garamond"` for all headings
-and `"Work Sans"` for everything else; default new UI to `--surface` on `--ground` with
-`--line` borders; make exactly one CTA per view `--maroon` filled, all others ghost/outline;
-radius 12–14px on interactive elements; add shadow only on hover/fixed/floating elements, not
-static content; keep decorative flourishes (gradients, watermarks, grain) to one per page
-section max; verify any new illustration/icon at its actual rendered size before shipping —
-this system has burned itself once already on an icon that only worked at favicon scale.
+`node tools/build-static.js` regenerates every pre-rendered page and the sitemap. After any change
+to css/site.css, copy the new CSS hash into index.html's `<link rel="stylesheet" href="/css/site.css?v=...">`
+(the build prints nothing about it; compute sha256 of the file and take the first 10 hex characters,
+or read it from stores/index.html after a build).

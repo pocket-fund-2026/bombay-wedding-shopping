@@ -7,7 +7,7 @@ const Pages = {};
 const SITE_TITLE = 'Bombay Bride';
 // Mirrors tools/build-static.js's IMG_HASH (img/(.*) is served immutable -- see its comment
 // there). Update this after regenerating img/hero-*.png.
-const IMG_HASH = '7248b8fb3a';
+const IMG_HASH = '0cf17c440f';
 
 /* Keeps the tab title (and, for real browsers, the meta description) correct after a
    client-side SPA navigation -- the pre-rendered HTML already has the right ones on a
@@ -668,10 +668,10 @@ function buildMap(onLoad) {
     map.addLayer({ id: 'area-labels', type: 'symbol', source: 'areas', maxzoom: 13, filter: ['>', ['get', 'count'], 0], layout: {
       'text-field': ['concat', ['get', 'name'], '\n', ['to-string', ['get', 'count']], ' stores'],
       'text-font': ['Noto Sans Bold'], 'text-size': 12, 'text-line-height': 1.3, 'text-letter-spacing': 0.05,
-    }, paint: { 'text-color': '#FFFFFF', 'text-halo-color': '#2B1C24', 'text-halo-width': 1.4 } });
+    }, paint: { 'text-color': '#FFFFFF', 'text-halo-color': '#000000', 'text-halo-width': 1.4 } });
 
     map.addLayer({ id: 'clusters', type: 'circle', source: 'stores', filter: ['has', 'point_count'], paint: {
-      'circle-color': '#2B1C24', 'circle-stroke-width': 2, 'circle-stroke-color': '#D6407F',
+      'circle-color': '#000000', 'circle-stroke-width': 2, 'circle-stroke-color': '#FFFFFF',
       'circle-radius': ['step', ['get', 'point_count'], 22, 5, 28, 10, 34],
     } });
     map.addLayer({ id: 'cluster-count', type: 'symbol', source: 'stores', filter: ['has', 'point_count'], layout: {
@@ -679,10 +679,10 @@ function buildMap(onLoad) {
     }, paint: { 'text-color': '#FFFFFF' } });
 
     map.addLayer({ id: 'unclustered', type: 'circle', source: 'stores', filter: ['!', ['has', 'point_count']], paint: {
-      'circle-color': '#2B1C24',
+      'circle-color': ['case', ['boolean', ['feature-state', 'selected'], false], '#FFFFFF', '#000000'],
       'circle-radius': ['+', 12, ['case', ['boolean', ['feature-state', 'hover'], false], 4, 0], ['case', ['boolean', ['feature-state', 'selected'], false], 5, 0]],
       'circle-stroke-width': ['case', ['boolean', ['feature-state', 'selected'], false], 3, 2],
-      'circle-stroke-color': ['case', ['boolean', ['feature-state', 'selected'], false], '#D6407F', '#FFFFFF'],
+      'circle-stroke-color': ['case', ['boolean', ['feature-state', 'selected'], false], '#000000', '#FFFFFF'],
     } });
 
     mapReady = true;

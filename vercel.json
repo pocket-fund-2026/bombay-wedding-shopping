@@ -30,7 +30,7 @@
       ]
     },
     {
-      "source": "/(css|js|data|img)/(.*)",
+      "source": "/(css|js|data|img|fonts)/(.*)",
       "headers": [
         {
           "key": "Cache-Control",
@@ -48,7 +48,7 @@
       ]
     },
     {
-      "source": "/((?!css/|js/|data/|img/).*)",
+      "source": "/((?!css/|js/|data/|img/|fonts/).*)",
       "headers": [
         {
           "key": "Vary",
