@@ -20,7 +20,7 @@
     --surface-sunk: #FFFFFF;
     --line: #D6D6D6;
     --maroon: #000000;
-    --maroon-deep: #333333;
+    --maroon-deep: #000000;
     --gold: #000000;
     --gold-bright: #000000;
     --jade: #000000;
@@ -909,3 +909,4 @@
   a { text-underline-offset: 3px; }
   button, input, select, textarea { font-family: inherit; }
   ::placeholder { color: #000000; opacity: 0.55; }
+  .crumbs .crumb-sep { color: #000000; }
