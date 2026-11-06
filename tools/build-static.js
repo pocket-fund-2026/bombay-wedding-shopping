@@ -34,10 +34,18 @@ const CSS_HASH = crypto.createHash('sha256').update(fs.readFileSync(path.join(RO
 // visitor's browser holding onto a stale copy forever. js/app.js's client-side re-render
 // hardcodes this same value; update both after regenerating img/hero-*.png.
 const IMG_HASH = crypto.createHash('sha256')
-  .update(fs.readFileSync(path.join(ROOT, 'img/hero-bridal.png')))
-  .update(fs.readFileSync(path.join(ROOT, 'img/hero-fashion.png')))
-  .update(fs.readFileSync(path.join(ROOT, 'img/hero-menswear.png')))
+  .update(Buffer.concat(fs.readdirSync(path.join(ROOT, 'img/p')).sort().map(f => fs.readFileSync(path.join(ROOT, 'img/p', f)))))
   .digest('hex').slice(0, 10);
+
+// Editorial photographs (black and white, licensed; credits on /about). Mirrors tools/build-static.js.
+const PHOTO_ALT = {'zaveri': 'Jewellers shopfronts on a lane in Zaveri Bazaar', 'kalbadevi': 'A busy street in Kalbadevi', 'crawford-aisle': 'An aisle inside Crawford Market', 'crawford-counter': 'Shopkeepers at a counter in Crawford Market', 'crawford-crowd': 'Shoppers in Crawford Market', 'crawford-tower': 'The watchtower of Crawford Market', 'dadar': 'Bouquets at the Dadar flower market', 'bandra-linking': 'A junction on Linking Road, Bandra', 'bandra-sv': 'SV Road, Bandra, seen from above', 'colaba-bangles': 'Bangles hanging in a shop in Colaba', 'colaba-postcard': 'An old postcard of Colaba Causeway, Bombay', 'hands': 'Henna-patterned hands with bangles', 'mehendi': 'A hand covered in bridal mehendi', 'shelves': 'Shelves of folded sarees in a saree shop', 'drapes': 'Sarees hung in a shop', 'blocks': 'Wooden blocks used for printing Banarasi saree fabric'};
+const MARKET_PHOTO = {'zaveri-bazaar': 'zaveri', 'mulji-jetha-kalbadevi': 'kalbadevi', 'dadar-matunga': 'dadar', 'crawford-market-lalbaug': 'crawford-aisle', 'bandra-hill-linking-road': 'bandra-linking', 'colaba-causeway': 'colaba-bangles'};
+const BLOG_PHOTO = {'when-to-shop-mumbai-wedding-season-guide': 'crawford-crowd', 'zaveri-bazaar-gold-buying-guide': 'zaveri', 'saree-or-lehenga-where-to-shop-mumbai': 'shelves', 'six-market-mumbai-wedding-shopping-checklist': 'crawford-aisle', 'groom-sherwani-shopping-guide-mumbai': 'blocks', 'mumbai-wedding-shopping-budget-splits': 'crawford-counter', 'dadar-matunga-nauvari-temple-jewellery-designer-guide': 'dadar', 'crawford-market-lalbaug-bridal-decor-guide': 'crawford-tower', 'renting-vs-buying-wedding-outfits-mumbai': 'drapes', 'colaba-causeway-guest-jewellery-mehendi-guide': 'colaba-bangles', 'mumbai-wedding-shopping-itinerary-out-of-towners': 'colaba-postcard', 'mulji-jetha-kalbadevi-bridal-saree-fabric-guide': 'kalbadevi', 'christian-wedding-gowns-mumbai-where-to-shop': 'bandra-linking', 'designer-bridal-studios-bandra-kala-ghoda-mumbai': 'bandra-sv', 'best-reviewed-bridal-stores-mumbai-public-ratings': 'hands', 'santacruz-sv-road-natraj-market-wedding-shopping-mumbai': 'bandra-sv', 'lower-parel-worli-designer-wedding-shopping-mumbai': 'shelves'};
+function photoImg(key, opts = {}) {
+  if (!key || !PHOTO_ALT[key]) return '';
+  const w = opts.tall ? 900 : 1200, h = opts.tall ? 1125 : 800, file = opts.tall ? 'hands-tall' : key;
+  return `<img src="/img/p/${file}.jpg?v=${IMG_HASH}" alt="${PHOTO_ALT[key]}" width="${w}" height="${h}"${opts.eager ? ' fetchpriority="high"' : ' loading="lazy"'}>`;
+}
 
 function loadData() {
   const sandbox = {};
@@ -145,19 +153,20 @@ function heroImage(s) {
   const src = (s.sourceCategory || '').toLowerCase();
   const tags = s.tags || [];
   // \bmen's\b (not \bwo-men's\b -- "women's" has no word boundary before "men's")
-  if (/\bmen's\b/.test(src) || src.includes('tailor') || tags.includes('sherwani') || tags.includes('groom')) return 'hero-menswear';
-  if (src.includes('bridal') || src.includes('wedding') || tags.includes('bridal') || tags.includes('lehenga')) return 'hero-bridal';
-  return 'hero-fashion';
+  if (/\bmen's\b/.test(src) || src.includes('tailor') || tags.includes('sherwani') || tags.includes('groom')) return 'p/blocks';
+  if (src.includes('bridal') || src.includes('wedding') || tags.includes('bridal') || tags.includes('lehenga')) return 'p/mehendi';
+  return 'p/shelves';
 }
 
 // Same 3 illustrations as heroImage(), bucketed by a blog post's topic tags instead of a
 // store's category -- decorative motifs, not a literal claim about the post's content, so a
 // "Timing/Planning" post defaulting to the general hero-fashion illustration is fine.
 function blogHeroImage(post) {
+  if (BLOG_PHOTO[post.slug]) return 'p/' + BLOG_PHOTO[post.slug];
   const t = (post.tags || []).join(' ').toLowerCase();
-  if (t.includes('groom') || t.includes('sherwani') || t.includes('menswear')) return 'hero-menswear';
-  if (t.includes('jewellery') || t.includes('saree') || t.includes('lehenga') || t.includes('bridal') || t.includes('zaveri') || t.includes('maharashtrian') || t.includes('indian wear')) return 'hero-bridal';
-  return 'hero-fashion';
+  if (t.includes('groom') || t.includes('sherwani') || t.includes('menswear')) return 'p/blocks';
+  if (t.includes('jewellery') || t.includes('saree') || t.includes('lehenga') || t.includes('bridal') || t.includes('zaveri') || t.includes('maharashtrian') || t.includes('indian wear')) return 'p/mehendi';
+  return 'p/shelves';
 }
 
 function starRow(s) {
@@ -193,7 +202,7 @@ function relevanceText(s, market, regionLabel) {
 function storeCardHtml(s) {
   return `
     <a class="dir-card" href="/stores/${s.slug}" data-link>
-      <div class="dir-card-thumb"><img src="/img/${heroImage(s)}.png?v=${IMG_HASH}" alt="" width="1200" height="800" loading="lazy"></div>
+      <div class="dir-card-thumb"><img src="/img/${heroImage(s)}.jpg?v=${IMG_HASH}" alt="" width="1200" height="800" loading="lazy"></div>
       <div class="dir-card-body">
         <div class="dir-card-name">${esc(s.name)}</div>
         <div class="dir-card-meta">${esc(s.sourceCategory)} · ${esc(s.area)}</div>
@@ -375,7 +384,7 @@ function storeDetailHtml(s) {
     <div class="store-page">
       <div class="wrap">
         <a class="mx-back" href="/stores" data-link>← All stores</a>
-        <div class="store-hero-image"><img src="/img/${heroImage(s)}.png?v=${IMG_HASH}" alt="Illustration representing ${esc(s.sourceCategory)}" width="1200" height="800" loading="lazy"></div>
+        <div class="store-hero-image"><img src="/img/${heroImage(s)}.jpg?v=${IMG_HASH}" alt="Editorial photograph for this category, not a photo of the store" width="1200" height="800" loading="lazy"></div>
         <span class="mx-eyebrow-light">${esc((s.categories || []).join(' · '))}</span>
         <h1>${esc(s.name)}</h1>
         <div class="store-sub">${esc(s.area)} · ${esc(s.sourceCategory)}</div>
@@ -455,6 +464,7 @@ function marketCardHtml(m, { linked = true } = {}) {
   const heading = linked ? `<a href="/markets/${m.slug}" data-link>${esc(m.name)}</a>` : esc(m.name);
   return `
     <div class="area-card">
+      ${MARKET_PHOTO[m.slug] ? `<div class="area-photo">${photoImg(MARKET_PHOTO[m.slug])}</div>` : ''}
       <div class="area-top">
         <h3>${heading}</h3>
         ${scorePill(m.score)}
@@ -494,6 +504,7 @@ function marketDetailHtml(m) {
     <div class="market-page">
       <div class="wrap">
         <a class="mx-back" href="/markets" data-link>← All six quarters</a>
+        ${MARKET_PHOTO[m.slug] ? `<figure class="page-photo">${photoImg(MARKET_PHOTO[m.slug], { eager: true })}</figure>` : ''}
         <div class="area-top" style="margin-bottom:6px;">
           <span class="mx-eyebrow-light">Shopping quarter</span>
           ${scorePill(m.score)}
@@ -559,7 +570,7 @@ for (const s of STORES) {
   const ld = [
     {
       '@context': 'https://schema.org', '@type': schemaType(s), name: s.name, url: canonical,
-      image: `${BASE_URL}/img/${heroImage(s)}.png?v=${IMG_HASH}`,
+      image: `${BASE_URL}/img/${heroImage(s)}.jpg?v=${IMG_HASH}`,
       address: { '@type': 'PostalAddress', streetAddress: s.address, addressLocality: 'Mumbai', addressRegion: 'Maharashtra', addressCountry: 'IN' },
       ...(toE164India(s.phone) ? { telephone: toE164India(s.phone) } : {}),
       geo: { '@type': 'GeoCoordinates', latitude: s.lat, longitude: s.lng },
@@ -593,6 +604,7 @@ function blogPostHtml(post) {
         <div class="blog-post-meta">${esc(post.tags.join(' · '))} · ${formatDate(post.date)}</div>
         <h1>${esc(post.title)}</h1>
         ${post.noDek ? '' : `<p class="blog-post-dek">${esc(post.excerpt)}</p>`}
+        ${BLOG_PHOTO[post.slug] ? `<figure class="post-photo">${photoImg(BLOG_PHOTO[post.slug], { eager: true })}</figure>` : ''}
         <div class="blog-body">${post.body}</div>
         ${hubLinksHtml(HUBS.filter(h => h.blogs.includes(post.slug)), 'Shop the ranked lists')}
         ${related.length ? `
@@ -622,7 +634,7 @@ function blogIndexHtml(posts) {
         <div class="blog-grid">
           ${posts.map(p => `
             <a class="blog-card" href="/blog/${p.slug}" data-link>
-              <div class="blog-card-thumb"><img src="/img/${blogHeroImage(p)}.png?v=${IMG_HASH}" alt="" width="1200" height="800" loading="lazy"></div>
+              <div class="blog-card-thumb"><img src="/img/${blogHeroImage(p)}.jpg?v=${IMG_HASH}" alt="" width="1200" height="800" loading="lazy"></div>
               <div class="blog-card-body">
                 <span class="blog-card-date">${formatDate(p.date)}</span>
                 <span class="blog-card-title">${esc(p.title)}</span>
