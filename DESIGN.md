@@ -18,20 +18,22 @@ and grey. Do not add a hue.
 
 ```
 --ink:          #000000   text, rules, the logo
---ink-soft:     #6B6B6B   secondary text (5.3:1 on white)
+--ink-soft:     #000000   secondary text (also black: all text is pure black)
 --ground:       #FFFFFF   page
 --surface:      #FFFFFF   panels
---surface-sunk: #F4F4F4   recessed panels, footer, crumbs
+--surface-sunk: #FFFFFF   recessed panels, footer, crumbs (white, set off by hairlines)
 --line:         #D6D6D6   hairlines (decorative, never text)
 --maroon:       #000000   primary accent: buttons, links, active state
 --maroon-deep:  #333333   hover / pressed
---gold:         #6B6B6B   small labels
+--gold:         #000000   small labels
 --gold-bright:  #000000   dots, dividers
 --jade:         #000000
 --shadow:       none
 ```
-Dark mode (prefers-color-scheme or data-theme="dark") inverts: ground #000, ink #FFF, ink-soft
-#A3A3A3, line #333, maroon #FFF. Primary buttons use `color: var(--ground)` so they stay legible.
+Text is pure black on a white ground everywhere; the only grey is the hairline --line. The site
+does NOT follow the OS dark setting (the automatic dark-mode block was removed on request). A
+manual `data-theme="dark"` block still exists but nothing sets it. Primary buttons use
+`color: var(--ground)` so they stay legible if it is ever used.
 
 ## 3. Type
 
@@ -47,10 +49,12 @@ Dark mode (prefers-color-scheme or data-theme="dark") inverts: ground #000, ink 
 
 - Mark: a Bb ligature built from Bodoni Moda outlines, roman B + italic b, drawn in one colour
   (currentColor). Inlined as SVG in the header and footer (`.wordmark-icon`), small cut for sizes
-  under 40px. Followed by a hairline divider (`.wm-div`) and the wordmark BOMBAY BRIDE in capitals,
-  Bodoni Moda 600, tracking +0.03em.
+  under 40px (heavy cut: optical size 8, weight 900, so the hairlines survive). Followed by a hairline
+  divider (`.wm-div`) and the wordmark BOMBAY BRIDE in capitals, Bodoni Moda 600, tracking +0.03em.
 - `WORDMARK_ICON_SVG` in tools/build-static.js is the source for generated pages. index.html and
-  404.html carry the same markup. The favicon is the small-cut Bb in white on a black square.
+  404.html carry the same markup. Icons: /favicon.svg, /favicon.ico (16/32/48), /apple-touch-icon.png (180), /icon-192.png,
+  /icon-512.png and /site.webmanifest, all the heavy-cut Bb in white on a black square. Regenerate
+  them with the heavy glyph outlines; do not use the thin display cut at small sizes.
 - Never recolour, outline, stretch, pull the letters apart, or retype the Bb in another font.
 
 ## 5. Components
@@ -66,11 +70,11 @@ Dark mode (prefers-color-scheme or data-theme="dark") inverts: ground #000, ink 
 ## 6. Imagery
 
 - img/hero-bridal.png, hero-fashion.png, hero-menswear.png are typographic plates (a Bodoni italic
-  category name beside a hairline arch) on #F4F4F4. They are regenerated from HTML, not photographs.
+  category name beside a hairline arch) on white. They are regenerated from HTML, not photographs.
   If they change, update IMG_HASH in js/app.js (tools/build-static.js recomputes its own).
 - Photography, when added, is black and white, high contrast, tightly cropped, with fine grain.
-- og-image.png is rendered from tools/og-image.html at 1200x630. The meta tags reference it as
-  /og-image.png?v=noir because the file is served immutable; bump the query to refresh it.
+- og-image.png is rendered from tools/og-image.html at 1200x630 (black type on white). The meta tags
+  reference it as /og-image.png?v=noir2 because the file is served immutable; bump the query to refresh it.
 
 ## 7. Do / Don't
 

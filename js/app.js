@@ -7,7 +7,7 @@ const Pages = {};
 const SITE_TITLE = 'Bombay Bride';
 // Mirrors tools/build-static.js's IMG_HASH (img/(.*) is served immutable -- see its comment
 // there). Update this after regenerating img/hero-*.png.
-const IMG_HASH = '0cf17c440f';
+const IMG_HASH = '449ca58c7f';
 
 /* Keeps the tab title (and, for real browsers, the meta description) correct after a
    client-side SPA navigation -- the pre-rendered HTML already has the right ones on a
