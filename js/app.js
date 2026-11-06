@@ -7,14 +7,14 @@ const Pages = {};
 const SITE_TITLE = 'Bombay Bride';
 // Mirrors tools/build-static.js's IMG_HASH (img/(.*) is served immutable -- see its comment
 // there). Update this after regenerating img/hero-*.png.
-const IMG_HASH = '12c526bb6c';
+const IMG_HASH = '45d3e61304';
 // Editorial photographs (black and white, licensed; credits on /about). Mirrors tools/build-static.js.
 const PHOTO_ALT = {'zaveri': 'Jewellers shopfronts on a lane in Zaveri Bazaar', 'kalbadevi': 'A busy street in Kalbadevi', 'crawford-aisle': 'An aisle inside Crawford Market', 'crawford-counter': 'Shopkeepers at a counter in Crawford Market', 'crawford-crowd': 'Shoppers in Crawford Market', 'crawford-tower': 'The watchtower of Crawford Market', 'dadar': 'Bouquets at the Dadar flower market', 'bandra-linking': 'A junction on Linking Road, Bandra', 'bandra-sv': 'SV Road, Bandra, seen from above', 'colaba-bangles': 'Bangles hanging in a shop in Colaba', 'colaba-postcard': 'An old postcard of Colaba Causeway, Bombay', 'hands': 'Henna-patterned hands with bangles', 'mehendi': 'A hand covered in bridal mehendi', 'shelves': 'Shelves of folded sarees in a saree shop', 'drapes': 'Sarees hung in a shop', 'blocks': 'Wooden blocks used for printing Banarasi saree fabric'};
 const MARKET_PHOTO = {'zaveri-bazaar': 'zaveri', 'mulji-jetha-kalbadevi': 'kalbadevi', 'dadar-matunga': 'dadar', 'crawford-market-lalbaug': 'crawford-aisle', 'bandra-hill-linking-road': 'bandra-linking', 'colaba-causeway': 'colaba-bangles'};
 const BLOG_PHOTO = {'when-to-shop-mumbai-wedding-season-guide': 'crawford-crowd', 'zaveri-bazaar-gold-buying-guide': 'zaveri', 'saree-or-lehenga-where-to-shop-mumbai': 'shelves', 'six-market-mumbai-wedding-shopping-checklist': 'crawford-aisle', 'groom-sherwani-shopping-guide-mumbai': 'blocks', 'mumbai-wedding-shopping-budget-splits': 'crawford-counter', 'dadar-matunga-nauvari-temple-jewellery-designer-guide': 'dadar', 'crawford-market-lalbaug-bridal-decor-guide': 'crawford-tower', 'renting-vs-buying-wedding-outfits-mumbai': 'drapes', 'colaba-causeway-guest-jewellery-mehendi-guide': 'colaba-bangles', 'mumbai-wedding-shopping-itinerary-out-of-towners': 'colaba-postcard', 'mulji-jetha-kalbadevi-bridal-saree-fabric-guide': 'kalbadevi', 'christian-wedding-gowns-mumbai-where-to-shop': 'bandra-linking', 'designer-bridal-studios-bandra-kala-ghoda-mumbai': 'bandra-sv', 'best-reviewed-bridal-stores-mumbai-public-ratings': 'hands', 'santacruz-sv-road-natraj-market-wedding-shopping-mumbai': 'bandra-sv', 'lower-parel-worli-designer-wedding-shopping-mumbai': 'shelves'};
 function photoImg(key, opts = {}) {
   if (!key || !PHOTO_ALT[key]) return '';
-  const w = opts.tall ? 900 : 1200, h = opts.tall ? 1125 : 800, file = opts.tall ? 'hands-tall' : key;
+  const w = opts.tall ? 900 : opts.sm ? 600 : 1200, h = opts.tall ? 1125 : opts.sm ? 400 : 800, file = opts.tall ? 'hands-tall' : opts.sm ? key + '-sm' : key;
   return `<img src="/img/p/${file}.jpg?v=${IMG_HASH}" alt="${PHOTO_ALT[key]}" width="${w}" height="${h}"${opts.eager ? ' fetchpriority="high"' : ' loading="lazy"'}>`;
 }
 
@@ -125,7 +125,7 @@ function relevanceText(s, market, regionLabel) {
 function storeCardHtml(s) {
   return `
     <a class="dir-card" href="/stores/${s.slug}" data-link>
-      <div class="dir-card-thumb"><img src="/img/${heroImage(s)}.jpg?v=${IMG_HASH}" alt="" width="1200" height="800" loading="lazy"></div>
+      <div class="dir-card-thumb"><img src="/img/${heroImage(s)}-sm.jpg?v=${IMG_HASH}" alt="" width="1200" height="800" loading="lazy"></div>
       <div class="dir-card-body">
         <div class="dir-card-name">${s.name}</div>
         <div class="dir-card-meta">${s.sourceCategory} · ${s.area}</div>
@@ -197,7 +197,7 @@ function scorePill(score) { return `<div class="score-pill"><span class="val">${
 function marketCardHtml(m) {
   return `
     <div class="area-card">
-      ${MARKET_PHOTO[m.slug] ? `<div class="area-photo">${photoImg(MARKET_PHOTO[m.slug])}</div>` : ''}
+      ${MARKET_PHOTO[m.slug] ? `<div class="area-photo">${photoImg(MARKET_PHOTO[m.slug], { sm: true })}</div>` : ''}
       <div class="area-top">
         <h3><a href="/markets/${m.slug}" data-link>${m.name}</a></h3>
         ${scorePill(m.score)}
@@ -383,7 +383,7 @@ Pages.blog = function (query) {
         <div class="blog-grid">
           ${[...BLOG_POSTS].sort((a, b) => b.date.localeCompare(a.date)).map(p => `
             <a class="blog-card" href="/blog/${p.slug}" data-link>
-              <div class="blog-card-thumb"><img src="/img/${blogHeroImage(p)}.jpg?v=${IMG_HASH}" alt="" width="1200" height="800" loading="lazy"></div>
+              <div class="blog-card-thumb"><img src="/img/${blogHeroImage(p)}-sm.jpg?v=${IMG_HASH}" alt="" width="1200" height="800" loading="lazy"></div>
               <div class="blog-card-body">
                 <span class="blog-card-date">${formatBlogDate(p.date)}</span>
                 <span class="blog-card-title">${p.title}</span>

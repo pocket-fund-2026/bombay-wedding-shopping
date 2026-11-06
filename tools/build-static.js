@@ -43,7 +43,7 @@ const MARKET_PHOTO = {'zaveri-bazaar': 'zaveri', 'mulji-jetha-kalbadevi': 'kalba
 const BLOG_PHOTO = {'when-to-shop-mumbai-wedding-season-guide': 'crawford-crowd', 'zaveri-bazaar-gold-buying-guide': 'zaveri', 'saree-or-lehenga-where-to-shop-mumbai': 'shelves', 'six-market-mumbai-wedding-shopping-checklist': 'crawford-aisle', 'groom-sherwani-shopping-guide-mumbai': 'blocks', 'mumbai-wedding-shopping-budget-splits': 'crawford-counter', 'dadar-matunga-nauvari-temple-jewellery-designer-guide': 'dadar', 'crawford-market-lalbaug-bridal-decor-guide': 'crawford-tower', 'renting-vs-buying-wedding-outfits-mumbai': 'drapes', 'colaba-causeway-guest-jewellery-mehendi-guide': 'colaba-bangles', 'mumbai-wedding-shopping-itinerary-out-of-towners': 'colaba-postcard', 'mulji-jetha-kalbadevi-bridal-saree-fabric-guide': 'kalbadevi', 'christian-wedding-gowns-mumbai-where-to-shop': 'bandra-linking', 'designer-bridal-studios-bandra-kala-ghoda-mumbai': 'bandra-sv', 'best-reviewed-bridal-stores-mumbai-public-ratings': 'hands', 'santacruz-sv-road-natraj-market-wedding-shopping-mumbai': 'bandra-sv', 'lower-parel-worli-designer-wedding-shopping-mumbai': 'shelves'};
 function photoImg(key, opts = {}) {
   if (!key || !PHOTO_ALT[key]) return '';
-  const w = opts.tall ? 900 : 1200, h = opts.tall ? 1125 : 800, file = opts.tall ? 'hands-tall' : key;
+  const w = opts.tall ? 900 : opts.sm ? 600 : 1200, h = opts.tall ? 1125 : opts.sm ? 400 : 800, file = opts.tall ? 'hands-tall' : opts.sm ? key + '-sm' : key;
   return `<img src="/img/p/${file}.jpg?v=${IMG_HASH}" alt="${PHOTO_ALT[key]}" width="${w}" height="${h}"${opts.eager ? ' fetchpriority="high"' : ' loading="lazy"'}>`;
 }
 
@@ -202,7 +202,7 @@ function relevanceText(s, market, regionLabel) {
 function storeCardHtml(s) {
   return `
     <a class="dir-card" href="/stores/${s.slug}" data-link>
-      <div class="dir-card-thumb"><img src="/img/${heroImage(s)}.jpg?v=${IMG_HASH}" alt="" width="1200" height="800" loading="lazy"></div>
+      <div class="dir-card-thumb"><img src="/img/${heroImage(s)}-sm.jpg?v=${IMG_HASH}" alt="" width="1200" height="800" loading="lazy"></div>
       <div class="dir-card-body">
         <div class="dir-card-name">${esc(s.name)}</div>
         <div class="dir-card-meta">${esc(s.sourceCategory)} · ${esc(s.area)}</div>
@@ -464,7 +464,7 @@ function marketCardHtml(m, { linked = true } = {}) {
   const heading = linked ? `<a href="/markets/${m.slug}" data-link>${esc(m.name)}</a>` : esc(m.name);
   return `
     <div class="area-card">
-      ${MARKET_PHOTO[m.slug] ? `<div class="area-photo">${photoImg(MARKET_PHOTO[m.slug])}</div>` : ''}
+      ${MARKET_PHOTO[m.slug] ? `<div class="area-photo">${photoImg(MARKET_PHOTO[m.slug], { sm: true })}</div>` : ''}
       <div class="area-top">
         <h3>${heading}</h3>
         ${scorePill(m.score)}
@@ -634,7 +634,7 @@ function blogIndexHtml(posts) {
         <div class="blog-grid">
           ${posts.map(p => `
             <a class="blog-card" href="/blog/${p.slug}" data-link>
-              <div class="blog-card-thumb"><img src="/img/${blogHeroImage(p)}.jpg?v=${IMG_HASH}" alt="" width="1200" height="800" loading="lazy"></div>
+              <div class="blog-card-thumb"><img src="/img/${blogHeroImage(p)}-sm.jpg?v=${IMG_HASH}" alt="" width="1200" height="800" loading="lazy"></div>
               <div class="blog-card-body">
                 <span class="blog-card-date">${formatDate(p.date)}</span>
                 <span class="blog-card-title">${esc(p.title)}</span>
