@@ -724,14 +724,39 @@ function hideLoading() {
   setTimeout(() => el.classList.add('hide'), Math.max(0, 750 - elapsed));
 }
 
+let userMarker = null;
+function mxToast(msg, ms = 5000) {
+  let el = document.getElementById('mx-toast');
+  if (!el) { el = document.createElement('div'); el.id = 'mx-toast'; el.setAttribute('role', 'status'); document.body.appendChild(el); }
+  el.textContent = msg; el.classList.add('show');
+  clearTimeout(el._t); if (ms) el._t = setTimeout(() => el.classList.remove('show'), ms);
+}
+// Run fn once the map exists and has loaded (the map page builds it a moment after the route renders).
+function whenMapReady(fn, tries = 0) {
+  if (map && mapReady) return fn();
+  if (tries > 60) return;
+  setTimeout(() => whenMapReady(fn, tries + 1), 200);
+}
 function nearMe(btn) {
-  if (!navigator.geolocation) return;
+  if (!navigator.geolocation) { mxToast("This browser can't share a location."); return; }
+  mxToast('Finding your location…', 0);
   navigator.geolocation.getCurrentPosition(pos => {
     const { latitude, longitude } = pos.coords;
+    const km = haversine({ lat: latitude, lng: longitude }, { lat: 19.0, lng: 72.84 });
+    if (km > 80) { mxToast(`You are about ${Math.round(km)} km from Mumbai, so the map stays on the city.`); return; }
     if (btn) btn.classList.add('active');
-    const go = () => map.flyTo({ center: [longitude, latitude], zoom: 14, duration: 900 });
-    loadMaplibre().then(() => { if (mapReady) go(); else if (map) map.once('load', go); });
-  }, () => {}, { timeout: 8000 });
+    loadMaplibre().then(() => whenMapReady(() => {
+      if (userMarker) userMarker.remove();
+      const dot = document.createElement('div'); dot.className = 'mx-me'; dot.title = 'You are here';
+      userMarker = new maplibregl.Marker({ element: dot }).setLngLat([longitude, latitude]).addTo(map);
+      map.flyTo({ center: [longitude, latitude], zoom: 14, duration: 900 });
+      mxToast('Showing stores near you.', 3000);
+    }));
+  }, err => {
+    mxToast(err && err.code === 1
+      ? 'Location is blocked for this site. Allow it in your browser settings, then tap Near me again.'
+      : "Couldn't get your location. Check that location is on, then try again.");
+  }, { timeout: 10000, maximumAge: 60000 });
 }
 
 Pages.notFound = function () {

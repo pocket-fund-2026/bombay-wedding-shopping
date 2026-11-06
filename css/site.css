@@ -921,3 +921,9 @@
     .hero-photo { position: absolute; right: clamp(20px, 5vw, 72px); top: 50%; transform: translateY(-50%); width: clamp(280px, 27vw, 400px); aspect-ratio: 4 / 5; margin: 0; border: 1px solid var(--ink); }
   }
   .photo-credits li { margin-bottom: 8px; }
+
+  /* ---------- Near me: user marker + message ---------- */
+  .mx-me { width: 24px; height: 24px; background: #FFFFFF; border: 6px solid #000000; border-radius: 50%; box-shadow: 0 0 0 3px #FFFFFF, 0 0 0 4px #000000; }
+  #mx-toast { position: fixed; left: 50%; bottom: 76px; transform: translate(-50%, 12px); z-index: 60; max-width: min(92vw, 460px); background: #000000; color: #FFFFFF; padding: 12px 18px; font-size: 0.86rem; line-height: 1.45; text-align: center; opacity: 0; pointer-events: none; transition: opacity .2s ease, transform .2s ease; }
+  #mx-toast.show { opacity: 1; transform: translate(-50%, 0); }
+
