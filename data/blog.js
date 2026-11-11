@@ -5,7 +5,7 @@
 const BLOG_POSTS = [
   {
     slug: 'when-to-shop-mumbai-wedding-season-guide',
-    title: 'When to Shop for a Mumbai Wedding: A Season-by-Season Guide',
+    title: 'When to Shop for a Mumbai Wedding, by Season',
     date: '2026-08-18',
     excerpt: "The same lane in Zaveri Bazaar is a completely different trip in March than it is in November. Here's how to time a Bombay wedding-shopping run.",
     tags: ['Timing', 'Planning'],
@@ -32,7 +32,7 @@ const BLOG_POSTS = [
   },
   {
     slug: 'zaveri-bazaar-gold-buying-guide',
-    title: "Zaveri Bazaar Gold Buying Guide: How to Shop Mumbai's Oldest Jewellery Bazaar",
+    title: "Zaveri Bazaar Gold Buying Guide for Mumbai Brides",
     date: '2026-08-24',
     excerpt: 'Deepest stock of bridal gold in the city, lane after lane of it since the 18th century — here is how to actually shop it without getting lost or overpaying.',
     tags: ['Jewellery', 'Zaveri Bazaar'],
@@ -134,7 +134,7 @@ const BLOG_POSTS = [
   },
   {
     slug: 'mumbai-wedding-shopping-budget-splits',
-    title: 'How to Split a Mumbai Wedding Shopping Budget Across the Six Quarters',
+    title: 'Mumbai Wedding Shopping Budget Split by Market',
     date: '2026-09-05',
     excerpt: "The bazaars and the boutiques reward completely different budgeting logic. Here's how to decide what goes where before you've spent a rupee.",
     tags: ['Planning', 'Budget'],
@@ -159,7 +159,7 @@ const BLOG_POSTS = [
   },
   {
     slug: 'dadar-matunga-nauvari-temple-jewellery-designer-guide',
-    title: 'Dadar–Matunga: Mumbai\'s Quarter for Nauvari, Temple Jewellery and Designer Lehengas',
+    title: 'Dadar–Matunga: Nauvari & Temple Jewellery Guide',
     date: '2026-09-08',
     excerpt: "Twelve listed stores, a flower market that opens before dawn, and the widest spread of Maharashtrian and South Indian bridal wear in the city — here's how to actually shop Dadar–Matunga.",
     tags: ['Dadar-Matunga', 'Maharashtrian', 'Designer'],
@@ -180,7 +180,7 @@ const BLOG_POSTS = [
   },
   {
     slug: 'crawford-market-lalbaug-bridal-decor-guide',
-    title: 'Crawford Market & Lalbaug: Bridal Boutiques, Décor and the Hundred Small Things',
+    title: 'Crawford Market & Lalbaug Bridal Decor Guide',
     date: '2026-09-10',
     excerpt: "The least glamorous of the six quarters and, for the same reason, often the most necessary — here's what actually gets shopped in Crawford Market and Lalbaug.",
     tags: ['Crawford Market', 'Lalbaug', 'Décor'],
@@ -199,7 +199,7 @@ const BLOG_POSTS = [
   },
   {
     slug: 'renting-vs-buying-wedding-outfits-mumbai',
-    title: 'Renting vs. Buying: What Actually Makes Sense for a Mumbai Wedding Wardrobe',
+    title: 'Renting vs Buying Wedding Outfits in Mumbai',
     date: '2026-09-12',
     excerpt: "A wedding wardrobe is rarely one purchase decision — it's several, and the right call changes by occasion. Here's how to think about renting versus buying, occasion by occasion.",
     tags: ['Rental', 'Planning', 'Budget'],
@@ -223,7 +223,7 @@ const BLOG_POSTS = [
   },
   {
     slug: 'colaba-causeway-guest-jewellery-mehendi-guide',
-    title: "Colaba Causeway: Guest Jewellery, Mehendi and the Trip's Last Stop",
+    title: "Colaba Causeway Wedding Guest Jewellery Guide",
     date: '2026-09-14',
     excerpt: "Not the place for the main list, and that's exactly what makes it useful — here's how to shop Colaba Causeway for accessories, guest jewellery and last-minute mehendi.",
     tags: ['Colaba', 'Mehendi', 'Accessories'],
@@ -242,7 +242,7 @@ const BLOG_POSTS = [
   },
   {
     slug: 'mumbai-wedding-shopping-itinerary-out-of-towners',
-    title: "Flying in for the Shopping? A Mumbai Wedding-Shopping Itinerary for Out-of-Towners and NRIs",
+    title: "Mumbai Wedding-Shopping Itinerary for NRIs",
     date: '2026-09-16',
     excerpt: "A short, dedicated trip to shop for a Mumbai wedding needs a different plan than a local's weekend-by-weekend approach. Here's how many days to budget and what to book before you land.",
     tags: ['NRI', 'Planning', 'Itinerary'],
@@ -271,7 +271,7 @@ const BLOG_POSTS = [
   },
   {
     slug: 'mulji-jetha-kalbadevi-bridal-saree-fabric-guide',
-    title: "Mulji Jetha & Kalbadevi: How to Shop Mumbai's Wholesale Saree and Fabric Quarter",
+    title: "Mulji Jetha & Kalbadevi Saree and Fabric Guide",
     date: '2026-10-12',
     excerpt: "Banarasi, Paithani and Kanjeevaram sold by the metre, plus a dense run of bridal shops around Kalbadevi — here is how to work the quarter, and which listed stores to start with.",
     tags: ['Kalbadevi', 'Sarees', 'Fabric'],
@@ -429,7 +429,7 @@ const BLOG_POSTS = [
   },
   {
     slug: "best-reviewed-bridal-stores-mumbai-public-ratings",
-    title: "Best-Reviewed Bridal Stores in Mumbai: 10 Shops With 4.7+ Public Ratings",
+    title: "Best-Reviewed Bridal Stores in Mumbai (4.7+)",
     date: "2026-10-19",
     excerpt: "Ten Mumbai bridal stores hold a 4.7 or higher public rating on 300+ reviews. Where they are, what shoppers say, and what a star rating cannot tell you.",
     tags: ["Bridal Stores","Directory","Planning"],
@@ -479,7 +479,7 @@ const BLOG_POSTS = [
   },
   {
     slug: 'santacruz-sv-road-natraj-market-wedding-shopping-mumbai',
-    title: 'Wedding Shopping on Santacruz\'s SV Road and Natraj Market',
+    title: 'Santacruz SV Road & Natraj Market Wedding Shopping',
     date: '2026-10-22',
     excerpt: "Fourteen bridal and designer stores along Swami Vivekanand Road in Santacruz and Vile Parle, plus Natraj Market, with public ratings, closing times and how to plan one evening there.",
     tags: ['Bridal', 'Santacruz', 'Indian wear'],
@@ -534,7 +534,7 @@ const BLOG_POSTS = [
   },
   {
     slug: 'lower-parel-worli-designer-wedding-shopping-mumbai',
-    title: 'Wedding Shopping in Lower Parel and Worli: Designer Stores',
+    title: 'Lower Parel & Worli Designer Wedding Shopping',
     date: '2026-11-05',
     excerpt: "Twelve designer and Indian wear stores around Phoenix Palladium, Raghuvanshi Mills and Sayani Road, with public ratings, closing times and a note on which have too few reviews to trust.",
     tags: ['Designer', 'Lower Parel', 'Indian wear'],
@@ -586,5 +586,47 @@ const BLOG_POSTS = [
       <p>Not by our directory's tags. They are listed as designer clothing, women's clothing or Indian wear stores. We have not checked which offer bridal lehengas or made-to-order, so ask about bridal availability before you travel.</p>
     `,
     related: ['designer-bridal-studios-bandra-kala-ghoda-mumbai', 'santacruz-sv-road-natraj-market-wedding-shopping-mumbai', 'saree-or-lehenga-where-to-shop-mumbai'],
+  },
+  {
+    slug: 'mumbai-wedding-stores-by-area-ratings',
+    title: "Where Mumbai's Wedding Stores Cluster, by Area",
+    date: '2026-11-11',
+    excerpt: "109 listings across 21 neighbourhoods: where the wedding-shopping stores actually sit, how many have a trustworthy review count, and the best-rated store in each cluster.",
+    tags: ['Planning', 'Ratings', 'Areas'],
+    faq: [
+      { q: 'Which Mumbai area has the most wedding-shopping stores?', a: "In our directory, Santacruz has the most stores tied to a named neighbourhood (13), followed by Dadar-Matunga (12), Kalbadevi (11) and Lower Parel (11). 20 more listings only carry a city-level address, so they are not counted under any neighbourhood." },
+      { q: 'Which area has the most reliably rated stores?', a: "All 13 Santacruz listings show 100 or more public ratings, which makes its scores the easiest to trust. Malabar Hill (4 of 5) and Andheri West (4 of 4) also have mostly well-reviewed stores." },
+      { q: 'Are these ratings from Bombay Bride?', a: "No. They are public Google ratings as captured in our directory. We have not visited the stores or verified prices, stock or hours, so call ahead before travelling." },
+      { q: 'What does a rating from fewer than 100 reviews mean?', a: "It is a weak signal. A handful of reviews can swing a score, so we only name a standout where at least 100 people have rated the store." },
+    ],
+    body: `
+      <p>Our directory lists 109 Mumbai wedding-shopping stores. Counted by neighbourhood, they cluster in six places: Santacruz, Dadar-Matunga, Kalbadevi, Lower Parel, Bandra and Fort. Ratings below are public Google ratings as captured in the directory; we have not verified prices, stock or hours. A store is only called a standout where it has 100 or more ratings.</p>
+      <p><em>Last updated 11 November 2026.</em></p>
+      <h2>The six biggest clusters</h2>
+      <ul>
+        <li><strong>Santacruz (13 stores):</strong> every one has 100+ ratings. Top rated: <a href="/stores/feathership-design-couture-best-bridal-store-in-santacruz-mu" data-link>Feathership Design Couture</a>, 4.9 from 334 ratings. See the <a href="/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai" data-link>SV Road and Natraj Market guide</a>.</li>
+        <li><strong>Dadar-Matunga (12 stores):</strong> 9 have 100+ ratings. Top rated: <a href="/stores/wear-it-once-store" data-link>Wear It Once Store</a>, 4.9 from 607 ratings. See the <a href="/blog/dadar-matunga-nauvari-temple-jewellery-designer-guide" data-link>Dadar-Matunga guide</a>.</li>
+        <li><strong>Kalbadevi (11 stores):</strong> 4 have 100+ ratings, and one listing has no rating. Top rated: <a href="/stores/sony-bridals" data-link>Sony Bridals</a>, 4.9 from 1,100 ratings. See the <a href="/blog/mulji-jetha-kalbadevi-bridal-saree-fabric-guide" data-link>Mulji Jetha and Kalbadevi guide</a>.</li>
+        <li><strong>Lower Parel (11 stores):</strong> 3 have 100+ ratings. Top rated: <a href="/stores/veera" data-link>Veera</a>, 4.9 from 248 ratings. See the <a href="/blog/lower-parel-worli-designer-wedding-shopping-mumbai" data-link>Lower Parel and Worli guide</a>.</li>
+        <li><strong>Bandra (8 stores):</strong> 5 have 100+ ratings. Top rated: <a href="/stores/shobhna-designer-wear-womens-anarkali-gowns-salwar-kameez-we" data-link>Shobhna Designer Wear</a>, 4.9 from 267 ratings. See the <a href="/blog/designer-bridal-studios-bandra-kala-ghoda-mumbai" data-link>Bandra and Kala Ghoda guide</a>.</li>
+        <li><strong>Fort (8 stores):</strong> 2 have 100+ ratings, and one listing has no rating. Top rated: <a href="/stores/pernia-s-pop-up-studio-fort-mumbai" data-link>Pernia's Pop-Up Studio</a>, 4.8 from 2,200 ratings.</li>
+      </ul>
+      <h2>Smaller clusters worth a detour</h2>
+      <ul>
+        <li><strong>Malabar Hill (5 stores):</strong> 4 have 100+ ratings. Top rated: <a href="/stores/jajobaa" data-link>Jajobaa</a>, 4.8 from 138 ratings.</li>
+        <li><strong>Andheri West (4 stores):</strong> all 4 have 100+ ratings. Top rated: <a href="/stores/tajore" data-link>Tajore</a>, 4.8 from 167 ratings.</li>
+        <li><strong>Crawford Market (3 stores):</strong> 1 has 100+ ratings: <a href="/stores/brides-r-us" data-link>Brides R Us</a>, 4.4 from 224 ratings. See the <a href="/blog/crawford-market-lalbaug-bridal-decor-guide" data-link>Crawford Market guide</a>.</li>
+      </ul>
+      <h2>The listings with no neighbourhood</h2>
+      <p>20 listings carry only a city-level address, so we cannot place them in a cluster. 10 of them have 100+ ratings; the best rated is <a href="/stores/3m-fashion-wedding-collection-bridal-wear-lehenga-choli-indo" data-link>3M Fashion</a>, 4.9 from 541 ratings. Check the address on each store page before you plan a route.</p>
+      <h2>How to use this</h2>
+      <p>Pick one or two clusters per trip rather than crossing the city. Santacruz is the safest place to start if you want a review count you can lean on, and Kalbadevi and Fort reward a closer look at each store's rating count before you commit. For timing, see <a href="/blog/when-to-shop-mumbai-wedding-season-guide" data-link>when to shop</a>, and browse every listing on the <a href="/stores" data-link>stores page</a> or the <a href="/map" data-link>map</a>.</p>
+      <h2>Frequently asked questions</h2>
+      <h3>Which Mumbai area has the most wedding-shopping stores?</h3>
+      <p>In our directory, Santacruz has the most stores tied to a named neighbourhood (13), followed by Dadar-Matunga (12), Kalbadevi (11) and Lower Parel (11). 20 more listings only carry a city-level address.</p>
+      <h3>Are these ratings from Bombay Bride?</h3>
+      <p>No. They are public Google ratings as captured in our directory. We have not visited the stores or verified prices, stock or hours, so call ahead before travelling.</p>
+    `,
+    related: ['best-reviewed-bridal-stores-mumbai-public-ratings', 'six-market-mumbai-wedding-shopping-checklist', 'mumbai-wedding-shopping-itinerary-out-of-towners'],
   },
 ];

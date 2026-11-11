@@ -658,11 +658,11 @@ function formatDate(iso) {
   const crumbItems = [{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Stores', url: canonical }];
   write('stores/index.html', page({
     routeClass: 'route-stores',
-    title: `${STORES.length} Real Wedding-Shopping Stores in Mumbai (Bombay), Mapped | Bombay Bride`,
+    title: `Mumbai Wedding Shopping: ${STORES.length} Bridal & Designer Stores | Bombay Bride`,
     description: `${STORES.length} real Bombay (Mumbai) wedding-shopping stores, mapped — bridal, designer and jewellery boutiques across Bandra, Lower Parel, Kalbadevi, Fort and more, each with address, hours and public ratings.`,
     canonical,
     extraLd: [breadcrumbLd(crumbItems), itemListLd(canonical, 'All Bombay (Mumbai) wedding-shopping stores', STORES)],
-    bodyHtml: directoryHtml(STORES, { title: `All ${STORES.length} stores`, eyebrow: 'Bombay (Mumbai) wedding shopping', intro: `Real Mumbai wedding-shopping listings, supplied and parsed from public search data — see each store's page for sourcing notes.` }),
+    bodyHtml: directoryHtml(STORES, { title: `All ${STORES.length} stores`, eyebrow: 'Bombay (Mumbai) wedding shopping', introIsHtml: true, intro: `Real Mumbai wedding-shopping listings, parsed from public search data — see each store's page for sourcing notes. New to the city? Start with the <a href="/markets" data-link>six shopping quarters</a>, the <a href="/guides/bridal-lehenga-shops-mumbai" data-link>best bridal lehenga shops</a> or the <a href="/blog/mumbai-wedding-shopping-itinerary-out-of-towners" data-link>NRI shopping itinerary</a>.` }),
     crumbs: crumbItems,
   }));
   sitemapUrls.push({ loc: canonical, priority: '0.9', changefreq: 'weekly' });
@@ -692,7 +692,7 @@ for (const c of PRIMARY_CATEGORIES) {
   const crumbItems = [{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Stores', url: `${BASE_URL}/stores` }, { name: c.label, url: canonical }];
   write(`categories/${c.key}/index.html`, page({
     routeClass: 'route-category',
-    title: `${list.length} Real ${titleLabel} Stores in Mumbai (Bombay) | Bombay Bride`,
+    title: `${titleLabel} Wedding Stores in Mumbai: ${list.length} Mapped | Bombay Bride`,
     description: `${list.length} real ${c.label.toLowerCase()} stores for Bombay (Mumbai) wedding shopping, mapped with address, hours and public ratings.`,
     canonical,
     extraLd: [breadcrumbLd(crumbItems), itemListLd(canonical, `${c.label} wedding shopping in Bombay (Mumbai)`, list), faqLd(faq)],
@@ -708,7 +708,7 @@ for (const c of PRIMARY_CATEGORIES) {
   const crumbItems = [{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Blog', url: canonical }];
   write('blog/index.html', page({
     routeClass: 'route-blog',
-    title: `The Mumbai Wedding Shopping Blog — Guides & Checklists | Bombay Bride`,
+    title: `Mumbai Wedding Shopping Blog: Guides & Checklists | Bombay Bride`,
     description: `Season-by-season timing, market-by-market buying guides and practical checklists for shopping a Bombay (Mumbai) wedding, from the team behind Bombay Bride's ${STORES.length}-store directory.`,
     canonical,
     extraLd: [
@@ -791,7 +791,7 @@ for (const m of MARKETS) {
   if (m.faq) extraLd.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [{ '@type': 'Question', name: m.faq.q, acceptedAnswer: { '@type': 'Answer', text: m.faq.a } }] });
   write(`markets/${m.slug}/index.html`, page({
     routeClass: 'route-market',
-    title: `${m.name} — Mumbai Wedding Shopping Guide (${m.score.toFixed(1)}/5) | Bombay Bride`,
+    title: (t => (t.length > 65 ? `${m.name} Wedding Shopping Guide | Bombay Bride` : t))(`${m.name}: Mumbai Wedding Shopping Guide | Bombay Bride`),
     description: m.description,
     canonical,
     extraLd,

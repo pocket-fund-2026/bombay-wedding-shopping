@@ -233,7 +233,7 @@ Pages.marketDetail = function (slug) {
   const m = MARKETS.find(x => x.slug === slug);
   const root = document.getElementById('app-root');
   if (!m) { setPageMeta('Market Not Found', null); renderCrumbs(null); root.innerHTML = `<div class="wrap" style="padding:80px 0"><p>Not found. <a href="/markets" data-link>Back to the six quarters</a></p></div>`; return; }
-  setPageMeta(`${m.name} — Mumbai Wedding Shopping Guide (${m.score.toFixed(1)}/5)`, m.description);
+  setPageMeta(`${m.name}: Mumbai Wedding Shopping Guide`, m.description);
   renderCrumbs([{ name: 'Home', url: '/' }, { name: 'Markets', url: '/markets' }, { name: m.name, url: `/markets/${m.slug}` }]);
   const matches = STORES.filter(s => m.areaKeys.includes(s.area) && (!m.categoryKeys || m.categoryKeys.some(c => (s.categories || []).includes(c) || (s.tags || []).includes(c))));
   root.innerHTML = `
@@ -369,7 +369,7 @@ function formatBlogDate(iso) {
   return new Date(iso + 'T00:00:00Z').toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 }
 Pages.blog = function (query) {
-  setPageMeta('The Mumbai Wedding Shopping Blog — Guides & Checklists', "Season-by-season timing, market-by-market buying guides and practical checklists for shopping a Bombay (Mumbai) wedding, from the team behind Bombay Bride's 99-store directory.");
+  setPageMeta('Mumbai Wedding Shopping Blog: Guides & Checklists', "Season-by-season timing, market-by-market buying guides and practical checklists for shopping a Bombay (Mumbai) wedding, from the team behind Bombay Bride's 99-store directory.");
   renderCrumbs([{ name: 'Home', url: '/' }, { name: 'Blog', url: '/blog' }]);
   const root = document.getElementById('app-root');
   root.innerHTML = `
