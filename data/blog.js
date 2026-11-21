@@ -629,4 +629,46 @@ const BLOG_POSTS = [
     `,
     related: ['best-reviewed-bridal-stores-mumbai-public-ratings', 'six-market-mumbai-wedding-shopping-checklist', 'mumbai-wedding-shopping-itinerary-out-of-towners'],
   },
+  {
+    slug: 'mumbai-wedding-jewellers-listed-ratings-gap',
+    title: "Mumbai Wedding Jewellers: 5 Listed, 1 Public Rating",
+    date: '2026-11-21',
+    excerpt: "Our directory lists five wedding-tagged jewellers in Mumbai. Only one has a public rating, from 23 reviews. What that means for choosing a jeweller, and what to check instead.",
+    tags: ['Jewellery', 'Ratings', 'Planning'],
+    faq: [
+      { q: 'How many wedding jewellers does the Bombay Bride directory list?', a: "Five: Tribhovandas Bhimji Zaveri (TBZ) and Kewalram Ghanshamdas Popley in Kalbadevi, Waman Hari Pethe in Girgaon, P N Gadgil & Sons in Prabhadevi and Manubhai Jewellers in Borivali West. All five are tagged both jewellery and wedding." },
+      { q: 'Which Mumbai wedding jeweller has the best public rating?', a: "None can be ranked. Only Kewalram Ghanshamdas Popley shows a public rating (4.1 from 23 ratings), which is below our 100-rating threshold for naming a standout. The other four have no public rating captured in the directory." },
+      { q: 'Why are there so few rated jewellers compared with clothing stores?', a: "Our directory holds 109 wedding-shopping stores and 73 are tagged Indian wear, but only 5 are jewellers. Jewellers are also the least reviewed: none of the 5 reaches 100 public ratings, while 42 of the 73 Indian wear stores do." },
+      { q: 'How should I choose a jeweller if ratings are missing?', a: "Treat a missing rating as unknown, not bad. Compare written quotes on the same design and weight, ask to see the hallmark on the piece, and use the Zaveri Bazaar gold buying guide for the questions to ask. We have not verified prices, stock or hours for any store." },
+    ],
+    body: `
+      <p>Our directory lists five wedding-tagged jewellers in Mumbai, and only one of them has a public rating we can show: Kewalram Ghanshamdas Popley Jewellers, 4.1 from 23 ratings. That is below the 100-rating bar we use to call any store a standout, so we cannot rank Mumbai's wedding jewellers by reviews. Ratings are public Google ratings as captured in the directory; we have not verified prices, stock or hours.</p>
+      <p><em>Last updated 21 November 2026.</em></p>
+      <h2>The five listed jewellers</h2>
+      <ul>
+        <li><strong><a href="/stores/tribhovandas-bhimji-zaveri-tbz-the-original" data-link>Tribhovandas Bhimji Zaveri (TBZ) - The Original</a></strong>, Kalbadevi: no public rating in the directory.</li>
+        <li><strong><a href="/stores/kewalram-ghanshamdas-popley-jewellers" data-link>Kewalram Ghanshamdas Popley Jewellers</a></strong>, Kalbadevi: 4.1 from 23 ratings.</li>
+        <li><strong><a href="/stores/waman-hari-pethe-jewellers-girgaon" data-link>Waman Hari Pethe Jewellers</a></strong>, Girgaon: no public rating in the directory.</li>
+        <li><strong><a href="/stores/p-n-gadgil-sons-prabhadevi" data-link>P N Gadgil &amp; Sons</a></strong>, Prabhadevi: no public rating in the directory.</li>
+        <li><strong><a href="/stores/manubhai-jewellers" data-link>Manubhai Jewellers</a></strong>, Borivali West: no public rating in the directory.</li>
+      </ul>
+      <h2>How thin is the jewellery data?</h2>
+      <p>Compare it with clothing. Of the 109 stores we list, 73 are tagged Indian wear and 42 of those have 100 or more public ratings. Jewellery has 5 stores and none with 100. A missing rating here says more about how the directory was built than about the jeweller, so read it as unknown, not as a warning.</p>
+      <h2>What to do instead of reading ratings</h2>
+      <ul>
+        <li>Ask two or three jewellers for a written quote on the same design and weight, and compare like with like.</li>
+        <li>Ask to see the hallmark on the piece itself. The <a href="/blog/zaveri-bazaar-gold-buying-guide" data-link>Zaveri Bazaar gold buying guide</a> lists what to ask.</li>
+        <li>Two of the five sit in Kalbadevi, so you can compare them in one trip. See the <a href="/markets/zaveri-bazaar" data-link>Zaveri Bazaar market page</a> and the <a href="/blog/mulji-jetha-kalbadevi-bridal-saree-fabric-guide" data-link>Kalbadevi guide</a>.</li>
+        <li>Plan jewellery around the rest of the budget: see the <a href="/blog/mumbai-wedding-shopping-budget-splits" data-link>budget splits</a> and <a href="/blog/when-to-shop-mumbai-wedding-season-guide" data-link>when to shop</a>.</li>
+      </ul>
+      <h2>Frequently asked questions</h2>
+      <h3>How many wedding jewellers does the Bombay Bride directory list?</h3>
+      <p>Five, all tagged both jewellery and wedding: two in Kalbadevi, and one each in Girgaon, Prabhadevi and Borivali West.</p>
+      <h3>Which Mumbai wedding jeweller has the best public rating?</h3>
+      <p>None can be ranked. Only Kewalram Ghanshamdas Popley shows a rating (4.1 from 23), below our 100-rating threshold.</p>
+      <h3>How should I choose a jeweller if ratings are missing?</h3>
+      <p>Treat a missing rating as unknown, compare written quotes and check the hallmark on the piece. We have not verified prices, stock or hours.</p>
+    `,
+    related: ['zaveri-bazaar-gold-buying-guide', 'mulji-jetha-kalbadevi-bridal-saree-fabric-guide', 'mumbai-wedding-stores-by-area-ratings'],
+  },
 ];
