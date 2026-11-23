@@ -1,5 +1,5 @@
 ---
-title: "58 Real Fashion Stores in Mumbai (Bombay) | Bombay Bride"
+title: "Fashion Wedding Stores in Mumbai: 58 Mapped | Bombay Bride"
 url: https://bombay-bride.com/categories/fashion
 ---
 

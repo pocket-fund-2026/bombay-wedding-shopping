@@ -44,7 +44,7 @@ By public rating, adjusted so a store with only a handful of reviews doesn't out
 
 ##### Read before you go
 
-[Christian Wedding Gowns in Mumbai: ShopsGowns · Christian Wedding · Bandra](https://bombay-bride.com/blog/christian-wedding-gowns-mumbai-where-to-shop)[Renting vs. Buying: What Actually Makes Sense for a Mumbai Wedding WardrobeRental · Planning · Budget](https://bombay-bride.com/blog/renting-vs-buying-wedding-outfits-mumbai)[Designer Bridal Studios in Bandra and Kala GhodaDesigner · Bandra · Kala Ghoda](https://bombay-bride.com/blog/designer-bridal-studios-bandra-kala-ghoda-mumbai)
+[Christian Wedding Gowns in Mumbai: ShopsGowns · Christian Wedding · Bandra](https://bombay-bride.com/blog/christian-wedding-gowns-mumbai-where-to-shop)[Renting vs Buying Wedding Outfits in MumbaiRental · Planning · Budget](https://bombay-bride.com/blog/renting-vs-buying-wedding-outfits-mumbai)[Designer Bridal Studios in Bandra and Kala GhodaDesigner · Bandra · Kala Ghoda](https://bombay-bride.com/blog/designer-bridal-studios-bandra-kala-ghoda-mumbai)
 
 ##### More ranked guides
 

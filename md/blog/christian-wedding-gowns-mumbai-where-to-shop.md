@@ -95,7 +95,7 @@ One undated Little Black Book feature says Christian Heritage in Vile Parle can 
 
 ##### Related reading
 
-[Renting vs. Buying: What Actually Makes Sense for a Mumbai Wedding Wardrobe Rental · Planning · Budget](https://bombay-bride.com/blog/renting-vs-buying-wedding-outfits-mumbai) [Mulji Jetha & Kalbadevi: How to Shop Mumbai's Wholesale Saree and Fabric Quarter Kalbadevi · Sarees · Fabric](https://bombay-bride.com/blog/mulji-jetha-kalbadevi-bridal-saree-fabric-guide) [When to Shop for a Mumbai Wedding: A Season-by-Season Guide Timing · Planning](https://bombay-bride.com/blog/when-to-shop-mumbai-wedding-season-guide)
+[Renting vs Buying Wedding Outfits in Mumbai Rental · Planning · Budget](https://bombay-bride.com/blog/renting-vs-buying-wedding-outfits-mumbai) [Mulji Jetha & Kalbadevi Saree and Fabric Guide Kalbadevi · Sarees · Fabric](https://bombay-bride.com/blog/mulji-jetha-kalbadevi-bridal-saree-fabric-guide) [When to Shop for a Mumbai Wedding, by Season Timing · Planning](https://bombay-bride.com/blog/when-to-shop-mumbai-wedding-season-guide)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

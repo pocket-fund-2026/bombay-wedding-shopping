@@ -43,7 +43,7 @@ See the full [Wedding category](https://bombay-bride.com/categories/wedding) dir
 
 ##### Related reading
 
-[Saree or Lehenga? Where to Shop for Each in Mumbai Sarees · Lehengas · Indian Wear](https://bombay-bride.com/blog/saree-or-lehenga-where-to-shop-mumbai) [When to Shop for a Mumbai Wedding: A Season-by-Season Guide Timing · Planning](https://bombay-bride.com/blog/when-to-shop-mumbai-wedding-season-guide)
+[Saree or Lehenga? Where to Shop for Each in Mumbai Sarees · Lehengas · Indian Wear](https://bombay-bride.com/blog/saree-or-lehenga-where-to-shop-mumbai) [When to Shop for a Mumbai Wedding, by Season Timing · Planning](https://bombay-bride.com/blog/when-to-shop-mumbai-wedding-season-guide)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

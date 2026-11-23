@@ -1,5 +1,5 @@
 ---
-title: "Crawford Market & Lalbaug: Bridal Boutiques, Décor and the Hundred Small Things | Bombay Bride"
+title: "Crawford Market & Lalbaug Bridal Decor Guide | Bombay Bride"
 url: https://bombay-bride.com/blog/crawford-market-lalbaug-bridal-decor-guide
 ---
 
@@ -11,7 +11,7 @@ Skip to content
 
 Crawford Market · Lalbaug · Décor · 10 Sept 2026
 
-# Crawford Market & Lalbaug: Bridal Boutiques, Décor and the Hundred Small Things
+# Crawford Market & Lalbaug Bridal Decor Guide
 
 The least glamorous of the six quarters and, for the same reason, often the most necessary — here's what actually gets shopped in Crawford Market and Lalbaug.
 
@@ -35,7 +35,7 @@ Best scheduled once the guest count and mandap plan are locked, since décor and
 
 ##### Related reading
 
-[The Six-Market Mumbai Wedding Shopping Checklist Planning · Checklist](https://bombay-bride.com/blog/six-market-mumbai-wedding-shopping-checklist) [How to Split a Mumbai Wedding Shopping Budget Across the Six Quarters Planning · Budget](https://bombay-bride.com/blog/mumbai-wedding-shopping-budget-splits) [Colaba Causeway: Guest Jewellery, Mehendi and the Trip's Last Stop Colaba · Mehendi · Accessories](https://bombay-bride.com/blog/colaba-causeway-guest-jewellery-mehendi-guide)
+[The Six-Market Mumbai Wedding Shopping Checklist Planning · Checklist](https://bombay-bride.com/blog/six-market-mumbai-wedding-shopping-checklist) [Mumbai Wedding Shopping Budget Split by Market Planning · Budget](https://bombay-bride.com/blog/mumbai-wedding-shopping-budget-splits) [Colaba Causeway Wedding Guest Jewellery Guide Colaba · Mehendi · Accessories](https://bombay-bride.com/blog/colaba-causeway-guest-jewellery-mehendi-guide)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -1,5 +1,5 @@
 ---
-title: "Zaveri Bazaar — Mumbai Wedding Shopping Guide (4.3/5) | Bombay Bride"
+title: "Zaveri Bazaar: Mumbai Wedding Shopping Guide | Bombay Bride"
 url: https://bombay-bride.com/markets/zaveri-bazaar
 ---
 

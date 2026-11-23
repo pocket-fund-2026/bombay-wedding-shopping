@@ -44,7 +44,7 @@ By public rating, adjusted so a store with only a handful of reviews doesn't out
 
 ##### Read before you go
 
-[Designer Bridal Studios in Bandra and Kala GhodaDesigner · Bandra · Kala Ghoda](https://bombay-bride.com/blog/designer-bridal-studios-bandra-kala-ghoda-mumbai)[Christian Wedding Gowns in Mumbai: ShopsGowns · Christian Wedding · Bandra](https://bombay-bride.com/blog/christian-wedding-gowns-mumbai-where-to-shop)[Best-Reviewed Bridal Stores in Mumbai: 10 Shops With 4.7+ Public RatingsBridal Stores · Directory · Planning](https://bombay-bride.com/blog/best-reviewed-bridal-stores-mumbai-public-ratings)
+[Designer Bridal Studios in Bandra and Kala GhodaDesigner · Bandra · Kala Ghoda](https://bombay-bride.com/blog/designer-bridal-studios-bandra-kala-ghoda-mumbai)[Christian Wedding Gowns in Mumbai: ShopsGowns · Christian Wedding · Bandra](https://bombay-bride.com/blog/christian-wedding-gowns-mumbai-where-to-shop)[Best-Reviewed Bridal Stores in Mumbai (4.7+)Bridal Stores · Directory · Planning](https://bombay-bride.com/blog/best-reviewed-bridal-stores-mumbai-public-ratings)
 
 ##### More ranked guides
 

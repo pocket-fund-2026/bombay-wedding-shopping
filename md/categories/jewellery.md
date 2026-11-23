@@ -1,5 +1,5 @@
 ---
-title: "5 Real Jewellery Stores in Mumbai (Bombay) | Bombay Bride"
+title: "Jewellery Wedding Stores in Mumbai: 5 Mapped | Bombay Bride"
 url: https://bombay-bride.com/categories/jewellery
 ---
 

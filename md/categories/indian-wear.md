@@ -1,5 +1,5 @@
 ---
-title: "73 Real Indian Wear Stores in Mumbai (Bombay) | Bombay Bride"
+title: "Indian Wear Wedding Stores in Mumbai: 73 Mapped | Bombay Bride"
 url: https://bombay-bride.com/categories/indian-wear
 ---
 

@@ -47,7 +47,7 @@ A realistic version of this trip runs 3–4 days if the list is genuinely full: 
 
 ##### Related reading
 
-[When to Shop for a Mumbai Wedding: A Season-by-Season Guide Timing · Planning](https://bombay-bride.com/blog/when-to-shop-mumbai-wedding-season-guide) [Saree or Lehenga? Where to Shop for Each in Mumbai Sarees · Lehengas · Indian Wear](https://bombay-bride.com/blog/saree-or-lehenga-where-to-shop-mumbai) [A Groom's Guide to Sherwani Shopping in Mumbai Groom · Sherwani](https://bombay-bride.com/blog/groom-sherwani-shopping-guide-mumbai)
+[When to Shop for a Mumbai Wedding, by Season Timing · Planning](https://bombay-bride.com/blog/when-to-shop-mumbai-wedding-season-guide) [Saree or Lehenga? Where to Shop for Each in Mumbai Sarees · Lehengas · Indian Wear](https://bombay-bride.com/blog/saree-or-lehenga-where-to-shop-mumbai) [A Groom's Guide to Sherwani Shopping in Mumbai Groom · Sherwani](https://bombay-bride.com/blog/groom-sherwani-shopping-guide-mumbai)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

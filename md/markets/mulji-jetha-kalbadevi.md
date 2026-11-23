@@ -1,5 +1,5 @@
 ---
-title: "Mulji Jetha & Kalbadevi — Mumbai Wedding Shopping Guide (3.9/5) | Bombay Bride"
+title: "Mulji Jetha & Kalbadevi Wedding Shopping Guide | Bombay Bride"
 url: https://bombay-bride.com/markets/mulji-jetha-kalbadevi
 ---
 

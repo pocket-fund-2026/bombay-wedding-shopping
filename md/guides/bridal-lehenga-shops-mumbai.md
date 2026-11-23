@@ -42,7 +42,7 @@ By public rating, adjusted so a store with only a handful of reviews doesn't out
 
 ##### Read before you go
 
-[Saree or Lehenga? Where to Shop for Each in MumbaiSarees · Lehengas · Indian Wear](https://bombay-bride.com/blog/saree-or-lehenga-where-to-shop-mumbai)[Mulji Jetha & Kalbadevi: How to Shop Mumbai's Wholesale Saree and Fabric QuarterKalbadevi · Sarees · Fabric](https://bombay-bride.com/blog/mulji-jetha-kalbadevi-bridal-saree-fabric-guide)[Renting vs. Buying: What Actually Makes Sense for a Mumbai Wedding WardrobeRental · Planning · Budget](https://bombay-bride.com/blog/renting-vs-buying-wedding-outfits-mumbai)
+[Saree or Lehenga? Where to Shop for Each in MumbaiSarees · Lehengas · Indian Wear](https://bombay-bride.com/blog/saree-or-lehenga-where-to-shop-mumbai)[Mulji Jetha & Kalbadevi Saree and Fabric GuideKalbadevi · Sarees · Fabric](https://bombay-bride.com/blog/mulji-jetha-kalbadevi-bridal-saree-fabric-guide)[Renting vs Buying Wedding Outfits in MumbaiRental · Planning · Budget](https://bombay-bride.com/blog/renting-vs-buying-wedding-outfits-mumbai)
 
 ##### More ranked guides
 

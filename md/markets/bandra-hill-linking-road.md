@@ -1,5 +1,5 @@
 ---
-title: "Bandra — Hill & Linking Road — Mumbai Wedding Shopping Guide (4.1/5) | Bombay Bride"
+title: "Bandra — Hill & Linking Road Wedding Shopping Guide | Bombay Bride"
 url: https://bombay-bride.com/markets/bandra-hill-linking-road
 ---
 

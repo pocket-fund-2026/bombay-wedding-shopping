@@ -1,5 +1,5 @@
 ---
-title: "Colaba Causeway — Mumbai Wedding Shopping Guide (3.3/5) | Bombay Bride"
+title: "Colaba Causeway: Mumbai Wedding Shopping Guide | Bombay Bride"
 url: https://bombay-bride.com/markets/colaba-causeway
 ---
 

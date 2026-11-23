@@ -671,4 +671,75 @@ const BLOG_POSTS = [
     `,
     related: ['zaveri-bazaar-gold-buying-guide', 'mulji-jetha-kalbadevi-bridal-saree-fabric-guide', 'mumbai-wedding-stores-by-area-ratings'],
   },
+  {
+    slug: 'mumbai-wedding-stores-closing-times-late-evening',
+    title: "Mumbai Wedding Stores: Which Close at 9:30 pm or Later",
+    date: '2026-11-23',
+    excerpt: "Of 99 listed stores with a closing time, 21 show 9:30 pm or later, 25 show 8 pm and 19 show 7:30 pm or earlier. Which are which, and how to plan an evening trip.",
+    tags: ['Timing', 'Planning'],
+    faq: [
+      { q: 'Which Mumbai wedding stores stay open late?', a: "21 of the 99 stores in our directory with a captured closing time show 9:30 pm or later or open 24 hours. They include Natraj Market in Santacruz (open 24 hours), Sony Bridals and Ayesha Designer Studio in Kalbadevi, and Ritu Kumar, Jaypore and Rareism in Lower Parel." },
+      { q: 'What time do most Mumbai wedding stores close?', a: "8 pm is the most common closing time: 25 of 99 stores. Another 59 close between 8 pm and 9:15 pm in total, 19 close by 7:30 pm and 21 close at 9:30 pm or later." },
+      { q: 'Are these hours reliable?', a: "Treat them as a guide. Each store's closing time is the one shown on its public listing on the day we captured it, not a full weekly schedule, and 10 stores had none captured. Hours change around festivals and Sundays, so call before a long trip." },
+      { q: 'Which area has the most late-closing wedding stores?', a: "Lower Parel and Kalbadevi have five each of the 21, ahead of Santacruz, Andheri West and Dadar-Matunga with two each. Four more are listed under Mumbai without a specific area." },
+    ],
+    body: `
+      <p>Of the 99 stores in our directory with a captured closing time, 21 show 9:30 pm or later, including two listed as open 24 hours. The most common closing time is 8 pm (25 stores), and 19 stores close by 7:30 pm. If you can only shop after work, that is a short list, and it is worth knowing before you cross the city. Closing times are the ones shown on each public listing on the day we captured them; we have not verified weekly hours.</p>
+      <p><em>Last updated 23 November 2026.</em></p>
+      <h2>The 21 stores that close at 9:30 pm or later</h2>
+      <h3>Kalbadevi</h3>
+      <ul>
+        <li><a href="/stores/sony-bridals" data-link>Sony Bridals</a>: closes 9:30 pm</li>
+        <li><a href="/stores/ayesha-designer-studio" data-link>Ayesha Designer Studio</a>: closes 10 pm</li>
+        <li><a href="/stores/khan-s-collection" data-link>Khan\`s Collection</a>: closes 10 pm</li>
+        <li><a href="/stores/ziaaz-designs" data-link>Ziaaz Designs</a>: closes 10:30 pm</li>
+        <li><a href="/stores/pravi-collection" data-link>Pravi Collection</a>: closes 10:30 pm</li>
+      </ul>
+      <h3>Lower Parel</h3>
+      <ul>
+        <li><a href="/stores/house-of-masaba-palladium-mall" data-link>House of Masaba, Palladium Mall</a>: closes 9:30 pm</li>
+        <li><a href="/stores/rareism-senapati-bapat-marg" data-link>Rareism, Senapati Bapat Marg</a>: closes 9:30 pm</li>
+        <li><a href="/stores/jaypore-store-hsp-mumbai" data-link>Jaypore Store, HSP Mumbai</a>: closes 10 pm</li>
+        <li><a href="/stores/ritu-kumar" data-link>Ritu Kumar</a>: closes 10 pm</li>
+        <li><a href="/stores/label-ritu-kumar" data-link>Label Ritu Kumar</a>: closes 10 pm</li>
+      </ul>
+      <h3>Santacruz, Andheri West, Dadar-Matunga and Khar</h3>
+      <ul>
+        <li><a href="/stores/natraj-market" data-link>Natraj Market</a>, Santacruz: open 24 hours</li>
+        <li><a href="/stores/styleyug-bridal-wear-lehengas-sarees-salwar-suits-and-gowns" data-link>Styleyug</a>, Santacruz: closes 9:30 pm</li>
+        <li><a href="/stores/tirumala-shopping-centre" data-link>Tirumala Shopping Centre</a>, Andheri West: closes 9:30 pm</li>
+        <li><a href="/stores/eliperi-fashion-india-pvt-ltd" data-link>Eliperi Fashion (India) Pvt. Ltd.</a>, Andheri West: closes 9:30 pm</li>
+        <li><a href="/stores/simran" data-link>Simran</a>, Dadar-Matunga: closes 9:30 pm</li>
+        <li><a href="/stores/mogra-mumbai" data-link>Mogra Mumbai</a>, Dadar-Matunga: closes 9:45 pm</li>
+        <li><a href="/stores/raj-gharana" data-link>Raj Gharana</a>, Khar: closes 10 pm</li>
+      </ul>
+      <h3>Listed under Mumbai, no specific area</h3>
+      <ul>
+        <li><a href="/stores/janamaakshar" data-link>Janamaakshar</a>: closes 9:30 pm</li>
+        <li><a href="/stores/forever-pretty" data-link>Forever Pretty</a>: closes 10 pm</li>
+        <li><a href="/stores/fantasy-collections" data-link>Fantasy Collections</a>: closes 10:30 pm</li>
+        <li><a href="/stores/hs-sara-fashion-boutique" data-link>HS SARA Fashion Boutique</a>: open 24 hours</li>
+      </ul>
+      <h2>What the closing times look like overall</h2>
+      <p>Of the 99 stores with a captured time, 19 close by 7:30 pm, 59 close between 8 pm and 9:15 pm, and 21 close at 9:30 pm or later. 8 pm is the single most common closing time at 25 stores, followed by 8:30 pm at 18 and 9 pm at 16. Ten more stores had no hours captured, so they are not counted here.</p>
+      <h2>How to use this</h2>
+      <ul>
+        <li>For a weekday after-work trip, Lower Parel and Kalbadevi each have five stores open to 9:30 pm or later, so you can see several in one evening without leaving the area.</li>
+        <li>Do not assume a bazaar lane is open late because one store in it is. Check the store you are going to; see the <a href="/blog/when-to-shop-mumbai-wedding-season-guide" data-link>season guide</a> for how crowds and timing change across the year.</li>
+        <li>Call ahead on Sundays and around festivals. We only hold one closing time per store, not a weekly schedule.</li>
+        <li>Pair this with ratings: <a href="/blog/mumbai-wedding-stores-by-area-ratings" data-link>wedding stores by area and public rating</a> shows how many reviews sit behind each area.</li>
+        <li>Planning a full day instead? The <a href="/blog/mumbai-wedding-shopping-itinerary-out-of-towners" data-link>out-of-towners itinerary</a> covers the daytime route.</li>
+      </ul>
+      <h2>Frequently asked questions</h2>
+      <h3>Which Mumbai wedding stores stay open late?</h3>
+      <p>21 of the 99 stores with a captured closing time show 9:30 pm or later or open 24 hours, including Natraj Market, Sony Bridals, Ayesha Designer Studio and Ritu Kumar. The full list is above.</p>
+      <h3>What time do most Mumbai wedding stores close?</h3>
+      <p>8 pm is the most common closing time (25 stores). In all, 59 close between 8 pm and 9:15 pm, 19 by 7:30 pm and 21 at 9:30 pm or later.</p>
+      <h3>Are these hours reliable?</h3>
+      <p>Treat them as a guide. Each is the closing time on the public listing on the day we captured it, not a weekly schedule. Call before a long trip.</p>
+      <h3>Which area has the most late-closing wedding stores?</h3>
+      <p>Lower Parel and Kalbadevi, with five each of the 21.</p>
+    `,
+    related: ['when-to-shop-mumbai-wedding-season-guide', 'mumbai-wedding-stores-by-area-ratings', 'mumbai-wedding-shopping-itinerary-out-of-towners'],
+  },
 ];

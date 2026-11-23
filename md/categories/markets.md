@@ -1,5 +1,5 @@
 ---
-title: "3 Real Market Stores in Mumbai (Bombay) | Bombay Bride"
+title: "Market Wedding Stores in Mumbai: 3 Mapped | Bombay Bride"
 url: https://bombay-bride.com/categories/markets
 ---
 

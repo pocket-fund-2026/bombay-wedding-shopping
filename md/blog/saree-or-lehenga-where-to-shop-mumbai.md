@@ -41,7 +41,7 @@ See the full [Indian Wear directory](https://bombay-bride.com/categories/indian-
 
 ##### Related reading
 
-[The Six-Market Mumbai Wedding Shopping Checklist Planning · Checklist](https://bombay-bride.com/blog/six-market-mumbai-wedding-shopping-checklist) [Zaveri Bazaar Gold Buying Guide: How to Shop Mumbai's Oldest Jewellery Bazaar Jewellery · Zaveri Bazaar](https://bombay-bride.com/blog/zaveri-bazaar-gold-buying-guide) [A Groom's Guide to Sherwani Shopping in Mumbai Groom · Sherwani](https://bombay-bride.com/blog/groom-sherwani-shopping-guide-mumbai)
+[The Six-Market Mumbai Wedding Shopping Checklist Planning · Checklist](https://bombay-bride.com/blog/six-market-mumbai-wedding-shopping-checklist) [Zaveri Bazaar Gold Buying Guide for Mumbai Brides Jewellery · Zaveri Bazaar](https://bombay-bride.com/blog/zaveri-bazaar-gold-buying-guide) [A Groom's Guide to Sherwani Shopping in Mumbai Groom · Sherwani](https://bombay-bride.com/blog/groom-sherwani-shopping-guide-mumbai)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

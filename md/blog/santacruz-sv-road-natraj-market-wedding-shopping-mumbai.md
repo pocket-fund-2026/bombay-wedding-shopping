@@ -1,5 +1,5 @@
 ---
-title: "Wedding Shopping on Santacruz's SV Road and Natraj Market | Bombay Bride"
+title: "Santacruz SV Road & Natraj Market Wedding Shopping | Bombay Bride"
 url: https://bombay-bride.com/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai
 ---
 
@@ -11,7 +11,7 @@ Skip to content
 
 Bridal · Santacruz · Indian wear · 22 Oct 2026
 
-# Wedding Shopping on Santacruz's SV Road and Natraj Market
+# Santacruz SV Road & Natraj Market Wedding Shopping
 
 Fourteen bridal and designer stores along Swami Vivekanand Road in Santacruz and Vile Parle, plus Natraj Market, with public ratings, closing times and how to plan one evening there.
 
@@ -76,7 +76,7 @@ Our directory does not record prices. One reviewer says lehengas at Natraj Marke
 
 ##### Related reading
 
-[Designer Bridal Studios in Bandra and Kala Ghoda Designer · Bandra · Kala Ghoda](https://bombay-bride.com/blog/designer-bridal-studios-bandra-kala-ghoda-mumbai) [Saree or Lehenga? Where to Shop for Each in Mumbai Sarees · Lehengas · Indian Wear](https://bombay-bride.com/blog/saree-or-lehenga-where-to-shop-mumbai) [How to Split a Mumbai Wedding Shopping Budget Across the Six Quarters Planning · Budget](https://bombay-bride.com/blog/mumbai-wedding-shopping-budget-splits)
+[Designer Bridal Studios in Bandra and Kala Ghoda Designer · Bandra · Kala Ghoda](https://bombay-bride.com/blog/designer-bridal-studios-bandra-kala-ghoda-mumbai) [Saree or Lehenga? Where to Shop for Each in Mumbai Sarees · Lehengas · Indian Wear](https://bombay-bride.com/blog/saree-or-lehenga-where-to-shop-mumbai) [Mumbai Wedding Shopping Budget Split by Market Planning · Budget](https://bombay-bride.com/blog/mumbai-wedding-shopping-budget-splits)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

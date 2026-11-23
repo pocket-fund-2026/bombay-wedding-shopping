@@ -66,7 +66,7 @@ Our directory records opening hours only, not appointment policies, so call ahea
 
 ##### Related reading
 
-[Saree or Lehenga? Where to Shop for Each in Mumbai Sarees · Lehengas · Indian Wear](https://bombay-bride.com/blog/saree-or-lehenga-where-to-shop-mumbai) [Renting vs. Buying: What Actually Makes Sense for a Mumbai Wedding Wardrobe Rental · Planning · Budget](https://bombay-bride.com/blog/renting-vs-buying-wedding-outfits-mumbai) [Christian Wedding Gowns in Mumbai: Shops Gowns · Christian Wedding · Bandra](https://bombay-bride.com/blog/christian-wedding-gowns-mumbai-where-to-shop)
+[Saree or Lehenga? Where to Shop for Each in Mumbai Sarees · Lehengas · Indian Wear](https://bombay-bride.com/blog/saree-or-lehenga-where-to-shop-mumbai) [Renting vs Buying Wedding Outfits in Mumbai Rental · Planning · Budget](https://bombay-bride.com/blog/renting-vs-buying-wedding-outfits-mumbai) [Christian Wedding Gowns in Mumbai: Shops Gowns · Christian Wedding · Bandra](https://bombay-bride.com/blog/christian-wedding-gowns-mumbai-where-to-shop)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -1,5 +1,5 @@
 ---
-title: "Flying in for the Shopping? A Mumbai Wedding-Shopping Itinerary for Out-of-Towners and NRIs | Bombay Bride"
+title: "Mumbai Wedding-Shopping Itinerary for NRIs | Bombay Bride"
 url: https://bombay-bride.com/blog/mumbai-wedding-shopping-itinerary-out-of-towners
 ---
 
@@ -11,7 +11,7 @@ Skip to content
 
 NRI · Planning · Itinerary · 16 Sept 2026
 
-# Flying in for the Shopping? A Mumbai Wedding-Shopping Itinerary for Out-of-Towners and NRIs
+# Mumbai Wedding-Shopping Itinerary for NRIs
 
 A short, dedicated trip to shop for a Mumbai wedding needs a different plan than a local's weekend-by-weekend approach. Here's how many days to budget and what to book before you land.
 
@@ -43,7 +43,7 @@ Browse the [interactive map](https://bombay-bride.com/map) to plot a route acros
 
 ##### Related reading
 
-[The Six-Market Mumbai Wedding Shopping Checklist Planning · Checklist](https://bombay-bride.com/blog/six-market-mumbai-wedding-shopping-checklist) [A Groom's Guide to Sherwani Shopping in Mumbai Groom · Sherwani](https://bombay-bride.com/blog/groom-sherwani-shopping-guide-mumbai) [Dadar–Matunga: Mumbai's Quarter for Nauvari, Temple Jewellery and Designer Lehengas Dadar-Matunga · Maharashtrian · Designer](https://bombay-bride.com/blog/dadar-matunga-nauvari-temple-jewellery-designer-guide)
+[The Six-Market Mumbai Wedding Shopping Checklist Planning · Checklist](https://bombay-bride.com/blog/six-market-mumbai-wedding-shopping-checklist) [A Groom's Guide to Sherwani Shopping in Mumbai Groom · Sherwani](https://bombay-bride.com/blog/groom-sherwani-shopping-guide-mumbai) [Dadar–Matunga: Nauvari & Temple Jewellery Guide Dadar-Matunga · Maharashtrian · Designer](https://bombay-bride.com/blog/dadar-matunga-nauvari-temple-jewellery-designer-guide)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

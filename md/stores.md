@@ -1,5 +1,5 @@
 ---
-title: "109 Real Wedding-Shopping Stores in Mumbai (Bombay), Mapped | Bombay Bride"
+title: "Mumbai Wedding Shopping: 109 Bridal & Designer Stores | Bombay Bride"
 url: https://bombay-bride.com/stores
 ---
 
@@ -11,7 +11,7 @@ Bombay (Mumbai) wedding shopping
 
 # All 109 stores
 
-Real Mumbai wedding-shopping listings, supplied and parsed from public search data — see each store's page for sourcing notes.
+Real Mumbai wedding-shopping listings, parsed from public search data — see each store's page for sourcing notes. New to the city? Start with the [six shopping quarters](https://bombay-bride.com/markets), the [best bridal lehenga shops](https://bombay-bride.com/guides/bridal-lehenga-shops-mumbai) or the [NRI shopping itinerary](https://bombay-bride.com/blog/mumbai-wedding-shopping-itinerary-out-of-towners).
 
 ##### Best-of guides
 

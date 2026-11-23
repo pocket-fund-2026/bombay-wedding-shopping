@@ -1,5 +1,5 @@
 ---
-title: "78 Real Wedding Stores in Mumbai (Bombay) | Bombay Bride"
+title: "Wedding Wedding Stores in Mumbai: 78 Mapped | Bombay Bride"
 url: https://bombay-bride.com/categories/wedding
 ---
 

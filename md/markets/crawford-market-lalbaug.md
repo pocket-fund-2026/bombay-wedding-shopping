@@ -1,5 +1,5 @@
 ---
-title: "Crawford Market & Lalbaug — Mumbai Wedding Shopping Guide (3.6/5) | Bombay Bride"
+title: "Crawford Market & Lalbaug Wedding Shopping Guide | Bombay Bride"
 url: https://bombay-bride.com/markets/crawford-market-lalbaug
 ---
 

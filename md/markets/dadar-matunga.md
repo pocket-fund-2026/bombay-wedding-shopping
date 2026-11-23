@@ -1,5 +1,5 @@
 ---
-title: "Dadar–Matunga — Mumbai Wedding Shopping Guide (4.0/5) | Bombay Bride"
+title: "Dadar–Matunga: Mumbai Wedding Shopping Guide | Bombay Bride"
 url: https://bombay-bride.com/markets/dadar-matunga
 ---
 

@@ -45,7 +45,7 @@ By public rating, adjusted so a store with only a handful of reviews doesn't out
 
 ##### Read before you go
 
-[Dadar–Matunga: Mumbai's Quarter for Nauvari, Temple Jewellery and Designer LehengasDadar-Matunga · Maharashtrian · Designer](https://bombay-bride.com/blog/dadar-matunga-nauvari-temple-jewellery-designer-guide)[Saree or Lehenga? Where to Shop for Each in MumbaiSarees · Lehengas · Indian Wear](https://bombay-bride.com/blog/saree-or-lehenga-where-to-shop-mumbai)
+[Dadar–Matunga: Nauvari & Temple Jewellery GuideDadar-Matunga · Maharashtrian · Designer](https://bombay-bride.com/blog/dadar-matunga-nauvari-temple-jewellery-designer-guide)[Saree or Lehenga? Where to Shop for Each in MumbaiSarees · Lehengas · Indian Wear](https://bombay-bride.com/blog/saree-or-lehenga-where-to-shop-mumbai)
 
 ##### More ranked guides
 

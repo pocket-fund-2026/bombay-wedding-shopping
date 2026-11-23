@@ -1,5 +1,5 @@
 ---
-title: "How to Split a Mumbai Wedding Shopping Budget Across the Six Quarters | Bombay Bride"
+title: "Mumbai Wedding Shopping Budget Split by Market | Bombay Bride"
 url: https://bombay-bride.com/blog/mumbai-wedding-shopping-budget-splits
 ---
 
@@ -11,7 +11,7 @@ Skip to content
 
 Planning · Budget · 5 Sept 2026
 
-# How to Split a Mumbai Wedding Shopping Budget Across the Six Quarters
+# Mumbai Wedding Shopping Budget Split by Market
 
 The bazaars and the boutiques reward completely different budgeting logic. Here's how to decide what goes where before you've spent a rupee.
 
@@ -40,7 +40,7 @@ See the [full Buyer Score methodology](https://bombay-bride.com/#method) for how
 
 ##### Related reading
 
-[Zaveri Bazaar Gold Buying Guide: How to Shop Mumbai's Oldest Jewellery Bazaar Jewellery · Zaveri Bazaar](https://bombay-bride.com/blog/zaveri-bazaar-gold-buying-guide) [The Six-Market Mumbai Wedding Shopping Checklist Planning · Checklist](https://bombay-bride.com/blog/six-market-mumbai-wedding-shopping-checklist)
+[Zaveri Bazaar Gold Buying Guide for Mumbai Brides Jewellery · Zaveri Bazaar](https://bombay-bride.com/blog/zaveri-bazaar-gold-buying-guide) [The Six-Market Mumbai Wedding Shopping Checklist Planning · Checklist](https://bombay-bride.com/blog/six-market-mumbai-wedding-shopping-checklist)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml
