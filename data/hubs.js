@@ -11,7 +11,7 @@ const HUBS = [
     kind: 'bridal shops',
     match: s => s.area === 'Santacruz' && (s.tags || []).includes('bridal'),
     intro: "Santacruz is the densest cluster of fixed-price bridal studios on the western line, running along SV Road and Linking Road, with Natraj Market's wholesale lanes a short walk away. These are the bridal-tagged stores in our directory that sit in Santacruz, ranked by public rating.",
-    blogs: ['santacruz-sv-road-natraj-market-wedding-shopping-mumbai', 'designer-bridal-studios-bandra-kala-ghoda-mumbai', 'best-reviewed-bridal-stores-mumbai-public-ratings'],
+    blogs: ['santacruz-sv-road-natraj-market-wedding-shopping-mumbai', 'designer-bridal-studios-bandra-kala-ghoda-mumbai', 'best-reviewed-bridal-stores-mumbai-public-ratings', 'most-reviewed-wedding-stores-mumbai-1000-plus-reviews'],
     siblings: ['bridal-shops-bandra', 'bridal-lehenga-shops-mumbai'],
   },
   {

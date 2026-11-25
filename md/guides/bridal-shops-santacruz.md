@@ -44,7 +44,7 @@ By public rating, adjusted so a store with only a handful of reviews doesn't out
 
 ##### Read before you go
 
-[Santacruz SV Road & Natraj Market Wedding ShoppingBridal · Santacruz · Indian wear](https://bombay-bride.com/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai)[Designer Bridal Studios in Bandra and Kala GhodaDesigner · Bandra · Kala Ghoda](https://bombay-bride.com/blog/designer-bridal-studios-bandra-kala-ghoda-mumbai)[Best-Reviewed Bridal Stores in Mumbai (4.7+)Bridal Stores · Directory · Planning](https://bombay-bride.com/blog/best-reviewed-bridal-stores-mumbai-public-ratings)
+[Santacruz SV Road & Natraj Market Wedding ShoppingBridal · Santacruz · Indian wear](https://bombay-bride.com/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai)[Designer Bridal Studios in Bandra and Kala GhodaDesigner · Bandra · Kala Ghoda](https://bombay-bride.com/blog/designer-bridal-studios-bandra-kala-ghoda-mumbai)[Best-Reviewed Bridal Stores in Mumbai (4.7+)Bridal Stores · Directory · Planning](https://bombay-bride.com/blog/best-reviewed-bridal-stores-mumbai-public-ratings)[Mumbai Wedding Stores With 1,000+ Reviews: 17 ListedDirectory · Ratings · Planning](https://bombay-bride.com/blog/most-reviewed-wedding-stores-mumbai-1000-plus-reviews)
 
 ##### More ranked guides
 
