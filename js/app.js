@@ -267,7 +267,7 @@ Pages.marketDetail = function (slug) {
               <div class="dir-row-rate">${starRow(s)}</div>
               <a class="mx-iconbtn" href="/map?store=${s.id}" data-link>View on map</a>
             </div>`).join('')}
-        </div>` : `<p class="store-desc">Our scraped dataset doesn't have a listing from this exact quarter yet. Browse the <a href="/stores" data-link>full 99-store directory</a> or the <a href="/map" data-link>map</a> instead.</p>`}
+        </div>` : `<p class="store-desc">Our scraped dataset doesn't have a listing from this exact quarter yet. Browse the <a href="/stores" data-link>full ${STORES.length}-store directory</a> or the <a href="/map" data-link>map</a> instead.</p>`}
       </div>
     </div>`;
 };
@@ -342,7 +342,7 @@ Pages.storeDetail = function (slug, query) {
 
             ${hubLinksHtml(hubsForStore(s), 'Ranked guides featuring this store')}
             <h2>Evidence &amp; sourcing</h2>
-            <p class="store-desc">Name, address, phone, category, and the public rating (${s.publicRating ?? '—'} / 5 from ${s.publicReviewCount ?? 0} ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are ${s.geocodeConfidence === 'road-level' ? 'geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate' : "placed at the general area center because the address text didn't resolve to a specific street match — treat the pin as approximate only"}. No curated/editorial score is attached to individual stores in this dataset — see the site's own <a href="/#method" data-link>Buyer Score</a> for how we rate the six shopping quarters editorially.</p>
+            <p class="store-desc">${s.sourceUrl ? `Name, address, category and any phone number come from <a href="${s.sourceUrl}" target="_blank" rel="nofollow noopener">this public page</a>, read on ${s.addedOn}. We have not visited or called the store, and we hold no rating or opening hours for it.` : `Name, address, phone, category, and the public rating (${s.publicRating ?? '—'} / 5 from ${s.publicReviewCount ?? 0} ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us.`} Coordinates are ${s.geocodeConfidence === 'road-level' ? 'geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate' : "placed at the general area center because the address text didn't resolve to a specific street match — treat the pin as approximate only"}. No curated/editorial score is attached to individual stores in this dataset — see the site's own <a href="/#method" data-link>Buyer Score</a> for how we rate the six shopping quarters editorially.</p>
 
             <div class="mx-links" style="margin-top:20px;">
               <a href="${s.googleMapsUrl}" target="_blank" rel="noopener">Open in Google Maps</a>

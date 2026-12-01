@@ -63,17 +63,17 @@ Manubhai Jewellers
 
 Borivali West · Jewellery Store · 5.5 km from Aliishadliima - The Bridal Studio
 
-Tajore
+Manyavar and Mohey - SV Road - Borivali
 
-Andheri West · Bridal shop · 8.0 km from Aliishadliima - The Bridal Studio · ★ 4.8 (167 public ratings)
+Borivali West · Bridal shop · 5.9 km from Aliishadliima - The Bridal Studio
 
-Eliperi Fashion (India) Pvt. Ltd.
+Dhaaga
 
-Andheri West · Clothing store · 8.0 km from Aliishadliima - The Bridal Studio · ★ 4.4 (399 public ratings)
+Borivali West · Bridal shop · 5.9 km from Aliishadliima - The Bridal Studio
 
-Tirumala Shopping Centre
+Shubh Wedding Collection
 
-Andheri West · Clothing store · 8.0 km from Aliishadliima - The Bridal Studio · ★ 4.1 (5200 public ratings)
+Borivali West · Bridal shop · 5.9 km from Aliishadliima - The Bridal Studio
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

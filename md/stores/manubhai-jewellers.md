@@ -47,29 +47,29 @@ Name, address, phone, category, and the public rating (— / 5 from 0 ratings) w
 
 ##### Nearby stores
 
+Shubh Wedding Collection
+
+Borivali West · Bridal shop · 1.7 km from Manubhai Jewellers
+
+Dhaaga
+
+Borivali West · Bridal shop · 1.7 km from Manubhai Jewellers
+
+Niki Jewels
+
+Borivali West · Jewellery Store · 1.7 km from Manubhai Jewellers
+
+Manyavar and Mohey - SV Road - Borivali
+
+Borivali West · Bridal shop · 1.8 km from Manubhai Jewellers
+
+Waman Hari Pethe Sons, Borivali West
+
+Borivali West · Jewellery Store · 1.8 km from Manubhai Jewellers
+
 POPIN - KANDIVALI
 
 Kandivali · Bridal shop · 3.3 km from Manubhai Jewellers · ★ 4.4 (3200 public ratings)
-
-Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
-
-Malad East · Bridal shop · 5.5 km from Manubhai Jewellers · ★ 4.4 (242 public ratings)
-
-Aliishadliima - The Bridal Studio
-
-Mumbai · Bridal shop · 5.5 km from Manubhai Jewellers · ★ 4.8 (77 public ratings)
-
-Label Bhavik
-
-Mumbai · Designer Clothing Store · 12.1 km from Manubhai Jewellers · ★ 5.0 (26 public ratings)
-
-Tajore
-
-Andheri West · Bridal shop · 13.2 km from Manubhai Jewellers · ★ 4.8 (167 public ratings)
-
-Eliperi Fashion (India) Pvt. Ltd.
-
-Andheri West · Clothing store · 13.2 km from Manubhai Jewellers · ★ 4.4 (399 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -51,6 +51,10 @@ Name, address, phone, category, and the public rating (4.7 / 5 from 105 ratings)
 
 ##### Nearby stores
 
+Sunita Gupta Jewellery
+
+Juhu · Jewellery Store · 0.7 km from Beautiful Bride
+
 Tirumala Shopping Centre
 
 Andheri West · Clothing store · 0.8 km from Beautiful Bride · ★ 4.1 (5200 public ratings)
@@ -67,13 +71,9 @@ Asbaab by Madiha farooq
 
 Vile Parle · Bridal shop · 1.6 km from Beautiful Bride · ★ 4.8 (1900 public ratings)
 
-Pernia's Pop-Up Studio, Juhu
+Chheda Jewellers
 
-Juhu · Bridal shop · 2.6 km from Beautiful Bride
-
-Kimaya, Juhu
-
-Juhu · Designer Clothing Store · 2.6 km from Beautiful Bride
+Vile Parle · Jewellery Store · 1.9 km from Beautiful Bride
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

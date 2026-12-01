@@ -63,13 +63,13 @@ Stylein Studio
 
 Kalbadevi · Men's clothing store · 1.4 km from Waman Hari Pethe Jewellers, Girgaon · ★ 4.5 (354 public ratings)
 
+Mubarak Baug by Abu Jani Sandeep Khosla
+
+Kalbadevi · Designer Clothing Store · 1.7 km from Waman Hari Pethe Jewellers, Girgaon
+
 Payal Singhal
 
 Malabar Hill · Designer Clothing Store · 1.7 km from Waman Hari Pethe Jewellers, Girgaon · ★ 4.3 (94 public ratings)
-
-Aza Fashions, Altamount Road, Mumbai.
-
-Malabar Hill · Designer Clothing Store · 1.7 km from Waman Hari Pethe Jewellers, Girgaon · ★ 4.6 (824 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -63,13 +63,13 @@ Waman Hari Pethe Jewellers, Girgaon
 
 Girgaon · Jewellery Store · 0.7 km from Pravi Collection
 
+Mubarak Baug by Abu Jani Sandeep Khosla
+
+Kalbadevi · Designer Clothing Store · 1.0 km from Pravi Collection
+
 Sony Bridals
 
 Kalbadevi · Bridal shop · 1.2 km from Pravi Collection · ★ 4.9 (1100 public ratings)
-
-Khan`s Collection
-
-Kalbadevi · Bridal shop · 1.3 km from Pravi Collection · ★ 4.3 (60 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

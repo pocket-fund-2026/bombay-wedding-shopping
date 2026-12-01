@@ -47,6 +47,10 @@ Name, address, phone, category, and the public rating (4.5 / 5 from 354 ratings)
 
 ##### Nearby stores
 
+Mubarak Baug by Abu Jani Sandeep Khosla
+
+Kalbadevi · Designer Clothing Store · 0.3 km from Stylein Studio
+
 Tribhovandas Bhimji Zaveri (TBZ) - The Original
 
 Kalbadevi · Jewellery Store · 0.3 km from Stylein Studio
@@ -66,10 +70,6 @@ Kalbadevi · Bridal shop · 0.7 km from Stylein Studio · ★ 4.3 (60 public rat
 Ziaaz Designs
 
 Kalbadevi · Women's clothing store · 0.8 km from Stylein Studio · ★ 3.0 (77 public ratings)
-
-Ghazali bridals
-
-Kalbadevi · Bridal shop · 0.8 km from Stylein Studio · ★ 4.3 (43 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

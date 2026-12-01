@@ -11,7 +11,7 @@ Bombay Bride is an editorial guide and directory to wedding shopping in Bombay, 
 
 ## What the site covers
 
-The guide rates six real shopping quarters: Zaveri Bazaar, Mulji Jetha & Kalbadevi, Dadar–Matunga, Crawford Market & Lalbaug, Bandra (Hill & Linking Road) and Colaba Causeway. It also lists 109 real stores with address, phone, hours and public ratings, an interactive [map](https://bombay-bride.com/map) of every store, a [blog](https://bombay-bride.com/blog) of shopping guides, and a seasonal timing guide for when to go.
+The guide rates six real shopping quarters: Zaveri Bazaar, Mulji Jetha & Kalbadevi, Dadar–Matunga, Crawford Market & Lalbaug, Bandra (Hill & Linking Road) and Colaba Causeway. It also lists 119 real stores with address, phone, hours and public ratings, an interactive [map](https://bombay-bride.com/map) of every store, a [blog](https://bombay-bride.com/blog) of shopping guides, and a seasonal timing guide for when to go.
 
 ## How markets are rated
 
@@ -19,11 +19,11 @@ Every quarter gets an editorial Buyer Score out of 5, weighted across six factor
 
 ## Where the store data comes from
 
-Store name, address, phone, category and public rating are supplied by the site operator from public Google Maps search data and reproduced as given. They are not independently re-verified, so check hours and details with a store before travelling. Store coordinates are geocoded from the listed address using OpenStreetMap Nominatim and are approximate.
+Store name, address, phone, category and public rating are supplied by the site operator from public Google Maps search data and reproduced as given. They are not independently re-verified, so check hours and details with a store before travelling. Store coordinates are geocoded from the listed address using OpenStreetMap Nominatim and are approximate. Stores added from December 2026 come from a public shop or directory page linked on each store page, with no rating.
 
 ## Using this site
 
-- [Browse all 109 stores](https://bombay-bride.com/stores)
+- [Browse all 119 stores](https://bombay-bride.com/stores)
 - [Read the six market guides](https://bombay-bride.com/markets)
 - [llms.txt](https://bombay-bride.com/llms.txt) for AI agents and a plain-text summary of the site
 - [Privacy information](https://bombay-bride.com/privacy)

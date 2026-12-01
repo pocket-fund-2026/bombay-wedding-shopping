@@ -59,17 +59,17 @@ Manubhai Jewellers
 
 Borivali West · Jewellery Store · 3.3 km from POPIN - KANDIVALI
 
-Tajore
+Manyavar and Mohey - SV Road - Borivali
 
-Andheri West · Bridal shop · 9.9 km from POPIN - KANDIVALI · ★ 4.8 (167 public ratings)
+Borivali West · Bridal shop · 4.0 km from POPIN - KANDIVALI
 
-Eliperi Fashion (India) Pvt. Ltd.
+Dhaaga
 
-Andheri West · Clothing store · 10.0 km from POPIN - KANDIVALI · ★ 4.4 (399 public ratings)
+Borivali West · Bridal shop · 4.0 km from POPIN - KANDIVALI
 
-Tirumala Shopping Centre
+Shubh Wedding Collection
 
-Andheri West · Clothing store · 10.0 km from POPIN - KANDIVALI · ★ 4.1 (5200 public ratings)
+Borivali West · Bridal shop · 4.1 km from POPIN - KANDIVALI
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

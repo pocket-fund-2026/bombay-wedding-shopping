@@ -63,13 +63,13 @@ Bandra · Wedding store · 0.5 km from Aza Fashions, Bandra, Mumbai. · ★ 4.6 
 
 Bandra · Bridal shop · 0.6 km from Aza Fashions, Bandra, Mumbai. · ★ 4.5 (33 public ratings)
 
-Nikhaar Creations
+Anita Dongre Khar Flagship Store
 
-Bandra · Tailor · 0.8 km from Aza Fashions, Bandra, Mumbai. · ★ 4.7 (218 public ratings)
+Khar · Designer Clothing Store · 0.7 km from Aza Fashions, Bandra, Mumbai.
 
-Raj Gharana
+Arpita Mehta
 
-Khar · Bridal shop · 1.0 km from Aza Fashions, Bandra, Mumbai. · ★ 4.4 (870 public ratings)
+Khar · Designer Clothing Store · 0.7 km from Aza Fashions, Bandra, Mumbai.
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

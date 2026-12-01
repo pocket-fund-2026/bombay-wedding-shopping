@@ -67,13 +67,13 @@ Mehr by Pretty
 
 Bandra · Bridal shop · 0.5 km from Lasa wedding gown · ★ 4.4 (14 public ratings)
 
+Anita Dongre Khar Flagship Store
+
+Khar · Designer Clothing Store · 1.2 km from Lasa wedding gown
+
 Nikhaar Creations
 
 Bandra · Tailor · 1.2 km from Lasa wedding gown · ★ 4.7 (218 public ratings)
-
-Raj Gharana
-
-Khar · Bridal shop · 1.5 km from Lasa wedding gown · ★ 4.4 (870 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -51,6 +51,14 @@ Name, address, phone, category, and the public rating (4.7 / 5 from 218 ratings)
 
 ##### Nearby stores
 
+Anita Dongre Khar Flagship Store
+
+Khar · Designer Clothing Store · 0.2 km from Nikhaar Creations
+
+Arpita Mehta
+
+Khar · Designer Clothing Store · 0.2 km from Nikhaar Creations
+
 Mehr by Pretty
 
 Bandra · Bridal shop · 0.7 km from Nikhaar Creations · ★ 4.4 (14 public ratings)
@@ -66,14 +74,6 @@ Khar · Bridal shop · 0.9 km from Nikhaar Creations · ★ 4.4 (870 public rati
 White Maison de Couture
 
 Mumbai · Bridal shop · 1.0 km from Nikhaar Creations · ★ 4.5 (60 public ratings)
-
-Shobhna Designer Wear - Womens Anarkali Gowns, Salwar Kameez, Wedding Wear, Gharara with kurta's, Casuals cottons n muslin
-
-Bandra · Women's clothing store · 1.1 km from Nikhaar Creations · ★ 4.9 (267 public ratings)
-
-Adrian Paul - House of Bridal
-
-Khar · Bridal shop · 1.2 km from Nikhaar Creations · ★ 4.4 (77 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

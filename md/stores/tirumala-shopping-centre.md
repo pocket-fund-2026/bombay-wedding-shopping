@@ -63,17 +63,17 @@ Beautiful Bride
 
 Andheri West · Bridal shop · 0.8 km from Tirumala Shopping Centre · ★ 4.7 (105 public ratings)
 
+Sunita Gupta Jewellery
+
+Juhu · Jewellery Store · 1.3 km from Tirumala Shopping Centre
+
 Asbaab by Madiha farooq
 
 Vile Parle · Bridal shop · 2.2 km from Tirumala Shopping Centre · ★ 4.8 (1900 public ratings)
 
-Pernia's Pop-Up Studio, Juhu
+Chheda Jewellers
 
-Juhu · Bridal shop · 3.3 km from Tirumala Shopping Centre
-
-Kimaya, Juhu
-
-Juhu · Designer Clothing Store · 3.3 km from Tirumala Shopping Centre
+Vile Parle · Jewellery Store · 2.3 km from Tirumala Shopping Centre
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

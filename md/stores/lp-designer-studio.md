@@ -63,13 +63,13 @@ Tribhovandas Bhimji Zaveri (TBZ) - The Original
 
 Kalbadevi · Jewellery Store · 1.1 km from Lp designer studio
 
+Mubarak Baug by Abu Jani Sandeep Khosla
+
+Kalbadevi · Designer Clothing Store · 1.4 km from Lp designer studio
+
 Sony Bridals
 
 Kalbadevi · Bridal shop · 1.6 km from Lp designer studio · ★ 4.9 (1100 public ratings)
-
-Ziaaz Designs
-
-Kalbadevi · Women's clothing store · 1.7 km from Lp designer studio · ★ 3.0 (77 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

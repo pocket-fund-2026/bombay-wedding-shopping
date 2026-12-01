@@ -63,6 +63,10 @@ Kewalram Ghanshamdas Popley Jewellers
 
 Kalbadevi · Jewellery Store · 0.6 km from Brides R Us · ★ 4.1 (23 public ratings)
 
+Mubarak Baug by Abu Jani Sandeep Khosla
+
+Kalbadevi · Designer Clothing Store · 0.7 km from Brides R Us
+
 Ghazali bridals
 
 Kalbadevi · Bridal shop · 0.7 km from Brides R Us · ★ 4.3 (43 public ratings)
@@ -70,10 +74,6 @@ Kalbadevi · Bridal shop · 0.7 km from Brides R Us · ★ 4.3 (43 public rating
 Khan`s Collection
 
 Kalbadevi · Bridal shop · 0.7 km from Brides R Us · ★ 4.3 (60 public ratings)
-
-The Wedding Knot
-
-Kalbadevi · Fashion designer · 0.7 km from Brides R Us · ★ 4.1 (51 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

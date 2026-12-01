@@ -67,13 +67,13 @@ Nikhaar Creations
 
 Bandra · Tailor · 0.7 km from Mehr by Pretty · ★ 4.7 (218 public ratings)
 
-7aatrang
+Anita Dongre Khar Flagship Store
 
-Bandra · Bridal shop · 0.8 km from Mehr by Pretty · ★ 4.5 (33 public ratings)
+Khar · Designer Clothing Store · 0.7 km from Mehr by Pretty
 
-Raj Gharana
+Arpita Mehta
 
-Khar · Bridal shop · 1.2 km from Mehr by Pretty · ★ 4.4 (870 public ratings)
+Khar · Designer Clothing Store · 0.7 km from Mehr by Pretty
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -8,6 +8,7 @@
    that. The last 10 (from tools/parsed-stores-3.json) were researched via web search
    against public directory/review sites rather than pasted Google Maps results -- same
    honesty rules apply: no rating/review count/quote invented where none was found. */
+/* Records with a sourceUrl were added by the every-3-days job (verified against that page). */
 const STORES = [
   {
     "id": "aza-fashions-bandra-mumbai",
@@ -2940,5 +2941,320 @@ const STORES = [
     "reviewQuote": null,
     "approxLocation": true,
     "geocodeConfidence": "area-level"
+  },
+  {
+    "id": "manyavar-and-mohey-sv-road-borivali",
+    "slug": "manyavar-and-mohey-sv-road-borivali",
+    "name": "Manyavar and Mohey - SV Road - Borivali",
+    "area": "Borivali West",
+    "region": "western-mumbai",
+    "address": "Shop No. 4, Ground Floor, Aura Biplex, S.V. Road, Borivali West, Mumbai, Maharashtra 400092",
+    "phone": "9892913329",
+    "lat": 19.241024,
+    "lng": 72.847098,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "lehenga",
+      "saree",
+      "groom"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.manyavar.com/en-in/store-india/maharashtra/mumbai/manyavar-and-mohey-sv-road-borivali-VFPLNPBV",
+    "addedOn": "2026-12-01"
+  },
+  {
+    "id": "dhaaga",
+    "slug": "dhaaga",
+    "name": "Dhaaga",
+    "area": "Borivali West",
+    "region": "western-mumbai",
+    "address": "A/401, Mahavideh Co-operative Housing Society, Chandavarkar Cross Road 1, Roshan Nagar, Borivali West, Mumbai, 400092",
+    "phone": null,
+    "lat": 19.241324,
+    "lng": 72.847298,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "lehenga",
+      "gown",
+      "saree",
+      "indo-western",
+      "anarkali",
+      "custom",
+      "tailoring"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/dhaaga--e86836",
+    "addedOn": "2026-12-01"
+  },
+  {
+    "id": "shubh-wedding-collection",
+    "slug": "shubh-wedding-collection",
+    "name": "Shubh Wedding Collection",
+    "area": "Borivali West",
+    "region": "western-mumbai",
+    "address": "10, Akshata Avenue, Holy Cross Road, IC Colony, Borivali West 400092, Mumbai",
+    "phone": null,
+    "lat": 19.241624,
+    "lng": 72.847498,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "lehenga",
+      "sharara",
+      "gown"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/shubh-wedding-collection--e104126",
+    "addedOn": "2026-12-01"
+  },
+  {
+    "id": "niki-jewels",
+    "slug": "niki-jewels",
+    "name": "Niki Jewels",
+    "area": "Borivali West",
+    "region": "western-mumbai",
+    "address": "5/6, Om Rishikesh, Haridas Nagar, Shimpoli Road, Borivali West, 400092, Mumbai",
+    "phone": null,
+    "lat": 19.241924,
+    "lng": 72.847698,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/niki-jewels--e131312",
+    "addedOn": "2026-12-01"
+  },
+  {
+    "id": "waman-hari-pethe-sons-borivali-west",
+    "slug": "waman-hari-pethe-sons-borivali-west",
+    "name": "Waman Hari Pethe Sons, Borivali West",
+    "area": "Borivali West",
+    "region": "western-mumbai",
+    "address": "Jeevan Mandir, Shimpoli Road, Borivali West, Mumbai 400092",
+    "phone": null,
+    "lat": 19.242224,
+    "lng": 72.847898,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://weddingwire.in/bridal-jewellery/waman-hari-pethe-sons-borivali-west--e97514",
+    "addedOn": "2026-12-01"
+  },
+  {
+    "id": "sunita-gupta-jewellery",
+    "slug": "sunita-gupta-jewellery",
+    "name": "Sunita Gupta Jewellery",
+    "area": "Juhu",
+    "region": "western-mumbai",
+    "address": "12, Third Floor, Rain Basera, 1st Gulmohar Cross Road, JVPD, Juhu 400049, Mumbai",
+    "phone": null,
+    "lat": 19.107021,
+    "lng": 72.827528,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/sunita-gupta-jewellery--e131290",
+    "addedOn": "2026-12-01"
+  },
+  {
+    "id": "chheda-jewellers",
+    "slug": "chheda-jewellers",
+    "name": "Chheda Jewellers",
+    "area": "Vile Parle",
+    "region": "western-mumbai",
+    "address": "28/B, Shyam Kamal, Monghibhai Road, Vile Parle East, Mumbai 400057",
+    "phone": null,
+    "lat": 19.102846,
+    "lng": 72.849798,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal",
+      "gold",
+      "diamond",
+      "kundan",
+      "polki",
+      "custom"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://weddingwire.in/bridal-jewellery/chheda-jewellers--e50727",
+    "addedOn": "2026-12-01"
+  },
+  {
+    "id": "anita-dongre-khar-flagship-store",
+    "slug": "anita-dongre-khar-flagship-store",
+    "name": "Anita Dongre Khar Flagship Store",
+    "area": "Khar",
+    "region": "western-mumbai",
+    "address": "Ground Floor, Everest Classic Building, Linking Rd, Khar West, Mumbai, Maharashtra 400052",
+    "phone": null,
+    "lat": 19.065413,
+    "lng": 72.834333,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "groom"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://anitadongre.com/anita-dongre-khar-flagship-store.html",
+    "addedOn": "2026-12-01"
+  },
+  {
+    "id": "arpita-mehta",
+    "slug": "arpita-mehta",
+    "name": "Arpita Mehta",
+    "area": "Khar",
+    "region": "western-mumbai",
+    "address": "Rajgir Apartment, Road no 8., Khar West, Mumbai 400052",
+    "phone": "+91 75066 33202",
+    "lat": 19.065801,
+    "lng": 72.834432,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.timeout.com/mumbai/shopping/best-designer-boutiques-for-ethnic-wedding-wear",
+    "addedOn": "2026-12-01"
+  },
+  {
+    "id": "mubarak-baug-by-abu-jani-sandeep-khosla",
+    "slug": "mubarak-baug-by-abu-jani-sandeep-khosla",
+    "name": "Mubarak Baug by Abu Jani Sandeep Khosla",
+    "area": "Kalbadevi",
+    "region": "south-mumbai",
+    "address": "Framjee Cawasjee Institute, Opposite Metro Cinema, Dhobitalao, Marine Lines, Pathak Wadi, Sonapur, Kalbadevi, Mumbai 400002",
+    "phone": "+91 91670 44177",
+    "lat": 18.953221,
+    "lng": 72.832372,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.timeout.com/mumbai/shopping/best-designer-boutiques-for-ethnic-wedding-wear",
+    "addedOn": "2026-12-01"
   }
 ];

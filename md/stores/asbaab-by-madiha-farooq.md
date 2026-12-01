@@ -51,9 +51,17 @@ Name, address, phone, category, and the public rating (4.8 / 5 from 1900 ratings
 
 ##### Nearby stores
 
+Chheda Jewellers
+
+Vile Parle · Jewellery Store · 0.7 km from Asbaab by Madiha farooq
+
 Beautiful Bride
 
 Andheri West · Bridal shop · 1.6 km from Asbaab by Madiha farooq · ★ 4.7 (105 public ratings)
+
+Sunita Gupta Jewellery
+
+Juhu · Jewellery Store · 1.9 km from Asbaab by Madiha farooq
 
 Eliperi Fashion (India) Pvt. Ltd.
 
@@ -66,14 +74,6 @@ Andheri West · Clothing store · 2.2 km from Asbaab by Madiha farooq · ★ 4.1
 Pernia's Pop-Up Studio, Juhu
 
 Juhu · Bridal shop · 2.2 km from Asbaab by Madiha farooq
-
-Kimaya, Juhu
-
-Juhu · Designer Clothing Store · 2.2 km from Asbaab by Madiha farooq
-
-Tajore
-
-Andheri West · Bridal shop · 2.2 km from Asbaab by Madiha farooq · ★ 4.8 (167 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -67,13 +67,13 @@ Bandra · Bridal shop · 0.4 km from Shobhna Designer Wear - Womens Anarkali Gow
 
 Bandra · Bridal shop · 0.5 km from Shobhna Designer Wear - Womens Anarkali Gowns, Salwar Kameez, Wedding Wear, Gharara with kurta's, Casuals cottons n muslin · ★ 4.5 (33 public ratings)
 
+Anita Dongre Khar Flagship Store
+
+Khar · Designer Clothing Store · 1.1 km from Shobhna Designer Wear - Womens Anarkali Gowns, Salwar Kameez, Wedding Wear, Gharara with kurta's, Casuals cottons n muslin
+
 Nikhaar Creations
 
 Bandra · Tailor · 1.1 km from Shobhna Designer Wear - Womens Anarkali Gowns, Salwar Kameez, Wedding Wear, Gharara with kurta's, Casuals cottons n muslin · ★ 4.7 (218 public ratings)
-
-Raj Gharana
-
-Khar · Bridal shop · 1.5 km from Shobhna Designer Wear - Womens Anarkali Gowns, Salwar Kameez, Wedding Wear, Gharara with kurta's, Casuals cottons n muslin · ★ 4.4 (870 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

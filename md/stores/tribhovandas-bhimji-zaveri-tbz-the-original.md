@@ -51,6 +51,10 @@ Stylein Studio
 
 Kalbadevi · Men's clothing store · 0.3 km from Tribhovandas Bhimji Zaveri (TBZ) - The Original · ★ 4.5 (354 public ratings)
 
+Mubarak Baug by Abu Jani Sandeep Khosla
+
+Kalbadevi · Designer Clothing Store · 0.5 km from Tribhovandas Bhimji Zaveri (TBZ) - The Original
+
 Sony Bridals
 
 Kalbadevi · Bridal shop · 0.5 km from Tribhovandas Bhimji Zaveri (TBZ) - The Original · ★ 4.9 (1100 public ratings)
@@ -66,10 +70,6 @@ Kalbadevi · Women's clothing store · 0.5 km from Tribhovandas Bhimji Zaveri (T
 Ghazali bridals
 
 Kalbadevi · Bridal shop · 0.6 km from Tribhovandas Bhimji Zaveri (TBZ) - The Original · ★ 4.3 (43 public ratings)
-
-Ayesha Designer Studio
-
-Kalbadevi · Women's clothing store · 0.6 km from Tribhovandas Bhimji Zaveri (TBZ) - The Original · ★ 4.8 (221 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml
