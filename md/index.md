@@ -33,7 +33,7 @@ Every wedding list eventually runs through one of these. Scores are out of 5, on
 
 4.3/5
 
-Zaveri Bazaar, the city's jewellery spine since the 18th century, has the deepest stock of bridal gold, kundan and diamond anywhere.
+Zaveri Bazaar is the city's jewellery spine since the 18th century, with the deepest stock of bridal gold, kundan and diamond anywhere.
 
 Our directory lists 2 stores for this quarter; one has a public rating, 4.1/5 from 23 ratings.
 
