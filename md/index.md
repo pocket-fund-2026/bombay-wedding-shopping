@@ -33,7 +33,9 @@ Every wedding list eventually runs through one of these. Scores are out of 5, on
 
 4.3/5
 
-The city's jewellery spine since the 18th century — deepest stock of bridal gold, kundan and diamond anywhere.
+Zaveri Bazaar, the city's jewellery spine since the 18th century, has the deepest stock of bridal gold, kundan and diamond anywhere.
+
+Our directory lists 2 stores for this quarter; one has a public rating, 4.1/5 from 23 ratings.
 
 Best for: bridal gold sets, kundan, diamond
 
@@ -48,7 +50,9 @@ Read the full guide →
 
 3.9/5
 
-Mumbai's wholesale saree and fabric core — Banarasi, Paithani and Kanjeevaram, sold by the metre.
+Mulji Jetha & Kalbadevi is Mumbai's wholesale saree and fabric core: Banarasi, Paithani and Kanjeevaram, sold by the metre.
+
+Our directory lists 10 stores for this quarter; 9 have public ratings, averaging 4.4/5 per store across 2,063 ratings.
 
 Best for: bridal sarees, fabric by the metre, dupattas
 
@@ -63,7 +67,9 @@ Read the full guide →
 
 4.0/5
 
-Maharashtrian and South Indian bridal wear, temple jewellery, and the city's best last-minute garland run.
+Dadar–Matunga is the quarter for Maharashtrian and South Indian bridal wear, temple jewellery, and the city's best last-minute garland run.
+
+Our directory lists 12 stores for this quarter; 12 have public ratings, averaging 4.6/5 per store across 12,288 ratings.
 
 Best for: nauvari & Kanjeevaram silk, temple jewellery, phool
 
@@ -78,7 +84,9 @@ Read the full guide →
 
 3.6/5
 
-Not glamorous, but unbeatable for décor, invitation cards and the hundred small things a list forgets.
+Crawford Market & Lalbaug is not glamorous, but unbeatable for décor, invitation cards and the hundred small things a list forgets.
+
+Our directory lists 3 stores for this quarter; 3 have public ratings, averaging 4.3/5 per store across 350 ratings.
 
 Best for: décor, cards, gifting, mandap trims
 
@@ -93,7 +101,9 @@ Read the full guide →
 
 4.1/5
 
-Designer ateliers and boutique studios — fixed prices and the shortest tailoring turnaround in the city.
+Bandra's Hill & Linking Road quarter is the place for designer ateliers and boutique studios, with fixed prices and the shortest tailoring turnaround in the city.
+
+Our directory lists 25 stores for this quarter; 23 have public ratings, averaging 4.5/5 per store across 31,855 ratings.
 
 Best for: designer lehenga, groom's sherwani, styled fittings
 
@@ -108,7 +118,9 @@ Read the full guide →
 
 3.3/5
 
-Export-surplus stalls and the widest range of guest-outfit jewellery per rupee — accessories, not the main list.
+Colaba Causeway is for accessories, not the main list: export-surplus stalls and the widest range of guest-outfit jewellery per rupee.
+
+Our directory has no listing from this quarter yet, so the starting points below are editorial picks.
 
 Best for: guest jewellery, mehendi, statement accessories
 
@@ -119,7 +131,7 @@ Where to start
 
 Read the full guide →
 
-Store rosters on the ground shift lane to lane and season to season — this favours long-standing, easy-to-find names over an exhaustive list. Call ahead before a special trip, especially in Nov–Feb.
+Store rosters on the ground shift lane to lane and season to season — this favours long-standing, easy-to-find names over an exhaustive list. Directory counts and public ratings come from our store listings and are not independently re-verified. Call ahead before a special trip, especially in Nov–Feb.
 
 **Want the full picture?** The map has 119 real Mumbai wedding-shopping listings — pan the city, filter by what you need, drop into a store page.
 
@@ -243,19 +255,21 @@ Same lane, very different trip, depending on the week.
 
 ### Aug – Oct, pre-Diwali
 
-Gold prices firm up and lanes fill early for Navratri buying. Go on a weekday morning if you want a shopkeeper's full attention.
+August to October is when gold prices tend to firm up and lanes fill early for Navratri buying. Go on a weekday morning for a shopkeeper's full attention. Plan for rain early on: mean rainfall is 585.2 mm in August and 89.3 mm in October, according to IMD.
 
 ### Nov – Feb, wedding season
 
-Peak crowds everywhere. Book Bandra fittings 3+ weeks out; bazaar lanes are standing-room only after 5pm.
+November to February is peak wedding season, with crowds everywhere. Book Bandra fittings 3+ weeks out; bazaar lanes are standing-room only after 5pm. The weather is dry, with under 10 mm of mean rainfall in each of the four months, according to IMD.
 
 ### Mar – May, off-season
 
-Best negotiation room of the year — shopkeepers are hungry and stock from the last season is still moving.
+March to May is the off-season, with the best negotiation room of the year: shopkeepers are hungry and stock from last season is still moving. Expect heat, with mean daily highs of 32.8°C to 33.6°C, according to IMD.
 
 ### Monsoon, Jun – Jul
 
-Thin footfall, flooded lanes near Kalbadevi. Fine for tailoring pickups, rough for a first sari-hunting trip.
+June and July bring thin footfall and flooded lanes near Kalbadevi. The monsoon is fine for tailoring pickups, rough for a first sari-hunting trip. Mean rainfall is 493.1 mm in June and 840.7 mm in July, according to IMD.
+
+Weather figures: [India Meteorological Department climatological table for Santacruz, Mumbai](https://city.imd.gov.in/citywx/extreme/JUN/santacruz2.htm), read 1 December 2026. Shopping advice is Bombay Bride's editorial view.
 
 ## Frequently asked
 

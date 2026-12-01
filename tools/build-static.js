@@ -302,11 +302,29 @@ const SCRIPT_FILES = ['data/areas.js', 'data/categories.js', 'data/stores.js', '
 const fileHash = (rel) => crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, rel))).digest('hex').slice(0, 10);
 const SCRIPTS = SCRIPT_FILES.map((f) => `<script src="/${f}?v=${fileHash(f)}"></script>`).join('\n');
 
-// index.html is hand-written, so keep its script tags in sync with the same hashes.
+// Directory stores listed on a quarter's /markets page; the homepage cards quote the same set.
+function marketStores(m) {
+  return STORES.filter(s => m.areaKeys.includes(s.area) && (!m.categoryKeys || m.categoryKeys.some(c => (s.categories || []).includes(c) || (s.tags || []).includes(c))));
+}
+
+function marketDirText(m) {
+  const list = marketStores(m);
+  if (!list.length) return 'Our directory has no listing from this quarter yet, so the starting points below are editorial picks.';
+  const rated = list.filter(s => s.publicRating);
+  const lead = `Our directory lists ${list.length} store${list.length > 1 ? 's' : ''} for this quarter`;
+  if (!rated.length) return `${lead}, none with a public rating yet.`;
+  const mean = (rated.reduce((a, s) => a + s.publicRating, 0) / rated.length).toFixed(1);
+  const reviews = rated.reduce((a, s) => a + (s.publicReviewCount || 0), 0).toLocaleString('en-US');
+  if (rated.length === 1) return `${lead}; one has a public rating, ${mean}/5 from ${reviews} ratings.`;
+  return `${lead}; ${rated.length} have public ratings, averaging ${mean}/5 per store across ${reviews} ratings.`;
+}
+
+// index.html is hand-written, so keep its script tags and per-quarter directory counts in sync.
 {
   const idx = path.join(ROOT, 'index.html');
   let html = fs.readFileSync(idx, 'utf8');
   for (const f of SCRIPT_FILES) html = html.replace(new RegExp(`<script src="/${f.replace('.', '\\.')}(\\?v=[0-9a-f]+)?"></script>`), `<script src="/${f}?v=${fileHash(f)}"></script>`);
+  html = html.replace(/<p class="area-dir" data-market="([a-z-]+)">[^<]*<\/p>/g, (_, slug) => `<p class="area-dir" data-market="${slug}">${marketDirText(MARKETS.find(m => m.slug === slug))}</p>`);
   fs.writeFileSync(idx, html);
 }
 
@@ -499,7 +517,7 @@ function marketHubHtml(markets) {
 }
 
 function marketDetailHtml(m) {
-  const matches = STORES.filter(s => m.areaKeys.includes(s.area) && (!m.categoryKeys || m.categoryKeys.some(c => (s.categories || []).includes(c) || (s.tags || []).includes(c))));
+  const matches = marketStores(m);
   return `
     <div class="market-page">
       <div class="wrap">
