@@ -7,6 +7,9 @@ Posts published from the SEO dashboard add an entry here automatically (a follow
 This file lives in `.seo/` on purpose: the site is served straight from the repo root, so a normal folder
 would be publicly readable at bombay-bride.com. Dot-folders are not served.
 
+## 2026-12-01: New post
+- `/blog/andheri-to-borivali-wedding-shopping-western-suburbs`: western suburbs wedding stores. Primary: wedding shopping Andheri; secondary: bridal shops Borivali, Malad, Kandivali.
+
 ## 2026-10-19 — 1 new blog post published
 
 Published from the SEO dashboard: imported from a Google Doc where applicable, optimized for SEO and GEO with the Claude SEO skills, and approved by the site owner before it went live.
