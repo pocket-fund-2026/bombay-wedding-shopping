@@ -59,6 +59,10 @@ Bandra · Women's clothing store · 0.1 km from Lasa wedding gown · ★ 4.9 (26
 
 Bandra · Bridal shop · 0.4 km from Lasa wedding gown · ★ 4.5 (33 public ratings)
 
+Jet Gems
+
+Bandra · Jewellery Store · 0.5 km from Lasa wedding gown
+
 Aza Fashions, Bandra, Mumbai.
 
 Bandra · Clothing Shop · 0.5 km from Lasa wedding gown · ★ 4.5 (1500 public ratings)
@@ -67,13 +71,9 @@ Mehr by Pretty
 
 Bandra · Bridal shop · 0.5 km from Lasa wedding gown · ★ 4.4 (14 public ratings)
 
-Anita Dongre Khar Flagship Store
+Golecha Jewels
 
-Khar · Designer Clothing Store · 1.2 km from Lasa wedding gown
-
-Nikhaar Creations
-
-Bandra · Tailor · 1.2 km from Lasa wedding gown · ★ 4.7 (218 public ratings)
+Bandra · Jewellery Store · 0.7 km from Lasa wedding gown
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

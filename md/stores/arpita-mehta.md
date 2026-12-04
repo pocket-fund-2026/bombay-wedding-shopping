@@ -51,6 +51,10 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+SagarCouture
+
+Khar · Bridal shop · 0.0 km from Arpita Mehta
+
 Anita Dongre Khar Flagship Store
 
 Khar · Designer Clothing Store · 0.0 km from Arpita Mehta
@@ -70,10 +74,6 @@ Bandra · Bridal shop · 0.7 km from Arpita Mehta · ★ 4.4 (14 public ratings)
 Aza Fashions, Bandra, Mumbai.
 
 Bandra · Clothing Shop · 0.7 km from Arpita Mehta · ★ 4.5 (1500 public ratings)
-
-White Maison de Couture
-
-Mumbai · Bridal shop · 0.9 km from Arpita Mehta · ★ 4.5 (60 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

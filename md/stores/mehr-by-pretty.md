@@ -51,9 +51,17 @@ Name, address, phone, category, and the public rating (4.4 / 5 from 14 ratings) 
 
 ##### Nearby stores
 
+Golecha Jewels
+
+Bandra · Jewellery Store · 0.2 km from Mehr by Pretty
+
 Aza Fashions, Bandra, Mumbai.
 
 Bandra · Clothing Shop · 0.3 km from Mehr by Pretty · ★ 4.5 (1500 public ratings)
+
+Jet Gems
+
+Bandra · Jewellery Store · 0.3 km from Mehr by Pretty
 
 Shobhna Designer Wear - Womens Anarkali Gowns, Salwar Kameez, Wedding Wear, Gharara with kurta's, Casuals cottons n muslin
 
@@ -66,14 +74,6 @@ Bandra · Wedding store · 0.5 km from Mehr by Pretty · ★ 4.6 (351 public rat
 Nikhaar Creations
 
 Bandra · Tailor · 0.7 km from Mehr by Pretty · ★ 4.7 (218 public ratings)
-
-Anita Dongre Khar Flagship Store
-
-Khar · Designer Clothing Store · 0.7 km from Mehr by Pretty
-
-Arpita Mehta
-
-Khar · Designer Clothing Store · 0.7 km from Mehr by Pretty
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

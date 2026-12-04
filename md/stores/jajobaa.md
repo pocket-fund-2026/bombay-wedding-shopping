@@ -47,6 +47,10 @@ Name, address, phone, category, and the public rating (4.8 / 5 from 138 ratings)
 
 ##### Nearby stores
 
+Jaipur Jewels
+
+Malabar Hill · Jewellery Store · 0.0 km from Jajobaa
+
 RIYAZ GANGJI LIBAS - Designer Clothes Shworoon in Mumbai
 
 Malabar Hill · Designer Clothing Store · 0.1 km from Jajobaa · ★ 4.4 (126 public ratings)
@@ -66,10 +70,6 @@ Malabar Hill · Designer Clothing Store · 0.7 km from Jajobaa · ★ 4.6 (824 p
 Payal Singhal
 
 Malabar Hill · Designer Clothing Store · 0.8 km from Jajobaa · ★ 4.3 (94 public ratings)
-
-Waman Hari Pethe Jewellers, Girgaon
-
-Girgaon · Jewellery Store · 2.3 km from Jajobaa
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

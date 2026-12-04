@@ -47,6 +47,10 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+Pushkar Bridal
+
+Borivali West · Bridal shop · 0.0 km from Waman Hari Pethe Sons, Borivali West
+
 Niki Jewels
 
 Borivali West · Jewellery Store · 0.0 km from Waman Hari Pethe Sons, Borivali West
@@ -63,13 +67,9 @@ Manyavar and Mohey - SV Road - Borivali
 
 Borivali West · Bridal shop · 0.2 km from Waman Hari Pethe Sons, Borivali West
 
-Manubhai Jewellers
+Elle Bridal Creations
 
-Borivali West · Jewellery Store · 1.8 km from Waman Hari Pethe Sons, Borivali West
-
-POPIN - KANDIVALI
-
-Kandivali · Bridal shop · 4.1 km from Waman Hari Pethe Sons, Borivali West · ★ 4.4 (3200 public ratings)
+Borivali West · Bridal shop · 0.2 km from Waman Hari Pethe Sons, Borivali West
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

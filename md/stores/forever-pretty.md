@@ -55,21 +55,21 @@ Label Bhavik
 
 Mumbai · Designer Clothing Store · 5.0 km from Forever Pretty · ★ 5.0 (26 public ratings)
 
+Only Paithani
+
+Mulund · Bridal shop · 5.8 km from Forever Pretty
+
+Manoranjan Sarees
+
+Mulund · Bridal shop · 6.0 km from Forever Pretty
+
+Textures Design Studio
+
+Ghatkopar · Designer Clothing Store · 11.3 km from Forever Pretty
+
 Nishly Fashion House
 
 Mumbai · Women's clothing store · 12.3 km from Forever Pretty · ★ 4.4 (323 public ratings)
-
-VaibhavLaxmi Designer Saree & Dresses
-
-Govandi · Bridal shop · 14.2 km from Forever Pretty · ★ 5.0 (56 public ratings)
-
-Indian Art Ethnic Wear
-
-Mumbai · Men's clothing store · 14.5 km from Forever Pretty · ★ 5.0 (31 public ratings)
-
-Desi India
-
-Mumbai · Clothing store · 14.6 km from Forever Pretty · ★ 4.9 (23 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

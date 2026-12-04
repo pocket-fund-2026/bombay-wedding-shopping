@@ -55,6 +55,10 @@ Arpita Mehta
 
 Khar · Designer Clothing Store · 0.0 km from Anita Dongre Khar Flagship Store
 
+SagarCouture
+
+Khar · Bridal shop · 0.0 km from Anita Dongre Khar Flagship Store
+
 Nikhaar Creations
 
 Bandra · Tailor · 0.2 km from Anita Dongre Khar Flagship Store · ★ 4.7 (218 public ratings)
@@ -70,10 +74,6 @@ Khar · Bridal shop · 0.7 km from Anita Dongre Khar Flagship Store · ★ 4.4 (
 Aza Fashions, Bandra, Mumbai.
 
 Bandra · Clothing Shop · 0.7 km from Anita Dongre Khar Flagship Store · ★ 4.5 (1500 public ratings)
-
-White Maison de Couture
-
-Mumbai · Bridal shop · 0.9 km from Anita Dongre Khar Flagship Store · ★ 4.5 (60 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

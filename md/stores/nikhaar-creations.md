@@ -59,6 +59,14 @@ Arpita Mehta
 
 Khar · Designer Clothing Store · 0.2 km from Nikhaar Creations
 
+SagarCouture
+
+Khar · Bridal shop · 0.2 km from Nikhaar Creations
+
+Golecha Jewels
+
+Bandra · Jewellery Store · 0.6 km from Nikhaar Creations
+
 Mehr by Pretty
 
 Bandra · Bridal shop · 0.7 km from Nikhaar Creations · ★ 4.4 (14 public ratings)
@@ -66,14 +74,6 @@ Bandra · Bridal shop · 0.7 km from Nikhaar Creations · ★ 4.4 (14 public rat
 Aza Fashions, Bandra, Mumbai.
 
 Bandra · Clothing Shop · 0.8 km from Nikhaar Creations · ★ 4.5 (1500 public ratings)
-
-Raj Gharana
-
-Khar · Bridal shop · 0.9 km from Nikhaar Creations · ★ 4.4 (870 public ratings)
-
-White Maison de Couture
-
-Mumbai · Bridal shop · 1.0 km from Nikhaar Creations · ★ 4.5 (60 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

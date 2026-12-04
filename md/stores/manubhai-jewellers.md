@@ -47,6 +47,10 @@ Name, address, phone, category, and the public rating (— / 5 from 0 ratings) w
 
 ##### Nearby stores
 
+Elle Bridal Creations
+
+Borivali West · Bridal shop · 1.5 km from Manubhai Jewellers
+
 Shubh Wedding Collection
 
 Borivali West · Bridal shop · 1.7 km from Manubhai Jewellers
@@ -66,10 +70,6 @@ Borivali West · Bridal shop · 1.8 km from Manubhai Jewellers
 Waman Hari Pethe Sons, Borivali West
 
 Borivali West · Jewellery Store · 1.8 km from Manubhai Jewellers
-
-POPIN - KANDIVALI
-
-Kandivali · Bridal shop · 3.3 km from Manubhai Jewellers · ★ 4.4 (3200 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

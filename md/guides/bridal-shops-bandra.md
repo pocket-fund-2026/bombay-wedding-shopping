@@ -3,7 +3,7 @@ title: "Best Bridal Shops in Bandra & Khar, Mumbai — Ranked | Bombay Bride"
 url: https://bombay-bride.com/guides/bridal-shops-bandra
 ---
 
-> 10 bridal and designer wedding stores in Bandra and Khar, ranked by public rating. Address, phone and directions for each.
+> 13 bridal and designer wedding stores in Bandra and Khar, ranked by public rating. Address, phone and directions for each.
 
 Skip to content
 
@@ -13,7 +13,7 @@ Ranked guide
 
 Bandra Hill Road, Linking Road and neighbouring Khar hold most of the designer and couture wedding labels on our list. Expect fixed prices and fitting appointments rather than bazaar haggling. These are the wedding-tagged stores in Bandra and Khar, ranked by public rating.
 
-10 stores, best-rated first
+13 stores, best-rated first
 
 1. [Nikhaar Creations Tailor · Bandra ★ 4.7 (218 public ratings)](https://bombay-bride.com/stores/nikhaar-creations)
 2. [Lasa wedding gown Wedding store · Bandra ★ 4.6 (351 public ratings)](https://bombay-bride.com/stores/lasa-wedding-gown)
@@ -24,7 +24,10 @@ Bandra Hill Road, Linking Road and neighbouring Khar hold most of the designer a
 7. [Mehr by Pretty Bridal shop · Bandra ★ 4.4 (14 public ratings)](https://bombay-bride.com/stores/mehr-by-pretty)
 8. [Anita Dongre Khar Flagship Store Designer Clothing Store · Khar No public rating on file](https://bombay-bride.com/stores/anita-dongre-khar-flagship-store)
 9. [Arpita Mehta Designer Clothing Store · Khar No public rating on file](https://bombay-bride.com/stores/arpita-mehta)
-10. [Manish Malhotra Flagship Bridal Store Bridal shop · Bandra ★ 4.0 (172 public ratings)](https://bombay-bride.com/stores/manish-malhotra-flagship-bridal-store)
+10. [SagarCouture Bridal shop · Khar No public rating on file](https://bombay-bride.com/stores/sagarcouture)
+11. [Jet Gems Jewellery Store · Bandra No public rating on file](https://bombay-bride.com/stores/jet-gems)
+12. [Golecha Jewels Jewellery Store · Bandra No public rating on file](https://bombay-bride.com/stores/golecha-jewels)
+13. [Manish Malhotra Flagship Bridal Store Bridal shop · Bandra ★ 4.0 (172 public ratings)](https://bombay-bride.com/stores/manish-malhotra-flagship-bridal-store)
 
 ## How we ranked these
 
@@ -34,7 +37,7 @@ Name, address, phone and public rating come from public Google Maps listings and
 
 ### How many bridal and designer wedding stores are there in Bandra and Khar?
 
-Bombay Bride lists 10 bridal and designer wedding stores for Bandra and Khar, spread across Bandra, Khar, each with address, phone and public rating.
+Bombay Bride lists 13 bridal and designer wedding stores for Bandra and Khar, spread across Bandra, Khar, each with address, phone and public rating.
 
 ### Which is the highest-rated of these bridal and designer wedding stores?
 

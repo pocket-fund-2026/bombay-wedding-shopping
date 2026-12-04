@@ -71,11 +71,11 @@ Manyavar and Mohey - SV Road - Borivali
 
 Borivali West · Bridal shop · 6.4 km from Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
 
+Elle Bridal Creations
+
+Borivali West · Bridal shop · 6.4 km from Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
+
 Dhaaga
-
-Borivali West · Bridal shop · 6.5 km from Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
-
-Shubh Wedding Collection
 
 Borivali West · Bridal shop · 6.5 km from Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
 

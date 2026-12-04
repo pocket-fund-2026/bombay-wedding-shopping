@@ -63,13 +63,13 @@ Manyavar and Mohey - SV Road - Borivali
 
 Borivali West · Bridal shop · 4.0 km from POPIN - KANDIVALI
 
-Dhaaga
+Elle Bridal Creations
 
 Borivali West · Bridal shop · 4.0 km from POPIN - KANDIVALI
 
-Shubh Wedding Collection
+Dhaaga
 
-Borivali West · Bridal shop · 4.1 km from POPIN - KANDIVALI
+Borivali West · Bridal shop · 4.0 km from POPIN - KANDIVALI
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

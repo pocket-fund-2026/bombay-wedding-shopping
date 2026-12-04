@@ -67,13 +67,13 @@ Manyavar and Mohey - SV Road - Borivali
 
 Borivali West · Bridal shop · 0.1 km from Shubh Wedding Collection
 
-Manubhai Jewellers
+Pushkar Bridal
 
-Borivali West · Jewellery Store · 1.7 km from Shubh Wedding Collection
+Borivali West · Bridal shop · 0.1 km from Shubh Wedding Collection
 
-POPIN - KANDIVALI
+Elle Bridal Creations
 
-Kandivali · Bridal shop · 4.1 km from Shubh Wedding Collection · ★ 4.4 (3200 public ratings)
+Borivali West · Bridal shop · 0.2 km from Shubh Wedding Collection
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

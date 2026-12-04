@@ -55,6 +55,10 @@ Fuel The Fashion Store
 
 Malabar Hill · Boutique · 0.1 km from RIYAZ GANGJI LIBAS - Designer Clothes Shworoon in Mumbai · ★ 4.4 (395 public ratings)
 
+Jaipur Jewels
+
+Malabar Hill · Jewellery Store · 0.1 km from RIYAZ GANGJI LIBAS - Designer Clothes Shworoon in Mumbai
+
 Benzer for Men
 
 Breach Candy · Men's clothing store · 0.5 km from RIYAZ GANGJI LIBAS - Designer Clothes Shworoon in Mumbai · ★ 4.3 (1600 public ratings)
@@ -66,10 +70,6 @@ Malabar Hill · Designer Clothing Store · 0.8 km from RIYAZ GANGJI LIBAS - Desi
 Payal Singhal
 
 Malabar Hill · Designer Clothing Store · 0.8 km from RIYAZ GANGJI LIBAS - Designer Clothes Shworoon in Mumbai · ★ 4.3 (94 public ratings)
-
-Waman Hari Pethe Jewellers, Girgaon
-
-Girgaon · Jewellery Store · 2.3 km from RIYAZ GANGJI LIBAS - Designer Clothes Shworoon in Mumbai
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

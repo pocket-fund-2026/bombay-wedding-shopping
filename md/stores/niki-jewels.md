@@ -55,6 +55,10 @@ Shubh Wedding Collection
 
 Borivali West · Bridal shop · 0.0 km from Niki Jewels
 
+Pushkar Bridal
+
+Borivali West · Bridal shop · 0.1 km from Niki Jewels
+
 Dhaaga
 
 Borivali West · Bridal shop · 0.1 km from Niki Jewels
@@ -63,13 +67,9 @@ Manyavar and Mohey - SV Road - Borivali
 
 Borivali West · Bridal shop · 0.1 km from Niki Jewels
 
-Manubhai Jewellers
+Elle Bridal Creations
 
-Borivali West · Jewellery Store · 1.7 km from Niki Jewels
-
-POPIN - KANDIVALI
-
-Kandivali · Bridal shop · 4.1 km from Niki Jewels · ★ 4.4 (3200 public ratings)
+Borivali West · Bridal shop · 0.2 km from Niki Jewels
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

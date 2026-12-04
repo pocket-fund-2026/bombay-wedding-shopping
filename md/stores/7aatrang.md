@@ -63,6 +63,10 @@ Shobhna Designer Wear - Womens Anarkali Gowns, Salwar Kameez, Wedding Wear, Ghar
 
 Bandra · Women's clothing store · 0.5 km from 7aatrang · ★ 4.9 (267 public ratings)
 
+Jet Gems
+
+Bandra · Jewellery Store · 0.6 km from 7aatrang
+
 Aza Fashions, Bandra, Mumbai.
 
 Bandra · Clothing Shop · 0.6 km from 7aatrang · ★ 4.5 (1500 public ratings)
@@ -71,13 +75,9 @@ Mehr by Pretty
 
 Bandra · Bridal shop · 0.8 km from 7aatrang · ★ 4.4 (14 public ratings)
 
-Anita Dongre Khar Flagship Store
+Golecha Jewels
 
-Khar · Designer Clothing Store · 1.3 km from 7aatrang
-
-Arpita Mehta
-
-Khar · Designer Clothing Store · 1.3 km from 7aatrang
+Bandra · Jewellery Store · 1.0 km from 7aatrang
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

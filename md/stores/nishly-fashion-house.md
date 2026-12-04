@@ -51,6 +51,14 @@ VaibhavLaxmi Designer Saree & Dresses
 
 Govandi · Bridal shop · 2.1 km from Nishly Fashion House · ★ 5.0 (56 public ratings)
 
+Textures Design Studio
+
+Ghatkopar · Designer Clothing Store · 2.2 km from Nishly Fashion House
+
+Ghatkopar Cloth Stores
+
+Ghatkopar · Bridal shop · 2.2 km from Nishly Fashion House
+
 Insha's Fashion Hub
 
 Mumbai · Clothing store · 4.2 km from Nishly Fashion House · ★ 5.0 (58 public ratings)
@@ -62,14 +70,6 @@ Mumbai · Men's clothing store · 4.5 km from Nishly Fashion House · ★ 5.0 (3
 Tulsi Studio
 
 Mumbai · Bridal shop · 4.6 km from Nishly Fashion House · ★ 4.8 (12000 public ratings)
-
-Heritage Bridal Gown
-
-Mumbai · Bridal shop · 4.7 km from Nishly Fashion House · ★ 4.5 (466 public ratings)
-
-Desi India
-
-Mumbai · Clothing store · 4.8 km from Nishly Fashion House · ★ 4.9 (23 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

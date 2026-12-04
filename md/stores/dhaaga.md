@@ -67,13 +67,13 @@ Waman Hari Pethe Sons, Borivali West
 
 Borivali West · Jewellery Store · 0.1 km from Dhaaga
 
-Manubhai Jewellers
+Pushkar Bridal
 
-Borivali West · Jewellery Store · 1.7 km from Dhaaga
+Borivali West · Bridal shop · 0.2 km from Dhaaga
 
-POPIN - KANDIVALI
+Elle Bridal Creations
 
-Kandivali · Bridal shop · 4.0 km from Dhaaga · ★ 4.4 (3200 public ratings)
+Borivali West · Bridal shop · 0.3 km from Dhaaga
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

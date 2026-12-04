@@ -47,6 +47,10 @@ Name, address, phone, category, and the public rating (4.3 / 5 from 1600 ratings
 
 ##### Nearby stores
 
+Jaipur Jewels
+
+Malabar Hill · Jewellery Store · 0.5 km from Benzer for Men
+
 Jajobaa
 
 Malabar Hill · Designer Clothing Store · 0.5 km from Benzer for Men · ★ 4.8 (138 public ratings)
@@ -66,10 +70,6 @@ Malabar Hill · Designer Clothing Store · 0.5 km from Benzer for Men · ★ 4.6
 Payal Singhal
 
 Malabar Hill · Designer Clothing Store · 0.6 km from Benzer for Men · ★ 4.3 (94 public ratings)
-
-Waman Hari Pethe Jewellers, Girgaon
-
-Girgaon · Jewellery Store · 1.8 km from Benzer for Men
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

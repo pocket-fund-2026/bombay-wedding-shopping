@@ -51,6 +51,14 @@ Nishly Fashion House
 
 Mumbai · Women's clothing store · 2.1 km from VaibhavLaxmi Designer Saree & Dresses · ★ 4.4 (323 public ratings)
 
+Ghatkopar Cloth Stores
+
+Ghatkopar · Bridal shop · 3.7 km from VaibhavLaxmi Designer Saree & Dresses
+
+Textures Design Studio
+
+Ghatkopar · Designer Clothing Store · 4.2 km from VaibhavLaxmi Designer Saree & Dresses
+
 Insha's Fashion Hub
 
 Mumbai · Clothing store · 4.7 km from VaibhavLaxmi Designer Saree & Dresses · ★ 5.0 (58 public ratings)
@@ -62,14 +70,6 @@ Mumbai · Bridal shop · 5.1 km from VaibhavLaxmi Designer Saree & Dresses · �
 Q's bridal
 
 Mumbai · Bridal shop · 5.2 km from VaibhavLaxmi Designer Saree & Dresses · ★ 4.3 (93 public ratings)
-
-Tulsi Studio
-
-Mumbai · Bridal shop · 5.3 km from VaibhavLaxmi Designer Saree & Dresses · ★ 4.8 (12000 public ratings)
-
-Indian Art Ethnic Wear
-
-Mumbai · Men's clothing store · 5.3 km from VaibhavLaxmi Designer Saree & Dresses · ★ 5.0 (31 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -55,6 +55,10 @@ Jajobaa
 
 Malabar Hill · Designer Clothing Store · 0.1 km from Fuel The Fashion Store · ★ 4.8 (138 public ratings)
 
+Jaipur Jewels
+
+Malabar Hill · Jewellery Store · 0.2 km from Fuel The Fashion Store
+
 Benzer for Men
 
 Breach Candy · Men's clothing store · 0.5 km from Fuel The Fashion Store · ★ 4.3 (1600 public ratings)
@@ -66,10 +70,6 @@ Malabar Hill · Designer Clothing Store · 0.8 km from Fuel The Fashion Store ·
 Payal Singhal
 
 Malabar Hill · Designer Clothing Store · 0.9 km from Fuel The Fashion Store · ★ 4.3 (94 public ratings)
-
-Waman Hari Pethe Jewellers, Girgaon
-
-Girgaon · Jewellery Store · 2.3 km from Fuel The Fashion Store
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

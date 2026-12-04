@@ -3,7 +3,7 @@ title: "Best Bridal Lehenga Shops in Mumbai — Ranked | Bombay Bride"
 url: https://bombay-bride.com/guides/bridal-lehenga-shops-mumbai
 ---
 
-> 9 bridal lehenga shops in Mumbai, ranked by public rating. Address, phone and directions for each.
+> 15 bridal lehenga shops in Mumbai, ranked by public rating. Address, phone and directions for each.
 
 Skip to content
 
@@ -13,7 +13,7 @@ Ranked guide
 
 Stores in our directory tagged for lehengas, from bridal studios in Dadar and Santacruz to Natraj Market's wholesale lanes. This is a short, curated list rather than every shop that stocks a lehenga: only stores whose own listing names lehengas are included. Ranked by public rating.
 
-9 stores, best-rated first
+15 stores, best-rated first
 
 1. [3M Fashion - Wedding Collection Bridal Wear Lehenga Choli Indo Western Chaniya Choli Pre Wedding Gown on hire on rent Bridal shop · Mumbai ★ 4.9 (541 public ratings)](https://bombay-bride.com/stores/3m-fashion-wedding-collection-bridal-wear-lehenga-choli-indo)
 2. [Styleyug - Bridal Wear Lehengas, Sarees, Salwar Suits And Gowns Store In Santacruz Bridal shop · Santacruz ★ 4.8 (262 public ratings)](https://bombay-bride.com/stores/styleyug-bridal-wear-lehengas-sarees-salwar-suits-and-gowns) "Must visit if you looking for outfits this wedding season!"
@@ -23,7 +23,13 @@ Stores in our directory tagged for lehengas, from bridal studios in Dadar and Sa
 6. [Manyavar and Mohey - SV Road - Borivali Bridal shop · Borivali West No public rating on file](https://bombay-bride.com/stores/manyavar-and-mohey-sv-road-borivali)
 7. [Dhaaga Bridal shop · Borivali West No public rating on file](https://bombay-bride.com/stores/dhaaga)
 8. [Shubh Wedding Collection Bridal shop · Borivali West No public rating on file](https://bombay-bride.com/stores/shubh-wedding-collection)
-9. [NATRAJ MARKET Market · Santacruz ★ 4.2 (8700 public ratings)](https://bombay-bride.com/stores/natraj-market) "Good place for wedding shopping lehenga starts from rs 1500"
+9. [Pushkar Bridal Bridal shop · Borivali West No public rating on file](https://bombay-bride.com/stores/pushkar-bridal)
+10. [Elle Bridal Creations Bridal shop · Borivali West No public rating on file](https://bombay-bride.com/stores/elle-bridal-creations)
+11. [SagarCouture Bridal shop · Khar No public rating on file](https://bombay-bride.com/stores/sagarcouture)
+12. [Manoranjan Sarees Bridal shop · Mulund No public rating on file](https://bombay-bride.com/stores/manoranjan-sarees)
+13. [Textures Design Studio Designer Clothing Store · Ghatkopar No public rating on file](https://bombay-bride.com/stores/textures-design-studio)
+14. [Ghatkopar Cloth Stores Bridal shop · Ghatkopar No public rating on file](https://bombay-bride.com/stores/ghatkopar-cloth-stores)
+15. [NATRAJ MARKET Market · Santacruz ★ 4.2 (8700 public ratings)](https://bombay-bride.com/stores/natraj-market) "Good place for wedding shopping lehenga starts from rs 1500"
 
 ## How we ranked these
 
@@ -33,7 +39,7 @@ Name, address, phone and public rating come from public Google Maps listings and
 
 ### How many bridal lehenga shops are there in Mumbai?
 
-Bombay Bride lists 9 bridal lehenga shops for Mumbai, spread across Mumbai, Santacruz, Dadar-Matunga, Malad East, Borivali West, each with address, phone and public rating.
+Bombay Bride lists 15 bridal lehenga shops for Mumbai, spread across Mumbai, Santacruz, Dadar-Matunga, Malad East, Borivali West, Khar, Mulund, Ghatkopar, each with address, phone and public rating.
 
 ### Which is the highest-rated of these bridal lehenga shops?
 

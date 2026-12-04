@@ -47,6 +47,14 @@ Name, address, phone, category, and the public rating (5 / 5 from 26 ratings) we
 
 ##### Nearby stores
 
+Only Paithani
+
+Mulund · Bridal shop · 0.8 km from Label Bhavik
+
+Manoranjan Sarees
+
+Mulund · Bridal shop · 1.5 km from Label Bhavik
+
 Rajkumari by Richa Haware
 
 Mumbai · Bridal shop · 5.0 km from Label Bhavik · ★ 4.3 (429 public ratings)
@@ -55,21 +63,13 @@ Forever Pretty
 
 Mumbai · Women's clothing store · 5.0 km from Label Bhavik · ★ 4.9 (1200 public ratings)
 
+Textures Design Studio
+
+Ghatkopar · Designer Clothing Store · 10.8 km from Label Bhavik
+
 Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
 
 Malad East · Bridal shop · 10.9 km from Label Bhavik · ★ 4.4 (242 public ratings)
-
-POPIN - KANDIVALI
-
-Kandivali · Bridal shop · 11.9 km from Label Bhavik · ★ 4.4 (3200 public ratings)
-
-Manubhai Jewellers
-
-Borivali West · Jewellery Store · 12.1 km from Label Bhavik
-
-Nishly Fashion House
-
-Mumbai · Women's clothing store · 12.6 km from Label Bhavik · ★ 4.4 (323 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

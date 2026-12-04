@@ -55,6 +55,10 @@ Name, address, phone, category, and the public rating (4.4 / 5 from 870 ratings)
 
 ##### Nearby stores
 
+SagarCouture
+
+Khar · Bridal shop · 0.6 km from Raj Gharana
+
 Arpita Mehta
 
 Khar · Designer Clothing Store · 0.6 km from Raj Gharana
@@ -74,10 +78,6 @@ Bandra · Tailor · 0.9 km from Raj Gharana · ★ 4.7 (218 public ratings)
 Vivaaha
 
 Santacruz · Outlet mall · 0.9 km from Raj Gharana · ★ 4.2 (562 public ratings)
-
-Fashion Designer Studio x RISA BY RINKESH AND SANCHI
-
-Santacruz · Bridal shop · 0.9 km from Raj Gharana · ★ 4.6 (588 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

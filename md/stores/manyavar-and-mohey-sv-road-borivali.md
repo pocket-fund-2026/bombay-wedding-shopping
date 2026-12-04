@@ -67,13 +67,13 @@ Waman Hari Pethe Sons, Borivali West
 
 Borivali West · Jewellery Store · 0.2 km from Manyavar and Mohey - SV Road - Borivali
 
-Manubhai Jewellers
+Pushkar Bridal
 
-Borivali West · Jewellery Store · 1.8 km from Manyavar and Mohey - SV Road - Borivali
+Borivali West · Bridal shop · 0.2 km from Manyavar and Mohey - SV Road - Borivali
 
-POPIN - KANDIVALI
+Elle Bridal Creations
 
-Kandivali · Bridal shop · 4.0 km from Manyavar and Mohey - SV Road - Borivali · ★ 4.4 (3200 public ratings)
+Borivali West · Bridal shop · 0.3 km from Manyavar and Mohey - SV Road - Borivali
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml
