@@ -63,17 +63,17 @@ Eliperi Fashion (India) Pvt. Ltd.
 
 Andheri West · Clothing store · 0.8 km from Beautiful Bride · ★ 4.4 (399 public ratings)
 
+Zohra Textiles Corporation
+
+Andheri West · Bridal shop · 0.9 km from Beautiful Bride
+
 Tajore
 
 Andheri West · Bridal shop · 0.9 km from Beautiful Bride · ★ 4.8 (167 public ratings)
 
-Asbaab by Madiha farooq
+Suman Rungta
 
-Vile Parle · Bridal shop · 1.6 km from Beautiful Bride · ★ 4.8 (1900 public ratings)
-
-Chheda Jewellers
-
-Vile Parle · Jewellery Store · 1.9 km from Beautiful Bride
+Mumbai · Bridal shop · 1.5 km from Beautiful Bride
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

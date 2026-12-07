@@ -47,6 +47,10 @@ Name, address, phone, category, and the public rating (4.3 / 5 from 129 ratings)
 
 ##### Nearby stores
 
+Mamta Creation
+
+Mumbai · Bridal shop · 0.1 km from Fantasy Collections
+
 Mubarak Baug by Abu Jani Sandeep Khosla
 
 Kalbadevi · Designer Clothing Store · 0.7 km from Fantasy Collections
@@ -66,10 +70,6 @@ Crawford Market · Bridal shop · 0.9 km from Fantasy Collections · ★ 4.0 (69
 Brides & Laaces
 
 Crawford Market · Bridal shop · 0.9 km from Fantasy Collections · ★ 4.4 (57 public ratings)
-
-Tribhovandas Bhimji Zaveri (TBZ) - The Original
-
-Kalbadevi · Jewellery Store · 1.1 km from Fantasy Collections
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -59,6 +59,10 @@ Label Bhavik
 
 Mumbai · Designer Clothing Store · 5.0 km from Rajkumari by Richa Haware · ★ 5.0 (26 public ratings)
 
+RJ Jeweller
+
+Mulund · Jewellery Store · 5.7 km from Rajkumari by Richa Haware
+
 Only Paithani
 
 Mulund · Bridal shop · 5.7 km from Rajkumari by Richa Haware
@@ -70,10 +74,6 @@ Mulund · Bridal shop · 6.0 km from Rajkumari by Richa Haware
 Textures Design Studio
 
 Ghatkopar · Designer Clothing Store · 11.4 km from Rajkumari by Richa Haware
-
-Nishly Fashion House
-
-Mumbai · Women's clothing store · 12.4 km from Rajkumari by Richa Haware · ★ 4.4 (323 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

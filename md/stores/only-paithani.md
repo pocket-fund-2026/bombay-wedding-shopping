@@ -47,6 +47,10 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+RJ Jeweller
+
+Mulund · Jewellery Store · 0.0 km from Only Paithani
+
 Label Bhavik
 
 Mumbai · Designer Clothing Store · 0.8 km from Only Paithani · ★ 5.0 (26 public ratings)
@@ -66,10 +70,6 @@ Mumbai · Women's clothing store · 5.8 km from Only Paithani · ★ 4.9 (1200 p
 Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
 
 Malad East · Bridal shop · 10.1 km from Only Paithani · ★ 4.4 (242 public ratings)
-
-Textures Design Studio
-
-Ghatkopar · Designer Clothing Store · 10.6 km from Only Paithani
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

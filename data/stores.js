@@ -3586,5 +3586,305 @@ const STORES = [
     "geocodeConfidence": "area-level",
     "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/ghatkopar-cloth-stores--e46995",
     "addedOn": "2026-12-04"
+  },
+  {
+    "id": "lehjaa-ethnic-house",
+    "slug": "lehjaa-ethnic-house",
+    "name": "Lehjaa Ethnic House",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "C/201, Vishwavilla Apartments, Ram Chandra Lane, SV Road, Malad West, Mumbai 400064",
+    "phone": null,
+    "lat": 19.188954,
+    "lng": 72.840124,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "lehenga"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/lehjaa-ethnic-house--e131304",
+    "addedOn": "2026-12-07"
+  },
+  {
+    "id": "mamta-creation",
+    "slug": "mamta-creation",
+    "name": "Mamta Creation",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "A 301, Kiran Apartment, Bandar Road, Malad West, Mumbai 400064",
+    "phone": null,
+    "lat": 18.953447,
+    "lng": 72.839132,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "lehenga"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/mamta-creation--e406335",
+    "addedOn": "2026-12-07"
+  },
+  {
+    "id": "ashu-collections-malad-west",
+    "slug": "ashu-collections-malad-west",
+    "name": "Ashu Collections, Malad West",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "8, Pooja Cooperative Society, Valeram 3, Evershine Nagar, Off Link Road, Malad West, Mumbai 400064",
+    "phone": null,
+    "lat": 19.141572,
+    "lng": 72.836077,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "lehenga"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/ashu-collections-malad-west--e216787",
+    "addedOn": "2026-12-07"
+  },
+  {
+    "id": "suman-rungta",
+    "slug": "suman-rungta",
+    "name": "Suman Rungta",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "A-1&2, Rolex Apartment, S.V. Road, Near Sainath Shopping Centre, Malad West, Mumbai 400064",
+    "phone": null,
+    "lat": 19.117991,
+    "lng": 72.844891,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "lehenga"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/suman-rungta--e125542",
+    "addedOn": "2026-12-07"
+  },
+  {
+    "id": "neeru-s-infiniti-mall",
+    "slug": "neeru-s-infiniti-mall",
+    "name": "Neeru's, Infiniti Mall",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "214-A, Second Floor, Infiniti Mall, Link Road, Malad West, Mumbai 400064",
+    "phone": null,
+    "lat": 19.21617,
+    "lng": 72.839456,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "lehenga"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/neerus-infiniti-mall-mumbai--e214069",
+    "addedOn": "2026-12-07"
+  },
+  {
+    "id": "dezaki-andheri-lokhandwala",
+    "slug": "dezaki-andheri-lokhandwala",
+    "name": "Dezaki, Andheri Lokhandwala",
+    "area": "Andheri West",
+    "region": "western-mumbai",
+    "address": "Unit 18, RNA Arcade, Lokhandwala Complex, Andheri West, Mumbai 400053",
+    "phone": null,
+    "lat": 19.13838,
+    "lng": 72.828872,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "lehenga"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/dezaki-andheri-lokhandwala--e274425",
+    "addedOn": "2026-12-07"
+  },
+  {
+    "id": "soniya-creation",
+    "slug": "soniya-creation",
+    "name": "Soniya Creation",
+    "area": "Andheri West",
+    "region": "western-mumbai",
+    "address": "Flat 403, 4th Floor, New Akash Ganga Building, Yamuna Nagar, Andheri West, Mumbai 400053",
+    "phone": null,
+    "lat": 19.13868,
+    "lng": 72.829072,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "lehenga"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/soniya-creation--e126718",
+    "addedOn": "2026-12-07"
+  },
+  {
+    "id": "bharti-s",
+    "slug": "bharti-s",
+    "name": "Bharti's",
+    "area": "Andheri West",
+    "region": "western-mumbai",
+    "address": "901, Vastu Precinct, Lokhandwala Complex Road, Andheri West, Mumbai 400053",
+    "phone": null,
+    "lat": 19.144449,
+    "lng": 72.824092,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "lehenga"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/bhartis--e47462",
+    "addedOn": "2026-12-07"
+  },
+  {
+    "id": "zohra-textiles-corporation",
+    "slug": "zohra-textiles-corporation",
+    "name": "Zohra Textiles Corporation",
+    "area": "Andheri West",
+    "region": "western-mumbai",
+    "address": "B/408, Kohenoor Apartments, 4th Floor, Bandivali Village, Station Road, Jogeshwari (West), Mumbai 400102",
+    "phone": null,
+    "lat": 19.116488,
+    "lng": 72.829184,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "lehenga"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/zohra-textiles-corporation--e48915",
+    "addedOn": "2026-12-07"
+  },
+  {
+    "id": "rj-jeweller",
+    "slug": "rj-jeweller",
+    "name": "RJ Jeweller",
+    "area": "Mulund",
+    "region": "eastern-mumbai",
+    "address": "Shop no-3, Pranav Commercial Plaza, Mulund West, Mumbai 400080",
+    "phone": null,
+    "lat": 19.175506,
+    "lng": 72.951411,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal",
+      "gold"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/rj-jeweller--e47470",
+    "addedOn": "2026-12-07"
   }
 ];

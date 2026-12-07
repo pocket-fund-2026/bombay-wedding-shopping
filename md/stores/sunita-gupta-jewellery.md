@@ -51,6 +51,10 @@ Beautiful Bride
 
 Andheri West · Bridal shop · 0.7 km from Sunita Gupta Jewellery · ★ 4.7 (105 public ratings)
 
+Zohra Textiles Corporation
+
+Andheri West · Bridal shop · 1.1 km from Sunita Gupta Jewellery
+
 Tirumala Shopping Centre
 
 Andheri West · Clothing store · 1.3 km from Sunita Gupta Jewellery · ★ 4.1 (5200 public ratings)
@@ -66,10 +70,6 @@ Andheri West · Bridal shop · 1.4 km from Sunita Gupta Jewellery · ★ 4.8 (16
 Asbaab by Madiha farooq
 
 Vile Parle · Bridal shop · 1.9 km from Sunita Gupta Jewellery · ★ 4.8 (1900 public ratings)
-
-Pernia's Pop-Up Studio, Juhu
-
-Juhu · Bridal shop · 2.2 km from Sunita Gupta Jewellery
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

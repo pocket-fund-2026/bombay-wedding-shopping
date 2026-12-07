@@ -59,21 +59,21 @@ Tajore
 
 Andheri West · Bridal shop · 0.1 km from Eliperi Fashion (India) Pvt. Ltd. · ★ 4.8 (167 public ratings)
 
+Zohra Textiles Corporation
+
+Andheri West · Bridal shop · 0.5 km from Eliperi Fashion (India) Pvt. Ltd.
+
 Beautiful Bride
 
 Andheri West · Bridal shop · 0.8 km from Eliperi Fashion (India) Pvt. Ltd. · ★ 4.7 (105 public ratings)
 
+Suman Rungta
+
+Mumbai · Bridal shop · 1.1 km from Eliperi Fashion (India) Pvt. Ltd.
+
 Sunita Gupta Jewellery
 
 Juhu · Jewellery Store · 1.3 km from Eliperi Fashion (India) Pvt. Ltd.
-
-Asbaab by Madiha farooq
-
-Vile Parle · Bridal shop · 2.2 km from Eliperi Fashion (India) Pvt. Ltd. · ★ 4.8 (1900 public ratings)
-
-Chheda Jewellers
-
-Vile Parle · Jewellery Store · 2.3 km from Eliperi Fashion (India) Pvt. Ltd.
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

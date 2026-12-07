@@ -1,0 +1,79 @@
+---
+title: "Ashu Collections, Malad West — Bridal shop | Bombay Bride"
+url: https://bombay-bride.com/stores/ashu-collections-malad-west
+---
+
+> Wedding shopping at Ashu Collections, Malad West in Mumbai, Mumbai — a bridal shop. See address, phone and opening hours.
+
+Skip to content
+
+← All stores
+
+indian-wear · wedding
+
+# Ashu Collections, Malad West
+
+Mumbai · Bridal shop
+
+No public rating on file
+
+## Details
+
+Address
+
+8, Pooja Cooperative Society, Valeram 3, Evershine Nagar, Off Link Road, Malad West, Mumbai 400064
+
+Phone
+
+Not listed
+
+Hours (as listed)
+
+Not listed
+
+Category
+
+Bridal shop
+
+## Shopping relevance
+
+In Mumbai (South Mumbai), Ashu Collections, Malad West lists under indian-wear, wedding, bridal, lehenga.
+
+##### Ranked guides featuring this store
+
+[Best Bridal Lehenga Shops in Mumbai](https://bombay-bride.com/guides/bridal-lehenga-shops-mumbai)
+
+## Evidence & sourcing
+
+Name, address, category and any phone number come from [this public page](https://www.weddingwire.in/bridal-lehenga/ashu-collections-malad-west--e216787), read on 2026-12-07. We have not visited or called the store, and we hold no rating or opening hours for it. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
+
+[Open in Google Maps](https://www.google.com/maps/dir/?api=1&destination=19.141572,72.836077) [View on map](https://bombay-bride.com/map?store=ashu-collections-malad-west)
+
+##### Nearby stores
+
+Soniya Creation
+
+Andheri West · Bridal shop · 0.8 km from Ashu Collections, Malad West
+
+Dezaki, Andheri Lokhandwala
+
+Andheri West · Bridal shop · 0.8 km from Ashu Collections, Malad West
+
+Bharti's
+
+Andheri West · Bridal shop · 1.3 km from Ashu Collections, Malad West
+
+Tajore
+
+Andheri West · Bridal shop · 2.7 km from Ashu Collections, Malad West · ★ 4.8 (167 public ratings)
+
+Eliperi Fashion (India) Pvt. Ltd.
+
+Andheri West · Clothing store · 2.7 km from Ashu Collections, Malad West · ★ 4.4 (399 public ratings)
+
+Tirumala Shopping Centre
+
+Andheri West · Clothing store · 2.7 km from Ashu Collections, Malad West · ★ 4.1 (5200 public ratings)
+
+---
+Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

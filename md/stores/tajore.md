@@ -59,21 +59,21 @@ Eliperi Fashion (India) Pvt. Ltd.
 
 Andheri West · Clothing store · 0.1 km from Tajore · ★ 4.4 (399 public ratings)
 
+Zohra Textiles Corporation
+
+Andheri West · Bridal shop · 0.5 km from Tajore
+
 Beautiful Bride
 
 Andheri West · Bridal shop · 0.9 km from Tajore · ★ 4.7 (105 public ratings)
 
+Suman Rungta
+
+Mumbai · Bridal shop · 1.1 km from Tajore
+
 Sunita Gupta Jewellery
 
 Juhu · Jewellery Store · 1.4 km from Tajore
-
-Asbaab by Madiha farooq
-
-Vile Parle · Bridal shop · 2.2 km from Tajore · ★ 4.8 (1900 public ratings)
-
-Chheda Jewellers
-
-Vile Parle · Jewellery Store · 2.3 km from Tajore
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

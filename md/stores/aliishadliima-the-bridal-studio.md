@@ -51,6 +51,10 @@ Name, address, phone, category, and the public rating (4.8 / 5 from 77 ratings) 
 
 ##### Nearby stores
 
+Lehjaa Ethnic House
+
+Mumbai · Bridal shop · 0.4 km from Aliishadliima - The Bridal Studio
+
 Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
 
 Malad East · Bridal shop · 2.0 km from Aliishadliima - The Bridal Studio · ★ 4.4 (242 public ratings)
@@ -59,21 +63,17 @@ POPIN - KANDIVALI
 
 Kandivali · Bridal shop · 2.3 km from Aliishadliima - The Bridal Studio · ★ 4.4 (3200 public ratings)
 
-Manubhai Jewellers
+Neeru's, Infiniti Mall
 
-Borivali West · Jewellery Store · 5.5 km from Aliishadliima - The Bridal Studio
+Mumbai · Bridal shop · 3.0 km from Aliishadliima - The Bridal Studio
 
-Manyavar and Mohey - SV Road - Borivali
+Bharti's
 
-Borivali West · Bridal shop · 5.9 km from Aliishadliima - The Bridal Studio
+Andheri West · Bridal shop · 5.1 km from Aliishadliima - The Bridal Studio
 
-Dhaaga
+Ashu Collections, Malad West
 
-Borivali West · Bridal shop · 5.9 km from Aliishadliima - The Bridal Studio
-
-Shubh Wedding Collection
-
-Borivali West · Bridal shop · 5.9 km from Aliishadliima - The Bridal Studio
+Mumbai · Bridal shop · 5.3 km from Aliishadliima - The Bridal Studio
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

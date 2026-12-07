@@ -51,6 +51,10 @@ Asbaab by Madiha farooq
 
 Vile Parle · Bridal shop · 0.7 km from Chheda Jewellers · ★ 4.8 (1900 public ratings)
 
+Suman Rungta
+
+Mumbai · Bridal shop · 1.8 km from Chheda Jewellers
+
 Beautiful Bride
 
 Andheri West · Bridal shop · 1.9 km from Chheda Jewellers · ★ 4.7 (105 public ratings)
@@ -66,10 +70,6 @@ Andheri West · Clothing store · 2.3 km from Chheda Jewellers · ★ 4.1 (5200 
 Tajore
 
 Andheri West · Bridal shop · 2.3 km from Chheda Jewellers · ★ 4.8 (167 public ratings)
-
-Sunita Gupta Jewellery
-
-Juhu · Jewellery Store · 2.4 km from Chheda Jewellers
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml
