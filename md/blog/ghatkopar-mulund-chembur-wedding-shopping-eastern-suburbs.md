@@ -1,0 +1,86 @@
+---
+title: "Wedding Shopping in Mulund, Ghatkopar and Chembur | Bombay Bride"
+url: https://bombay-bride.com/blog/ghatkopar-mulund-chembur-wedding-shopping-eastern-suburbs
+---
+
+> 11 wedding stores in Mumbai's eastern suburbs: sarees, bridal wear and jewellers in Mulund, Ghatkopar, Chembur and Govandi, and what to ask before you go.
+
+Skip to content
+
+← All guides
+
+Eastern Suburbs · Bridal · Planning · 10 Dec 2026
+
+# Wedding Shopping in Mulund, Ghatkopar and Chembur
+
+11 wedding stores in Mumbai's eastern suburbs: sarees, bridal wear and jewellers in Mulund, Ghatkopar, Chembur and Govandi, and what to ask before you go.
+
+**Quick answer:** The Bombay Bride directory lists 11 wedding stores in Mumbai's eastern suburbs: five in Mulund, four in Ghatkopar, one in Chembur and one in Govandi. Seven sell clothing or sarees and four are jewellers. Only one, VaibhavLaxmi in Govandi, has a public rating and closing time in our data, so call the others before you go.
+
+*Last updated 10 December 2026.*
+
+## Mulund: sarees and bridal wear
+
+- [Only Paithani](https://bombay-bride.com/stores/only-paithani), J.S.D Marg, Mulund West: bridal shop; the name points to Paithani sarees
+- [Manoranjan Sarees](https://bombay-bride.com/stores/manoranjan-sarees), Pachrasta, Purushottam Kheraj Road: listed as a bridal shop
+- [Mads Fashion House](https://bombay-bride.com/stores/mads-fashion-house), Vikas Paradise, Bhakti Marg: listed as a bridal shop
+
+## Mulund: jewellers
+
+- [Waman Hari Pethe Sons, Mulund](https://bombay-bride.com/stores/waman-hari-pethe-sons-mulund), Vikas Paradise, Bhakti Marg, off LBS Marg: same building name as Mads Fashion House
+- [RJ Jeweller](https://bombay-bride.com/stores/rj-jeweller), Pranav Commercial Plaza, Mulund West
+
+## Ghatkopar
+
+- [Ghatkopar Cloth Stores](https://bombay-bride.com/stores/ghatkopar-cloth-stores), MG Road, Ghatkopar East: listed as a bridal shop
+- [Textures Design Studio](https://bombay-bride.com/stores/textures-design-studio), 90 Feet Road, Ghatkopar East: designer clothing store
+- [Tribhovandas Bhimji Zaveri, Ghatkopar](https://bombay-bride.com/stores/tribhovandas-bhimji-zaveri-ghatkopar), junction of Tilak Road: jeweller
+- [Kalyan Jewellers, Ghatkopar East](https://bombay-bride.com/stores/kalyan-jewellers-ghatkopar-east), Jawahar Road, Ghatkopar East: jeweller
+
+## Chembur and Govandi
+
+- [Shreeya Ethnic Couture](https://bombay-bride.com/stores/shreeya-ethnic-couture), Central Avenue Road, Chembur: listed as a bridal shop
+- [VaibhavLaxmi Designer Saree & Dresses](https://bombay-bride.com/stores/vaibhavlaxmi-designer-saree-dresses), Govandi Station Road: bridal shop, 5.0 from 56 reviews, listed closing 9 pm
+
+## How to plan the day
+
+- **One line at a time:** Ghatkopar and Mulund are on the Central line. Chembur and Govandi are on the Harbour line, so treat them as a separate trip.
+- **Start with Bhakti Marg:** Mads Fashion House and Waman Hari Pethe Sons both give Vikas Paradise as their address, so you can see clothes and jewellery in one stop.
+- **Clothes before jewellery:** pick the saree or lehenga first, then take a photo or swatch to the jeweller.
+
+## What to ask when you call
+
+- Are you open on the day I plan to come, and until what time?
+- Do you sell ready bridal pieces, made-to-order, or both? How long does an order take?
+- What is the starting price for what I am looking for?
+- For jewellers: are pieces hallmarked, and how are making charges worked out?
+- Are alterations or blouse stitching done in the shop?
+
+Most of these listings come from public wedding directory pages, linked on each store page, and we have not visited them or verified prices or stock. This covers only stores in our directory, not every shop in these suburbs. For gold, read the [gold buying guide](https://bombay-bride.com/blog/zaveri-bazaar-gold-buying-guide); for the other side of the city, see [Andheri to Borivali](https://bombay-bride.com/blog/andheri-to-borivali-wedding-shopping-western-suburbs).
+
+## Frequently asked questions
+
+### Where can I shop for wedding sarees in Mulund?
+
+Our directory lists Only Paithani on J.S.D Marg in Mulund West and Manoranjan Sarees at Pachrasta. Mads Fashion House on Bhakti Marg is also listed as a bridal shop. We have not verified stock or prices.
+
+### Which jewellers are listed in Ghatkopar and Mulund?
+
+Four: Tribhovandas Bhimji Zaveri and Kalyan Jewellers in Ghatkopar, and RJ Jeweller and Waman Hari Pethe Sons in Mulund.
+
+### Is there a bridal shop in Chembur?
+
+We list Shreeya Ethnic Couture on Central Avenue Road, beside IndusInd Bank. The listing has no public rating or closing time.
+
+### What time do these stores close?
+
+Only VaibhavLaxmi in Govandi has a listed closing time, 9 pm. Call or check the shop before travelling to any of the others.
+
+Browse the full [wedding directory](https://bombay-bride.com/categories/wedding) or open the [map](https://bombay-bride.com/map).
+
+##### Related reading
+
+[Wedding Shopping From Andheri to Borivali: 10 Stores Western Suburbs · Bridal · Planning](https://bombay-bride.com/blog/andheri-to-borivali-wedding-shopping-western-suburbs) [Dadar–Matunga: Nauvari & Temple Jewellery Guide Dadar-Matunga · Maharashtrian · Designer](https://bombay-bride.com/blog/dadar-matunga-nauvari-temple-jewellery-designer-guide) [Saree or Lehenga? Where to Shop for Each in Mumbai Sarees · Lehengas · Indian Wear](https://bombay-bride.com/blog/saree-or-lehenga-where-to-shop-mumbai)
+
+---
+Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml
