@@ -67,13 +67,13 @@ Jet Gems
 
 Bandra · Jewellery Store · 0.5 km from Papa Don't Preach
 
+Kresha Bajaj
+
+Bandra · Designer Clothing Store · 0.6 km from Papa Don't Preach
+
 Nikhaar Creations
 
 Bandra · Tailor · 0.6 km from Papa Don't Preach · ★ 4.7 (218 public ratings)
-
-Shobhna Designer Wear - Womens Anarkali Gowns, Salwar Kameez, Wedding Wear, Gharara with kurta's, Casuals cottons n muslin
-
-Bandra · Women's clothing store · 0.6 km from Papa Don't Preach · ★ 4.9 (267 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

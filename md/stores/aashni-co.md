@@ -63,6 +63,10 @@ Le Mill
 
 Fort · Clothing store · 0.2 km from Aashni + Co · ★ 4.5 (69 public ratings)
 
+Jayanti Reddy
+
+Fort · Designer Clothing Store · 0.3 km from Aashni + Co
+
 Gaurav Gupta Couture - Mumbai, Kala Ghoda
 
 Fort · Designer Clothing Store · 0.5 km from Aashni + Co · ★ 4.7 (87 public ratings)
@@ -70,10 +74,6 @@ Fort · Designer Clothing Store · 0.5 km from Aashni + Co · ★ 4.7 (87 public
 Aisha Rao, Kala Ghoda, Mumbai
 
 Fort · Designer Clothing Store · 0.5 km from Aashni + Co · ★ 4.5 (25 public ratings)
-
-Bombaim
-
-Fort · Designer Clothing Store · 0.5 km from Aashni + Co · ★ 4.7 (46 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

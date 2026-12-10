@@ -47,6 +47,10 @@ Name, address, phone, category, and the public rating (4.6 / 5 from 16 ratings) 
 
 ##### Nearby stores
 
+Shagun Jewels
+
+Kalbadevi · Jewellery Store · 0.4 km from Pravi Collection
+
 Lp designer studio
 
 Mumbai · Clothing store · 0.4 km from Pravi Collection · ★ 4.9 (120 public ratings)
@@ -66,10 +70,6 @@ Girgaon · Jewellery Store · 0.7 km from Pravi Collection
 Mubarak Baug by Abu Jani Sandeep Khosla
 
 Kalbadevi · Designer Clothing Store · 1.0 km from Pravi Collection
-
-Sony Bridals
-
-Kalbadevi · Bridal shop · 1.2 km from Pravi Collection · ★ 4.9 (1100 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

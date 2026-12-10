@@ -51,6 +51,10 @@ Lp designer studio
 
 Mumbai · Clothing store · 0.3 km from Waman Hari Pethe Jewellers, Girgaon · ★ 4.9 (120 public ratings)
 
+Shagun Jewels
+
+Kalbadevi · Jewellery Store · 0.6 km from Waman Hari Pethe Jewellers, Girgaon
+
 Pravi Collection
 
 Kalbadevi · Clothing store · 0.7 km from Waman Hari Pethe Jewellers, Girgaon · ★ 4.6 (16 public ratings)
@@ -66,10 +70,6 @@ Kalbadevi · Men's clothing store · 1.4 km from Waman Hari Pethe Jewellers, Gir
 Ghanasingh Fine Jewels
 
 Mumbai · Jewellery Store · 1.7 km from Waman Hari Pethe Jewellers, Girgaon
-
-Mubarak Baug by Abu Jani Sandeep Khosla
-
-Kalbadevi · Designer Clothing Store · 1.7 km from Waman Hari Pethe Jewellers, Girgaon
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -59,6 +59,10 @@ Tausha design's
 
 Bandra · Designer Clothing Store · 1.0 km from Adrian Paul - House of Bridal · ★ 4.6 (81 public ratings)
 
+Fizzy Goblet, Khar
+
+Khar · Clothing Accessories Store · 1.0 km from Adrian Paul - House of Bridal
+
 Manish Malhotra Flagship Bridal Store
 
 Bandra · Bridal shop · 1.0 km from Adrian Paul - House of Bridal · ★ 4.0 (172 public ratings)
@@ -74,10 +78,6 @@ Bandra · Tailor · 1.2 km from Adrian Paul - House of Bridal · ★ 4.7 (218 pu
 ARHA world - Designer Studio
 
 Santacruz · Designer Clothing Store · 1.2 km from Adrian Paul - House of Bridal · ★ 4.7 (158 public ratings)
-
-Ayra Bridal Couture
-
-Santacruz · Bridal shop · 1.2 km from Adrian Paul - House of Bridal · ★ 4.6 (357 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

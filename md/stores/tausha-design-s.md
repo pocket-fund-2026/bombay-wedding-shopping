@@ -51,6 +51,10 @@ Name, address, phone, category, and the public rating (4.6 / 5 from 81 ratings) 
 
 ##### Nearby stores
 
+Fizzy Goblet, Khar
+
+Khar · Clothing Accessories Store · 0.0 km from Tausha design's
+
 Manish Malhotra Flagship Bridal Store
 
 Bandra · Bridal shop · 0.1 km from Tausha design's · ★ 4.0 (172 public ratings)
@@ -70,10 +74,6 @@ Santacruz · Bridal shop · 0.4 km from Tausha design's · ★ 4.8 (2500 public 
 Ayra Bridal Couture
 
 Santacruz · Bridal shop · 0.4 km from Tausha design's · ★ 4.6 (357 public ratings)
-
-Feathership Design Couture: Best Bridal Store in Santacruz, Mumbai
-
-Santacruz · Bridal shop · 0.4 km from Tausha design's · ★ 4.9 (334 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

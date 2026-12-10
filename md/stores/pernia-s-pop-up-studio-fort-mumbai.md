@@ -51,29 +51,29 @@ Name, address, phone, category, and the public rating (4.8 / 5 from 2200 ratings
 
 ##### Nearby stores
 
+Tilfi
+
+Fort · Bridal shop · 0.2 km from Pernia's Pop-Up Studio, Fort, Mumbai
+
+Tarun Tahiliani
+
+Fort · Designer Clothing Store · 0.3 km from Pernia's Pop-Up Studio, Fort, Mumbai
+
+Carma
+
+Fort · Designer Clothing Store · 0.3 km from Pernia's Pop-Up Studio, Fort, Mumbai
+
+Rahul Mishra
+
+Fort · Designer Clothing Store · 0.4 km from Pernia's Pop-Up Studio, Fort, Mumbai
+
+Jayanti Reddy
+
+Fort · Designer Clothing Store · 0.7 km from Pernia's Pop-Up Studio, Fort, Mumbai
+
 Kunal Rawal
 
 Fort · Fashion designer · 0.8 km from Pernia's Pop-Up Studio, Fort, Mumbai · ★ 4.3 (21 public ratings)
-
-Sabyasachi, Kala Ghoda
-
-Fort · Designer Clothing Store · 1.0 km from Pernia's Pop-Up Studio, Fort, Mumbai
-
-Aashni + Co
-
-Fort · Designer Clothing Store · 1.0 km from Pernia's Pop-Up Studio, Fort, Mumbai · ★ 4.3 (224 public ratings)
-
-Zarkash bridals
-
-Kalbadevi · Bridal shop · 1.1 km from Pernia's Pop-Up Studio, Fort, Mumbai · ★ 4.8 (141 public ratings)
-
-Le Mill
-
-Fort · Clothing store · 1.2 km from Pernia's Pop-Up Studio, Fort, Mumbai · ★ 4.5 (69 public ratings)
-
-Brides & Laaces
-
-Crawford Market · Bridal shop · 1.3 km from Pernia's Pop-Up Studio, Fort, Mumbai · ★ 4.4 (57 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

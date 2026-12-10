@@ -63,13 +63,13 @@ Manish Malhotra Flagship Bridal Store
 
 Bandra · Bridal shop · 1.3 km from Pernia's Pop-Up Studio, Juhu · ★ 4.0 (172 public ratings)
 
+Fizzy Goblet, Khar
+
+Khar · Clothing Accessories Store · 1.3 km from Pernia's Pop-Up Studio, Juhu
+
 Tausha design's
 
 Bandra · Designer Clothing Store · 1.3 km from Pernia's Pop-Up Studio, Juhu · ★ 4.6 (81 public ratings)
-
-Adrian Paul - House of Bridal
-
-Khar · Bridal shop · 1.6 km from Pernia's Pop-Up Studio, Juhu · ★ 4.4 (77 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

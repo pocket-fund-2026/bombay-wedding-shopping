@@ -26,9 +26,9 @@ Editorial picks, not independently verified or drawn from our scraped store data
 - **Tribhovandas Bhimji Zaveri (TBZ)** — the flagship most brides start with
 - **Waman Hari Pethe Jewellers** — old-guard gold, trading since 1909
 
-## Real stores in our directory (2)
+## Real stores in our directory (3)
 
-[Tribhovandas Bhimji Zaveri (TBZ) - The Original Jewellery Store · Kalbadevi No public rating on file](https://bombay-bride.com/stores/tribhovandas-bhimji-zaveri-tbz-the-original) [Kewalram Ghanshamdas Popley Jewellers Jewellery Store · Kalbadevi ★ 4.1 (23 public ratings)](https://bombay-bride.com/stores/kewalram-ghanshamdas-popley-jewellers)
+[Tribhovandas Bhimji Zaveri (TBZ) - The Original Jewellery Store · Kalbadevi No public rating on file](https://bombay-bride.com/stores/tribhovandas-bhimji-zaveri-tbz-the-original) [Kewalram Ghanshamdas Popley Jewellers Jewellery Store · Kalbadevi ★ 4.1 (23 public ratings)](https://bombay-bride.com/stores/kewalram-ghanshamdas-popley-jewellers) [Shagun Jewels Jewellery Store · Kalbadevi No public rating on file](https://bombay-bride.com/stores/shagun-jewels)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

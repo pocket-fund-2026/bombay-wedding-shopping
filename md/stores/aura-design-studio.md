@@ -51,6 +51,10 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+Fizzy Goblet, Oberoi Mall
+
+Goregaon · Clothing Accessories Store · 0.1 km from Aura Design Studio
+
 Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
 
 Malad East · Bridal shop · 1.8 km from Aura Design Studio · ★ 4.4 (242 public ratings)
@@ -70,10 +74,6 @@ Goregaon · Bridal shop · 3.2 km from Aura Design Studio
 Aliishadliima - The Bridal Studio
 
 Mumbai · Bridal shop · 3.4 km from Aura Design Studio · ★ 4.8 (77 public ratings)
-
-Ashu Collections, Malad West
-
-Mumbai · Bridal shop · 4.1 km from Aura Design Studio
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

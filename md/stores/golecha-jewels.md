@@ -63,6 +63,10 @@ Aza Fashions, Bandra, Mumbai.
 
 Bandra · Clothing Shop · 0.5 km from Golecha Jewels · ★ 4.5 (1500 public ratings)
 
+Kresha Bajaj
+
+Bandra · Designer Clothing Store · 0.5 km from Golecha Jewels
+
 Jet Gems
 
 Bandra · Jewellery Store · 0.5 km from Golecha Jewels
@@ -70,10 +74,6 @@ Bandra · Jewellery Store · 0.5 km from Golecha Jewels
 Shobhna Designer Wear - Womens Anarkali Gowns, Salwar Kameez, Wedding Wear, Gharara with kurta's, Casuals cottons n muslin
 
 Bandra · Women's clothing store · 0.6 km from Golecha Jewels · ★ 4.9 (267 public ratings)
-
-Nikhaar Creations
-
-Bandra · Tailor · 0.6 km from Golecha Jewels · ★ 4.7 (218 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

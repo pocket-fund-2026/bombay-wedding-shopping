@@ -1,9 +1,9 @@
 ---
-title: "Mumbai Wedding Shopping Map — 169 Stores | Bombay Bride"
+title: "Mumbai Wedding Shopping Map — 179 Stores | Bombay Bride"
 url: https://bombay-bride.com/map
 ---
 
-> Interactive map of 169 real Mumbai wedding-shopping stores. Pan the city, filter by category, and get directions to bridal, jewellery and designer stores.
+> Interactive map of 179 real Mumbai wedding-shopping stores. Pan the city, filter by category, and get directions to bridal, jewellery and designer stores.
 
 Skip to content
 

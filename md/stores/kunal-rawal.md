@@ -47,6 +47,10 @@ Name, address, phone, category, and the public rating (4.3 / 5 from 21 ratings) 
 
 ##### Nearby stores
 
+Jayanti Reddy
+
+Fort · Designer Clothing Store · 0.1 km from Kunal Rawal
+
 Sabyasachi, Kala Ghoda
 
 Fort · Designer Clothing Store · 0.2 km from Kunal Rawal
@@ -59,17 +63,13 @@ Le Mill
 
 Fort · Clothing store · 0.4 km from Kunal Rawal · ★ 4.5 (69 public ratings)
 
-Gaurav Gupta Couture - Mumbai, Kala Ghoda
+Carma
 
-Fort · Designer Clothing Store · 0.7 km from Kunal Rawal · ★ 4.7 (87 public ratings)
+Fort · Designer Clothing Store · 0.6 km from Kunal Rawal
 
-Aisha Rao, Kala Ghoda, Mumbai
+Tarun Tahiliani
 
-Fort · Designer Clothing Store · 0.7 km from Kunal Rawal · ★ 4.5 (25 public ratings)
-
-Bombaim
-
-Fort · Designer Clothing Store · 0.8 km from Kunal Rawal · ★ 4.7 (46 public ratings)
+Fort · Designer Clothing Store · 0.6 km from Kunal Rawal
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

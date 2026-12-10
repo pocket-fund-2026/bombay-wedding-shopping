@@ -55,6 +55,10 @@ Aura Design Studio
 
 Goregaon · Bridal shop · 2.2 km from Riwaaya
 
+Fizzy Goblet, Oberoi Mall
+
+Goregaon · Clothing Accessories Store · 2.3 km from Riwaaya
+
 Ashu Collections, Malad West
 
 Mumbai · Bridal shop · 2.5 km from Riwaaya
@@ -70,10 +74,6 @@ Andheri West · Bridal shop · 2.8 km from Riwaaya
 Lehjaa Ethnic House
 
 Mumbai · Bridal shop · 2.9 km from Riwaaya
-
-Kalki Fashion, Goregaon
-
-Goregaon · Bridal shop · 2.9 km from Riwaaya
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

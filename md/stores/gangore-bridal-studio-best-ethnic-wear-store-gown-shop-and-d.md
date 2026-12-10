@@ -63,6 +63,10 @@ Lehjaa Ethnic House
 
 Mumbai · Bridal shop · 1.7 km from Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
 
+Fizzy Goblet, Oberoi Mall
+
+Goregaon · Clothing Accessories Store · 1.7 km from Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
+
 Aura Design Studio
 
 Goregaon · Bridal shop · 1.8 km from Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
@@ -74,10 +78,6 @@ Mumbai · Bridal shop · 2.0 km from Gangore Bridal Studio - Best Ethnic Wear St
 POPIN - KANDIVALI
 
 Kandivali · Bridal shop · 2.4 km from Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai · ★ 4.4 (3200 public ratings)
-
-Riwaaya
-
-Goregaon · Bridal shop · 2.7 km from Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

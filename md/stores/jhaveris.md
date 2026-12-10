@@ -59,6 +59,10 @@ Manish Malhotra Flagship Bridal Store
 
 Bandra · Bridal shop · 0.7 km from Jhaveris · ★ 4.0 (172 public ratings)
 
+Fizzy Goblet, Khar
+
+Khar · Clothing Accessories Store · 0.7 km from Jhaveris
+
 Tausha design's
 
 Bandra · Designer Clothing Store · 0.8 km from Jhaveris · ★ 4.6 (81 public ratings)
@@ -70,10 +74,6 @@ Santacruz · Bridal shop · 0.9 km from Jhaveris · ★ 4.8 (2500 public ratings
 KALKI Flagship Store Santacruz
 
 Santacruz · Designer Clothing Store · 0.9 km from Jhaveris · ★ 4.5 (6200 public ratings)
-
-Feathership Design Couture: Best Bridal Store in Santacruz, Mumbai
-
-Santacruz · Bridal shop · 0.9 km from Jhaveris · ★ 4.9 (334 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

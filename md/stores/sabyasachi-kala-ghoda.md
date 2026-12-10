@@ -55,6 +55,10 @@ Kunal Rawal
 
 Fort · Fashion designer · 0.2 km from Sabyasachi, Kala Ghoda · ★ 4.3 (21 public ratings)
 
+Jayanti Reddy
+
+Fort · Designer Clothing Store · 0.3 km from Sabyasachi, Kala Ghoda
+
 Le Mill
 
 Fort · Clothing store · 0.3 km from Sabyasachi, Kala Ghoda · ★ 4.5 (69 public ratings)
@@ -66,10 +70,6 @@ Fort · Designer Clothing Store · 0.5 km from Sabyasachi, Kala Ghoda · ★ 4.7
 Aisha Rao, Kala Ghoda, Mumbai
 
 Fort · Designer Clothing Store · 0.5 km from Sabyasachi, Kala Ghoda · ★ 4.5 (25 public ratings)
-
-Bombaim
-
-Fort · Designer Clothing Store · 0.6 km from Sabyasachi, Kala Ghoda · ★ 4.7 (46 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

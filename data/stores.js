@@ -4787,5 +4787,308 @@ const STORES = [
     "geocodeConfidence": "area-level",
     "sourceUrl": "https://showrooms.sencogoldanddiamonds.com/jewellery-stores/maharashtra/mumbai/borivali-co80",
     "addedOn": "2026-12-10"
+  },
+  {
+    "id": "carma",
+    "slug": "carma",
+    "name": "Carma",
+    "area": "Fort",
+    "region": "south-mumbai",
+    "address": "Shop No. 13 & 14, Ground Floor, Sir Vithaldas Chambers, Mumbai Samachar Marg, Fort, Mumbai 400001",
+    "phone": "+91 96190 66578",
+    "lat": 18.933152,
+    "lng": 72.834531,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.timeout.com/mumbai/shopping/best-designer-boutiques-for-ethnic-wedding-wear",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "kresha-bajaj",
+    "slug": "kresha-bajaj",
+    "name": "Kresha Bajaj",
+    "area": "Bandra",
+    "region": "western-mumbai",
+    "address": "Ground Floor, Manuel Gonsalves Rd, Bandra West, Mumbai 400050",
+    "phone": "+91 98920 88000",
+    "lat": 19.055093,
+    "lng": 72.829991,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.timeout.com/mumbai/shopping/best-designer-boutiques-for-ethnic-wedding-wear",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "rahul-mishra",
+    "slug": "rahul-mishra",
+    "name": "Rahul Mishra",
+    "area": "Fort",
+    "region": "south-mumbai",
+    "address": "298, Ground Floor, City ICE Building, Perin Nariman Street, Fort, Mumbai 400001",
+    "phone": null,
+    "lat": 18.933242,
+    "lng": 72.83588,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.timeout.com/mumbai/shopping/best-designer-boutiques-for-ethnic-wedding-wear",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "tarun-tahiliani",
+    "slug": "tarun-tahiliani",
+    "name": "Tarun Tahiliani",
+    "area": "Fort",
+    "region": "south-mumbai",
+    "address": "Dubash House, JN Heredia Rd, Ballard Estate, Fort, Mumbai 400001",
+    "phone": null,
+    "lat": 18.933566,
+    "lng": 72.834715,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.timeout.com/mumbai/shopping/best-designer-boutiques-for-ethnic-wedding-wear",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "jayanti-reddy",
+    "slug": "jayanti-reddy",
+    "name": "Jayanti Reddy",
+    "area": "Fort",
+    "region": "south-mumbai",
+    "address": "Crossley House, Ground Floor, British Hotel Lane, Fort, Mumbai 400001",
+    "phone": "+91 98210 04830",
+    "lat": 18.928826,
+    "lng": 72.833106,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.timeout.com/mumbai/shopping/best-designer-boutiques-for-ethnic-wedding-wear",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "tilfi",
+    "slug": "tilfi",
+    "name": "Tilfi",
+    "area": "Fort",
+    "region": "south-mumbai",
+    "address": "Vakils House, Ballard Estate, Fort, Mumbai 400001",
+    "phone": "+91 82917 46806",
+    "lat": 18.933866,
+    "lng": 72.834915,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "saree"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.timeout.com/mumbai/shopping/best-designer-boutiques-for-ethnic-wedding-wear",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "fizzy-goblet-khar",
+    "slug": "fizzy-goblet-khar",
+    "name": "Fizzy Goblet, Khar",
+    "area": "Khar",
+    "region": "western-mumbai",
+    "address": "Bharat Bhuvan, Plot No 711, Ground floor, Linking Road, Khar West, Mumbai -400052",
+    "phone": "9324959680",
+    "lat": 19.078068,
+    "lng": 72.834394,
+    "categories": [
+      "fashion",
+      "wedding"
+    ],
+    "tags": [
+      "fashion",
+      "wedding",
+      "bridal",
+      "accessories"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Clothing Accessories Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.indiacustomercare.com/fizzygoblet-customer-care-no-91376-70169",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "fizzy-goblet-oberoi-mall",
+    "slug": "fizzy-goblet-oberoi-mall",
+    "name": "Fizzy Goblet, Oberoi Mall",
+    "area": "Goregaon",
+    "region": "western-mumbai",
+    "address": "Shop No.37, 1st Floor, Oberoi Mall, Goregaon East, Mumbai 400063",
+    "phone": "7715810514",
+    "lat": 19.169361,
+    "lng": 72.862029,
+    "categories": [
+      "fashion",
+      "wedding"
+    ],
+    "tags": [
+      "fashion",
+      "wedding",
+      "bridal",
+      "accessories"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Clothing Accessories Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.indiacustomercare.com/fizzygoblet-customer-care-no-91376-70169",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "shagun-jewels",
+    "slug": "shagun-jewels",
+    "name": "Shagun Jewels",
+    "area": "Kalbadevi",
+    "region": "south-mumbai",
+    "address": "L.K. Market, Zaveri Bazaar 400004 Mumbai",
+    "phone": null,
+    "lat": 18.960853,
+    "lng": 72.824657,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/shagun-jewels--e16808",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "tribhovandas-bhimji-zaveri-charni-road",
+    "slug": "tribhovandas-bhimji-zaveri-charni-road",
+    "name": "Tribhovandas Bhimji Zaveri, Charni Road",
+    "area": "Girgaon",
+    "region": "south-mumbai",
+    "address": "Maharshi Karve Road, Charni Road East 400004 Mumbai",
+    "phone": null,
+    "lat": 18.951767,
+    "lng": 72.818892,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/tribhovandas-bhimji-zaveri-charni-road--e66509",
+    "addedOn": "2026-12-10"
   }
 ];

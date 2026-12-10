@@ -71,9 +71,9 @@ Mehr by Pretty
 
 Bandra · Bridal shop · 0.5 km from Lasa wedding gown · ★ 4.4 (14 public ratings)
 
-Golecha Jewels
+Kresha Bajaj
 
-Bandra · Jewellery Store · 0.7 km from Lasa wedding gown
+Bandra · Designer Clothing Store · 0.6 km from Lasa wedding gown
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml
