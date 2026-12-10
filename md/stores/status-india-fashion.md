@@ -59,6 +59,10 @@ Label Ritu Kumar
 
 Lower Parel · Women's clothing store · 0.1 km from Status India Fashion · ★ 3.7 (73 public ratings)
 
+Tribhovandas Bhimji Zaveri, Lower Parel
+
+Lower Parel · Jewellery Store · 0.4 km from Status India Fashion
+
 Deepika Arora
 
 Lower Parel · Designer Clothing Store · 0.5 km from Status India Fashion · ★ 4.5 (26 public ratings)
@@ -66,10 +70,6 @@ Lower Parel · Designer Clothing Store · 0.5 km from Status India Fashion · �
 Ritu Kumar
 
 Lower Parel · Women's clothing store · 0.5 km from Status India Fashion · ★ 3.5 (13 public ratings)
-
-MITESH LODHA
-
-Lower Parel · Designer Clothing Store · 0.5 km from Status India Fashion · ★ 4.6 (44 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

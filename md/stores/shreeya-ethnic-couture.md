@@ -51,9 +51,17 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+Mahalaxmi Jewellers India Pvt Ltd
+
+Chembur · Jewellery Store · 1.1 km from Shreeya Ethnic Couture
+
 VaibhavLaxmi Designer Saree & Dresses
 
 Govandi · Bridal shop · 1.9 km from Shreeya Ethnic Couture · ★ 5.0 (56 public ratings)
+
+Maisolos
+
+Chembur · Bridal shop · 2.3 km from Shreeya Ethnic Couture
 
 Nishly Fashion House
 
@@ -66,14 +74,6 @@ Ghatkopar · Bridal shop · 3.1 km from Shreeya Ethnic Couture
 Tribhovandas Bhimji Zaveri, Ghatkopar
 
 Ghatkopar · Jewellery Store · 3.1 km from Shreeya Ethnic Couture
-
-Insha's Fashion Hub
-
-Mumbai · Clothing store · 3.1 km from Shreeya Ethnic Couture · ★ 5.0 (58 public ratings)
-
-Heritage Bridal Gown
-
-Mumbai · Bridal shop · 3.3 km from Shreeya Ethnic Couture · ★ 4.5 (466 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

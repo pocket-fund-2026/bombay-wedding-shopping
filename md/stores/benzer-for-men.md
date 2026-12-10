@@ -47,6 +47,10 @@ Name, address, phone, category, and the public rating (4.3 / 5 from 1600 ratings
 
 ##### Nearby stores
 
+Ghanasingh Fine Jewels
+
+Mumbai · Jewellery Store · 0.2 km from Benzer for Men
+
 Jaipur Jewels
 
 Malabar Hill · Jewellery Store · 0.5 km from Benzer for Men
@@ -66,10 +70,6 @@ Malabar Hill · Boutique · 0.5 km from Benzer for Men · ★ 4.4 (395 public ra
 Aza Fashions, Altamount Road, Mumbai.
 
 Malabar Hill · Designer Clothing Store · 0.5 km from Benzer for Men · ★ 4.6 (824 public ratings)
-
-Payal Singhal
-
-Malabar Hill · Designer Clothing Store · 0.6 km from Benzer for Men · ★ 4.3 (94 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

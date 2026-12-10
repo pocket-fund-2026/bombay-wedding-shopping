@@ -55,6 +55,10 @@ Only Paithani
 
 Mulund · Bridal shop · 0.8 km from Label Bhavik
 
+Unnati Doshi
+
+Mulund · Designer Clothing Store · 1.0 km from Label Bhavik
+
 Mads Fashion House
 
 Mulund · Bridal shop · 1.2 km from Label Bhavik
@@ -66,10 +70,6 @@ Mulund · Jewellery Store · 1.2 km from Label Bhavik
 Manoranjan Sarees
 
 Mulund · Bridal shop · 1.5 km from Label Bhavik
-
-Rajkumari by Richa Haware
-
-Mumbai · Bridal shop · 5.0 km from Label Bhavik · ★ 4.3 (429 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

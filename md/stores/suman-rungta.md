@@ -71,9 +71,9 @@ Zohra Textiles Corporation
 
 Andheri West · Bridal shop · 1.7 km from Suman Rungta
 
-Chheda Jewellers
+Sangeeta Jewellers
 
-Vile Parle · Jewellery Store · 1.8 km from Suman Rungta
+Vile Parle · Jewellery Store · 1.7 km from Suman Rungta
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

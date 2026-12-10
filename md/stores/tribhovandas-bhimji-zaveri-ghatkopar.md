@@ -47,6 +47,10 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+Viraj Jewellers
+
+Ghatkopar · Jewellery Store · 0.0 km from Tribhovandas Bhimji Zaveri, Ghatkopar
+
 Ghatkopar Cloth Stores
 
 Ghatkopar · Bridal shop · 0.0 km from Tribhovandas Bhimji Zaveri, Ghatkopar
@@ -59,17 +63,13 @@ Textures Design Studio
 
 Ghatkopar · Designer Clothing Store · 1.1 km from Tribhovandas Bhimji Zaveri, Ghatkopar
 
+Mahalaxmi Jewellers India Pvt Ltd
+
+Chembur · Jewellery Store · 2.1 km from Tribhovandas Bhimji Zaveri, Ghatkopar
+
 Nishly Fashion House
 
 Mumbai · Women's clothing store · 2.2 km from Tribhovandas Bhimji Zaveri, Ghatkopar · ★ 4.4 (323 public ratings)
-
-Insha's Fashion Hub
-
-Mumbai · Clothing store · 2.5 km from Tribhovandas Bhimji Zaveri, Ghatkopar · ★ 5.0 (58 public ratings)
-
-Indian Art Ethnic Wear
-
-Mumbai · Men's clothing store · 2.6 km from Tribhovandas Bhimji Zaveri, Ghatkopar · ★ 5.0 (31 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

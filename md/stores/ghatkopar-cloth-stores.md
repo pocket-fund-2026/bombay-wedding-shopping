@@ -55,6 +55,10 @@ Tribhovandas Bhimji Zaveri, Ghatkopar
 
 Ghatkopar · Jewellery Store · 0.0 km from Ghatkopar Cloth Stores
 
+Viraj Jewellers
+
+Ghatkopar · Jewellery Store · 0.1 km from Ghatkopar Cloth Stores
+
 Kalyan Jewellers, Ghatkopar East
 
 Ghatkopar · Jewellery Store · 0.5 km from Ghatkopar Cloth Stores
@@ -63,17 +67,13 @@ Textures Design Studio
 
 Ghatkopar · Designer Clothing Store · 1.2 km from Ghatkopar Cloth Stores
 
+Mahalaxmi Jewellers India Pvt Ltd
+
+Chembur · Jewellery Store · 2.1 km from Ghatkopar Cloth Stores
+
 Nishly Fashion House
 
 Mumbai · Women's clothing store · 2.2 km from Ghatkopar Cloth Stores · ★ 4.4 (323 public ratings)
-
-Insha's Fashion Hub
-
-Mumbai · Clothing store · 2.5 km from Ghatkopar Cloth Stores · ★ 5.0 (58 public ratings)
-
-Indian Art Ethnic Wear
-
-Mumbai · Men's clothing store · 2.6 km from Ghatkopar Cloth Stores · ★ 5.0 (31 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

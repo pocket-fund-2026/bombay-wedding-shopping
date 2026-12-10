@@ -4197,5 +4197,297 @@ const STORES = [
     "geocodeConfidence": "road-level",
     "sourceUrl": "https://www.timeout.com/mumbai/shopping/best-designer-boutiques-for-ethnic-wedding-wear",
     "addedOn": "2026-12-10"
+  },
+  {
+    "id": "mahalaxmi-jewellers-india-pvt-ltd",
+    "slug": "mahalaxmi-jewellers-india-pvt-ltd",
+    "name": "Mahalaxmi Jewellers India Pvt Ltd",
+    "area": "Chembur",
+    "region": "eastern-mumbai",
+    "address": "Bhairavkripa Building, Opposite Laxmi Market, Near Flyover, Narayan Gajanan Acharya Marg, Sawan Bazar, Chembur Gaothan, Mumbai 400071",
+    "phone": null,
+    "lat": 19.062881,
+    "lng": 72.898976,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://weddingwire.in/bridal-jewellery/mahalaxmi-jewellers-india-pvt-ltd--e242963",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "maisolos",
+    "slug": "maisolos",
+    "name": "Maisolos",
+    "area": "Chembur",
+    "region": "eastern-mumbai",
+    "address": "B-106, Arjun center, BS Devashi Marg, Mumbai 400088",
+    "phone": null,
+    "lat": 19.046196,
+    "lng": 72.920961,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/maisolos--e446304",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "s-kumar-jewellers",
+    "slug": "s-kumar-jewellers",
+    "name": "S. Kumar Jewellers",
+    "area": "Mulund",
+    "region": "eastern-mumbai",
+    "address": "Shivaji Chowk, Mulund Colony, Mulund West, Mumbai 400082",
+    "phone": null,
+    "lat": 19.16908,
+    "lng": 72.933702,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/s-kumar-jewellers-mulund--e128492",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "unnati-doshi",
+    "slug": "unnati-doshi",
+    "name": "Unnati Doshi",
+    "area": "Mulund",
+    "region": "eastern-mumbai",
+    "address": "Shop 2, Shree Rameshwar Apartment, Murar Road, Mulund West, Mumbai 400080",
+    "phone": null,
+    "lat": 19.174892,
+    "lng": 72.949028,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/unnati-doshi--e150785",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "de-elite-multidesigner-fashion-studio",
+    "slug": "de-elite-multidesigner-fashion-studio",
+    "name": "De Elite Multidesigner Fashion Studio",
+    "area": "Ghatkopar",
+    "region": "eastern-mumbai",
+    "address": "105, 1st Floor, Sanghvi Square, M G Road, Ghatkopar West, Mumbai 400084",
+    "phone": null,
+    "lat": 19.106402,
+    "lng": 72.910271,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/de-elite-multidesigner-fashion-studio--e129966",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "viraj-jewellers",
+    "slug": "viraj-jewellers",
+    "name": "Viraj Jewellers",
+    "area": "Ghatkopar",
+    "region": "eastern-mumbai",
+    "address": "3-A, Gayatri Dham, M.G. Road, Ghatkopar (E), Mumbai 400077",
+    "phone": null,
+    "lat": 19.080847,
+    "lng": 72.907218,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/viraj-jewellers--e40575",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "ootd-fashion-studio",
+    "slug": "ootd-fashion-studio",
+    "name": "OOTD Fashion Studio",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "B-13, Twin House, Near Fire Station, Vikhroli West, Mumbai 400079",
+    "phone": null,
+    "lat": 19.107052,
+    "lng": 72.921155,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/ootd-fashion-studio--e155335",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "sangeeta-jewellers",
+    "slug": "sangeeta-jewellers",
+    "name": "Sangeeta Jewellers",
+    "area": "Vile Parle",
+    "region": "western-mumbai",
+    "address": "Monghibai Road, Vile Parle East Marg, Mumbai 400057",
+    "phone": null,
+    "lat": 19.103146,
+    "lng": 72.849998,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/sangeeta-jewellers--e48656",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "ghanasingh-fine-jewels",
+    "slug": "ghanasingh-fine-jewels",
+    "name": "Ghanasingh Fine Jewels",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "50/52 Hemdev House, Hughes Road, Mumbai 400007",
+    "phone": null,
+    "lat": 18.959663,
+    "lng": 72.809544,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/ghanasingh-fine-jewels--e122586",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "tribhovandas-bhimji-zaveri-lower-parel",
+    "slug": "tribhovandas-bhimji-zaveri-lower-parel",
+    "name": "Tribhovandas Bhimji Zaveri, Lower Parel",
+    "area": "Lower Parel",
+    "region": "central-mumbai",
+    "address": "Unit F-5, Block 2, First Floor, 462, Phoenix Mills Compound, Senapati Bapat Marg, Lower Parel, Mumbai 400013",
+    "phone": null,
+    "lat": 18.99797,
+    "lng": 72.827431,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/tribhovandas-bhimji-zaveri-lower-parel--e130708",
+    "addedOn": "2026-12-10"
   }
 ];

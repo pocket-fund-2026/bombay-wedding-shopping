@@ -63,6 +63,10 @@ Only Paithani
 
 Mulund · Bridal shop · 0.7 km from Mads Fashion House
 
+Unnati Doshi
+
+Mulund · Designer Clothing Store · 0.7 km from Mads Fashion House
+
 Label Bhavik
 
 Mumbai · Designer Clothing Store · 1.2 km from Mads Fashion House · ★ 5.0 (26 public ratings)
@@ -70,10 +74,6 @@ Mumbai · Designer Clothing Store · 1.2 km from Mads Fashion House · ★ 5.0 (
 Manoranjan Sarees
 
 Mulund · Bridal shop · 1.4 km from Mads Fashion House
-
-Rajkumari by Richa Haware
-
-Mumbai · Bridal shop · 6.2 km from Mads Fashion House · ★ 4.3 (429 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

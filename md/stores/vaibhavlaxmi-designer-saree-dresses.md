@@ -47,6 +47,10 @@ Name, address, phone, category, and the public rating (5 / 5 from 56 ratings) we
 
 ##### Nearby stores
 
+Maisolos
+
+Chembur · Bridal shop · 0.4 km from VaibhavLaxmi Designer Saree & Dresses
+
 Shreeya Ethnic Couture
 
 Chembur · Bridal shop · 1.9 km from VaibhavLaxmi Designer Saree & Dresses
@@ -55,6 +59,10 @@ Nishly Fashion House
 
 Mumbai · Women's clothing store · 2.1 km from VaibhavLaxmi Designer Saree & Dresses · ★ 4.4 (323 public ratings)
 
+Mahalaxmi Jewellers India Pvt Ltd
+
+Chembur · Jewellery Store · 2.6 km from VaibhavLaxmi Designer Saree & Dresses
+
 Ghatkopar Cloth Stores
 
 Ghatkopar · Bridal shop · 3.7 km from VaibhavLaxmi Designer Saree & Dresses
@@ -62,14 +70,6 @@ Ghatkopar · Bridal shop · 3.7 km from VaibhavLaxmi Designer Saree & Dresses
 Tribhovandas Bhimji Zaveri, Ghatkopar
 
 Ghatkopar · Jewellery Store · 3.8 km from VaibhavLaxmi Designer Saree & Dresses
-
-Textures Design Studio
-
-Ghatkopar · Designer Clothing Store · 4.2 km from VaibhavLaxmi Designer Saree & Dresses
-
-Kalyan Jewellers, Ghatkopar East
-
-Ghatkopar · Jewellery Store · 4.2 km from VaibhavLaxmi Designer Saree & Dresses
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

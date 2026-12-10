@@ -63,13 +63,13 @@ Tribhovandas Bhimji Zaveri, Ghatkopar
 
 Ghatkopar · Jewellery Store · 2.2 km from Nishly Fashion House
 
-Kalyan Jewellers, Ghatkopar East
+Viraj Jewellers
 
-Ghatkopar · Jewellery Store · 2.6 km from Nishly Fashion House
+Ghatkopar · Jewellery Store · 2.2 km from Nishly Fashion House
 
-Shreeya Ethnic Couture
+Maisolos
 
-Chembur · Bridal shop · 2.8 km from Nishly Fashion House
+Chembur · Bridal shop · 2.3 km from Nishly Fashion House
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

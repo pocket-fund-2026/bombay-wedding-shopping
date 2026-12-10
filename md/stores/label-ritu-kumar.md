@@ -59,6 +59,10 @@ Status India Fashion
 
 Lower Parel · Clothing Accessories Store · 0.1 km from Label Ritu Kumar · ★ 4.4 (37 public ratings)
 
+Tribhovandas Bhimji Zaveri, Lower Parel
+
+Lower Parel · Jewellery Store · 0.4 km from Label Ritu Kumar
+
 Deepika Arora
 
 Lower Parel · Designer Clothing Store · 0.4 km from Label Ritu Kumar · ★ 4.5 (26 public ratings)
@@ -66,10 +70,6 @@ Lower Parel · Designer Clothing Store · 0.4 km from Label Ritu Kumar · ★ 4.
 MITESH LODHA
 
 Lower Parel · Designer Clothing Store · 0.4 km from Label Ritu Kumar · ★ 4.6 (44 public ratings)
-
-Ritu Kumar
-
-Lower Parel · Women's clothing store · 0.5 km from Label Ritu Kumar · ★ 3.5 (13 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -63,6 +63,10 @@ Krish Sanghvi
 
 Lower Parel · Designer Clothing Store · 0.1 km from VEERA · ★ 5.0 (7 public ratings)
 
+Tribhovandas Bhimji Zaveri, Lower Parel
+
+Lower Parel · Jewellery Store · 0.4 km from VEERA
+
 Deepika Arora
 
 Lower Parel · Designer Clothing Store · 0.4 km from VEERA · ★ 4.5 (26 public ratings)
@@ -70,10 +74,6 @@ Lower Parel · Designer Clothing Store · 0.4 km from VEERA · ★ 4.5 (26 publi
 Ritu Kumar
 
 Lower Parel · Women's clothing store · 0.4 km from VEERA · ★ 3.5 (13 public ratings)
-
-MITESH LODHA
-
-Lower Parel · Designer Clothing Store · 0.4 km from VEERA · ★ 4.6 (44 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

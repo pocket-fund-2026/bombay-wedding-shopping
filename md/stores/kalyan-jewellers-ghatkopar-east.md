@@ -47,6 +47,10 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+Viraj Jewellers
+
+Ghatkopar · Jewellery Store · 0.4 km from Kalyan Jewellers, Ghatkopar East
+
 Tribhovandas Bhimji Zaveri, Ghatkopar
 
 Ghatkopar · Jewellery Store · 0.4 km from Kalyan Jewellers, Ghatkopar East
@@ -59,17 +63,13 @@ Textures Design Studio
 
 Ghatkopar · Designer Clothing Store · 1.0 km from Kalyan Jewellers, Ghatkopar East
 
-Nishly Fashion House
+De Elite Multidesigner Fashion Studio
 
-Mumbai · Women's clothing store · 2.6 km from Kalyan Jewellers, Ghatkopar East · ★ 4.4 (323 public ratings)
+Ghatkopar · Bridal shop · 2.5 km from Kalyan Jewellers, Ghatkopar East
 
-Indian Art Ethnic Wear
+Mahalaxmi Jewellers India Pvt Ltd
 
-Mumbai · Men's clothing store · 2.6 km from Kalyan Jewellers, Ghatkopar East · ★ 5.0 (31 public ratings)
-
-Insha's Fashion Hub
-
-Mumbai · Clothing store · 2.6 km from Kalyan Jewellers, Ghatkopar East · ★ 5.0 (58 public ratings)
+Chembur · Jewellery Store · 2.5 km from Kalyan Jewellers, Ghatkopar East
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

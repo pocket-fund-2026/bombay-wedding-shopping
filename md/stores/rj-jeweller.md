@@ -51,6 +51,10 @@ Only Paithani
 
 Mulund · Bridal shop · 0.0 km from RJ Jeweller
 
+Unnati Doshi
+
+Mulund · Designer Clothing Store · 0.3 km from RJ Jeweller
+
 Mads Fashion House
 
 Mulund · Bridal shop · 0.7 km from RJ Jeweller
@@ -66,10 +70,6 @@ Mumbai · Designer Clothing Store · 0.8 km from RJ Jeweller · ★ 5.0 (26 publ
 Manoranjan Sarees
 
 Mulund · Bridal shop · 1.0 km from RJ Jeweller
-
-Rajkumari by Richa Haware
-
-Mumbai · Bridal shop · 5.7 km from RJ Jeweller · ★ 4.3 (429 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

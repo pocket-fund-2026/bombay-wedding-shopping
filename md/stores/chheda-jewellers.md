@@ -47,6 +47,10 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+Sangeeta Jewellers
+
+Vile Parle · Jewellery Store · 0.0 km from Chheda Jewellers
+
 Asbaab by Madiha farooq
 
 Vile Parle · Bridal shop · 0.7 km from Chheda Jewellers · ★ 4.8 (1900 public ratings)
@@ -66,10 +70,6 @@ Andheri West · Clothing store · 2.3 km from Chheda Jewellers · ★ 4.4 (399 p
 Tirumala Shopping Centre
 
 Andheri West · Clothing store · 2.3 km from Chheda Jewellers · ★ 4.1 (5200 public ratings)
-
-Tajore
-
-Andheri West · Bridal shop · 2.3 km from Chheda Jewellers · ★ 4.8 (167 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

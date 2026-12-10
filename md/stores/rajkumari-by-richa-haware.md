@@ -67,13 +67,13 @@ Only Paithani
 
 Mulund · Bridal shop · 5.7 km from Rajkumari by Richa Haware
 
+Unnati Doshi
+
+Mulund · Designer Clothing Store · 5.9 km from Rajkumari by Richa Haware
+
 Manoranjan Sarees
 
 Mulund · Bridal shop · 6.0 km from Rajkumari by Richa Haware
-
-Mads Fashion House
-
-Mulund · Bridal shop · 6.2 km from Rajkumari by Richa Haware
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml
