@@ -67,13 +67,13 @@ Lasa wedding gown
 
 Bandra · Wedding store · 0.5 km from Jet Gems · ★ 4.6 (351 public ratings)
 
+Papa Don't Preach
+
+Bandra · Designer Clothing Store · 0.5 km from Jet Gems
+
 Golecha Jewels
 
 Bandra · Jewellery Store · 0.5 km from Jet Gems
-
-7aatrang
-
-Bandra · Bridal shop · 0.6 km from Jet Gems · ★ 4.5 (33 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

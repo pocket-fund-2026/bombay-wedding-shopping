@@ -63,17 +63,17 @@ POPIN - KANDIVALI
 
 Kandivali · Bridal shop · 2.1 km from Lehjaa Ethnic House · ★ 4.4 (3200 public ratings)
 
+Riwaaya
+
+Goregaon · Bridal shop · 2.9 km from Lehjaa Ethnic House
+
 Neeru's, Infiniti Mall
 
 Mumbai · Bridal shop · 3.0 km from Lehjaa Ethnic House
 
-Bharti's
+Aura Design Studio
 
-Andheri West · Bridal shop · 5.2 km from Lehjaa Ethnic House
-
-Ashu Collections, Malad West
-
-Mumbai · Bridal shop · 5.3 km from Lehjaa Ethnic House
+Goregaon · Bridal shop · 3.2 km from Lehjaa Ethnic House
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

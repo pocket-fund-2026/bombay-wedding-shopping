@@ -63,6 +63,10 @@ Bharti's
 
 Andheri West · Bridal shop · 1.3 km from Ashu Collections, Malad West
 
+Riwaaya
+
+Goregaon · Bridal shop · 2.5 km from Ashu Collections, Malad West
+
 Tajore
 
 Andheri West · Bridal shop · 2.7 km from Ashu Collections, Malad West · ★ 4.8 (167 public ratings)
@@ -70,10 +74,6 @@ Andheri West · Bridal shop · 2.7 km from Ashu Collections, Malad West · ★ 4
 Eliperi Fashion (India) Pvt. Ltd.
 
 Andheri West · Clothing store · 2.7 km from Ashu Collections, Malad West · ★ 4.4 (399 public ratings)
-
-Tirumala Shopping Centre
-
-Andheri West · Clothing store · 2.7 km from Ashu Collections, Malad West · ★ 4.1 (5200 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

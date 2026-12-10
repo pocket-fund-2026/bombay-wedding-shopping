@@ -1,0 +1,79 @@
+---
+title: "Mads Fashion House — Bridal shop in Mulund, Mumbai | Bombay Bride"
+url: https://bombay-bride.com/stores/mads-fashion-house
+---
+
+> Mads Fashion House, a bridal shop in Mulund, Mumbai for wedding shopping. Address, phone, hours and directions.
+
+Skip to content
+
+← All stores
+
+indian-wear · wedding
+
+# Mads Fashion House
+
+Mulund · Bridal shop
+
+No public rating on file
+
+## Details
+
+Address
+
+Shop 20, Vikas Paradise, Bhakti Marg, Mulund, Mumbai 400080
+
+Phone
+
+Not listed
+
+Hours (as listed)
+
+Not listed
+
+Category
+
+Bridal shop
+
+## Shopping relevance
+
+Mads Fashion House is tagged for indian-wear, wedding, bridal, lehenga, saree, gown, custom, based in Mulund (Eastern Mumbai).
+
+##### Ranked guides featuring this store
+
+[Best Bridal Lehenga Shops in Mumbai](https://bombay-bride.com/guides/bridal-lehenga-shops-mumbai)[Best Wedding Gown Shops in Mumbai](https://bombay-bride.com/guides/wedding-gown-shops-mumbai)
+
+## Evidence & sourcing
+
+Name, address, category and any phone number come from [this public page](https://www.weddingwire.in/bridal-lehenga/mads-fashion-house-mumbai--e242957), read on 2026-12-10. We have not visited or called the store, and we hold no rating or opening hours for it. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
+
+[Open in Google Maps](https://www.google.com/maps/dir/?api=1&destination=19.181111,72.949462) [View on map](https://bombay-bride.com/map?store=mads-fashion-house)
+
+##### Nearby stores
+
+Waman Hari Pethe Sons, Mulund
+
+Mulund · Jewellery Store · 0.0 km from Mads Fashion House
+
+RJ Jeweller
+
+Mulund · Jewellery Store · 0.7 km from Mads Fashion House
+
+Only Paithani
+
+Mulund · Bridal shop · 0.7 km from Mads Fashion House
+
+Label Bhavik
+
+Mumbai · Designer Clothing Store · 1.2 km from Mads Fashion House · ★ 5.0 (26 public ratings)
+
+Manoranjan Sarees
+
+Mulund · Bridal shop · 1.4 km from Mads Fashion House
+
+Rajkumari by Richa Haware
+
+Mumbai · Bridal shop · 6.2 km from Mads Fashion House · ★ 4.3 (429 public ratings)
+
+---
+Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

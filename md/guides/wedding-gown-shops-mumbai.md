@@ -3,7 +3,7 @@ title: "Best Wedding Gown Shops in Mumbai — Ranked | Bombay Bride"
 url: https://bombay-bride.com/guides/wedding-gown-shops-mumbai
 ---
 
-> 16 wedding gown shops in Mumbai, ranked by public rating. Address, phone and directions for each.
+> 20 wedding gown shops in Mumbai, ranked by public rating. Address, phone and directions for each.
 
 Skip to content
 
@@ -13,7 +13,7 @@ Ranked guide
 
 Stores in our directory tagged for gowns, covering white and Christian wedding gowns, reception gowns and Indo-western styles, with several in Bandra and Khar. Includes one rental listing. Ranked by public rating.
 
-16 stores, best-rated first
+20 stores, best-rated first
 
 1. [3M Fashion - Wedding Collection Bridal Wear Lehenga Choli Indo Western Chaniya Choli Pre Wedding Gown on hire on rent Bridal shop · Mumbai ★ 4.9 (541 public ratings)](https://bombay-bride.com/stores/3m-fashion-wedding-collection-bridal-wear-lehenga-choli-indo)
 2. [Shobhna Designer Wear - Womens Anarkali Gowns, Salwar Kameez, Wedding Wear, Gharara with kurta's, Casuals cottons n muslin Women's clothing store · Bandra ★ 4.9 (267 public ratings)](https://bombay-bride.com/stores/shobhna-designer-wear-womens-anarkali-gowns-salwar-kameez-we)
@@ -30,7 +30,11 @@ Stores in our directory tagged for gowns, covering white and Christian wedding g
 13. [Manoranjan Sarees Bridal shop · Mulund No public rating on file](https://bombay-bride.com/stores/manoranjan-sarees)
 14. [Textures Design Studio Designer Clothing Store · Ghatkopar No public rating on file](https://bombay-bride.com/stores/textures-design-studio)
 15. [Ghatkopar Cloth Stores Bridal shop · Ghatkopar No public rating on file](https://bombay-bride.com/stores/ghatkopar-cloth-stores)
-16. [Karleo Bridal shop · Dadar-Matunga ★ 4.3 (127 public ratings)](https://bombay-bride.com/stores/karleo) "Karleo made my wedding gown experience absolutely magical!"
+16. [Mads Fashion House Bridal shop · Mulund No public rating on file](https://bombay-bride.com/stores/mads-fashion-house)
+17. [Riwaaya Bridal shop · Goregaon No public rating on file](https://bombay-bride.com/stores/riwaaya)
+18. [Aura Design Studio Bridal shop · Goregaon No public rating on file](https://bombay-bride.com/stores/aura-design-studio)
+19. [Shreeya Ethnic Couture Bridal shop · Chembur No public rating on file](https://bombay-bride.com/stores/shreeya-ethnic-couture)
+20. [Karleo Bridal shop · Dadar-Matunga ★ 4.3 (127 public ratings)](https://bombay-bride.com/stores/karleo) "Karleo made my wedding gown experience absolutely magical!"
 
 ## How we ranked these
 
@@ -40,7 +44,7 @@ Name, address, phone and public rating come from public Google Maps listings and
 
 ### How many wedding gown shops are there in Mumbai?
 
-Bombay Bride lists 16 wedding gown shops for Mumbai, spread across Mumbai, Bandra, Santacruz, Malad East, Khar, Borivali West, Mulund, Ghatkopar, Dadar-Matunga, each with address, phone and public rating.
+Bombay Bride lists 20 wedding gown shops for Mumbai, spread across Mumbai, Bandra, Santacruz, Malad East, Khar, Borivali West, Mulund, Ghatkopar, Goregaon, Chembur, Dadar-Matunga, each with address, phone and public rating.
 
 ### Which is the highest-rated of these wedding gown shops?
 

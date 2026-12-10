@@ -3886,5 +3886,316 @@ const STORES = [
     "geocodeConfidence": "area-level",
     "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/rj-jeweller--e47470",
     "addedOn": "2026-12-07"
+  },
+  {
+    "id": "mads-fashion-house",
+    "slug": "mads-fashion-house",
+    "name": "Mads Fashion House",
+    "area": "Mulund",
+    "region": "eastern-mumbai",
+    "address": "Shop 20, Vikas Paradise, Bhakti Marg, Mulund, Mumbai 400080",
+    "phone": null,
+    "lat": 19.181111,
+    "lng": 72.949462,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "lehenga",
+      "saree",
+      "gown",
+      "custom"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/mads-fashion-house-mumbai--e242957",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "waman-hari-pethe-sons-mulund",
+    "slug": "waman-hari-pethe-sons-mulund",
+    "name": "Waman Hari Pethe Sons, Mulund",
+    "area": "Mulund",
+    "region": "eastern-mumbai",
+    "address": "Vikas Paradise, Bhakti Marg, Off LBS Marg, Mulund, Mumbai 400080",
+    "phone": null,
+    "lat": 19.181411,
+    "lng": 72.949662,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/waman-hari-pethe-sons-mulund--e54853",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "tribhovandas-bhimji-zaveri-ghatkopar",
+    "slug": "tribhovandas-bhimji-zaveri-ghatkopar",
+    "name": "Tribhovandas Bhimji Zaveri, Ghatkopar",
+    "area": "Ghatkopar",
+    "region": "eastern-mumbai",
+    "address": "G-02 & 03, Ground Floor, Manratana Business Park, Opposite Food Spot, Junction of Tilak Road, Ghatkopar, Mumbai 400077",
+    "phone": null,
+    "lat": 19.080553,
+    "lng": 72.907013,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/tribhovandas-bhimji-zaveri-ghatkopar--e206151",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "kalyan-jewellers-ghatkopar-east",
+    "slug": "kalyan-jewellers-ghatkopar-east",
+    "name": "Kalyan Jewellers, Ghatkopar East",
+    "area": "Ghatkopar",
+    "region": "eastern-mumbai",
+    "address": "G Square, CTS 4915 To 4924, Jawahar Road, Ghatkopar East, Mumbai 400077",
+    "phone": null,
+    "lat": 19.084376,
+    "lng": 72.906823,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/kalyan-jewellers-ghatkopar-east--e98074",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "waman-hari-pethe-sons-dadar",
+    "slug": "waman-hari-pethe-sons-dadar",
+    "name": "Waman Hari Pethe Sons, Dadar",
+    "area": "Dadar-Matunga",
+    "region": "central-mumbai",
+    "address": "Ranade Road, Dadar, Mumbai 400028",
+    "phone": null,
+    "lat": 19.01972,
+    "lng": 72.842956,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/waman-hari-pethe-sons--e207033",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "riwaaya",
+    "slug": "riwaaya",
+    "name": "Riwaaya",
+    "area": "Goregaon",
+    "region": "western-mumbai",
+    "address": "B-45/177, Siddha CHSL, Road 8, Swami Vivekananda Road, Siddhartha Nagar, Goregaon West, Mumbai 400104",
+    "phone": null,
+    "lat": 19.163328,
+    "lng": 72.8412,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "lehenga",
+      "saree",
+      "gown",
+      "sharara",
+      "anarkali"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://weddingwire.in/bridal-lehenga/riwaaya--e147669",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "aura-design-studio",
+    "slug": "aura-design-studio",
+    "name": "Aura Design Studio",
+    "area": "Goregaon",
+    "region": "western-mumbai",
+    "address": "409, Atlanta Estate, Near Viwani Industrial Estate, Off Western Express Highway, Goregaon East, Mumbai 400063",
+    "phone": null,
+    "lat": 19.169018,
+    "lng": 72.861684,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "lehenga",
+      "gown",
+      "indo-western"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/aura-design-studio--e437690",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "shreeya-ethnic-couture",
+    "slug": "shreeya-ethnic-couture",
+    "name": "Shreeya Ethnic Couture",
+    "area": "Chembur",
+    "region": "eastern-mumbai",
+    "address": "Silvanto Co-Operative Housing Society, Beside Indusland Bank, Central Avenue Road, Chembur, Mumbai 400071",
+    "phone": null,
+    "lat": 19.053297,
+    "lng": 72.900901,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "lehenga",
+      "gown",
+      "sharara",
+      "anarkali",
+      "custom"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/shreeya-ethnic-couture-mumbai--e260175",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "ensemble-santacruz-west",
+    "slug": "ensemble-santacruz-west",
+    "name": "Ensemble, Santacruz West",
+    "area": "Santacruz",
+    "region": "western-mumbai",
+    "address": "11, Span Center, South Avenue, Santacruz (W), Mumbai 400054",
+    "phone": null,
+    "lat": 19.08303,
+    "lng": 72.837027,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.timeout.com/mumbai/shopping/best-designer-boutiques-for-ethnic-wedding-wear",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "papa-don-t-preach",
+    "slug": "papa-don-t-preach",
+    "name": "Papa Don't Preach",
+    "area": "Bandra",
+    "region": "western-mumbai",
+    "address": "No. 1, Raheja Silver Rock, Turner Rd, opposite Yes Bank, Bandra West, Mumbai 400050",
+    "phone": null,
+    "lat": 19.059819,
+    "lng": 72.832019,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.timeout.com/mumbai/shopping/best-designer-boutiques-for-ethnic-wedding-wear",
+    "addedOn": "2026-12-10"
   }
 ];

@@ -59,6 +59,14 @@ RJ Jeweller
 
 Mulund · Jewellery Store · 1.0 km from Manoranjan Sarees
 
+Mads Fashion House
+
+Mulund · Bridal shop · 1.4 km from Manoranjan Sarees
+
+Waman Hari Pethe Sons, Mulund
+
+Mulund · Jewellery Store · 1.5 km from Manoranjan Sarees
+
 Label Bhavik
 
 Mumbai · Designer Clothing Store · 1.5 km from Manoranjan Sarees · ★ 5.0 (26 public ratings)
@@ -66,14 +74,6 @@ Mumbai · Designer Clothing Store · 1.5 km from Manoranjan Sarees · ★ 5.0 (2
 Rajkumari by Richa Haware
 
 Mumbai · Bridal shop · 6.0 km from Manoranjan Sarees · ★ 4.3 (429 public ratings)
-
-Forever Pretty
-
-Mumbai · Women's clothing store · 6.0 km from Manoranjan Sarees · ★ 4.9 (1200 public ratings)
-
-Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
-
-Malad East · Bridal shop · 9.6 km from Manoranjan Sarees · ★ 4.4 (242 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

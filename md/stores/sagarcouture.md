@@ -71,9 +71,9 @@ Mehr by Pretty
 
 Bandra · Bridal shop · 0.7 km from SagarCouture · ★ 4.4 (14 public ratings)
 
-Aza Fashions, Bandra, Mumbai.
+Papa Don't Preach
 
-Bandra · Clothing Shop · 0.7 km from SagarCouture · ★ 4.5 (1500 public ratings)
+Bandra · Designer Clothing Store · 0.7 km from SagarCouture
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

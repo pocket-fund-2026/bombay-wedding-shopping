@@ -67,13 +67,13 @@ Suman Rungta
 
 Mumbai · Bridal shop · 2.0 km from Asbaab by Madiha farooq
 
+Ensemble, Santacruz West
+
+Santacruz · Designer Clothing Store · 2.0 km from Asbaab by Madiha farooq
+
 Eliperi Fashion (India) Pvt. Ltd.
 
 Andheri West · Clothing store · 2.2 km from Asbaab by Madiha farooq · ★ 4.4 (399 public ratings)
-
-Tirumala Shopping Centre
-
-Andheri West · Clothing store · 2.2 km from Asbaab by Madiha farooq · ★ 4.1 (5200 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

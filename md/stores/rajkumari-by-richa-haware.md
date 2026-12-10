@@ -71,9 +71,9 @@ Manoranjan Sarees
 
 Mulund · Bridal shop · 6.0 km from Rajkumari by Richa Haware
 
-Textures Design Studio
+Mads Fashion House
 
-Ghatkopar · Designer Clothing Store · 11.4 km from Rajkumari by Richa Haware
+Mulund · Bridal shop · 6.2 km from Rajkumari by Richa Haware
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

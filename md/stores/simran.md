@@ -51,6 +51,10 @@ Name, address, phone, category, and the public rating (4.6 / 5 from 208 ratings)
 
 ##### Nearby stores
 
+Waman Hari Pethe Sons, Dadar
+
+Dadar-Matunga · Jewellery Store · 0.0 km from Simran
+
 Mogra Mumbai
 
 Dadar-Matunga · Clothing store · 0.1 km from Simran · ★ 3.6 (58 public ratings)
@@ -70,10 +74,6 @@ Dadar-Matunga · Women's clothing store · 1.2 km from Simran · ★ 4.9 (111 pu
 Aari
 
 Dadar-Matunga · Bridal shop · 1.2 km from Simran · ★ 4.6 (8600 public ratings)
-
-Retail Mills Cloth Stores
-
-Dadar-Matunga · Women's clothing store · 1.2 km from Simran · ★ 4.2 (791 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

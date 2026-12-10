@@ -51,6 +51,14 @@ Only Paithani
 
 Mulund · Bridal shop · 0.0 km from RJ Jeweller
 
+Mads Fashion House
+
+Mulund · Bridal shop · 0.7 km from RJ Jeweller
+
+Waman Hari Pethe Sons, Mulund
+
+Mulund · Jewellery Store · 0.7 km from RJ Jeweller
+
 Label Bhavik
 
 Mumbai · Designer Clothing Store · 0.8 km from RJ Jeweller · ★ 5.0 (26 public ratings)
@@ -62,14 +70,6 @@ Mulund · Bridal shop · 1.0 km from RJ Jeweller
 Rajkumari by Richa Haware
 
 Mumbai · Bridal shop · 5.7 km from RJ Jeweller · ★ 4.3 (429 public ratings)
-
-Forever Pretty
-
-Mumbai · Women's clothing store · 5.8 km from RJ Jeweller · ★ 4.9 (1200 public ratings)
-
-Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
-
-Malad East · Bridal shop · 10.1 km from RJ Jeweller · ★ 4.4 (242 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

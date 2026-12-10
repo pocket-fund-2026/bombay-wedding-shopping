@@ -47,6 +47,10 @@ Name, address, phone, category, and the public rating (3.6 / 5 from 58 ratings) 
 
 ##### Nearby stores
 
+Waman Hari Pethe Sons, Dadar
+
+Dadar-Matunga · Jewellery Store · 0.0 km from Mogra Mumbai
+
 Karleo
 
 Dadar-Matunga · Bridal shop · 0.1 km from Mogra Mumbai · ★ 4.3 (127 public ratings)
@@ -66,10 +70,6 @@ Dadar-Matunga · Bridal shop · 1.1 km from Mogra Mumbai · ★ 4.6 (8600 public
 Retail Mills Cloth Stores
 
 Dadar-Matunga · Women's clothing store · 1.1 km from Mogra Mumbai · ★ 4.2 (791 public ratings)
-
-Wear It Once Store
-
-Dadar-Matunga · Bridal shop · 1.1 km from Mogra Mumbai · ★ 4.9 (607 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

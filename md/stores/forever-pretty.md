@@ -67,9 +67,9 @@ Manoranjan Sarees
 
 Mulund · Bridal shop · 6.0 km from Forever Pretty
 
-Textures Design Studio
+Mads Fashion House
 
-Ghatkopar · Designer Clothing Store · 11.3 km from Forever Pretty
+Mulund · Bridal shop · 6.3 km from Forever Pretty
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

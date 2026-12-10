@@ -67,13 +67,13 @@ Mogra Mumbai
 
 Dadar-Matunga · Clothing store · 1.1 km from Novelty - Exclusive Lehenga Store · ★ 3.6 (58 public ratings)
 
+Waman Hari Pethe Sons, Dadar
+
+Dadar-Matunga · Jewellery Store · 1.2 km from Novelty - Exclusive Lehenga Store
+
 Simran
 
 Dadar-Matunga · Designer Clothing Store · 1.2 km from Novelty - Exclusive Lehenga Store · ★ 4.6 (208 public ratings)
-
-Aari
-
-Dadar-Matunga · Bridal shop · 1.3 km from Novelty - Exclusive Lehenga Store · ★ 4.6 (8600 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

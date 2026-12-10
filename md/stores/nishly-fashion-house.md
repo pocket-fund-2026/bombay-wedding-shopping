@@ -59,17 +59,17 @@ Ghatkopar Cloth Stores
 
 Ghatkopar · Bridal shop · 2.2 km from Nishly Fashion House
 
-Insha's Fashion Hub
+Tribhovandas Bhimji Zaveri, Ghatkopar
 
-Mumbai · Clothing store · 4.2 km from Nishly Fashion House · ★ 5.0 (58 public ratings)
+Ghatkopar · Jewellery Store · 2.2 km from Nishly Fashion House
 
-Indian Art Ethnic Wear
+Kalyan Jewellers, Ghatkopar East
 
-Mumbai · Men's clothing store · 4.5 km from Nishly Fashion House · ★ 5.0 (31 public ratings)
+Ghatkopar · Jewellery Store · 2.6 km from Nishly Fashion House
 
-Tulsi Studio
+Shreeya Ethnic Couture
 
-Mumbai · Bridal shop · 4.6 km from Nishly Fashion House · ★ 4.8 (12000 public ratings)
+Chembur · Bridal shop · 2.8 km from Nishly Fashion House
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

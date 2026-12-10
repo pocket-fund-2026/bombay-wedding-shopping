@@ -63,17 +63,17 @@ POPIN - KANDIVALI
 
 Kandivali · Bridal shop · 2.3 km from Aliishadliima - The Bridal Studio · ★ 4.4 (3200 public ratings)
 
+Riwaaya
+
+Goregaon · Bridal shop · 2.9 km from Aliishadliima - The Bridal Studio
+
 Neeru's, Infiniti Mall
 
 Mumbai · Bridal shop · 3.0 km from Aliishadliima - The Bridal Studio
 
-Bharti's
+Aura Design Studio
 
-Andheri West · Bridal shop · 5.1 km from Aliishadliima - The Bridal Studio
-
-Ashu Collections, Malad West
-
-Mumbai · Bridal shop · 5.3 km from Aliishadliima - The Bridal Studio
+Goregaon · Bridal shop · 3.4 km from Aliishadliima - The Bridal Studio
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -51,6 +51,10 @@ Kimaya, Juhu
 
 Juhu · Designer Clothing Store · 0.0 km from Pernia's Pop-Up Studio, Juhu
 
+Ensemble, Santacruz West
+
+Santacruz · Designer Clothing Store · 1.1 km from Pernia's Pop-Up Studio, Juhu
+
 Manish Malhotra Flagship Bridal Store
 
 Bandra · Bridal shop · 1.3 km from Pernia's Pop-Up Studio, Juhu · ★ 4.0 (172 public ratings)
@@ -66,10 +70,6 @@ Khar · Bridal shop · 1.6 km from Pernia's Pop-Up Studio, Juhu · ★ 4.4 (77 p
 KALKI Flagship Store Santacruz
 
 Santacruz · Designer Clothing Store · 1.6 km from Pernia's Pop-Up Studio, Juhu · ★ 4.5 (6200 public ratings)
-
-Bmby Wear
-
-Santacruz · Bridal shop · 1.6 km from Pernia's Pop-Up Studio, Juhu · ★ 4.8 (2500 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -28,7 +28,7 @@ Editorial picks, not independently verified or drawn from our scraped store data
 
 ## Real stores in our directory
 
-Our scraped dataset doesn't have a listing from this exact quarter yet. Browse the [full 139-store directory](https://bombay-bride.com/stores) or the [map](https://bombay-bride.com/map) instead.
+Our scraped dataset doesn't have a listing from this exact quarter yet. Browse the [full 149-store directory](https://bombay-bride.com/stores) or the [map](https://bombay-bride.com/map) instead.
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

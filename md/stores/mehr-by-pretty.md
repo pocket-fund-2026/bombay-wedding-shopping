@@ -51,6 +51,10 @@ Name, address, phone, category, and the public rating (4.4 / 5 from 14 ratings) 
 
 ##### Nearby stores
 
+Papa Don't Preach
+
+Bandra · Designer Clothing Store · 0.2 km from Mehr by Pretty
+
 Golecha Jewels
 
 Bandra · Jewellery Store · 0.2 km from Mehr by Pretty
@@ -70,10 +74,6 @@ Bandra · Women's clothing store · 0.4 km from Mehr by Pretty · ★ 4.9 (267 p
 Lasa wedding gown
 
 Bandra · Wedding store · 0.5 km from Mehr by Pretty · ★ 4.6 (351 public ratings)
-
-Nikhaar Creations
-
-Bandra · Tailor · 0.7 km from Mehr by Pretty · ★ 4.7 (218 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml
