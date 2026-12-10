@@ -51,6 +51,10 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+Senco Gold & Diamonds, Lokhandwala
+
+Andheri West · Jewellery Store · 0.8 km from Ashu Collections, Malad West
+
 Soniya Creation
 
 Andheri West · Bridal shop · 0.8 km from Ashu Collections, Malad West
@@ -70,10 +74,6 @@ Goregaon · Bridal shop · 2.5 km from Ashu Collections, Malad West
 Tajore
 
 Andheri West · Bridal shop · 2.7 km from Ashu Collections, Malad West · ★ 4.8 (167 public ratings)
-
-Eliperi Fashion (India) Pvt. Ltd.
-
-Andheri West · Clothing store · 2.7 km from Ashu Collections, Malad West · ★ 4.4 (399 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

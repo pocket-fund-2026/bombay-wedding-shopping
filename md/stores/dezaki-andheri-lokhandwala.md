@@ -55,6 +55,10 @@ Soniya Creation
 
 Andheri West · Bridal shop · 0.0 km from Dezaki, Andheri Lokhandwala
 
+Senco Gold & Diamonds, Lokhandwala
+
+Andheri West · Jewellery Store · 0.1 km from Dezaki, Andheri Lokhandwala
+
 Ashu Collections, Malad West
 
 Mumbai · Bridal shop · 0.8 km from Dezaki, Andheri Lokhandwala
@@ -70,10 +74,6 @@ Andheri West · Bridal shop · 2.4 km from Dezaki, Andheri Lokhandwala · ★ 4.
 Tirumala Shopping Centre
 
 Andheri West · Clothing store · 2.4 km from Dezaki, Andheri Lokhandwala · ★ 4.1 (5200 public ratings)
-
-Zohra Textiles Corporation
-
-Andheri West · Bridal shop · 2.4 km from Dezaki, Andheri Lokhandwala
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

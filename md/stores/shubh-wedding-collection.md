@@ -71,9 +71,9 @@ Pushkar Bridal
 
 Borivali West · Bridal shop · 0.1 km from Shubh Wedding Collection
 
-Elle Bridal Creations
+Senco Gold & Diamonds, Borivali
 
-Borivali West · Bridal shop · 0.2 km from Shubh Wedding Collection
+Borivali West · Jewellery Store · 0.2 km from Shubh Wedding Collection
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

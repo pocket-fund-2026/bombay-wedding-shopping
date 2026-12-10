@@ -63,13 +63,13 @@ Dhaaga
 
 Borivali West · Bridal shop · 0.1 km from Niki Jewels
 
+Senco Gold & Diamonds, Borivali
+
+Borivali West · Jewellery Store · 0.1 km from Niki Jewels
+
 Manyavar and Mohey - SV Road - Borivali
 
 Borivali West · Bridal shop · 0.1 km from Niki Jewels
-
-Elle Bridal Creations
-
-Borivali West · Bridal shop · 0.2 km from Niki Jewels
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -51,6 +51,10 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+Senco Gold & Diamonds, Borivali
+
+Borivali West · Jewellery Store · 0.0 km from Pushkar Bridal
+
 Waman Hari Pethe Sons, Borivali West
 
 Borivali West · Jewellery Store · 0.0 km from Pushkar Bridal
@@ -68,10 +72,6 @@ Dhaaga
 Borivali West · Bridal shop · 0.2 km from Pushkar Bridal
 
 Manyavar and Mohey - SV Road - Borivali
-
-Borivali West · Bridal shop · 0.2 km from Pushkar Bridal
-
-Elle Bridal Creations
 
 Borivali West · Bridal shop · 0.2 km from Pushkar Bridal
 

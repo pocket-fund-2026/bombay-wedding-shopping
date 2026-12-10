@@ -55,9 +55,17 @@ Lehjaa Ethnic House
 
 Mumbai · Bridal shop · 0.4 km from Aliishadliima - The Bridal Studio
 
+Kalki Fashion, Goregaon
+
+Goregaon · Bridal shop · 0.4 km from Aliishadliima - The Bridal Studio
+
 Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
 
 Malad East · Bridal shop · 2.0 km from Aliishadliima - The Bridal Studio · ★ 4.4 (242 public ratings)
+
+Sneha Parekh
+
+Kandivali · Bridal shop · 2.0 km from Aliishadliima - The Bridal Studio
 
 POPIN - KANDIVALI
 
@@ -66,14 +74,6 @@ Kandivali · Bridal shop · 2.3 km from Aliishadliima - The Bridal Studio · ★
 Riwaaya
 
 Goregaon · Bridal shop · 2.9 km from Aliishadliima - The Bridal Studio
-
-Neeru's, Infiniti Mall
-
-Mumbai · Bridal shop · 3.0 km from Aliishadliima - The Bridal Studio
-
-Aura Design Studio
-
-Goregaon · Bridal shop · 3.4 km from Aliishadliima - The Bridal Studio
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

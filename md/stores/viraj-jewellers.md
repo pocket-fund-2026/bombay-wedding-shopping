@@ -59,17 +59,17 @@ Kalyan Jewellers, Ghatkopar East
 
 Ghatkopar · Jewellery Store · 0.4 km from Viraj Jewellers
 
+Meena Bazaar, Ghatkopar
+
+Ghatkopar · Bridal shop · 0.9 km from Viraj Jewellers
+
 Textures Design Studio
 
 Ghatkopar · Designer Clothing Store · 1.1 km from Viraj Jewellers
 
-Mahalaxmi Jewellers India Pvt Ltd
+SIA Jewellery, Ghatkopar
 
-Chembur · Jewellery Store · 2.2 km from Viraj Jewellers
-
-Nishly Fashion House
-
-Mumbai · Women's clothing store · 2.2 km from Viraj Jewellers · ★ 4.4 (323 public ratings)
+Ghatkopar · Jewellery Store · 1.8 km from Viraj Jewellers
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

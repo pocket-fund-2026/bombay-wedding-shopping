@@ -4489,5 +4489,303 @@ const STORES = [
     "geocodeConfidence": "road-level",
     "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/tribhovandas-bhimji-zaveri-lower-parel--e130708",
     "addedOn": "2026-12-10"
+  },
+  {
+    "id": "meena-bazaar-ghatkopar",
+    "slug": "meena-bazaar-ghatkopar",
+    "name": "Meena Bazaar, Ghatkopar",
+    "area": "Ghatkopar",
+    "region": "eastern-mumbai",
+    "address": "12 B, Second Floor, R City Mall, Ghatkopar 400086",
+    "phone": null,
+    "lat": 19.088152,
+    "lng": 72.903921,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/meena-bazaar-ghatkopar--e227043",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "sia-jewellery-ghatkopar",
+    "slug": "sia-jewellery-ghatkopar",
+    "name": "SIA Jewellery, Ghatkopar",
+    "area": "Ghatkopar",
+    "region": "eastern-mumbai",
+    "address": "9-A, Second Floor, R City Mall, LBS Marg, Ghatkopar - Vikhroli, Mumbai 400086",
+    "phone": null,
+    "lat": 19.095261,
+    "lng": 72.914264,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/sia-jewellery-ghatkopar--e205719",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "orra-ghatkopar",
+    "slug": "orra-ghatkopar",
+    "name": "Orra, Ghatkopar",
+    "area": "Ghatkopar",
+    "region": "eastern-mumbai",
+    "address": "G-71, Ground Floor, Phase-II, R- City Mall, LBS Marg, Ghatkopar (West), Mumbai 400086",
+    "phone": null,
+    "lat": 19.095561,
+    "lng": 72.914464,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/orra-ghatkopar--e131484",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "kalki-fashion-goregaon",
+    "slug": "kalki-fashion-goregaon",
+    "name": "Kalki Fashion, Goregaon",
+    "area": "Goregaon",
+    "region": "western-mumbai",
+    "address": "Ease Zone Mall, Opposite Rustomjee Tower, Sunder Nagar, Goregoan 400064",
+    "phone": null,
+    "lat": 19.189254,
+    "lng": 72.840323,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://weddingwire.in/bridal-lehenga/kalki-fashion-goregaon--e221063",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "sneha-parekh",
+    "slug": "sneha-parekh",
+    "name": "Sneha Parekh",
+    "area": "Kandivali",
+    "region": "western-mumbai",
+    "address": "Sanjana Bldg, Shop no. 1, Borivali - Kandivali, Mumbai 400067",
+    "phone": null,
+    "lat": 19.207447,
+    "lng": 72.838453,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://weddingwire.in/bridal-lehenga/sneha-parekh--e47471",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "lustrous-gems",
+    "slug": "lustrous-gems",
+    "name": "Lustrous Gems",
+    "area": "Breach Candy",
+    "region": "south-mumbai",
+    "address": "Navroji Gamadia Road, 17, 400026 Breach Candy, Mumbai",
+    "phone": null,
+    "lat": 18.974724,
+    "lng": 72.807287,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal",
+      "kundan",
+      "polki"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/lustrous-gems--e40570",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "tanya-rossi",
+    "slug": "tanya-rossi",
+    "name": "Tanya Rossi",
+    "area": "Breach Candy",
+    "region": "south-mumbai",
+    "address": "Hormuz Mansion, B Desai Road 72, Breach Candy, Mumbai 400026",
+    "phone": null,
+    "lat": 18.971167,
+    "lng": 72.808329,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/tanya-rossi--e19739",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "jhaveris",
+    "slug": "jhaveris",
+    "name": "Jhaveris",
+    "area": "Santacruz",
+    "region": "western-mumbai",
+    "address": "6, Juhu Ruturaj, Juhu Road, Santacruz West 400054",
+    "phone": null,
+    "lat": 19.084229,
+    "lng": 72.836288,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal",
+      "kundan",
+      "polki"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://weddingwire.in/bridal-jewellery/jhaveris--e125410",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "senco-gold-diamonds-lokhandwala",
+    "slug": "senco-gold-diamonds-lokhandwala",
+    "name": "Senco Gold & Diamonds, Lokhandwala",
+    "area": "Andheri West",
+    "region": "western-mumbai",
+    "address": "Unit No 8 To 11, 35 & 36, Karthik Complex, New Link Road, Opposite Laxmi Industrial Estate, Andheri West, Mumbai - 400053",
+    "phone": "7605087458",
+    "lat": 19.139032,
+    "lng": 72.829277,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal",
+      "gold",
+      "diamond"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://showrooms.sencogoldanddiamonds.com/jewellery-stores/maharashtra/mumbai/lokhandwala-c060",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "id": "senco-gold-diamonds-borivali",
+    "slug": "senco-gold-diamonds-borivali",
+    "name": "Senco Gold & Diamonds, Borivali",
+    "area": "Borivali West",
+    "region": "western-mumbai",
+    "address": "Shop No. 1 & 2, Ground Floor, Nakshtra Tower, Chandavarkar Lane, Lokmanya Tilak Nagar, Borivali West, Mumbai - 400092",
+    "phone": "022 3512 0443",
+    "lat": 19.242824,
+    "lng": 72.848298,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal",
+      "gold",
+      "diamond"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://showrooms.sencogoldanddiamonds.com/jewellery-stores/maharashtra/mumbai/borivali-co80",
+    "addedOn": "2026-12-10"
   }
 ];

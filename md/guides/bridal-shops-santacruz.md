@@ -3,7 +3,7 @@ title: "Best Bridal Shops in Santacruz, Mumbai — Ranked | Bombay Bride"
 url: https://bombay-bride.com/guides/bridal-shops-santacruz
 ---
 
-> 9 bridal shops in Santacruz, ranked by public rating. Address, phone and directions for each.
+> 10 bridal shops in Santacruz, ranked by public rating. Address, phone and directions for each.
 
 Skip to content
 
@@ -13,7 +13,7 @@ Ranked guide
 
 Santacruz is the densest cluster of fixed-price bridal studios on the western line, running along SV Road and Linking Road, with Natraj Market's wholesale lanes a short walk away. These are the bridal-tagged stores in our directory that sit in Santacruz, ranked by public rating.
 
-9 stores, best-rated first
+10 stores, best-rated first
 
 1. [Feathership Design Couture: Best Bridal Store in Santacruz, Mumbai Bridal shop · Santacruz ★ 4.9 (334 public ratings)](https://bombay-bride.com/stores/feathership-design-couture-best-bridal-store-in-santacruz-mu) "... for anyone looking for classy and stylish wedding wear."
 2. [Bmby Wear Bridal shop · Santacruz ★ 4.8 (2500 public ratings)](https://bombay-bride.com/stores/bmby-wear) "Their service made our wedding shopping quick, smooth, and stress-free."
@@ -22,8 +22,9 @@ Santacruz is the densest cluster of fixed-price bridal studios on the western li
 5. [Fashion Designer Studio x RISA BY RINKESH AND SANCHI Bridal shop · Santacruz ★ 4.6 (588 public ratings)](https://bombay-bride.com/stores/fashion-designer-studio-x-risa-by-rinkesh-and-sanchi) "Perfect wedding shop .. high quality 👌 and timely delivery 👌"
 6. [Ayra Bridal Couture Bridal shop · Santacruz ★ 4.6 (357 public ratings)](https://bombay-bride.com/stores/ayra-bridal-couture)
 7. [Ensemble, Santacruz West Designer Clothing Store · Santacruz No public rating on file](https://bombay-bride.com/stores/ensemble-santacruz-west)
-8. [Shan Wedding & Designer Clothes Bridal shop · Santacruz ★ 4.3 (711 public ratings)](https://bombay-bride.com/stores/shan-wedding-designer-clothes)
-9. [Roopkala Heritage Bridal shop · Santacruz ★ 4.3 (2200 public ratings)](https://bombay-bride.com/stores/roopkala-heritage) "Highly recommend this store for affordable wedding outfits."
+8. [Jhaveris Jewellery Store · Santacruz No public rating on file](https://bombay-bride.com/stores/jhaveris)
+9. [Shan Wedding & Designer Clothes Bridal shop · Santacruz ★ 4.3 (711 public ratings)](https://bombay-bride.com/stores/shan-wedding-designer-clothes)
+10. [Roopkala Heritage Bridal shop · Santacruz ★ 4.3 (2200 public ratings)](https://bombay-bride.com/stores/roopkala-heritage) "Highly recommend this store for affordable wedding outfits."
 
 ## How we ranked these
 
@@ -33,7 +34,7 @@ Name, address, phone and public rating come from public Google Maps listings and
 
 ### How many bridal shops are there in Santacruz?
 
-Bombay Bride lists 9 bridal shops for Santacruz, each with address, phone and public rating.
+Bombay Bride lists 10 bridal shops for Santacruz, each with address, phone and public rating.
 
 ### Which is the highest-rated of these bridal shops?
 

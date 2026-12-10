@@ -71,9 +71,9 @@ Lehjaa Ethnic House
 
 Mumbai · Bridal shop · 2.9 km from Riwaaya
 
-Aliishadliima - The Bridal Studio
+Kalki Fashion, Goregaon
 
-Mumbai · Bridal shop · 2.9 km from Riwaaya · ★ 4.8 (77 public ratings)
+Goregaon · Bridal shop · 2.9 km from Riwaaya
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

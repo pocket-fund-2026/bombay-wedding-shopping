@@ -59,6 +59,10 @@ Benzer for Men
 
 Breach Candy · Men's clothing store · 0.6 km from Payal Singhal · ★ 4.3 (1600 public ratings)
 
+Tanya Rossi
+
+Breach Candy · Jewellery Store · 0.7 km from Payal Singhal
+
 Jaipur Jewels
 
 Malabar Hill · Jewellery Store · 0.7 km from Payal Singhal
@@ -66,10 +70,6 @@ Malabar Hill · Jewellery Store · 0.7 km from Payal Singhal
 Jajobaa
 
 Malabar Hill · Designer Clothing Store · 0.8 km from Payal Singhal · ★ 4.8 (138 public ratings)
-
-RIYAZ GANGJI LIBAS - Designer Clothes Shworoon in Mumbai
-
-Malabar Hill · Designer Clothing Store · 0.8 km from Payal Singhal · ★ 4.4 (126 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

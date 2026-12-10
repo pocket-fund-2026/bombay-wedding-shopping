@@ -51,6 +51,10 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+Jhaveris
+
+Santacruz · Jewellery Store · 0.2 km from Ensemble, Santacruz West
+
 Manish Malhotra Flagship Bridal Store
 
 Bandra · Bridal shop · 0.6 km from Ensemble, Santacruz West · ★ 4.0 (172 public ratings)
@@ -70,10 +74,6 @@ Santacruz · Designer Clothing Store · 0.7 km from Ensemble, Santacruz West · 
 Feathership Design Couture: Best Bridal Store in Santacruz, Mumbai
 
 Santacruz · Bridal shop · 0.7 km from Ensemble, Santacruz West · ★ 4.9 (334 public ratings)
-
-ARHA world - Designer Studio
-
-Santacruz · Designer Clothing Store · 0.8 km from Ensemble, Santacruz West · ★ 4.7 (158 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

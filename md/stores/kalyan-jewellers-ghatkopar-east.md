@@ -59,17 +59,17 @@ Ghatkopar Cloth Stores
 
 Ghatkopar · Bridal shop · 0.5 km from Kalyan Jewellers, Ghatkopar East
 
+Meena Bazaar, Ghatkopar
+
+Ghatkopar · Bridal shop · 0.5 km from Kalyan Jewellers, Ghatkopar East
+
 Textures Design Studio
 
 Ghatkopar · Designer Clothing Store · 1.0 km from Kalyan Jewellers, Ghatkopar East
 
-De Elite Multidesigner Fashion Studio
+SIA Jewellery, Ghatkopar
 
-Ghatkopar · Bridal shop · 2.5 km from Kalyan Jewellers, Ghatkopar East
-
-Mahalaxmi Jewellers India Pvt Ltd
-
-Chembur · Jewellery Store · 2.5 km from Kalyan Jewellers, Ghatkopar East
+Ghatkopar · Jewellery Store · 1.4 km from Kalyan Jewellers, Ghatkopar East
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

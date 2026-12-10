@@ -51,6 +51,10 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+Senco Gold & Diamonds, Lokhandwala
+
+Andheri West · Jewellery Store · 0.8 km from Bharti's
+
 Soniya Creation
 
 Andheri West · Bridal shop · 0.8 km from Bharti's
@@ -70,10 +74,6 @@ Goregaon · Bridal shop · 2.8 km from Bharti's
 Zohra Textiles Corporation
 
 Andheri West · Bridal shop · 3.2 km from Bharti's
-
-Tajore
-
-Andheri West · Bridal shop · 3.2 km from Bharti's · ★ 4.8 (167 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

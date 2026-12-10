@@ -59,6 +59,10 @@ Waman Hari Pethe Sons, Borivali West
 
 Borivali West · Jewellery Store · 0.2 km from Elle Bridal Creations
 
+Senco Gold & Diamonds, Borivali
+
+Borivali West · Jewellery Store · 0.2 km from Elle Bridal Creations
+
 Niki Jewels
 
 Borivali West · Jewellery Store · 0.2 km from Elle Bridal Creations
@@ -68,10 +72,6 @@ Shubh Wedding Collection
 Borivali West · Bridal shop · 0.2 km from Elle Bridal Creations
 
 Dhaaga
-
-Borivali West · Bridal shop · 0.3 km from Elle Bridal Creations
-
-Manyavar and Mohey - SV Road - Borivali
 
 Borivali West · Bridal shop · 0.3 km from Elle Bridal Creations
 

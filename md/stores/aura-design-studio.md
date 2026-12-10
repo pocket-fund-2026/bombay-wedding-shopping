@@ -63,6 +63,10 @@ Lehjaa Ethnic House
 
 Mumbai · Bridal shop · 3.2 km from Aura Design Studio
 
+Kalki Fashion, Goregaon
+
+Goregaon · Bridal shop · 3.2 km from Aura Design Studio
+
 Aliishadliima - The Bridal Studio
 
 Mumbai · Bridal shop · 3.4 km from Aura Design Studio · ★ 4.8 (77 public ratings)
@@ -70,10 +74,6 @@ Mumbai · Bridal shop · 3.4 km from Aura Design Studio · ★ 4.8 (77 public ra
 Ashu Collections, Malad West
 
 Mumbai · Bridal shop · 4.1 km from Aura Design Studio
-
-POPIN - KANDIVALI
-
-Kandivali · Bridal shop · 4.2 km from Aura Design Studio · ★ 4.4 (3200 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

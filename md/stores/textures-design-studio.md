@@ -55,6 +55,14 @@ Kalyan Jewellers, Ghatkopar East
 
 Ghatkopar · Jewellery Store · 1.0 km from Textures Design Studio
 
+SIA Jewellery, Ghatkopar
+
+Ghatkopar · Jewellery Store · 1.1 km from Textures Design Studio
+
+Orra, Ghatkopar
+
+Ghatkopar · Jewellery Store · 1.1 km from Textures Design Studio
+
 Viraj Jewellers
 
 Ghatkopar · Jewellery Store · 1.1 km from Textures Design Studio
@@ -66,14 +74,6 @@ Ghatkopar · Jewellery Store · 1.1 km from Textures Design Studio
 Ghatkopar Cloth Stores
 
 Ghatkopar · Bridal shop · 1.2 km from Textures Design Studio
-
-Nishly Fashion House
-
-Mumbai · Women's clothing store · 2.2 km from Textures Design Studio · ★ 4.4 (323 public ratings)
-
-De Elite Multidesigner Fashion Studio
-
-Ghatkopar · Bridal shop · 2.4 km from Textures Design Studio
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

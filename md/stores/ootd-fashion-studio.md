@@ -51,25 +51,25 @@ De Elite Multidesigner Fashion Studio
 
 Ghatkopar · Bridal shop · 1.1 km from OOTD Fashion Studio
 
+Orra, Ghatkopar
+
+Ghatkopar · Jewellery Store · 1.5 km from OOTD Fashion Studio
+
+SIA Jewellery, Ghatkopar
+
+Ghatkopar · Jewellery Store · 1.5 km from OOTD Fashion Studio
+
 Textures Design Studio
 
 Ghatkopar · Designer Clothing Store · 2.4 km from OOTD Fashion Studio
 
+Meena Bazaar, Ghatkopar
+
+Ghatkopar · Bridal shop · 2.8 km from OOTD Fashion Studio
+
 Kalyan Jewellers, Ghatkopar East
 
 Ghatkopar · Jewellery Store · 2.9 km from OOTD Fashion Studio
-
-Viraj Jewellers
-
-Ghatkopar · Jewellery Store · 3.3 km from OOTD Fashion Studio
-
-Tribhovandas Bhimji Zaveri, Ghatkopar
-
-Ghatkopar · Jewellery Store · 3.3 km from OOTD Fashion Studio
-
-Ghatkopar Cloth Stores
-
-Ghatkopar · Bridal shop · 3.3 km from OOTD Fashion Studio
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

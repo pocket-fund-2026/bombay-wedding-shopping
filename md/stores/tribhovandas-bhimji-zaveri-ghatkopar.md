@@ -59,17 +59,17 @@ Kalyan Jewellers, Ghatkopar East
 
 Ghatkopar · Jewellery Store · 0.4 km from Tribhovandas Bhimji Zaveri, Ghatkopar
 
+Meena Bazaar, Ghatkopar
+
+Ghatkopar · Bridal shop · 0.9 km from Tribhovandas Bhimji Zaveri, Ghatkopar
+
 Textures Design Studio
 
 Ghatkopar · Designer Clothing Store · 1.1 km from Tribhovandas Bhimji Zaveri, Ghatkopar
 
-Mahalaxmi Jewellers India Pvt Ltd
+SIA Jewellery, Ghatkopar
 
-Chembur · Jewellery Store · 2.1 km from Tribhovandas Bhimji Zaveri, Ghatkopar
-
-Nishly Fashion House
-
-Mumbai · Women's clothing store · 2.2 km from Tribhovandas Bhimji Zaveri, Ghatkopar · ★ 4.4 (323 public ratings)
+Ghatkopar · Jewellery Store · 1.8 km from Tribhovandas Bhimji Zaveri, Ghatkopar
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

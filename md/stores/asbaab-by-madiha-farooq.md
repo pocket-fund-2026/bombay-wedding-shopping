@@ -67,13 +67,13 @@ Sunita Gupta Jewellery
 
 Juhu · Jewellery Store · 1.9 km from Asbaab by Madiha farooq
 
+Jhaveris
+
+Santacruz · Jewellery Store · 1.9 km from Asbaab by Madiha farooq
+
 Suman Rungta
 
 Mumbai · Bridal shop · 2.0 km from Asbaab by Madiha farooq
-
-Ensemble, Santacruz West
-
-Santacruz · Designer Clothing Store · 2.0 km from Asbaab by Madiha farooq
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

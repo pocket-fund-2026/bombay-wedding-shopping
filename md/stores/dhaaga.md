@@ -71,9 +71,9 @@ Pushkar Bridal
 
 Borivali West · Bridal shop · 0.2 km from Dhaaga
 
-Elle Bridal Creations
+Senco Gold & Diamonds, Borivali
 
-Borivali West · Bridal shop · 0.3 km from Dhaaga
+Borivali West · Jewellery Store · 0.2 km from Dhaaga
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

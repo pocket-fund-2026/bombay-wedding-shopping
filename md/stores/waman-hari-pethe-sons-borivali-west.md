@@ -55,6 +55,10 @@ Niki Jewels
 
 Borivali West · Jewellery Store · 0.0 km from Waman Hari Pethe Sons, Borivali West
 
+Senco Gold & Diamonds, Borivali
+
+Borivali West · Jewellery Store · 0.1 km from Waman Hari Pethe Sons, Borivali West
+
 Shubh Wedding Collection
 
 Borivali West · Bridal shop · 0.1 km from Waman Hari Pethe Sons, Borivali West
@@ -64,10 +68,6 @@ Dhaaga
 Borivali West · Bridal shop · 0.1 km from Waman Hari Pethe Sons, Borivali West
 
 Manyavar and Mohey - SV Road - Borivali
-
-Borivali West · Bridal shop · 0.2 km from Waman Hari Pethe Sons, Borivali West
-
-Elle Bridal Creations
 
 Borivali West · Bridal shop · 0.2 km from Waman Hari Pethe Sons, Borivali West
 
