@@ -41,7 +41,7 @@ Fizzy Goblet, Oberoi Mall is tagged for fashion, wedding, bridal, accessories, b
 
 ## Evidence & sourcing
 
-Name, address, category and any phone number come from [this public page](https://www.indiacustomercare.com/fizzygoblet-customer-care-no-91376-70169), read on 2026-12-10. We have not visited or called the store, and we hold no rating or opening hours for it. Coordinates are placed at the general area center because the address text didn't resolve to a specific street match — treat the pin as approximate only. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
+Name, address, category and any phone number come from [this public page](https://www.fizzygoblet.com/pages/store-locator), read on 2026-12-10. We have not visited or called the store, and we hold no rating or opening hours for it. Coordinates are placed at the general area center because the address text didn't resolve to a specific street match — treat the pin as approximate only. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
 
 [Open in Google Maps](https://www.google.com/maps/dir/?api=1&destination=19.169361,72.862029) [View on map](https://bombay-bride.com/map?store=fizzy-goblet-oberoi-mall)
 

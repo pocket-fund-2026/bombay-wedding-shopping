@@ -5000,7 +5000,7 @@ const STORES = [
     "reviewQuote": null,
     "approxLocation": true,
     "geocodeConfidence": "road-level",
-    "sourceUrl": "https://www.indiacustomercare.com/fizzygoblet-customer-care-no-91376-70169",
+    "sourceUrl": "https://www.fizzygoblet.com/pages/store-locator",
     "addedOn": "2026-12-10"
   },
   {
@@ -5030,7 +5030,7 @@ const STORES = [
     "reviewQuote": null,
     "approxLocation": true,
     "geocodeConfidence": "area-level",
-    "sourceUrl": "https://www.indiacustomercare.com/fizzygoblet-customer-care-no-91376-70169",
+    "sourceUrl": "https://www.fizzygoblet.com/pages/store-locator",
     "addedOn": "2026-12-10"
   },
   {
