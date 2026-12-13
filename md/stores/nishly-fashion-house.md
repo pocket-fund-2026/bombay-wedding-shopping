@@ -55,6 +55,10 @@ Textures Design Studio
 
 Ghatkopar · Designer Clothing Store · 2.2 km from Nishly Fashion House
 
+Chikoo Bridal
+
+Ghatkopar · Jewellery Store · 2.2 km from Nishly Fashion House
+
 Ghatkopar Cloth Stores
 
 Ghatkopar · Bridal shop · 2.2 km from Nishly Fashion House
@@ -66,10 +70,6 @@ Ghatkopar · Jewellery Store · 2.2 km from Nishly Fashion House
 Viraj Jewellers
 
 Ghatkopar · Jewellery Store · 2.2 km from Nishly Fashion House
-
-Maisolos
-
-Chembur · Bridal shop · 2.3 km from Nishly Fashion House
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

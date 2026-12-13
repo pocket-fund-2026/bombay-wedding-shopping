@@ -55,6 +55,10 @@ Tausha design's
 
 Bandra · Designer Clothing Store · 0.0 km from Fizzy Goblet, Khar · ★ 4.6 (81 public ratings)
 
+Manyavar and Mohey - Infiniti Mall Malad
+
+Mumbai · Bridal shop · 0.0 km from Fizzy Goblet, Khar
+
 Manish Malhotra Flagship Bridal Store
 
 Bandra · Bridal shop · 0.0 km from Fizzy Goblet, Khar · ★ 4.0 (172 public ratings)
@@ -70,10 +74,6 @@ Santacruz · Designer Clothing Store · 0.4 km from Fizzy Goblet, Khar · ★ 4.
 Bmby Wear
 
 Santacruz · Bridal shop · 0.4 km from Fizzy Goblet, Khar · ★ 4.8 (2500 public ratings)
-
-Ayra Bridal Couture
-
-Santacruz · Bridal shop · 0.4 km from Fizzy Goblet, Khar · ★ 4.6 (357 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

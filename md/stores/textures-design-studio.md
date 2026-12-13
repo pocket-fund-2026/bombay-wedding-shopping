@@ -51,9 +51,17 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+Chikoo Bridal
+
+Ghatkopar · Jewellery Store · 0.0 km from Textures Design Studio
+
 Kalyan Jewellers, Ghatkopar East
 
 Ghatkopar · Jewellery Store · 1.0 km from Textures Design Studio
+
+Tanishq, R City Mall
+
+Ghatkopar · Jewellery Store · 1.1 km from Textures Design Studio
 
 SIA Jewellery, Ghatkopar
 
@@ -66,14 +74,6 @@ Ghatkopar · Jewellery Store · 1.1 km from Textures Design Studio
 Viraj Jewellers
 
 Ghatkopar · Jewellery Store · 1.1 km from Textures Design Studio
-
-Tribhovandas Bhimji Zaveri, Ghatkopar
-
-Ghatkopar · Jewellery Store · 1.1 km from Textures Design Studio
-
-Ghatkopar Cloth Stores
-
-Ghatkopar · Bridal shop · 1.2 km from Textures Design Studio
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -67,9 +67,9 @@ Textures Design Studio
 
 Ghatkopar · Designer Clothing Store · 1.0 km from Kalyan Jewellers, Ghatkopar East
 
-SIA Jewellery, Ghatkopar
+Chikoo Bridal
 
-Ghatkopar · Jewellery Store · 1.4 km from Kalyan Jewellers, Ghatkopar East
+Ghatkopar · Jewellery Store · 1.0 km from Kalyan Jewellers, Ghatkopar East
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

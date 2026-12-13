@@ -51,6 +51,14 @@ SIA Jewellery, Ghatkopar
 
 Ghatkopar · Jewellery Store · 0.0 km from Orra, Ghatkopar
 
+Tanishq, R City Mall
+
+Ghatkopar · Jewellery Store · 0.1 km from Orra, Ghatkopar
+
+Chikoo Bridal
+
+Ghatkopar · Jewellery Store · 1.1 km from Orra, Ghatkopar
+
 Textures Design Studio
 
 Ghatkopar · Designer Clothing Store · 1.1 km from Orra, Ghatkopar
@@ -62,14 +70,6 @@ Ghatkopar · Bridal shop · 1.3 km from Orra, Ghatkopar
 Meena Bazaar, Ghatkopar
 
 Ghatkopar · Bridal shop · 1.4 km from Orra, Ghatkopar
-
-OOTD Fashion Studio
-
-Mumbai · Bridal shop · 1.5 km from Orra, Ghatkopar
-
-Kalyan Jewellers, Ghatkopar East
-
-Ghatkopar · Jewellery Store · 1.5 km from Orra, Ghatkopar
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

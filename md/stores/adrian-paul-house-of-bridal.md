@@ -67,6 +67,10 @@ Manish Malhotra Flagship Bridal Store
 
 Bandra · Bridal shop · 1.0 km from Adrian Paul - House of Bridal · ★ 4.0 (172 public ratings)
 
+Manyavar and Mohey - Infiniti Mall Malad
+
+Mumbai · Bridal shop · 1.0 km from Adrian Paul - House of Bridal
+
 White Maison de Couture
 
 Mumbai · Bridal shop · 1.1 km from Adrian Paul - House of Bridal · ★ 4.5 (60 public ratings)
@@ -74,10 +78,6 @@ Mumbai · Bridal shop · 1.1 km from Adrian Paul - House of Bridal · ★ 4.5 (6
 Nikhaar Creations
 
 Bandra · Tailor · 1.2 km from Adrian Paul - House of Bridal · ★ 4.7 (218 public ratings)
-
-ARHA world - Designer Studio
-
-Santacruz · Designer Clothing Store · 1.2 km from Adrian Paul - House of Bridal · ★ 4.7 (158 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

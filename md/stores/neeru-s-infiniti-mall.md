@@ -51,6 +51,10 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+Monika Srivastava
+
+Kandivali · Designer Clothing Store · 0.9 km from Neeru's, Infiniti Mall
+
 Sneha Parekh
 
 Kandivali · Bridal shop · 1.0 km from Neeru's, Infiniti Mall
@@ -59,6 +63,10 @@ POPIN - KANDIVALI
 
 Kandivali · Bridal shop · 1.7 km from Neeru's, Infiniti Mall · ★ 4.4 (3200 public ratings)
 
+Sushila Enterprises
+
+Kandivali · Bridal shop · 2.7 km from Neeru's, Infiniti Mall
+
 Manyavar and Mohey - SV Road - Borivali
 
 Borivali West · Bridal shop · 2.9 km from Neeru's, Infiniti Mall
@@ -66,14 +74,6 @@ Borivali West · Bridal shop · 2.9 km from Neeru's, Infiniti Mall
 Dhaaga
 
 Borivali West · Bridal shop · 2.9 km from Neeru's, Infiniti Mall
-
-Shubh Wedding Collection
-
-Borivali West · Bridal shop · 3.0 km from Neeru's, Infiniti Mall
-
-Manubhai Jewellers
-
-Borivali West · Jewellery Store · 3.0 km from Neeru's, Infiniti Mall
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

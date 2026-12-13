@@ -55,6 +55,10 @@ Kalki Fashion, Goregaon
 
 Goregaon · Bridal shop · 0.0 km from Lehjaa Ethnic House
 
+New Designer Fashion
+
+Malad East · Bridal shop · 0.1 km from Lehjaa Ethnic House
+
 Aliishadliima - The Bridal Studio
 
 Mumbai · Bridal shop · 0.4 km from Lehjaa Ethnic House · ★ 4.8 (77 public ratings)
@@ -67,13 +71,9 @@ Sneha Parekh
 
 Kandivali · Bridal shop · 2.1 km from Lehjaa Ethnic House
 
-POPIN - KANDIVALI
+Monika Srivastava
 
-Kandivali · Bridal shop · 2.1 km from Lehjaa Ethnic House · ★ 4.4 (3200 public ratings)
-
-Riwaaya
-
-Goregaon · Bridal shop · 2.9 km from Lehjaa Ethnic House
+Kandivali · Designer Clothing Store · 2.1 km from Lehjaa Ethnic House
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

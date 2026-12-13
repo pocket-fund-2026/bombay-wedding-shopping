@@ -71,9 +71,9 @@ Textures Design Studio
 
 Ghatkopar · Designer Clothing Store · 1.2 km from Ghatkopar Cloth Stores
 
-SIA Jewellery, Ghatkopar
+Chikoo Bridal
 
-Ghatkopar · Jewellery Store · 1.8 km from Ghatkopar Cloth Stores
+Ghatkopar · Jewellery Store · 1.2 km from Ghatkopar Cloth Stores
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

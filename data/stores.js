@@ -5090,5 +5090,305 @@ const STORES = [
     "geocodeConfidence": "road-level",
     "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/tribhovandas-bhimji-zaveri-charni-road--e66509",
     "addedOn": "2026-12-10"
+  },
+  {
+    "id": "monika-srivastava",
+    "slug": "monika-srivastava",
+    "name": "Monika Srivastava",
+    "area": "Kandivali",
+    "region": "western-mumbai",
+    "address": "404, A Wing, 57, Galaxy Heights, New Mhada Tower, Ganesh Nagar Mahada, near Atharva College, Mumbai 400067",
+    "phone": null,
+    "lat": 19.207747,
+    "lng": 72.838653,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "lehenga"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/monika-srivastava-kandivali-west--e265971",
+    "addedOn": "2026-12-13"
+  },
+  {
+    "id": "sushila-enterprises",
+    "slug": "sushila-enterprises",
+    "name": "Sushila Enterprises",
+    "area": "Kandivali",
+    "region": "western-mumbai",
+    "address": "A-5, Society 12, Akurli Godavari CHS. Ltd., Near Lokhandwala Complex, Mhada Colony, Road 1, Kandivali East 400101",
+    "phone": null,
+    "lat": 19.205196,
+    "lng": 72.862617,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "lehenga"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/sushila-enterprises--e89424",
+    "addedOn": "2026-12-13"
+  },
+  {
+    "id": "new-designer-fashion",
+    "slug": "new-designer-fashion",
+    "name": "New Designer Fashion",
+    "area": "Malad East",
+    "region": "western-mumbai",
+    "address": "Shop 5, Sea Bird, Marve Road, Malad West, Mumbai 400064",
+    "phone": null,
+    "lat": 19.189554,
+    "lng": 72.840523,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "lehenga"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://weddingwire.in/bridal-lehenga/new-designer-fashion--e129364",
+    "addedOn": "2026-12-13"
+  },
+  {
+    "id": "manyavar-and-mohey-infiniti-mall-malad",
+    "slug": "manyavar-and-mohey-infiniti-mall-malad",
+    "name": "Manyavar and Mohey - Infiniti Mall Malad",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "Unit No. FF-225, Near Goregaon Sports Club, Linking Road, Malad (W), Mumbai, Maharashtra 400064",
+    "phone": "02247138362",
+    "lat": 19.078368,
+    "lng": 72.834594,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "lehenga",
+      "groom"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.manyavar.com/en-in/store-india/mumbai/manyavar-and-mohey-sv-road-santacruz-VFPLAVS3",
+    "addedOn": "2026-12-13"
+  },
+  {
+    "id": "manyavar-and-mohey-lower-parel-opp-palladium-phoenix",
+    "slug": "manyavar-and-mohey-lower-parel-opp-palladium-phoenix",
+    "name": "Manyavar and Mohey - Lower Parel Opp Palladium Phoenix",
+    "area": "Lower Parel",
+    "region": "central-mumbai",
+    "address": "Janata Industrial Estate, 1/162, Senapati Bapat Marg, Gala No. 15/20, Lower Parel, Mumbai, Maharashtra 400013",
+    "phone": "91 8879526907",
+    "lat": 19.009059,
+    "lng": 72.833075,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "lehenga",
+      "groom"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.manyavar.com/en-in/store-india/mumbai/manyavar-and-mohey-sv-road-santacruz-VFPLAVS3",
+    "addedOn": "2026-12-13"
+  },
+  {
+    "id": "new-sangam-cloth-store",
+    "slug": "new-sangam-cloth-store",
+    "name": "New Sangam Cloth Store",
+    "area": "Dadar-Matunga",
+    "region": "central-mumbai",
+    "address": "3/12, Opposite Estrella Battery Company, Labour Camp, Matunga, Brahmanwada, Mumbai 400019",
+    "phone": null,
+    "lat": 19.024666,
+    "lng": 72.854905,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/new-sangam-cloth-store--e47116",
+    "addedOn": "2026-12-13"
+  },
+  {
+    "id": "png-jewellers-prabhadevi",
+    "slug": "png-jewellers-prabhadevi",
+    "name": "PNG Jewellers, Prabhadevi",
+    "area": "Prabhadevi",
+    "region": "central-mumbai",
+    "address": "1-2, Sanskruti Building, Opposite Rachana Sansad, Shankar Ghanekar Road, Mumbai 400025",
+    "phone": null,
+    "lat": 19.015418,
+    "lng": 72.828827,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/png-jewellers-prabhadevi--e124762",
+    "addedOn": "2026-12-13"
+  },
+  {
+    "id": "tanishq-r-city-mall",
+    "slug": "tanishq-r-city-mall",
+    "name": "Tanishq, R City Mall",
+    "area": "Ghatkopar",
+    "region": "eastern-mumbai",
+    "address": "G-68, Ground Floor, R City Mall, 146, Lal Bahadur Shastri Road, Ghatkopar West, Mumbai 400086",
+    "phone": "+912266424731",
+    "lat": 19.095186,
+    "lng": 72.914033,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://magicpin.in/Mumbai/R-City-Mall/Fashion/Tanishq/store/61ab54",
+    "addedOn": "2026-12-13"
+  },
+  {
+    "id": "chikoo-bridal",
+    "slug": "chikoo-bridal",
+    "name": "Chikoo Bridal",
+    "area": "Ghatkopar",
+    "region": "eastern-mumbai",
+    "address": "Shop 2, Building 7, Excel Plaza, 90 Feet Road, Mumbai 400075",
+    "phone": null,
+    "lat": 19.086171,
+    "lng": 72.916512,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/chikoo-bridal-ghatkopar-east--e102828",
+    "addedOn": "2026-12-13"
+  },
+  {
+    "id": "nalli-oberoi-mall",
+    "slug": "nalli-oberoi-mall",
+    "name": "Nalli, Oberoi Mall",
+    "area": "Goregaon",
+    "region": "western-mumbai",
+    "address": "Shop No. 23, Second Floor, Oberoi Mall, Goregaon East, Mumbai, Maharashtra 400063",
+    "phone": null,
+    "lat": 19.169818,
+    "lng": 72.862173,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "saree"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.district.in/stores/nalli-oberoi-mall-goregaon-east-mumbai-SDP-69733822",
+    "addedOn": "2026-12-13"
   }
 ];

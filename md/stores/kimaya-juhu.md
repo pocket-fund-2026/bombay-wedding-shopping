@@ -63,13 +63,13 @@ Manish Malhotra Flagship Bridal Store
 
 Bandra · Bridal shop · 1.3 km from Kimaya, Juhu · ★ 4.0 (172 public ratings)
 
+Manyavar and Mohey - Infiniti Mall Malad
+
+Mumbai · Bridal shop · 1.3 km from Kimaya, Juhu
+
 Fizzy Goblet, Khar
 
 Khar · Clothing Accessories Store · 1.3 km from Kimaya, Juhu
-
-Tausha design's
-
-Bandra · Designer Clothing Store · 1.3 km from Kimaya, Juhu · ★ 4.6 (81 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

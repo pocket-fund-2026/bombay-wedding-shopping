@@ -55,6 +55,10 @@ Wear It Once Store
 
 Dadar-Matunga · Bridal shop · 0.0 km from Novelty - Exclusive Lehenga Store · ★ 4.9 (607 public ratings)
 
+New Sangam Cloth Store
+
+Dadar-Matunga · Bridal shop · 0.2 km from Novelty - Exclusive Lehenga Store
+
 Sandhya Shah Designer clothing store
 
 Dadar-Matunga · Designer Clothing Store · 0.2 km from Novelty - Exclusive Lehenga Store · ★ 4.8 (370 public ratings)
@@ -70,10 +74,6 @@ Dadar-Matunga · Clothing store · 1.1 km from Novelty - Exclusive Lehenga Store
 Waman Hari Pethe Sons, Dadar
 
 Dadar-Matunga · Jewellery Store · 1.2 km from Novelty - Exclusive Lehenga Store
-
-Simran
-
-Dadar-Matunga · Designer Clothing Store · 1.2 km from Novelty - Exclusive Lehenga Store · ★ 4.6 (208 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

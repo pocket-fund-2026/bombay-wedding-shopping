@@ -47,6 +47,14 @@ Name, address, phone, category, and the public rating (4.9 / 5 from 16 ratings) 
 
 ##### Nearby stores
 
+PNG Jewellers, Prabhadevi
+
+Prabhadevi · Jewellery Store · 1.2 km from GINZA ROOM
+
+Manyavar and Mohey - Lower Parel Opp Palladium Phoenix
+
+Lower Parel · Bridal shop · 1.6 km from GINZA ROOM
+
 Rareism, Senapati Bapat Marg
 
 Lower Parel · Designer Clothing Store · 1.7 km from GINZA ROOM · ★ 4.7 (233 public ratings)
@@ -62,14 +70,6 @@ Mumbai · Boutique · 1.7 km from GINZA ROOM · ★ 5.0 (4 public ratings)
 Jaypore Store, HSP Mumbai
 
 Lower Parel · Clothing store · 1.7 km from GINZA ROOM · ★ 4.3 (33 public ratings)
-
-Mulmul - Mumbai Lower Parel
-
-Lower Parel · Designer Clothing Store · 1.7 km from GINZA ROOM · ★ 4.7 (214 public ratings)
-
-MITESH LODHA
-
-Lower Parel · Designer Clothing Store · 1.8 km from GINZA ROOM · ★ 4.6 (44 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -63,13 +63,13 @@ Ghatkopar Cloth Stores
 
 Ghatkopar · Bridal shop · 0.9 km from Meena Bazaar, Ghatkopar
 
+Tanishq, R City Mall
+
+Ghatkopar · Jewellery Store · 1.3 km from Meena Bazaar, Ghatkopar
+
 Textures Design Studio
 
 Ghatkopar · Designer Clothing Store · 1.3 km from Meena Bazaar, Ghatkopar
-
-SIA Jewellery, Ghatkopar
-
-Ghatkopar · Jewellery Store · 1.3 km from Meena Bazaar, Ghatkopar
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

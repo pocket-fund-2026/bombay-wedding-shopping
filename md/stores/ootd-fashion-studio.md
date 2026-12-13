@@ -59,17 +59,17 @@ SIA Jewellery, Ghatkopar
 
 Ghatkopar · Jewellery Store · 1.5 km from OOTD Fashion Studio
 
+Tanishq, R City Mall
+
+Ghatkopar · Jewellery Store · 1.5 km from OOTD Fashion Studio
+
+Chikoo Bridal
+
+Ghatkopar · Jewellery Store · 2.4 km from OOTD Fashion Studio
+
 Textures Design Studio
 
 Ghatkopar · Designer Clothing Store · 2.4 km from OOTD Fashion Studio
-
-Meena Bazaar, Ghatkopar
-
-Ghatkopar · Bridal shop · 2.8 km from OOTD Fashion Studio
-
-Kalyan Jewellers, Ghatkopar East
-
-Ghatkopar · Jewellery Store · 2.9 km from OOTD Fashion Studio
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

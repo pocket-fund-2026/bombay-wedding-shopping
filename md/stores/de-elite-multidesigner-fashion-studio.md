@@ -59,17 +59,17 @@ SIA Jewellery, Ghatkopar
 
 Ghatkopar · Jewellery Store · 1.3 km from De Elite Multidesigner Fashion Studio
 
+Tanishq, R City Mall
+
+Ghatkopar · Jewellery Store · 1.3 km from De Elite Multidesigner Fashion Studio
+
 Meena Bazaar, Ghatkopar
 
 Ghatkopar · Bridal shop · 2.1 km from De Elite Multidesigner Fashion Studio
 
-Textures Design Studio
+Chikoo Bridal
 
-Ghatkopar · Designer Clothing Store · 2.4 km from De Elite Multidesigner Fashion Studio
-
-Kalyan Jewellers, Ghatkopar East
-
-Ghatkopar · Jewellery Store · 2.5 km from De Elite Multidesigner Fashion Studio
+Ghatkopar · Jewellery Store · 2.3 km from De Elite Multidesigner Fashion Studio
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

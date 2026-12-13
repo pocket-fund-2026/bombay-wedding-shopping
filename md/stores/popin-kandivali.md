@@ -47,6 +47,14 @@ Name, address, phone, category, and the public rating (4.4 / 5 from 3200 ratings
 
 ##### Nearby stores
 
+Sushila Enterprises
+
+Kandivali · Bridal shop · 1.3 km from POPIN - KANDIVALI
+
+Monika Srivastava
+
+Kandivali · Designer Clothing Store · 1.3 km from POPIN - KANDIVALI
+
 Sneha Parekh
 
 Kandivali · Bridal shop · 1.3 km from POPIN - KANDIVALI
@@ -55,21 +63,13 @@ Neeru's, Infiniti Mall
 
 Mumbai · Bridal shop · 1.7 km from POPIN - KANDIVALI
 
+New Designer Fashion
+
+Malad East · Bridal shop · 2.0 km from POPIN - KANDIVALI
+
 Kalki Fashion, Goregaon
 
 Goregaon · Bridal shop · 2.1 km from POPIN - KANDIVALI
-
-Lehjaa Ethnic House
-
-Mumbai · Bridal shop · 2.1 km from POPIN - KANDIVALI
-
-Aliishadliima - The Bridal Studio
-
-Mumbai · Bridal shop · 2.3 km from POPIN - KANDIVALI · ★ 4.8 (77 public ratings)
-
-Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
-
-Malad East · Bridal shop · 2.4 km from POPIN - KANDIVALI · ★ 4.4 (242 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

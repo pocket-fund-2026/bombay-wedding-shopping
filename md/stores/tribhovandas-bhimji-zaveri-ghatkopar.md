@@ -67,9 +67,9 @@ Textures Design Studio
 
 Ghatkopar · Designer Clothing Store · 1.1 km from Tribhovandas Bhimji Zaveri, Ghatkopar
 
-SIA Jewellery, Ghatkopar
+Chikoo Bridal
 
-Ghatkopar · Jewellery Store · 1.8 km from Tribhovandas Bhimji Zaveri, Ghatkopar
+Ghatkopar · Jewellery Store · 1.2 km from Tribhovandas Bhimji Zaveri, Ghatkopar
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

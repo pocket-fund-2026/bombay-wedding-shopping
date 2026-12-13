@@ -59,6 +59,10 @@ Novelty - Exclusive Lehenga Store
 
 Dadar-Matunga · Bridal shop · 0.2 km from Sandhya Shah Designer clothing store · ★ 4.8 (33 public ratings)
 
+New Sangam Cloth Store
+
+Dadar-Matunga · Bridal shop · 0.2 km from Sandhya Shah Designer clothing store
+
 Karleo
 
 Dadar-Matunga · Bridal shop · 1.2 km from Sandhya Shah Designer clothing store · ★ 4.3 (127 public ratings)
@@ -70,10 +74,6 @@ Dadar-Matunga · Clothing store · 1.2 km from Sandhya Shah Designer clothing st
 Waman Hari Pethe Sons, Dadar
 
 Dadar-Matunga · Jewellery Store · 1.2 km from Sandhya Shah Designer clothing store
-
-Simran
-
-Dadar-Matunga · Designer Clothing Store · 1.3 km from Sandhya Shah Designer clothing store · ★ 4.6 (208 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

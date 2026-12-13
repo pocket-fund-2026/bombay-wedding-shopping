@@ -55,6 +55,10 @@ Jhaveris
 
 Santacruz · Jewellery Store · 0.2 km from Ensemble, Santacruz West
 
+Manyavar and Mohey - Infiniti Mall Malad
+
+Mumbai · Bridal shop · 0.6 km from Ensemble, Santacruz West
+
 Manish Malhotra Flagship Bridal Store
 
 Bandra · Bridal shop · 0.6 km from Ensemble, Santacruz West · ★ 4.0 (172 public ratings)
@@ -70,10 +74,6 @@ Bandra · Designer Clothing Store · 0.7 km from Ensemble, Santacruz West · ★
 Bmby Wear
 
 Santacruz · Bridal shop · 0.7 km from Ensemble, Santacruz West · ★ 4.8 (2500 public ratings)
-
-KALKI Flagship Store Santacruz
-
-Santacruz · Designer Clothing Store · 0.7 km from Ensemble, Santacruz West · ★ 4.5 (6200 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -47,6 +47,10 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+Monika Srivastava
+
+Kandivali · Designer Clothing Store · 0.0 km from Sneha Parekh
+
 Neeru's, Infiniti Mall
 
 Mumbai · Bridal shop · 1.0 km from Sneha Parekh
@@ -55,6 +59,10 @@ POPIN - KANDIVALI
 
 Kandivali · Bridal shop · 1.3 km from Sneha Parekh · ★ 4.4 (3200 public ratings)
 
+New Designer Fashion
+
+Malad East · Bridal shop · 2.0 km from Sneha Parekh
+
 Kalki Fashion, Goregaon
 
 Goregaon · Bridal shop · 2.0 km from Sneha Parekh
@@ -62,14 +70,6 @@ Goregaon · Bridal shop · 2.0 km from Sneha Parekh
 Aliishadliima - The Bridal Studio
 
 Mumbai · Bridal shop · 2.0 km from Sneha Parekh · ★ 4.8 (77 public ratings)
-
-Lehjaa Ethnic House
-
-Mumbai · Bridal shop · 2.1 km from Sneha Parekh
-
-Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
-
-Malad East · Bridal shop · 3.2 km from Sneha Parekh · ★ 4.4 (242 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

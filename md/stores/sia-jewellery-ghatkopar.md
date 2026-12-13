@@ -47,9 +47,17 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+Tanishq, R City Mall
+
+Ghatkopar · Jewellery Store · 0.0 km from SIA Jewellery, Ghatkopar
+
 Orra, Ghatkopar
 
 Ghatkopar · Jewellery Store · 0.0 km from SIA Jewellery, Ghatkopar
+
+Chikoo Bridal
+
+Ghatkopar · Jewellery Store · 1.0 km from SIA Jewellery, Ghatkopar
 
 Textures Design Studio
 
@@ -62,14 +70,6 @@ Ghatkopar · Bridal shop · 1.3 km from SIA Jewellery, Ghatkopar
 Meena Bazaar, Ghatkopar
 
 Ghatkopar · Bridal shop · 1.3 km from SIA Jewellery, Ghatkopar
-
-Kalyan Jewellers, Ghatkopar East
-
-Ghatkopar · Jewellery Store · 1.4 km from SIA Jewellery, Ghatkopar
-
-OOTD Fashion Studio
-
-Mumbai · Bridal shop · 1.5 km from SIA Jewellery, Ghatkopar
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml
