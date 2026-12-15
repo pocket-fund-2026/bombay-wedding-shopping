@@ -51,7 +51,7 @@ const MARKETS = [
     bestFor: "nauvari & Kanjeevaram silk, temple jewellery, phool",
     areaKeys: ['Dadar-Matunga'],
     notableNames: [
-      { name: 'Nalli Silk Sarees, Matunga', note: "the Chennai Kanjeevaram flagship's Mumbai branch" },
+      { name: "Nalli's, Matunga East", note: 'South Indian silk sarees, Telang Road' },
       { name: "Kabutar Khana's flower stalls", note: 'garlands and mandap phool' },
     ],
     faq: null,

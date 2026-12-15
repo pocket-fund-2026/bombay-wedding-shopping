@@ -23,7 +23,7 @@ Best for: nauvari & Kanjeevaram silk, temple jewellery, phool
 
 Editorial picks, not independently verified or drawn from our scraped store dataset below — call ahead, especially in season.
 
-- **Nalli Silk Sarees, Matunga** — the Chennai Kanjeevaram flagship's Mumbai branch
+- **Nalli's, Matunga East** — South Indian silk sarees, Telang Road
 - **Kabutar Khana's flower stalls** — garlands and mandap phool
 
 ## Real stores in our directory (14)

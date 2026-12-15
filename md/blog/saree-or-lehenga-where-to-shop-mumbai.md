@@ -21,7 +21,7 @@ The bridal saree and the bridal lehenga pull from two genuinely different parts 
 
 Mumbai's wholesale saree and fabric core sits one lane over from Zaveri Bazaar's gold, in [**Mulji Jetha & Kalbadevi**](https://bombay-bride.com/markets/mulji-jetha-kalbadevi) — textile halls stacked floor to ceiling with Banarasi, Paithani and Kanjeevaram silk, sold by people who've been measuring out zari for decades. **Mulji Jetha Cloth Market** is the wholesale hall itself, hundreds of stalls under one roof; **Kimatrai Fabrics** specialises in bridal fabric and dupattas. This is a fabric-by-the-metre, blouse-piece-haggling kind of trip — it rewards knowing roughly what you want and having room in the schedule to compare.
 
-For a more curated, temple-jewellery-adjacent saree trip, [**Dadar–Matunga**](https://bombay-bride.com/markets/dadar-matunga) is the other real option — Nalli Silk Sarees' Matunga branch (the Mumbai outpost of the Chennai Kanjeevaram flagship) anchors a cluster of Kanjeevaram and nauvari-drape specialists.
+For a more curated, temple-jewellery-adjacent saree trip, [**Dadar–Matunga**](https://bombay-bride.com/markets/dadar-matunga) is the other real option — [Nalli's in Matunga East](https://lbb.in/mumbai/saris-in-matunga-shopping-mumbai/), on Telang Road, is a long-listed stop for South Indian silk. Call first: the Nalli brand's [own store list](https://www.nalli.com/pages/india-stores) shows Mahalakshmi, Goregaon and Thane, not Matunga.
 
 ## The case for a lehenga: Bandra's Hill & Linking Road
 

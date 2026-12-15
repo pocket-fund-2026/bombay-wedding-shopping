@@ -71,7 +71,7 @@ const BLOG_POSTS = [
       <p>The bridal saree and the bridal lehenga pull from two genuinely different parts of Mumbai's wedding-shopping map &mdash; different quarters, different buying logic, and different kinds of trip. Neither is the "right" answer; it depends on what the rest of the wedding looks like.</p>
       <h2>The case for a saree: Mulji Jetha &amp; Kalbadevi</h2>
       <p>Mumbai's wholesale saree and fabric core sits one lane over from Zaveri Bazaar's gold, in <a href="/markets/mulji-jetha-kalbadevi" data-link><strong>Mulji Jetha &amp; Kalbadevi</strong></a> &mdash; textile halls stacked floor to ceiling with Banarasi, Paithani and Kanjeevaram silk, sold by people who've been measuring out zari for decades. <strong>Mulji Jetha Cloth Market</strong> is the wholesale hall itself, hundreds of stalls under one roof; <strong>Kimatrai Fabrics</strong> specialises in bridal fabric and dupattas. This is a fabric-by-the-metre, blouse-piece-haggling kind of trip &mdash; it rewards knowing roughly what you want and having room in the schedule to compare.</p>
-      <p>For a more curated, temple-jewellery-adjacent saree trip, <a href="/markets/dadar-matunga" data-link><strong>Dadar&ndash;Matunga</strong></a> is the other real option &mdash; Nalli Silk Sarees' Matunga branch (the Mumbai outpost of the Chennai Kanjeevaram flagship) anchors a cluster of Kanjeevaram and nauvari-drape specialists.</p>
+      <p>For a more curated, temple-jewellery-adjacent saree trip, <a href="/markets/dadar-matunga" data-link><strong>Dadar&ndash;Matunga</strong></a> is the other real option &mdash; <a href="https://lbb.in/mumbai/saris-in-matunga-shopping-mumbai/">Nalli's in Matunga East</a>, on Telang Road, is a long-listed stop for South Indian silk. Call first: the Nalli brand's <a href="https://www.nalli.com/pages/india-stores">own store list</a> shows Mahalakshmi, Goregaon and Thane, not Matunga.</p>
       <h2>The case for a lehenga: Bandra's Hill &amp; Linking Road</h2>
       <p>Designer ateliers and boutique lehenga studios cluster in <a href="/markets/bandra-hill-linking-road" data-link><strong>Bandra</strong></a> rather than open bazaar lanes &mdash; fixed prices, an appointment culture, and the shortest tailoring turnaround in the city if you're paying for it. It's the strongest quarter for a styled, made-to-measure lehenga fitting, though it means booking ahead rather than walking in, especially in wedding season.</p>
       <p>Individual bridal-wear stores worth knowing across the city's lehenga-focused listings include <a href="/stores/manpasand-bridal" data-link>Manpasand Bridal</a> and <a href="/stores/chamee-and-palak" data-link>Chamee and Palak</a> in Dadar&ndash;Matunga, and <a href="/stores/zarkash-bridals" data-link>Zarkash Bridals</a> and <a href="/stores/sony-bridals" data-link>Sony Bridals</a> in Kalbadevi for a more bazaar-adjacent option at a different price point than Bandra's ateliers.</p>
@@ -168,7 +168,7 @@ const BLOG_POSTS = [
       <h2>The designer cluster</h2>
       <p>Our directory lists 12 stores in Dadar&ndash;Matunga, and the density of designer-labelled bridal wear here is real, not padding. <a href="/stores/aari" data-link>Aari</a> carries the area's biggest public review count by far &mdash; 8,600 reviews at a 4.6 rating &mdash; alongside smaller, equally well-rated studios like <a href="/stores/sandhya-shah-designer-clothing-store" data-link>Sandhya Shah Designer Clothing Store</a> (4.8/5, 370 reviews) and <a href="/stores/novelty-exclusive-lehenga-store" data-link>Novelty &ndash; Exclusive Lehenga Store</a> (4.8/5). If Bandra's ateliers feel priced beyond the budget, this is the quarter worth checking before assuming a designer lehenga is out of reach entirely.</p>
       <h2>Nauvari, Kanjeevaram and temple jewellery</h2>
-      <p>For the traditional Maharashtrian nauvari drape specifically, or a Kanjeevaram silk saree, Matunga is the stronger half of the quarter &mdash; Nalli Silk Sarees' Matunga branch, the Mumbai outpost of the Chennai flagship, anchors a cluster of South Indian bridal specialists along and around Ranade Road. <a href="/stores/kulswamini-paithani" data-link>Kulswamini Paithani</a> (4.9/5, 111 reviews) is listed here too, for Paithani specifically rather than Kanjeevaram or nauvari cotton.</p>
+      <p>For the traditional Maharashtrian nauvari drape specifically, or a Kanjeevaram silk saree, Matunga is the stronger half of the quarter &mdash; <a href="https://lbb.in/mumbai/saris-in-matunga-shopping-mumbai/">Nalli's in Matunga East</a>, on Telang Road, is the name to start with. It is not on the Nalli brand's <a href="https://www.nalli.com/pages/india-stores">own store list</a>, so call before you travel. <a href="/stores/kulswamini-paithani" data-link>Kulswamini Paithani</a> (4.9/5, 111 reviews) is listed here too, for Paithani specifically rather than Kanjeevaram or nauvari cotton.</p>
       <h2>Kabutar Khana: the morning-of flower run</h2>
       <p>Kabutar Khana's flower stalls are a Dadar institution for gajra, garlands and mandap phool, and they're a morning-of errand by design &mdash; flowers bought a day ahead wilt before the ceremony. If Dadar&ndash;Matunga is already on the shopping itinerary for saree or jewellery, it's worth timing the trip so a flower run can happen the same morning as the wedding, not days before.</p>
       <h2>Renting instead of buying, right here in the quarter</h2>
@@ -862,46 +862,48 @@ const BLOG_POSTS = [
     slug: 'ghatkopar-mulund-chembur-wedding-shopping-eastern-suburbs',
     title: "Wedding Shopping in Mulund, Ghatkopar and Chembur",
     date: '2026-12-10',
-    excerpt: "20 wedding stores in Mumbai's eastern suburbs: sarees, bridal wear and jewellers in Mulund, Ghatkopar, Chembur and Govandi, and what to ask before you go.",
+    excerpt: "22 wedding stores in Mumbai's eastern suburbs: sarees, bridal wear and jewellers in Mulund, Ghatkopar, Chembur and Govandi, and what to ask before you go.",
     tags: ['Eastern Suburbs', 'Bridal', 'Planning'],
     faq: [
       { q: "Where can I shop for wedding sarees in Mulund?", a: "Our directory lists Only Paithani on J.S.D Marg in Mulund West and Manoranjan Sarees at Pachrasta. Mads Fashion House on Bhakti Marg is also listed as a bridal shop. We have not verified stock or prices." },
-      { q: "Which jewellers are listed in Ghatkopar and Mulund?", a: "Eight: Tribhovandas Bhimji Zaveri, Kalyan Jewellers, Viraj Jewellers, SIA Jewellery and Orra in Ghatkopar, and RJ Jeweller, S. Kumar Jewellers and Waman Hari Pethe Sons in Mulund." },
+      { q: "Which jewellers are listed in Ghatkopar and Mulund?", a: "Ten: Tribhovandas Bhimji Zaveri, Kalyan Jewellers, Viraj Jewellers, SIA Jewellery, Orra, Tanishq and Chikoo Bridal in Ghatkopar, and RJ Jeweller, S. Kumar Jewellers and Waman Hari Pethe Sons in Mulund." },
       { q: "Is there a bridal shop in Chembur?", a: "We list Shreeya Ethnic Couture on Central Avenue Road, beside IndusInd Bank, and Maisolos. Neither has a public rating or closing time." },
       { q: "What time do these stores close?", a: "Only VaibhavLaxmi in Govandi has a listed closing time, 9 pm. Call or check the shop before travelling to any of the others." },
     ],
     body: `
-      <p><strong>Quick answer:</strong> The Bombay Bride directory lists 20 wedding stores in Mumbai's eastern suburbs: nine in Ghatkopar, seven in Mulund, three in Chembur and one in Govandi. Eleven sell clothing or sarees and nine are jewellers. Only one, VaibhavLaxmi in Govandi, has a public rating and closing time in our data, so call the others before you go.</p>
-      <p><em>Last updated 10 December 2026.</em></p>
+      <p><strong>Quick answer:</strong> The Bombay Bride directory lists 22 wedding stores in Mumbai's eastern suburbs: 11 in Ghatkopar, seven in Mulund, three in Chembur and one in Govandi. Eleven sell clothing or sarees and 11 are jewellers. Only one, VaibhavLaxmi in Govandi, has a public rating and closing time in our data, so call the others before you go.</p>
+      <p><em>Last updated 15 December 2026.</em></p>
       <h2>Mulund: sarees and bridal wear</h2>
       <ul>
         <li><a href="/stores/only-paithani" data-link>Only Paithani</a>, J.S.D Marg, Mulund West: bridal shop; the name points to Paithani sarees</li>
         <li><a href="/stores/manoranjan-sarees" data-link>Manoranjan Sarees</a>, Pachrasta, Purushottam Kheraj Road: listed as a bridal shop</li>
         <li><a href="/stores/mads-fashion-house" data-link>Mads Fashion House</a>, Vikas Paradise, Bhakti Marg: listed as a bridal shop</li>
-        <li><a href="/stores/unnati-doshi" data-link>Unnati Doshi</a>, Mulund: see the store page for the address</li>
+        <li><a href="/stores/unnati-doshi" data-link>Unnati Doshi</a>, Shree Rameshwar Apartment, Murar Road, Mulund West: designer clothing store</li>
       </ul>
       <h2>Mulund: jewellers</h2>
       <ul>
         <li><a href="/stores/waman-hari-pethe-sons-mulund" data-link>Waman Hari Pethe Sons, Mulund</a>, Vikas Paradise, Bhakti Marg, off LBS Marg: same building name as Mads Fashion House</li>
         <li><a href="/stores/rj-jeweller" data-link>RJ Jeweller</a>, Pranav Commercial Plaza, Mulund West</li>
-        <li><a href="/stores/s-kumar-jewellers" data-link>S. Kumar Jewellers</a>, Mulund: jeweller</li>
+        <li><a href="/stores/s-kumar-jewellers" data-link>S. Kumar Jewellers</a>, Shivaji Chowk, Mulund Colony, Mulund West</li>
       </ul>
       <h2>Ghatkopar</h2>
       <ul>
         <li><a href="/stores/ghatkopar-cloth-stores" data-link>Ghatkopar Cloth Stores</a>, MG Road, Ghatkopar East: listed as a bridal shop</li>
         <li><a href="/stores/textures-design-studio" data-link>Textures Design Studio</a>, 90 Feet Road, Ghatkopar East: designer clothing store</li>
-        <li><a href="/stores/de-elite-multidesigner-fashion-studio" data-link>De Elite Multidesigner Fashion Studio</a>, multi-designer fashion studio</li>
-        <li><a href="/stores/meena-bazaar-ghatkopar" data-link>Meena Bazaar, Ghatkopar</a>, clothing store</li>
+        <li><a href="/stores/de-elite-multidesigner-fashion-studio" data-link>De Elite Multidesigner Fashion Studio</a>, Sanghvi Square, MG Road, Ghatkopar West: listed as a bridal shop</li>
+        <li><a href="/stores/meena-bazaar-ghatkopar" data-link>Meena Bazaar, Ghatkopar</a>, R City Mall: listed as a bridal shop</li>
         <li><a href="/stores/tribhovandas-bhimji-zaveri-ghatkopar" data-link>Tribhovandas Bhimji Zaveri, Ghatkopar</a>, junction of Tilak Road: jeweller</li>
         <li><a href="/stores/kalyan-jewellers-ghatkopar-east" data-link>Kalyan Jewellers, Ghatkopar East</a>, Jawahar Road, Ghatkopar East: jeweller</li>
-        <li><a href="/stores/viraj-jewellers" data-link>Viraj Jewellers</a>, jeweller</li>
-        <li><a href="/stores/sia-jewellery-ghatkopar" data-link>SIA Jewellery, Ghatkopar</a>, jeweller</li>
-        <li><a href="/stores/orra-ghatkopar" data-link>Orra, Ghatkopar</a>, jeweller</li>
+        <li><a href="/stores/viraj-jewellers" data-link>Viraj Jewellers</a>, Gayatri Dham, MG Road, Ghatkopar East: jeweller</li>
+        <li><a href="/stores/sia-jewellery-ghatkopar" data-link>SIA Jewellery, Ghatkopar</a>, R City Mall: jeweller</li>
+        <li><a href="/stores/orra-ghatkopar" data-link>Orra, Ghatkopar</a>, R City Mall: jeweller</li>
+        <li><a href="/stores/tanishq-r-city-mall" data-link>Tanishq, R City Mall</a>, Ghatkopar West: jeweller</li>
+        <li><a href="/stores/chikoo-bridal" data-link>Chikoo Bridal</a>, Excel Plaza, 90 Feet Road: listed as a jewellery store</li>
       </ul>
       <h2>Chembur and Govandi</h2>
       <ul>
         <li><a href="/stores/shreeya-ethnic-couture" data-link>Shreeya Ethnic Couture</a>, Central Avenue Road, Chembur: listed as a bridal shop</li>
-        <li><a href="/stores/maisolos" data-link>Maisolos</a>, Chembur: clothing store</li>
+        <li><a href="/stores/maisolos" data-link>Maisolos</a>, Arjun Center, B.S. Devashi Marg: listed as a bridal shop</li>
         <li><a href="/stores/mahalaxmi-jewellers-india-pvt-ltd" data-link>Mahalaxmi Jewellers India Pvt Ltd</a>, Chembur: jeweller</li>
         <li><a href="/stores/vaibhavlaxmi-designer-saree-dresses" data-link>VaibhavLaxmi Designer Saree &amp; Dresses</a>, Govandi Station Road: bridal shop, 5.0 from 56 reviews, listed closing 9 pm</li>
       </ul>
@@ -924,7 +926,7 @@ const BLOG_POSTS = [
       <h3>Where can I shop for wedding sarees in Mulund?</h3>
       <p>Our directory lists Only Paithani on J.S.D Marg in Mulund West and Manoranjan Sarees at Pachrasta. Mads Fashion House on Bhakti Marg is also listed as a bridal shop. We have not verified stock or prices.</p>
       <h3>Which jewellers are listed in Ghatkopar and Mulund?</h3>
-      <p>Eight: Tribhovandas Bhimji Zaveri, Kalyan Jewellers, Viraj Jewellers, SIA Jewellery and Orra in Ghatkopar, and RJ Jeweller, S. Kumar Jewellers and Waman Hari Pethe Sons in Mulund.</p>
+      <p>Ten: Tribhovandas Bhimji Zaveri, Kalyan Jewellers, Viraj Jewellers, SIA Jewellery, Orra, Tanishq and Chikoo Bridal in Ghatkopar, and RJ Jeweller, S. Kumar Jewellers and Waman Hari Pethe Sons in Mulund.</p>
       <h3>Is there a bridal shop in Chembur?</h3>
       <p>We list Shreeya Ethnic Couture on Central Avenue Road, beside IndusInd Bank, and Maisolos. Neither has a public rating or closing time.</p>
       <h3>What time do these stores close?</h3>
@@ -974,7 +976,7 @@ const BLOG_POSTS = [
       <td>11am to 10pm</td>
       </tr>
       </tbody></table>
-      </div><p>The mall stores suit you if you can only shop after work.</p>
+      </div><p>The mall stores suit you if you can only shop after work. Older directories also list <a href="https://lbb.in/mumbai/saris-in-matunga-shopping-mumbai/">Nalli's in Matunga East</a>, on Telang Road. It is not on the brand's own list, so call before you travel.</p>
       <h2>How do I tell a Paithani from a Banarasi or a Kanchipuram?</h2>
       <p>Look at the border and the end piece first. Carry this table with you:</p>
       <div class="table-scroll"><table>
