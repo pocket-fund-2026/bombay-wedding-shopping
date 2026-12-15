@@ -933,4 +933,94 @@ const BLOG_POSTS = [
     `,
     related: ['andheri-to-borivali-wedding-shopping-western-suburbs', 'dadar-matunga-nauvari-temple-jewellery-designer-guide', 'saree-or-lehenga-where-to-shop-mumbai'],
   },
+  {
+    slug: "wedding-saree-shops-mumbai-paithani-banarasi-silk",
+    title: "Wedding Saree Shops in Mumbai: Paithani, Banarasi, Silk",
+    date: "2026-12-15",
+    excerpt: "Where to buy a Paithani, Banarasi or South Indian silk wedding saree in Mumbai, with addresses, opening days and how to check that the silk is pure.",
+    tags: ["Sarees","Paithani","Banarasi"],
+    body: `
+      <p><strong>Quick answer:</strong> For a Paithani, start at Kulswamini Paithani in Matunga West, which is closed on Mondays. For a Banarasi, book a visit to Tilfi in Ballard Estate. For South Indian silk, Nalli lists three stores: Mahalakshmi, Goregaon East and Thane West. Ask each shop for a Silk Mark label before you pay.</p>
+      <p><em>Store details checked on the shops&#39; own websites on 15 December 2026.</em></p>
+      <h2>Where can I buy a Paithani saree in Mumbai?</h2>
+      <p><strong><a href="/stores/kulswamini-paithani" data-link>Kulswamini Paithani</a>, Matunga West.</strong> The shop is in Jivan Prakash on Senapati Bapat Marg, opposite Matunga Road station on the Western line. Its <a href="https://www.kulswaminipaithani.com/contact">contact page</a> says it opens Tuesday to Sunday, 11am to 8pm, and closes on Monday. It also takes custom orders. In our directory it has a public rating of 4.9 from 111 reviews.</p>
+      <p><strong><a href="/stores/only-paithani" data-link>Only Paithani</a>, Mulund West.</strong> We list this one at City of Joy Business Park on J.S.D Marg. Call or message before you travel. A brand with the same name sells online, and <a href="https://www.onlypaithani.com/pages/contact-us">its site</a> gives a Bengaluru address and no Mumbai shop. We could not confirm whether the two are linked.</p>
+      <h2>Where can I buy a Banarasi saree in Mumbai?</h2>
+      <p><strong><a href="/stores/tilfi" data-link>Tilfi</a>, Ballard Estate.</strong> Tilfi is a Banaras weaving brand with a Mumbai shop at Vakils House in Fort. Its <a href="https://www.tilfi.com/pages/mumbai-store">store page</a> lists 11am to 7pm, Monday to Sunday, and asks you to book on WhatsApp.</p>
+      <p>If you would rather compare many sellers in one trip, go to <a href="/markets/mulji-jetha-kalbadevi" data-link>Mulji Jetha and Kalbadevi</a>, the wholesale cloth quarter. Our <a href="/blog/mulji-jetha-kalbadevi-bridal-saree-fabric-guide" data-link>Kalbadevi guide</a> covers how to shop it.</p>
+      <h2>Where are the Nalli stores in Mumbai?</h2>
+      <p>Nalli&#39;s <a href="https://www.nalli.com/pages/india-stores">store list</a> shows three in and around the city:</p>
+      <div class="table-scroll"><table>
+      <thead>
+      <tr>
+      <th>Store</th>
+      <th>Address</th>
+      <th>Hours</th>
+      </tr>
+      </thead>
+      <tbody><tr>
+      <td>Mahalakshmi</td>
+      <td>Shop 7, Thirupathi Apartments, Bhulabhai Desai Road, opposite Mahalakshmi Temple</td>
+      <td>10am to 8pm</td>
+      </tr>
+      <tr>
+      <td><a href="/stores/nalli-oberoi-mall" data-link>Goregaon East</a></td>
+      <td>Level 2, Oberoi Mall, off Western Express Highway</td>
+      <td>11am to 9:30pm</td>
+      </tr>
+      <tr>
+      <td>Thane West</td>
+      <td>First floor, Lakeshore, Pokhran Road</td>
+      <td>11am to 10pm</td>
+      </tr>
+      </tbody></table>
+      </div><p>The mall stores suit you if you can only shop after work.</p>
+      <h2>How do I tell a Paithani from a Banarasi or a Kanchipuram?</h2>
+      <p>Look at the border and the end piece first. Carry this table with you:</p>
+      <div class="table-scroll"><table>
+      <thead>
+      <tr>
+      <th>Saree</th>
+      <th>What to look for</th>
+      </tr>
+      </thead>
+      <tbody><tr>
+      <td><a href="https://en.wikipedia.org/wiki/Paithani">Paithani</a></td>
+      <td>A border with a slanting square design, and a peacock on the padar (the end piece)</td>
+      </tr>
+      <tr>
+      <td><a href="https://en.wikipedia.org/wiki/Banarasi_sari">Banarasi</a></td>
+      <td>A row of upright leaves, called jhallar, along the outer edge of the border</td>
+      </tr>
+      <tr>
+      <td><a href="https://en.wikipedia.org/wiki/Kanchipuram_silk_sari">Kanchipuram</a></td>
+      <td>A wide contrast border. In a genuine one, the body and border are woven separately and then locked together</td>
+      </tr>
+      </tbody></table>
+      </div><p>These are signs to look for, not proof. A printed or machine-made copy can show the same motifs.</p>
+      <h2>How do I check that the silk is pure?</h2>
+      <p>Ask for the Silk Mark label. The <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=1853577">Ministry of Textiles</a> says it means the product is made of 100% natural silk. It can go on sarees and dress material.</p>
+      <p>Know its limits. The label is about the fibre. It does not tell you that a saree is handwoven, that the zari is real, or that it was made in Paithan or Banaras. It is also <a href="https://en.wikipedia.org/wiki/Silk_Mark">advisory, not a legal guarantee</a>. So a missing label does not prove a fake, but it is a good reason to ask more questions.</p>
+      <p>Ask for these on the bill:</p>
+      <ul>
+      <li>The words &quot;pure silk&quot;, and the type of saree by name.</li>
+      <li>Whether it is handloom or power loom.</li>
+      <li>Whether the zari is real or imitation.</li>
+      <li>The price of the saree, and of the blouse stitching and the fall and edging, as separate lines.</li>
+      <li>The exchange policy, and the delivery date for a custom order.</li>
+      </ul>
+      <h2>How should I plan the trip?</h2>
+      <p>Pick the weave first, because the shops are far apart. A Paithani day is Matunga. A Banarasi day is Fort, and Kalbadevi is close enough to add.</p>
+      <p>Avoid Monday if Matunga is on your list. Book Tilfi before you fix the rest of the day. Take your jewellery, or a clear photo of it, so you can match the zari to the gold.</p>
+      <p>Still deciding on the outfit? Read <a href="/blog/saree-or-lehenga-where-to-shop-mumbai" data-link>saree or lehenga</a>. For shops by area, use the <a href="/map" data-link>map</a>.</p>
+      <h2>Frequently asked questions</h2>
+      <h3>Which Mumbai shop is best for a Paithani wedding saree?</h3>
+      <p>Kulswamini Paithani in Matunga West is the one we would visit first. It is a Paithani specialist, it takes custom orders, and it has the strongest public rating of the two Paithani shops we list.</p>
+      <h3>Does the Silk Mark prove a saree is handwoven?</h3>
+      <p>No. It covers the purity of the silk only. Ask the shop separately whether the saree is handloom, and get the answer on the bill.</p>
+      <h3>Is there a Nalli store in Goregaon?</h3>
+      <p>Yes. Nalli lists one on Level 2 of Oberoi Mall, Goregaon East, open 11am to 9:30pm.</p>
+    `,
+    related: ["saree-or-lehenga-where-to-shop-mumbai","mulji-jetha-kalbadevi-bridal-saree-fabric-guide","dadar-matunga-nauvari-temple-jewellery-designer-guide"],
+  },
 ];
