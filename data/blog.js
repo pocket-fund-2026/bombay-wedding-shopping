@@ -1021,6 +1021,7 @@ const BLOG_POSTS = [
       <h3>Is there a Nalli store in Goregaon?</h3>
       <p>Yes. Nalli lists one on Level 2 of Oberoi Mall, Goregaon East, open 11am to 9:30pm.</p>
     `,
+    faq: [{"q":"Which Mumbai shop is best for a Paithani wedding saree?","a":"Kulswamini Paithani in Matunga West is the one we would visit first. It is a Paithani specialist, it takes custom orders, and it has the strongest public rating of the two Paithani shops we list."},{"q":"Does the Silk Mark prove a saree is handwoven?","a":"No. It covers the purity of the silk only. Ask the shop separately whether the saree is handloom, and get the answer on the bill."},{"q":"Is there a Nalli store in Goregaon?","a":"Yes. Nalli lists one on Level 2 of Oberoi Mall, Goregaon East, open 11am to 9:30pm."}],
     related: ["saree-or-lehenga-where-to-shop-mumbai","mulji-jetha-kalbadevi-bridal-saree-fabric-guide","dadar-matunga-nauvari-temple-jewellery-designer-guide"],
   },
 ];
