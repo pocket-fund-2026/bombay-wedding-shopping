@@ -67,9 +67,9 @@ Sabyasachi, Kala Ghoda
 
 Fort · Designer Clothing Store · 0.5 km from Gaurav Gupta Couture - Mumbai, Kala Ghoda
 
-Kunal Rawal
+KALKI Mumbai Kala Ghoda
 
-Fort · Fashion designer · 0.7 km from Gaurav Gupta Couture - Mumbai, Kala Ghoda · ★ 4.3 (21 public ratings)
+Fort · Bridal shop · 0.6 km from Gaurav Gupta Couture - Mumbai, Kala Ghoda
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

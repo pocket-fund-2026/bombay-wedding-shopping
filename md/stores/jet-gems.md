@@ -55,6 +55,14 @@ Aza Fashions, Bandra, Mumbai.
 
 Bandra · Clothing Shop · 0.0 km from Jet Gems · ★ 4.5 (1500 public ratings)
 
+Kohar By Kanika
+
+Bandra · Jewellery Store · 0.1 km from Jet Gems
+
+Tribhovandas Bhimji Zaveri, Bandra
+
+Bandra · Jewellery Store · 0.2 km from Jet Gems
+
 Mehr by Pretty
 
 Bandra · Bridal shop · 0.3 km from Jet Gems · ★ 4.4 (14 public ratings)
@@ -66,14 +74,6 @@ Bandra · Women's clothing store · 0.4 km from Jet Gems · ★ 4.9 (267 public 
 Lasa wedding gown
 
 Bandra · Wedding store · 0.5 km from Jet Gems · ★ 4.6 (351 public ratings)
-
-Papa Don't Preach
-
-Bandra · Designer Clothing Store · 0.5 km from Jet Gems
-
-Golecha Jewels
-
-Bandra · Jewellery Store · 0.5 km from Jet Gems
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

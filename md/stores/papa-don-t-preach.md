@@ -59,6 +59,14 @@ Mehr by Pretty
 
 Bandra · Bridal shop · 0.2 km from Papa Don't Preach · ★ 4.4 (14 public ratings)
 
+Tribhovandas Bhimji Zaveri, Bandra
+
+Bandra · Jewellery Store · 0.4 km from Papa Don't Preach
+
+Kohar By Kanika
+
+Bandra · Jewellery Store · 0.4 km from Papa Don't Preach
+
 Aza Fashions, Bandra, Mumbai.
 
 Bandra · Clothing Shop · 0.5 km from Papa Don't Preach · ★ 4.5 (1500 public ratings)
@@ -66,14 +74,6 @@ Bandra · Clothing Shop · 0.5 km from Papa Don't Preach · ★ 4.5 (1500 public
 Jet Gems
 
 Bandra · Jewellery Store · 0.5 km from Papa Don't Preach
-
-Kresha Bajaj
-
-Bandra · Designer Clothing Store · 0.6 km from Papa Don't Preach
-
-Nikhaar Creations
-
-Bandra · Tailor · 0.6 km from Papa Don't Preach · ★ 4.7 (218 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

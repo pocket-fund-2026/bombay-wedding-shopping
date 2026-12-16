@@ -63,6 +63,10 @@ Nikhaar Creations
 
 Bandra · Tailor · 0.2 km from Anita Dongre Khar Flagship Store · ★ 4.7 (218 public ratings)
 
+Kohar By Kanika
+
+Bandra · Jewellery Store · 0.6 km from Anita Dongre Khar Flagship Store
+
 Papa Don't Preach
 
 Bandra · Designer Clothing Store · 0.7 km from Anita Dongre Khar Flagship Store
@@ -70,10 +74,6 @@ Bandra · Designer Clothing Store · 0.7 km from Anita Dongre Khar Flagship Stor
 Mehr by Pretty
 
 Bandra · Bridal shop · 0.7 km from Anita Dongre Khar Flagship Store · ★ 4.4 (14 public ratings)
-
-Raj Gharana
-
-Khar · Bridal shop · 0.7 km from Anita Dongre Khar Flagship Store · ★ 4.4 (870 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

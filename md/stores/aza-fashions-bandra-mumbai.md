@@ -51,6 +51,14 @@ Jet Gems
 
 Bandra · Jewellery Store · 0.0 km from Aza Fashions, Bandra, Mumbai.
 
+Kohar By Kanika
+
+Bandra · Jewellery Store · 0.1 km from Aza Fashions, Bandra, Mumbai.
+
+Tribhovandas Bhimji Zaveri, Bandra
+
+Bandra · Jewellery Store · 0.1 km from Aza Fashions, Bandra, Mumbai.
+
 Mehr by Pretty
 
 Bandra · Bridal shop · 0.3 km from Aza Fashions, Bandra, Mumbai. · ★ 4.4 (14 public ratings)
@@ -62,14 +70,6 @@ Bandra · Women's clothing store · 0.4 km from Aza Fashions, Bandra, Mumbai. ·
 Papa Don't Preach
 
 Bandra · Designer Clothing Store · 0.5 km from Aza Fashions, Bandra, Mumbai.
-
-Golecha Jewels
-
-Bandra · Jewellery Store · 0.5 km from Aza Fashions, Bandra, Mumbai.
-
-Lasa wedding gown
-
-Bandra · Wedding store · 0.5 km from Aza Fashions, Bandra, Mumbai. · ★ 4.6 (351 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

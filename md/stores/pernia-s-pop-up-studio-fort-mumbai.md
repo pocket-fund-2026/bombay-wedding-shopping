@@ -51,6 +51,10 @@ Name, address, phone, category, and the public rating (4.8 / 5 from 2200 ratings
 
 ##### Nearby stores
 
+House of Jade
+
+Fort · Designer Clothing Store · 0.2 km from Pernia's Pop-Up Studio, Fort, Mumbai
+
 Tilfi
 
 Fort · Bridal shop · 0.2 km from Pernia's Pop-Up Studio, Fort, Mumbai
@@ -70,10 +74,6 @@ Fort · Designer Clothing Store · 0.4 km from Pernia's Pop-Up Studio, Fort, Mum
 Jayanti Reddy
 
 Fort · Designer Clothing Store · 0.7 km from Pernia's Pop-Up Studio, Fort, Mumbai
-
-Kunal Rawal
-
-Fort · Fashion designer · 0.8 km from Pernia's Pop-Up Studio, Fort, Mumbai · ★ 4.3 (21 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

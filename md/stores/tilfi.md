@@ -47,6 +47,10 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+House of Jade
+
+Fort · Designer Clothing Store · 0.0 km from Tilfi
+
 Tarun Tahiliani
 
 Fort · Designer Clothing Store · 0.0 km from Tilfi
@@ -66,10 +70,6 @@ Fort · Bridal shop · 0.2 km from Tilfi · ★ 4.8 (2200 public ratings)
 Jayanti Reddy
 
 Fort · Designer Clothing Store · 0.6 km from Tilfi
-
-Kunal Rawal
-
-Fort · Fashion designer · 0.7 km from Tilfi · ★ 4.3 (21 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

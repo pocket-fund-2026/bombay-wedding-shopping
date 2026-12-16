@@ -59,6 +59,10 @@ Simran
 
 Dadar-Matunga · Designer Clothing Store · 0.1 km from Mogra Mumbai · ★ 4.6 (208 public ratings)
 
+Vijayshree Saree
+
+Dadar-Matunga · Bridal shop · 0.7 km from Mogra Mumbai
+
 Kulswamini Paithani
 
 Dadar-Matunga · Women's clothing store · 1.1 km from Mogra Mumbai · ★ 4.9 (111 public ratings)
@@ -66,10 +70,6 @@ Dadar-Matunga · Women's clothing store · 1.1 km from Mogra Mumbai · ★ 4.9 (
 Aari
 
 Dadar-Matunga · Bridal shop · 1.1 km from Mogra Mumbai · ★ 4.6 (8600 public ratings)
-
-Retail Mills Cloth Stores
-
-Dadar-Matunga · Women's clothing store · 1.1 km from Mogra Mumbai · ★ 4.2 (791 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

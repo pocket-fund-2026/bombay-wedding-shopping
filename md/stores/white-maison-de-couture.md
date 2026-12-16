@@ -47,6 +47,10 @@ Name, address, phone, category, and the public rating (4.5 / 5 from 60 ratings) 
 
 ##### Nearby stores
 
+Laxmi Jewellers
+
+Khar · Jewellery Store · 0.3 km from White Maison de Couture
+
 Vivaaha
 
 Santacruz · Outlet mall · 0.3 km from White Maison de Couture · ★ 4.2 (562 public ratings)
@@ -66,10 +70,6 @@ Santacruz · Designer Clothing Store · 0.3 km from White Maison de Couture · �
 Roopkala Heritage
 
 Santacruz · Bridal shop · 0.4 km from White Maison de Couture · ★ 4.3 (2200 public ratings)
-
-KALKI Flagship Store Santacruz
-
-Santacruz · Designer Clothing Store · 0.4 km from White Maison de Couture · ★ 4.5 (6200 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

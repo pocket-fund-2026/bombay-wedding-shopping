@@ -67,9 +67,9 @@ Bombaim
 
 Fort · Designer Clothing Store · 0.3 km from Le Mill · ★ 4.7 (46 public ratings)
 
-Kunal Rawal
+KALKI Mumbai Kala Ghoda
 
-Fort · Fashion designer · 0.4 km from Le Mill · ★ 4.3 (21 public ratings)
+Fort · Bridal shop · 0.4 km from Le Mill
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

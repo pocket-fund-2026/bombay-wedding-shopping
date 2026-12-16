@@ -67,13 +67,13 @@ Raj Gharana
 
 Khar · Bridal shop · 0.6 km from SagarCouture · ★ 4.4 (870 public ratings)
 
-Mehr by Pretty
+Kohar By Kanika
 
-Bandra · Bridal shop · 0.7 km from SagarCouture · ★ 4.4 (14 public ratings)
+Bandra · Jewellery Store · 0.7 km from SagarCouture
 
-Papa Don't Preach
+Tribhovandas Bhimji Zaveri, Bandra
 
-Bandra · Designer Clothing Store · 0.7 km from SagarCouture
+Bandra · Jewellery Store · 0.7 km from SagarCouture
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

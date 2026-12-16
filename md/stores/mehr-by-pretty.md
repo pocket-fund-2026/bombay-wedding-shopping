@@ -51,6 +51,14 @@ Name, address, phone, category, and the public rating (4.4 / 5 from 14 ratings) 
 
 ##### Nearby stores
 
+Tribhovandas Bhimji Zaveri, Bandra
+
+Bandra · Jewellery Store · 0.1 km from Mehr by Pretty
+
+Kohar By Kanika
+
+Bandra · Jewellery Store · 0.2 km from Mehr by Pretty
+
 Papa Don't Preach
 
 Bandra · Designer Clothing Store · 0.2 km from Mehr by Pretty
@@ -66,14 +74,6 @@ Bandra · Clothing Shop · 0.3 km from Mehr by Pretty · ★ 4.5 (1500 public ra
 Jet Gems
 
 Bandra · Jewellery Store · 0.3 km from Mehr by Pretty
-
-Shobhna Designer Wear - Womens Anarkali Gowns, Salwar Kameez, Wedding Wear, Gharara with kurta's, Casuals cottons n muslin
-
-Bandra · Women's clothing store · 0.4 km from Mehr by Pretty · ★ 4.9 (267 public ratings)
-
-Lasa wedding gown
-
-Bandra · Wedding store · 0.5 km from Mehr by Pretty · ★ 4.6 (351 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

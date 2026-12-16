@@ -59,21 +59,21 @@ Waman Hari Pethe Sons, Borivali West
 
 Borivali West · Jewellery Store · 0.0 km from Pushkar Bridal
 
+TipTop Point Borivali
+
+Borivali West · Jewellery Store · 0.1 km from Pushkar Bridal
+
 Niki Jewels
+
+Borivali West · Jewellery Store · 0.1 km from Pushkar Bridal
+
+Jewel Palace
 
 Borivali West · Jewellery Store · 0.1 km from Pushkar Bridal
 
 Shubh Wedding Collection
 
 Borivali West · Bridal shop · 0.1 km from Pushkar Bridal
-
-Dhaaga
-
-Borivali West · Bridal shop · 0.2 km from Pushkar Bridal
-
-Manyavar and Mohey - SV Road - Borivali
-
-Borivali West · Bridal shop · 0.2 km from Pushkar Bridal
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

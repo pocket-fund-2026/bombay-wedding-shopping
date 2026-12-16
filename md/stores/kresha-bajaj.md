@@ -51,6 +51,10 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+Jouels by Jewel India
+
+Khar · Jewellery Store · 0.4 km from Kresha Bajaj
+
 Golecha Jewels
 
 Bandra · Jewellery Store · 0.5 km from Kresha Bajaj
@@ -70,10 +74,6 @@ Bandra · Women's clothing store · 0.6 km from Kresha Bajaj · ★ 4.9 (267 pub
 Mehr by Pretty
 
 Bandra · Bridal shop · 0.6 km from Kresha Bajaj · ★ 4.4 (14 public ratings)
-
-Aza Fashions, Bandra, Mumbai.
-
-Bandra · Clothing Shop · 0.9 km from Kresha Bajaj · ★ 4.5 (1500 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

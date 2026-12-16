@@ -63,6 +63,10 @@ Karleo
 
 Dadar-Matunga · Bridal shop · 0.1 km from Waman Hari Pethe Sons, Dadar · ★ 4.3 (127 public ratings)
 
+Vijayshree Saree
+
+Dadar-Matunga · Bridal shop · 0.7 km from Waman Hari Pethe Sons, Dadar
+
 P N Gadgil & Sons, Prabhadevi
 
 Prabhadevi · Jewellery Store · 1.1 km from Waman Hari Pethe Sons, Dadar
@@ -70,10 +74,6 @@ Prabhadevi · Jewellery Store · 1.1 km from Waman Hari Pethe Sons, Dadar
 Kulswamini Paithani
 
 Dadar-Matunga · Women's clothing store · 1.1 km from Waman Hari Pethe Sons, Dadar · ★ 4.9 (111 public ratings)
-
-Aari
-
-Dadar-Matunga · Bridal shop · 1.1 km from Waman Hari Pethe Sons, Dadar · ★ 4.6 (8600 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

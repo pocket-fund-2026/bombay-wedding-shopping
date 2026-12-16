@@ -67,13 +67,13 @@ Raj Gharana
 
 Khar · Bridal shop · 0.6 km from Arpita Mehta · ★ 4.4 (870 public ratings)
 
+Kohar By Kanika
+
+Bandra · Jewellery Store · 0.7 km from Arpita Mehta
+
 Papa Don't Preach
 
 Bandra · Designer Clothing Store · 0.7 km from Arpita Mehta
-
-Mehr by Pretty
-
-Bandra · Bridal shop · 0.7 km from Arpita Mehta · ★ 4.4 (14 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

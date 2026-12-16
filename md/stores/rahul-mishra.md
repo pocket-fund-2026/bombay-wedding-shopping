@@ -55,6 +55,10 @@ Tarun Tahiliani
 
 Fort · Designer Clothing Store · 0.1 km from Rahul Mishra
 
+House of Jade
+
+Fort · Designer Clothing Store · 0.1 km from Rahul Mishra
+
 Carma
 
 Fort · Designer Clothing Store · 0.1 km from Rahul Mishra
@@ -66,10 +70,6 @@ Fort · Bridal shop · 0.4 km from Rahul Mishra · ★ 4.8 (2200 public ratings)
 Jayanti Reddy
 
 Fort · Designer Clothing Store · 0.6 km from Rahul Mishra
-
-Kunal Rawal
-
-Fort · Fashion designer · 0.6 km from Rahul Mishra · ★ 4.3 (21 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

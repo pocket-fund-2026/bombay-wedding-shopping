@@ -55,6 +55,10 @@ Sabyasachi, Kala Ghoda
 
 Fort · Designer Clothing Store · 0.3 km from Jayanti Reddy
 
+KALKI Mumbai Kala Ghoda
+
+Fort · Bridal shop · 0.3 km from Jayanti Reddy
+
 Aashni + Co
 
 Fort · Designer Clothing Store · 0.3 km from Jayanti Reddy · ★ 4.3 (224 public ratings)
@@ -66,10 +70,6 @@ Fort · Clothing store · 0.5 km from Jayanti Reddy · ★ 4.5 (69 public rating
 Carma
 
 Fort · Designer Clothing Store · 0.5 km from Jayanti Reddy
-
-Tarun Tahiliani
-
-Fort · Designer Clothing Store · 0.6 km from Jayanti Reddy
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

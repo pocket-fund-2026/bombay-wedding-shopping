@@ -47,29 +47,29 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+TipTop Point Borivali
+
+Borivali West · Jewellery Store · 0.0 km from Senco Gold & Diamonds, Borivali
+
 Pushkar Bridal
 
 Borivali West · Bridal shop · 0.0 km from Senco Gold & Diamonds, Borivali
 
+Jewel Palace
+
+Borivali West · Jewellery Store · 0.1 km from Senco Gold & Diamonds, Borivali
+
 Waman Hari Pethe Sons, Borivali West
+
+Borivali West · Jewellery Store · 0.1 km from Senco Gold & Diamonds, Borivali
+
+PNG Jewellers, Borivali West
 
 Borivali West · Jewellery Store · 0.1 km from Senco Gold & Diamonds, Borivali
 
 Niki Jewels
 
 Borivali West · Jewellery Store · 0.1 km from Senco Gold & Diamonds, Borivali
-
-Shubh Wedding Collection
-
-Borivali West · Bridal shop · 0.2 km from Senco Gold & Diamonds, Borivali
-
-Dhaaga
-
-Borivali West · Bridal shop · 0.2 km from Senco Gold & Diamonds, Borivali
-
-Elle Bridal Creations
-
-Borivali West · Bridal shop · 0.2 km from Senco Gold & Diamonds, Borivali
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -67,13 +67,13 @@ Niki Jewels
 
 Borivali West · Jewellery Store · 0.2 km from Elle Bridal Creations
 
+TipTop Point Borivali
+
+Borivali West · Jewellery Store · 0.2 km from Elle Bridal Creations
+
 Shubh Wedding Collection
 
 Borivali West · Bridal shop · 0.2 km from Elle Bridal Creations
-
-Dhaaga
-
-Borivali West · Bridal shop · 0.3 km from Elle Bridal Creations
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

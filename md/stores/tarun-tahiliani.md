@@ -55,6 +55,10 @@ Carma
 
 Fort · Designer Clothing Store · 0.0 km from Tarun Tahiliani
 
+House of Jade
+
+Fort · Designer Clothing Store · 0.1 km from Tarun Tahiliani
+
 Rahul Mishra
 
 Fort · Designer Clothing Store · 0.1 km from Tarun Tahiliani
@@ -66,10 +70,6 @@ Fort · Bridal shop · 0.3 km from Tarun Tahiliani · ★ 4.8 (2200 public ratin
 Jayanti Reddy
 
 Fort · Designer Clothing Store · 0.6 km from Tarun Tahiliani
-
-Kunal Rawal
-
-Fort · Fashion designer · 0.6 km from Tarun Tahiliani · ★ 4.3 (21 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

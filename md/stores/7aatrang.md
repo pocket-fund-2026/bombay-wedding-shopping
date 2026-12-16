@@ -71,13 +71,13 @@ Aza Fashions, Bandra, Mumbai.
 
 Bandra · Clothing Shop · 0.6 km from 7aatrang · ★ 4.5 (1500 public ratings)
 
-Mehr by Pretty
+Tribhovandas Bhimji Zaveri, Bandra
 
-Bandra · Bridal shop · 0.8 km from 7aatrang · ★ 4.4 (14 public ratings)
+Bandra · Jewellery Store · 0.7 km from 7aatrang
 
-Golecha Jewels
+Kohar By Kanika
 
-Bandra · Jewellery Store · 1.0 km from 7aatrang
+Bandra · Jewellery Store · 0.7 km from 7aatrang
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

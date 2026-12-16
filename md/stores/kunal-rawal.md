@@ -51,6 +51,10 @@ Jayanti Reddy
 
 Fort · Designer Clothing Store · 0.1 km from Kunal Rawal
 
+KALKI Mumbai Kala Ghoda
+
+Fort · Bridal shop · 0.2 km from Kunal Rawal
+
 Sabyasachi, Kala Ghoda
 
 Fort · Designer Clothing Store · 0.2 km from Kunal Rawal
@@ -64,10 +68,6 @@ Le Mill
 Fort · Clothing store · 0.4 km from Kunal Rawal · ★ 4.5 (69 public ratings)
 
 Carma
-
-Fort · Designer Clothing Store · 0.6 km from Kunal Rawal
-
-Tarun Tahiliani
 
 Fort · Designer Clothing Store · 0.6 km from Kunal Rawal
 

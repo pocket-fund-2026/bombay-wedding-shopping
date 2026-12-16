@@ -55,6 +55,10 @@ Tilfi
 
 Fort · Bridal shop · 0.1 km from Carma
 
+House of Jade
+
+Fort · Designer Clothing Store · 0.1 km from Carma
+
 Rahul Mishra
 
 Fort · Designer Clothing Store · 0.1 km from Carma
@@ -66,10 +70,6 @@ Fort · Bridal shop · 0.3 km from Carma · ★ 4.8 (2200 public ratings)
 Jayanti Reddy
 
 Fort · Designer Clothing Store · 0.5 km from Carma
-
-Kunal Rawal
-
-Fort · Fashion designer · 0.6 km from Carma · ★ 4.3 (21 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

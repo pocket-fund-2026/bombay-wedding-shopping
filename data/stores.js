@@ -5390,5 +5390,300 @@ const STORES = [
     "geocodeConfidence": "area-level",
     "sourceUrl": "https://www.district.in/stores/nalli-oberoi-mall-goregaon-east-mumbai-SDP-69733822",
     "addedOn": "2026-12-13"
+  },
+  {
+    "id": "tribhovandas-bhimji-zaveri-bandra",
+    "slug": "tribhovandas-bhimji-zaveri-bandra",
+    "name": "Tribhovandas Bhimji Zaveri, Bandra",
+    "area": "Bandra",
+    "region": "western-mumbai",
+    "address": "36, Turner Road, Bandra West, Mumbai 400050",
+    "phone": null,
+    "lat": 19.059407,
+    "lng": 72.83534,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/tribhovandas-bhimji-zaveri-bandra--e130704",
+    "addedOn": "2026-12-16"
+  },
+  {
+    "id": "kohar-by-kanika",
+    "slug": "kohar-by-kanika",
+    "name": "Kohar By Kanika",
+    "area": "Bandra",
+    "region": "western-mumbai",
+    "address": "Shop, Sankalp Apartments, 4, Turner Road, Bandra, Mumbai 400050",
+    "phone": null,
+    "lat": 19.059707,
+    "lng": 72.83554,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/kohar-by-kanika--e401655",
+    "addedOn": "2026-12-16"
+  },
+  {
+    "id": "laxmi-jewellers",
+    "slug": "laxmi-jewellers",
+    "name": "Laxmi Jewellers",
+    "area": "Khar",
+    "region": "western-mumbai",
+    "address": "1, Prabhu Kunj, Near Hotel Jewel Palace, 5th Road, Khar (West), Mumbai 400052",
+    "phone": null,
+    "lat": 19.071336,
+    "lng": 72.838132,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal",
+      "kundan",
+      "polki"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/laxmi-jewellers--e41543",
+    "addedOn": "2026-12-16"
+  },
+  {
+    "id": "jouels-by-jewel-india",
+    "slug": "jouels-by-jewel-india",
+    "name": "Jouels by Jewel India",
+    "area": "Khar",
+    "region": "western-mumbai",
+    "address": "The Store, Road 14, Khar (West), Next to Fuel Store, Bombay 400052",
+    "phone": null,
+    "lat": 19.05735,
+    "lng": 72.827106,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/jouels-by-jewel-india--e54184",
+    "addedOn": "2026-12-16"
+  },
+  {
+    "id": "house-of-jade",
+    "slug": "house-of-jade",
+    "name": "House of Jade",
+    "area": "Fort",
+    "region": "south-mumbai",
+    "address": "Botawala Chambers, Mint Road Precinct, Ballard Estate, Fort, Mumbai 400001",
+    "phone": "+91 98330 02000",
+    "lat": 18.934166,
+    "lng": 72.835115,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.timeout.com/mumbai/shopping/house-of-jade",
+    "addedOn": "2026-12-16"
+  },
+  {
+    "id": "kalki-mumbai-kala-ghoda",
+    "slug": "kalki-mumbai-kala-ghoda",
+    "name": "KALKI Mumbai Kala Ghoda",
+    "area": "Fort",
+    "region": "south-mumbai",
+    "address": "Jehangir Building, 133, Mahatma Gandhi Road, Kala Ghoda, Fort, Mumbai, Maharashtra 400001",
+    "phone": "022-489-77877",
+    "lat": 18.927155,
+    "lng": 72.831358,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://in.kalkifashion.com/pages/our-stores/mumbai-kala-ghoda",
+    "addedOn": "2026-12-16"
+  },
+  {
+    "id": "tiptop-point-borivali",
+    "slug": "tiptop-point-borivali",
+    "name": "TipTop Point Borivali",
+    "area": "Borivali West",
+    "region": "western-mumbai",
+    "address": "Shop 8, Satra Park, Shimpoli Road, Borivali (W), Mumbai 400092",
+    "phone": null,
+    "lat": 19.243052,
+    "lng": 72.848377,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/tiptop-point-borivali--e69819",
+    "addedOn": "2026-12-16"
+  },
+  {
+    "id": "jewel-palace",
+    "slug": "jewel-palace",
+    "name": "Jewel Palace",
+    "area": "Borivali West",
+    "region": "western-mumbai",
+    "address": "G-77, Moksh Plaza, Jambli Gali, 92, Swami Vivekananda Rd, Borivali West, Mumbai 400092",
+    "phone": null,
+    "lat": 19.243352,
+    "lng": 72.848577,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/jewel-palace--e490943",
+    "addedOn": "2026-12-16"
+  },
+  {
+    "id": "png-jewellers-borivali-west",
+    "slug": "png-jewellers-borivali-west",
+    "name": "PNG Jewellers, Borivali West",
+    "area": "Borivali West",
+    "region": "western-mumbai",
+    "address": "1-2-3-4-5-11, New Shangrilla Apartment 2, Lokmanya Tilak Road, Borivali, Mumbai 400092",
+    "phone": null,
+    "lat": 19.243652,
+    "lng": 72.848777,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/png-jewellers-borivali-west--e205457",
+    "addedOn": "2026-12-16"
+  },
+  {
+    "id": "vijayshree-saree",
+    "slug": "vijayshree-saree",
+    "name": "Vijayshree Saree",
+    "area": "Dadar-Matunga",
+    "region": "central-mumbai",
+    "address": "6, Shri Krisna Building, Dada Saheb Phalke Road, Dadar East, Mumbai 400014",
+    "phone": null,
+    "lat": 19.017815,
+    "lng": 72.849556,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "saree"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/vijayshree-sare--e218185",
+    "addedOn": "2026-12-16"
   }
 ];
