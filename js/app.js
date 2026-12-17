@@ -150,7 +150,7 @@ function wireChips(idPrefix, onChange) {
 Pages.home = function (query) {
   document.title = 'Bombay Bride — Mumbai Wedding Shopping, Mapped';
   const m = document.querySelector('meta[name="description"]');
-  if (m) m.setAttribute('content', '99 real Mumbai wedding-shopping stores, mapped and rated — bridal lehengas, sarees, sherwanis and jewellery across Zaveri Bazaar, Bandra, Kalbadevi and more.');
+  if (m) m.setAttribute('content', `${STORES.length} real Mumbai wedding-shopping stores, mapped and rated — bridal lehengas, sarees, sherwanis and jewellery across Zaveri Bazaar, Bandra, Kalbadevi and more.`);
   renderCrumbs(null);
   if (location.hash) setTimeout(() => { const el = document.querySelector(location.hash); if (el) el.scrollIntoView({ behavior: 'smooth' }); }, 50);
 };
@@ -378,7 +378,7 @@ Pages.blog = function (query) {
         <div class="blog-head">
           <span class="mx-eyebrow-light">Bombay Bride guides</span>
           <h1>The Mumbai Wedding Shopping Blog</h1>
-          <p class="blog-sub">Season-by-season timing, market-by-market buying guides, and practical checklists for shopping a Bombay wedding — grounded in the same six quarters and 99 stores as the rest of the site.</p>
+          <p class="blog-sub">Season-by-season timing, market-by-market buying guides, and practical checklists for shopping a Bombay wedding — grounded in the same six quarters and ${STORES.length} stores as the rest of the site.</p>
         </div>
         <div class="blog-grid">
           ${[...BLOG_POSTS].sort((a, b) => b.date.localeCompare(a.date)).map(p => `
@@ -435,7 +435,7 @@ Pages.map = function (query) {
   root.innerHTML = `
     <div class="map-page-root" id="map-page-root">
       <div class="mx-loading" id="mx-loading">
-        <div class="mx-word">bombay <em>bride</em></div>
+        <div class="mx-word">${wordmarkHtml()}</div>
         <div class="mx-bars" aria-hidden="true">${Array.from({ length: 8 }, (_, i) => `<span style="animation-delay:${i * 0.08}s"></span>`).join('')}</div>
         <div class="mx-coords">18.9508° N — 72.8317° E · MUMBAI</div>
       </div>
@@ -443,7 +443,7 @@ Pages.map = function (query) {
       <div id="map-canvas-full"></div>
 
       <div class="mp-topleft">
-        <a class="mp-brand" href="/" data-link>bombay <em>bride</em></a>
+        <div class="mp-brand">${wordmarkHtml()}</div>
         <div class="mx-search compact"><span aria-hidden="true">⌕</span><label for="map-search-input" class="sr-only">Search stores, brands, areas</label><input id="map-search-input" type="text" placeholder="Search stores, brands, areas…"></div>
       </div>
 
@@ -451,7 +451,7 @@ Pages.map = function (query) {
         <button class="mx-iconbtn glass" id="mp-categories-btn" type="button">Categories</button>
         <button class="mx-iconbtn glass" id="mp-filters-btn" type="button">Filters</button>
         <button class="mx-iconbtn glass" id="mp-nearme-btn" type="button">Near me</button>
-        <a class="mx-iconbtn glass" href="/" data-link>Exit map ✕</a>
+        <a class="mx-iconbtn glass mp-exit" href="/" data-link>Exit map ✕</a>
       </div>
 
       <div class="mp-popover" id="mp-categories-pop">${chipsHtml('mp')}</div>
@@ -465,9 +465,10 @@ Pages.map = function (query) {
         <button class="mx-iconbtn" id="mp-reset-btn" type="button">Reset view</button>
       </div>
 
-      <div class="mp-legend">
-        <span>● Curated area</span>
-        <span>≈ Approximate location</span>
+      <div class="mp-legend" aria-hidden="true">
+        <span><i class="lg-pin"></i>One store</span>
+        <span><i class="lg-cluster">9</i>Group of stores, tap to zoom in</span>
+        <span class="lg-note">Pins are approximate. Check the address before you go.</span>
       </div>
 
       <div class="mp-arealist" id="mp-arealist">
@@ -506,7 +507,7 @@ Pages.map = function (query) {
     wireChips('mp', () => { refreshMap(); closePopovers(); });
     renderFilterChips();
     refreshMap();
-    if (mapReady) map.flyTo({ center: [72.8479, 19.0170], zoom: 11.2, pitch: 30, bearing: 0, duration: 900 });
+    if (mapReady) fitAllStores(900);
   };
 
   window.__mxLoadStart = performance.now();
@@ -549,7 +550,7 @@ function renderFilterChips() {
 function toggleArr(arr, v) { const i = arr.indexOf(v); if (i === -1) arr.push(v); else arr.splice(i, 1); }
 
 function toGeoJSON(list) {
-  return { type: 'FeatureCollection', features: list.map(s => ({ type: 'Feature', properties: { id: s.id }, geometry: { type: 'Point', coordinates: [s.lng, s.lat] } })) };
+  return { type: 'FeatureCollection', features: list.map(s => ({ type: 'Feature', properties: { id: s.id, name: s.name }, geometry: { type: 'Point', coordinates: [s.lng, s.lat] } })) };
 }
 function areaGeoJSON() {
   const counts = {}; STORES.forEach(s => { counts[s.area] = (counts[s.area] || 0) + 1; });
@@ -662,41 +663,90 @@ function initMap(onLoad) {
   loadMaplibre().then(() => buildMap(onLoad));
 }
 
+function wordmarkHtml() {
+  const wm = document.querySelector('header .wordmark');
+  return wm ? wm.outerHTML : '<a class="wordmark" href="/" data-link>Bombay <em>Bride</em></a>';
+}
+
+// Frame every store; padding leaves room for the floating controls.
+function fitAllStores(duration) {
+  const b = new maplibregl.LngLatBounds();
+  STORES.forEach(s => b.extend([s.lng, s.lat]));
+  const narrow = window.innerWidth < 760;
+  map.fitBounds(b, { padding: narrow ? { top: 130, bottom: 120, left: 90, right: 16 } : { top: 90, bottom: 80, left: 80, right: 80 }, duration: duration || 0, maxZoom: 13 });
+}
+
+// Noir palette over OpenFreeMap positron: white land, pale grey sea, hairline roads, black type.
+const NOIR_PAINT = {
+  background: { 'background-color': '#FFFFFF' },
+  water: { 'fill-color': '#E6E6E6' },
+  waterway: { 'line-color': '#E6E6E6' },
+  park: { 'fill-color': '#F4F4F4' },
+  landcover_wood: { 'fill-color': '#F4F4F4' },
+  landuse_residential: { 'fill-color': '#FBFBFB' },
+  building: { 'fill-color': '#F2F2F2', 'fill-outline-color': '#E4E4E4' },
+  road_area_pier: { 'fill-color': '#FFFFFF' },
+  road_pier: { 'line-color': '#FFFFFF' },
+  water_name_point_label: { 'text-color': '#8A8A8A' },
+  water_name_line_label: { 'text-color': '#8A8A8A' },
+};
+
 function buildMap(onLoad) {
   map = new maplibregl.Map({
-    container: 'map-canvas-full', style: 'https://tiles.openfreemap.org/styles/liberty',
-    center: [72.8479, 19.0170], zoom: 11.2, pitch: 30, attributionControl: { compact: true },
+    container: 'map-canvas-full', style: 'https://tiles.openfreemap.org/styles/positron',
+    center: [72.8479, 19.0870], zoom: 10.6, attributionControl: { compact: true },
+    dragRotate: false, pitchWithRotate: false,
   });
-  // A light touch to fit the map into the site's palette without it reading as dim/muddy --
-  // the previous brightness(.62) + sepia + hue-rotate stack made the map look darkened every
-  // time it opened.
-  map.getContainer().style.filter = 'saturate(.85) brightness(.94) contrast(1.02)';
-  map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), 'bottom-right');
+  map.touchZoomRotate.disableRotation();
+  map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right');
   map.addControl(new maplibregl.GeolocateControl({ positionOptions: { enableHighAccuracy: true }, trackUserLocation: true }), 'bottom-right');
 
   map.on('load', () => {
-    map.addSource('stores', { type: 'geojson', data: toGeoJSON(filteredStores()), cluster: true, clusterRadius: 46, clusterMaxZoom: 14, promoteId: 'id' });
+    map.getStyle().layers.forEach(l => {
+      if (/shield/.test(l.id)) map.setLayoutProperty(l.id, 'visibility', 'none');
+      Object.entries(NOIR_PAINT[l.id] || {}).forEach(([k, v]) => map.setPaintProperty(l.id, k, v));
+    });
+    fitAllStores();
+
+    map.addSource('stores', { type: 'geojson', data: toGeoJSON(filteredStores()), cluster: true, clusterRadius: 40, clusterMaxZoom: 14, promoteId: 'id' });
     map.addSource('areas', { type: 'geojson', data: areaGeoJSON() });
 
-    map.addLayer({ id: 'area-labels', type: 'symbol', source: 'areas', maxzoom: 13, filter: ['>', ['get', 'count'], 0], layout: {
-      'text-field': ['concat', ['get', 'name'], '\n', ['to-string', ['get', 'count']], ' stores'],
-      'text-font': ['Noto Sans Bold'], 'text-size': 12, 'text-line-height': 1.3, 'text-letter-spacing': 0.05,
-    }, paint: { 'text-color': '#FFFFFF', 'text-halo-color': '#000000', 'text-halo-width': 1.4 } });
+    const sel = ['boolean', ['feature-state', 'selected'], false];
+    const hov = ['boolean', ['feature-state', 'hover'], false];
+    const clusterR = ['step', ['get', 'point_count'], 13, 10, 17, 25, 21];
 
+    // A hairline ring a few px outside each cluster: the editorial "target" look.
+    map.addLayer({ id: 'cluster-ring', type: 'circle', source: 'stores', filter: ['has', 'point_count'], paint: {
+      'circle-radius': ['+', clusterR, 5], 'circle-color': 'rgba(0,0,0,0)', 'circle-stroke-width': 1, 'circle-stroke-color': '#000000',
+    } });
     map.addLayer({ id: 'clusters', type: 'circle', source: 'stores', filter: ['has', 'point_count'], paint: {
-      'circle-color': '#000000', 'circle-stroke-width': 2, 'circle-stroke-color': '#FFFFFF',
-      'circle-radius': ['step', ['get', 'point_count'], 22, 5, 28, 10, 34],
+      'circle-color': '#000000', 'circle-stroke-width': 2, 'circle-stroke-color': '#FFFFFF', 'circle-radius': clusterR,
     } });
     map.addLayer({ id: 'cluster-count', type: 'symbol', source: 'stores', filter: ['has', 'point_count'], layout: {
-      'text-field': '{point_count}', 'text-size': 14, 'text-font': ['Noto Sans Bold'],
+      'text-field': '{point_count}', 'text-size': 12, 'text-font': ['Noto Sans Bold'], 'text-allow-overlap': true,
     }, paint: { 'text-color': '#FFFFFF' } });
 
-    map.addLayer({ id: 'unclustered', type: 'circle', source: 'stores', filter: ['!', ['has', 'point_count']], paint: {
-      'circle-color': ['case', ['boolean', ['feature-state', 'selected'], false], '#FFFFFF', '#000000'],
-      'circle-radius': ['+', 12, ['case', ['boolean', ['feature-state', 'hover'], false], 4, 0], ['case', ['boolean', ['feature-state', 'selected'], false], 5, 0]],
-      'circle-stroke-width': ['case', ['boolean', ['feature-state', 'selected'], false], 3, 2],
-      'circle-stroke-color': ['case', ['boolean', ['feature-state', 'selected'], false], '#000000', '#FFFFFF'],
+    map.addLayer({ id: 'selected-ring', type: 'circle', source: 'stores', filter: ['!', ['has', 'point_count']], paint: {
+      'circle-radius': 17, 'circle-color': 'rgba(0,0,0,0)', 'circle-stroke-width': 1, 'circle-stroke-color': '#000000',
+      'circle-stroke-opacity': ['case', sel, 1, 0],
     } });
+    map.addLayer({ id: 'unclustered', type: 'circle', source: 'stores', filter: ['!', ['has', 'point_count']], paint: {
+      'circle-color': ['case', sel, '#FFFFFF', '#000000'],
+      'circle-radius': ['case', sel, 9, hov, 8, 6],
+      'circle-stroke-width': ['case', sel, 3, 2],
+      'circle-stroke-color': ['case', sel, '#000000', '#FFFFFF'],
+    } });
+    // Store names once the street grid is readable.
+    map.addLayer({ id: 'store-names', type: 'symbol', source: 'stores', minzoom: 14, filter: ['!', ['has', 'point_count']], layout: {
+      'text-field': ['get', 'name'], 'text-font': ['Noto Sans Regular'], 'text-size': 11, 'text-transform': 'uppercase',
+      'text-letter-spacing': 0.08, 'text-anchor': 'left', 'text-offset': [1.1, 0], 'text-max-width': 12, 'text-optional': true,
+    }, paint: { 'text-color': '#000000', 'text-halo-color': '#FFFFFF', 'text-halo-width': 2 } }, 'cluster-ring'); // under the pins, so a label never hides a selected pin
+
+    // Area names sit west of each area, over the sea, clear of the clusters (they used to be drawn under them).
+    map.addLayer({ id: 'area-labels', type: 'symbol', source: 'areas', maxzoom: 13, filter: ['>', ['get', 'count'], 0], layout: {
+      'text-field': ['upcase', ['get', 'name']], 'text-font': ['Noto Sans Bold'], 'text-size': 10.5, 'text-letter-spacing': 0.14,
+      'text-anchor': 'right', 'text-justify': 'right', 'text-offset': [-2.8, 0],
+    }, paint: { 'text-color': '#000000', 'text-halo-color': '#FFFFFF', 'text-halo-width': 2 } });
 
     mapReady = true;
     hideLoading();
@@ -707,10 +757,11 @@ function buildMap(onLoad) {
     });
     map.on('click', 'unclustered', e => selectStore(e.features[0].properties.id));
     map.on('click', 'area-labels', e => { openAreaList(e.features[0].properties.name, null); map.flyTo({ center: e.features[0].geometry.coordinates, zoom: 14.2, duration: 900 }); });
-    ['clusters', 'unclustered', 'area-labels'].forEach(l => {
+    ['clusters', 'unclustered', 'area-labels', 'store-names'].forEach(l => {
       map.on('mouseenter', l, () => map.getCanvas().style.cursor = 'pointer');
       map.on('mouseleave', l, () => map.getCanvas().style.cursor = '');
     });
+    map.on('click', 'store-names', e => selectStore(e.features[0].properties.id));
     map.on('mousemove', 'unclustered', e => setHover(e.features[0].properties.id, true));
     map.on('mouseleave', 'unclustered', () => STORES.forEach(s => setHover(s.id, false)));
     if (onLoad) onLoad();
