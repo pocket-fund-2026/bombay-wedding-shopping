@@ -395,6 +395,16 @@ function findMarketForStore(s) {
 }
 
 /* ---------- templates (mirrors js/app.js so pre-render == client render) ---------- */
+// Reverse links: posts that already link to a store/market page. Gives Google a path from
+// the 200 store pages into the blog (most posts sat "Discovered - not indexed").
+function postsLinking(href) {
+  return BLOG_POSTS.filter(p => p.body.includes(`"${href}"`)).sort((a, b) => b.date.localeCompare(a.date));
+}
+function guideLinksHtml(posts, heading) {
+  if (!posts.length) return '';
+  return `<h2>${heading}</h2><ul class="guide-links">${posts.slice(0, 5).map(p => `<li><a href="/blog/${p.slug}" data-link>${esc(p.title)}</a></li>`).join('')}</ul>`;
+}
+
 function storeDetailHtml(s) {
   const nearby = STORES.filter(x => x.id !== s.id).map(x => ({ x, d: haversine(s, x) })).sort((a, b) => a.d - b.d).slice(0, 6);
   const market = findMarketForStore(s);
@@ -420,6 +430,7 @@ function storeDetailHtml(s) {
             <p class="store-desc">${relevanceText(s, market, esc(REGION_LABEL[s.region] || s.region))}</p>
             ${s.reviewQuote ? `<h2>What a public review said</h2><p class="store-quote">"${esc(s.reviewQuote)}"</p>` : ''}
             ${hubLinksHtml(hubsForStore(s), 'Ranked guides featuring this store')}
+            ${guideLinksHtml(postsLinking(`/stores/${s.slug}`).length ? postsLinking(`/stores/${s.slug}`) : (market ? postsLinking(`/markets/${market.slug}`) : []), 'Guides that mention this store')}
             <h2>Evidence &amp; sourcing</h2>
             <p class="store-desc">${s.sourceUrl ? `Name, address, category and any phone number come from <a href="${esc(s.sourceUrl)}" target="_blank" rel="nofollow noopener">this public page</a>, read on ${s.addedOn}. We have not visited or called the store, and we hold no rating or opening hours for it.` : `Name, address, phone, category, and the public rating (${s.publicRating ?? '—'} / 5 from ${s.publicReviewCount ?? 0} ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us.`} Coordinates are ${s.geocodeConfidence === 'road-level' ? 'geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate' : "placed at the general area center because the address text didn't resolve to a specific street match — treat the pin as approximate only"}. No curated/editorial score is attached to individual stores in this dataset — see the site's own <a href="/#method" data-link>Buyer Score</a> for how we rate the six shopping quarters editorially.</p>
             <div class="mx-links" style="margin-top:20px;">
@@ -538,6 +549,8 @@ function marketDetailHtml(m) {
             ${m.notableNames.map(n => `<li><strong>${esc(n.name)}</strong> — ${esc(n.note)}</li>`).join('')}
           </ul>
         </div>
+
+        ${guideLinksHtml(postsLinking(`/markets/${m.slug}`), `Guides to ${esc(m.name)}`)}
 
         <h2>Real stores in our directory${matches.length ? ` (${matches.length})` : ''}</h2>
         ${matches.length ? `
