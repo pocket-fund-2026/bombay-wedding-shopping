@@ -43,6 +43,11 @@ VEERA is tagged for markets, fashion, kurta, based in Lower Parel (Central Mumba
 
 "They have best collection in kurtas to wedding"
 
+## Guides that mention this store
+
+- [Where Mumbai's Wedding Stores Cluster, by Area](https://bombay-bride.com/blog/mumbai-wedding-stores-by-area-ratings)
+- [Lower Parel & Worli Designer Wedding Shopping](https://bombay-bride.com/blog/lower-parel-worli-designer-wedding-shopping-mumbai)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.9 / 5 from 248 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.

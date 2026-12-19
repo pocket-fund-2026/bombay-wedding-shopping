@@ -67,9 +67,9 @@ Ghanasingh Fine Jewels
 
 Mumbai · Jewellery Store · 0.6 km from Jaipur Jewels
 
-Aza Fashions, Altamount Road, Mumbai.
+Shobha Shringar Jewellers
 
-Malabar Hill · Designer Clothing Store · 0.7 km from Jaipur Jewels · ★ 4.6 (824 public ratings)
+Malabar Hill · Jewellery Store · 0.6 km from Jaipur Jewels
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

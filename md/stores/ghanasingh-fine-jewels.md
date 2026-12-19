@@ -55,6 +55,10 @@ Aza Fashions, Altamount Road, Mumbai.
 
 Malabar Hill · Designer Clothing Store · 0.5 km from Ghanasingh Fine Jewels · ★ 4.6 (824 public ratings)
 
+Shobha Shringar Jewellers
+
+Malabar Hill · Jewellery Store · 0.5 km from Ghanasingh Fine Jewels
+
 Payal Singhal
 
 Malabar Hill · Designer Clothing Store · 0.6 km from Ghanasingh Fine Jewels · ★ 4.3 (94 public ratings)
@@ -66,10 +70,6 @@ Malabar Hill · Jewellery Store · 0.6 km from Ghanasingh Fine Jewels
 Jajobaa
 
 Malabar Hill · Designer Clothing Store · 0.6 km from Ghanasingh Fine Jewels · ★ 4.8 (138 public ratings)
-
-RIYAZ GANGJI LIBAS - Designer Clothes Shworoon in Mumbai
-
-Malabar Hill · Designer Clothing Store · 0.7 km from Ghanasingh Fine Jewels · ★ 4.4 (126 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

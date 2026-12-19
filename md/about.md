@@ -11,7 +11,7 @@ Bombay Bride is an editorial guide and directory to wedding shopping in Bombay, 
 
 ## What the site covers
 
-The guide rates six real shopping quarters: Zaveri Bazaar, Mulji Jetha & Kalbadevi, Dadar–Matunga, Crawford Market & Lalbaug, Bandra (Hill & Linking Road) and Colaba Causeway. It also lists 199 real stores with address, phone, hours and public ratings, an interactive [map](https://bombay-bride.com/map) of every store, a [blog](https://bombay-bride.com/blog) of shopping guides, and a seasonal timing guide for when to go.
+The guide rates six real shopping quarters: Zaveri Bazaar, Mulji Jetha & Kalbadevi, Dadar–Matunga, Crawford Market & Lalbaug, Bandra (Hill & Linking Road) and Colaba Causeway. It also lists 209 real stores with address, phone, hours and public ratings, an interactive [map](https://bombay-bride.com/map) of every store, a [blog](https://bombay-bride.com/blog) of shopping guides, and a seasonal timing guide for when to go.
 
 ## How markets are rated
 
@@ -23,7 +23,7 @@ Store name, address, phone, category and public rating are supplied by the site 
 
 ## Using this site
 
-- [Browse all 199 stores](https://bombay-bride.com/stores)
+- [Browse all 209 stores](https://bombay-bride.com/stores)
 - [Read the six market guides](https://bombay-bride.com/markets)
 - [llms.txt](https://bombay-bride.com/llms.txt) for AI agents and a plain-text summary of the site
 - [Privacy information](https://bombay-bride.com/privacy)

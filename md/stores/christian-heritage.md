@@ -39,6 +39,10 @@ Bridal shop
 
 Christian Heritage is tagged for indian-wear, wedding, bridal, based in Mumbai (South Mumbai). It carries a 4.9/5 public rating from 51 reviews.
 
+## Guides that mention this store
+
+- [Christian Wedding Gowns in Mumbai: Shops](https://bombay-bride.com/blog/christian-wedding-gowns-mumbai-where-to-shop)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.9 / 5 from 51 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are placed at the general area center because the address text didn't resolve to a specific street match — treat the pin as approximate only. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.

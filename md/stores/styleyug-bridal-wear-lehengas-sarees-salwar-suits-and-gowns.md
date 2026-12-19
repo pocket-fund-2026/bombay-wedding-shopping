@@ -47,6 +47,11 @@ Styleyug - Bridal Wear Lehengas, Sarees, Salwar Suits And Gowns Store In Santacr
 
 [Best Bridal Shops in Santacruz, Mumbai](https://bombay-bride.com/guides/bridal-shops-santacruz)[Best Bridal Lehenga Shops in Mumbai](https://bombay-bride.com/guides/bridal-lehenga-shops-mumbai)[Best Wedding Gown Shops in Mumbai](https://bombay-bride.com/guides/wedding-gown-shops-mumbai)
 
+## Guides that mention this store
+
+- [Mumbai Wedding Stores: Which Close at 9:30 pm or Later](https://bombay-bride.com/blog/mumbai-wedding-stores-closing-times-late-evening)
+- [Santacruz SV Road & Natraj Market Wedding Shopping](https://bombay-bride.com/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.8 / 5 from 262 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.

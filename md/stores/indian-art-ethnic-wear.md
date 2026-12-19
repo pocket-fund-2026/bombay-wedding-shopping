@@ -43,6 +43,10 @@ In Mumbai (South Mumbai), Indian Art Ethnic Wear lists under fashion. It carries
 
 "Good quality with good collection and good price."
 
+## Guides that mention this store
+
+- [A Groom's Guide to Sherwani Shopping in Mumbai](https://bombay-bride.com/blog/groom-sherwani-shopping-guide-mumbai)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (5 / 5 from 31 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are placed at the general area center because the address text didn't resolve to a specific street match — treat the pin as approximate only. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.

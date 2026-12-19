@@ -43,6 +43,12 @@ Waman Hari Pethe Sons, Dadar is tagged for jewellery, wedding, bridal, based in 
 
 [Best Bridal Shops in Dadar & Matunga, Mumbai](https://bombay-bride.com/guides/bridal-shops-dadar)
 
+## Guides that mention this store
+
+- [Best-Reviewed Bridal Stores in Mumbai (4.7+)](https://bombay-bride.com/blog/best-reviewed-bridal-stores-mumbai-public-ratings)
+- [Dadar–Matunga: Nauvari & Temple Jewellery Guide](https://bombay-bride.com/blog/dadar-matunga-nauvari-temple-jewellery-designer-guide)
+- [Saree or Lehenga? Where to Shop for Each in Mumbai](https://bombay-bride.com/blog/saree-or-lehenga-where-to-shop-mumbai)
+
 ## Evidence & sourcing
 
 Name, address, category and any phone number come from [this public page](https://www.weddingwire.in/bridal-jewellery/waman-hari-pethe-sons--e207033), read on 2026-12-10. We have not visited or called the store, and we hold no rating or opening hours for it. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.

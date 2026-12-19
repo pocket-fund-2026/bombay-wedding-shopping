@@ -51,6 +51,14 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+Malabar Gold & Diamonds
+
+Andheri West · Jewellery Store · 0.8 km from Bharti's
+
+Kalyan Jewellers, Andheri West
+
+Andheri West · Jewellery Store · 0.8 km from Bharti's
+
 Senco Gold & Diamonds, Lokhandwala
 
 Andheri West · Jewellery Store · 0.8 km from Bharti's
@@ -66,14 +74,6 @@ Andheri West · Bridal shop · 0.8 km from Bharti's
 Ashu Collections, Malad West
 
 Mumbai · Bridal shop · 1.3 km from Bharti's
-
-Riwaaya
-
-Goregaon · Bridal shop · 2.8 km from Bharti's
-
-Zohra Textiles Corporation
-
-Andheri West · Bridal shop · 3.2 km from Bharti's
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

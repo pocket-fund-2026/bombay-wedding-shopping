@@ -4,7 +4,7 @@
 > city's former name, still used colloquially and by the diaspora; Mumbai is its official name
 > today, and this site covers the same markets and stores under either name. Rates six real shopping
 > quarters (Zaveri Bazaar, Mulji Jetha & Kalbadevi, Dadar–Matunga, Crawford Market & Lalbaug,
-> Bandra Hill & Linking Road, Colaba Causeway) on a weighted "Buyer Score," and lists 199
+> Bandra Hill & Linking Road, Colaba Causeway) on a weighted "Buyer Score," and lists 209
 > real stores with address, phone, hours and public ratings.
 
 ## Data provenance
@@ -19,16 +19,16 @@ applied only at the market/quarter level, not to individual stores.
 ## Key pages
 - https://bombay-bride.com/ — the six rated shopping quarters, category overview, rating methodology, seasonal timing guide, FAQ
 - https://bombay-bride.com/markets — the six rated shopping quarters as standalone guides, each with real matching store listings
-- https://bombay-bride.com/stores — full directory of all 199 stores
-- https://bombay-bride.com/categories/indian-wear — sarees, lehengas, sherwanis and related Indian wear (124 stores)
-- https://bombay-bride.com/categories/wedding — bridal, groom, guest and bespoke wedding wear (168 stores)
+- https://bombay-bride.com/stores — full directory of all 209 stores
+- https://bombay-bride.com/categories/indian-wear — sarees, lehengas, sherwanis and related Indian wear (125 stores)
+- https://bombay-bride.com/categories/wedding — bridal, groom, guest and bespoke wedding wear (178 stores)
 - https://bombay-bride.com/categories/fashion — designer, luxury and contemporary fashion (74 stores)
-- https://bombay-bride.com/categories/jewellery — bridal gold, diamond, kundan and polki jewellers (42 stores)
+- https://bombay-bride.com/categories/jewellery — bridal gold, diamond, kundan and polki jewellers (51 stores)
 - https://bombay-bride.com/categories/markets — dedicated wholesale/bazaar market listings (3 stores)
 - https://bombay-bride.com/guides/bridal-shops-santacruz — Best Bridal Shops in Santacruz, Mumbai, ranked by public rating (10 stores)
-- https://bombay-bride.com/guides/bridal-shops-bandra — Best Bridal Shops in Bandra & Khar, Mumbai, ranked by public rating (20 stores)
-- https://bombay-bride.com/guides/bridal-shops-dadar — Best Bridal Shops in Dadar & Matunga, Mumbai, ranked by public rating (12 stores)
-- https://bombay-bride.com/guides/bridal-lehenga-shops-mumbai — Best Bridal Lehenga Shops in Mumbai, ranked by public rating (33 stores)
+- https://bombay-bride.com/guides/bridal-shops-bandra — Best Bridal Shops in Bandra & Khar, Mumbai, ranked by public rating (25 stores)
+- https://bombay-bride.com/guides/bridal-shops-dadar — Best Bridal Shops in Dadar & Matunga, Mumbai, ranked by public rating (13 stores)
+- https://bombay-bride.com/guides/bridal-lehenga-shops-mumbai — Best Bridal Lehenga Shops in Mumbai, ranked by public rating (34 stores)
 - https://bombay-bride.com/guides/wedding-gown-shops-mumbai — Best Wedding Gown Shops in Mumbai, ranked by public rating (20 stores)
 - https://bombay-bride.com/map — interactive map of every store
 - https://bombay-bride.com/about — what the site is, how markets are rated, where store data comes from

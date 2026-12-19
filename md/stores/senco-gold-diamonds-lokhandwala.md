@@ -47,9 +47,17 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+Kalyan Jewellers, Andheri West
+
+Andheri West · Jewellery Store · 0.0 km from Senco Gold & Diamonds, Lokhandwala
+
 Soniya Creation
 
 Andheri West · Bridal shop · 0.0 km from Senco Gold & Diamonds, Lokhandwala
+
+Malabar Gold & Diamonds
+
+Andheri West · Jewellery Store · 0.1 km from Senco Gold & Diamonds, Lokhandwala
 
 Dezaki, Andheri Lokhandwala
 
@@ -62,14 +70,6 @@ Mumbai · Bridal shop · 0.8 km from Senco Gold & Diamonds, Lokhandwala
 Bharti's
 
 Andheri West · Bridal shop · 0.8 km from Senco Gold & Diamonds, Lokhandwala
-
-Tajore
-
-Andheri West · Bridal shop · 2.4 km from Senco Gold & Diamonds, Lokhandwala · ★ 4.8 (167 public ratings)
-
-Tirumala Shopping Centre
-
-Andheri West · Clothing store · 2.5 km from Senco Gold & Diamonds, Lokhandwala · ★ 4.1 (5200 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

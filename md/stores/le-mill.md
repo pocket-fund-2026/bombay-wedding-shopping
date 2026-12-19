@@ -39,6 +39,10 @@ Clothing store
 
 Le Mill is tagged for fashion, based in Fort (South Mumbai). It carries a 4.5/5 public rating from 69 reviews.
 
+## Guides that mention this store
+
+- [Designer Bridal Studios in Bandra and Kala Ghoda](https://bombay-bride.com/blog/designer-bridal-studios-bandra-kala-ghoda-mumbai)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.5 / 5 from 69 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.

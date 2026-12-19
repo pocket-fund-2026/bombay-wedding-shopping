@@ -39,6 +39,10 @@ Bridal shop
 
 Nalli, Oberoi Mall is tagged for indian-wear, wedding, bridal, saree, based in Goregaon (Western Mumbai).
 
+## Guides that mention this store
+
+- [Wedding Saree Shops in Mumbai: Paithani, Banarasi, Silk](https://bombay-bride.com/blog/wedding-saree-shops-mumbai-paithani-banarasi-silk)
+
 ## Evidence & sourcing
 
 Name, address, category and any phone number come from [this public page](https://www.district.in/stores/nalli-oberoi-mall-goregaon-east-mumbai-SDP-69733822), read on 2026-12-13. We have not visited or called the store, and we hold no rating or opening hours for it. Coordinates are placed at the general area center because the address text didn't resolve to a specific street match — treat the pin as approximate only. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.

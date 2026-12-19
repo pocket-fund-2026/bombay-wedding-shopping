@@ -59,6 +59,14 @@ Senco Gold & Diamonds, Lokhandwala
 
 Andheri West · Jewellery Store · 0.0 km from Soniya Creation
 
+Kalyan Jewellers, Andheri West
+
+Andheri West · Jewellery Store · 0.1 km from Soniya Creation
+
+Malabar Gold & Diamonds
+
+Andheri West · Jewellery Store · 0.1 km from Soniya Creation
+
 Ashu Collections, Malad West
 
 Mumbai · Bridal shop · 0.8 km from Soniya Creation
@@ -66,14 +74,6 @@ Mumbai · Bridal shop · 0.8 km from Soniya Creation
 Bharti's
 
 Andheri West · Bridal shop · 0.8 km from Soniya Creation
-
-Tajore
-
-Andheri West · Bridal shop · 2.4 km from Soniya Creation · ★ 4.8 (167 public ratings)
-
-Tirumala Shopping Centre
-
-Andheri West · Clothing store · 2.5 km from Soniya Creation · ★ 4.1 (5200 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

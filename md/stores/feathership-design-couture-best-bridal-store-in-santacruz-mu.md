@@ -47,6 +47,12 @@ In Santacruz (Western Mumbai), Feathership Design Couture: Best Bridal Store in 
 
 [Best Bridal Shops in Santacruz, Mumbai](https://bombay-bride.com/guides/bridal-shops-santacruz)
 
+## Guides that mention this store
+
+- [Where Mumbai's Wedding Stores Cluster, by Area](https://bombay-bride.com/blog/mumbai-wedding-stores-by-area-ratings)
+- [Santacruz SV Road & Natraj Market Wedding Shopping](https://bombay-bride.com/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai)
+- [Best-Reviewed Bridal Stores in Mumbai (4.7+)](https://bombay-bride.com/blog/best-reviewed-bridal-stores-mumbai-public-ratings)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.9 / 5 from 334 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.

@@ -47,6 +47,10 @@ In Khar (Western Mumbai), Raj Gharana lists under indian-wear, wedding, bridal. 
 
 [Best Bridal Shops in Bandra & Khar, Mumbai](https://bombay-bride.com/guides/bridal-shops-bandra)
 
+## Guides that mention this store
+
+- [Mumbai Wedding Stores: Which Close at 9:30 pm or Later](https://bombay-bride.com/blog/mumbai-wedding-stores-closing-times-late-evening)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.4 / 5 from 870 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
@@ -75,9 +79,9 @@ Anita Dongre Khar Flagship Store
 
 Khar · Designer Clothing Store · 0.7 km from Raj Gharana
 
-Nikhaar Creations
+Notandas Jewellers
 
-Bandra · Tailor · 0.9 km from Raj Gharana · ★ 4.7 (218 public ratings)
+Bandra · Jewellery Store · 0.7 km from Raj Gharana
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

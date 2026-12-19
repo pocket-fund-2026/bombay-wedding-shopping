@@ -39,6 +39,10 @@ Men's clothing store
 
 Benzer for Men is tagged for fashion, based in Breach Candy (South Mumbai). It carries a 4.3/5 public rating from 1600 reviews.
 
+## Guides that mention this store
+
+- [Mumbai Wedding Stores With 1,000+ Reviews: 17 Listed](https://bombay-bride.com/blog/most-reviewed-wedding-stores-mumbai-1000-plus-reviews)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.3 / 5 from 1600 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are placed at the general area center because the address text didn't resolve to a specific street match — treat the pin as approximate only. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
@@ -50,6 +54,10 @@ Name, address, phone, category, and the public rating (4.3 / 5 from 1600 ratings
 Ghanasingh Fine Jewels
 
 Mumbai · Jewellery Store · 0.2 km from Benzer for Men
+
+Shobha Shringar Jewellers
+
+Malabar Hill · Jewellery Store · 0.4 km from Benzer for Men
 
 Jaipur Jewels
 
@@ -66,10 +74,6 @@ Malabar Hill · Designer Clothing Store · 0.5 km from Benzer for Men · ★ 4.4
 Fuel The Fashion Store
 
 Malabar Hill · Boutique · 0.5 km from Benzer for Men · ★ 4.4 (395 public ratings)
-
-Aza Fashions, Altamount Road, Mumbai.
-
-Malabar Hill · Designer Clothing Store · 0.5 km from Benzer for Men · ★ 4.6 (824 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

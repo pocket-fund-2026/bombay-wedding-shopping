@@ -43,6 +43,11 @@ In Bandra (Western Mumbai), Nikhaar Creations lists under indian-wear, wedding, 
 
 [Best Bridal Shops in Bandra & Khar, Mumbai](https://bombay-bride.com/guides/bridal-shops-bandra)
 
+## Guides that mention this store
+
+- [Designer Bridal Studios in Bandra and Kala Ghoda](https://bombay-bride.com/blog/designer-bridal-studios-bandra-kala-ghoda-mumbai)
+- [A Groom's Guide to Sherwani Shopping in Mumbai](https://bombay-bride.com/blog/groom-sherwani-shopping-guide-mumbai)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.7 / 5 from 218 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
@@ -63,17 +68,17 @@ SagarCouture
 
 Khar · Bridal shop · 0.2 km from Nikhaar Creations
 
+Notandas Jewellers
+
+Bandra · Jewellery Store · 0.3 km from Nikhaar Creations
+
 Papa Don't Preach
 
 Bandra · Designer Clothing Store · 0.6 km from Nikhaar Creations
 
-Golecha Jewels
+Orra, Turner Road
 
 Bandra · Jewellery Store · 0.6 km from Nikhaar Creations
-
-Mehr by Pretty
-
-Bandra · Bridal shop · 0.7 km from Nikhaar Creations · ★ 4.4 (14 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

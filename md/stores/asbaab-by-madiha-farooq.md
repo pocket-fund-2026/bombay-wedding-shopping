@@ -43,6 +43,13 @@ Asbaab by Madiha farooq's listing on Bombay Bride covers indian-wear, wedding, b
 
 "Perfect place for wedding shopping ❤️ Love their collection!"
 
+## Guides that mention this store
+
+- [Wedding Shopping From Andheri to Borivali: 10 Stores](https://bombay-bride.com/blog/andheri-to-borivali-wedding-shopping-western-suburbs)
+- [Mumbai Wedding Stores With 1,000+ Reviews: 17 Listed](https://bombay-bride.com/blog/most-reviewed-wedding-stores-mumbai-1000-plus-reviews)
+- [Santacruz SV Road & Natraj Market Wedding Shopping](https://bombay-bride.com/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai)
+- [Best-Reviewed Bridal Stores in Mumbai (4.7+)](https://bombay-bride.com/blog/best-reviewed-bridal-stores-mumbai-public-ratings)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.8 / 5 from 1900 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.

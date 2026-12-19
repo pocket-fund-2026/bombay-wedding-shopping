@@ -43,6 +43,13 @@ In Mumbai (South Mumbai), Jain Collection lists under indian-wear, wedding, brid
 
 "They provide wedding clothes on rent for bride and groom"
 
+## Guides that mention this store
+
+- [Mumbai Wedding Stores With 1,000+ Reviews: 17 Listed](https://bombay-bride.com/blog/most-reviewed-wedding-stores-mumbai-1000-plus-reviews)
+- [Christian Wedding Gowns in Mumbai: Shops](https://bombay-bride.com/blog/christian-wedding-gowns-mumbai-where-to-shop)
+- [Renting vs Buying Wedding Outfits in Mumbai](https://bombay-bride.com/blog/renting-vs-buying-wedding-outfits-mumbai)
+- [A Groom's Guide to Sherwani Shopping in Mumbai](https://bombay-bride.com/blog/groom-sherwani-shopping-guide-mumbai)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.5 / 5 from 2900 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.

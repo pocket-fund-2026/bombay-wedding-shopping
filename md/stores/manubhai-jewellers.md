@@ -39,6 +39,11 @@ Jewellery Store
 
 In Borivali West (Western Mumbai), Manubhai Jewellers lists under jewellery, wedding, bridal, gold.
 
+## Guides that mention this store
+
+- [Wedding Shopping From Andheri to Borivali: 10 Stores](https://bombay-bride.com/blog/andheri-to-borivali-wedding-shopping-western-suburbs)
+- [Mumbai Wedding Jewellers: 5 Listed, 1 Public Rating](https://bombay-bride.com/blog/mumbai-wedding-jewellers-listed-ratings-gap)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (— / 5 from 0 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are placed at the general area center because the address text didn't resolve to a specific street match — treat the pin as approximate only. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.

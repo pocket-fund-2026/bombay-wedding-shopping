@@ -39,6 +39,11 @@ Bridal shop
 
 POPIN - KANDIVALI is tagged for indian-wear, wedding, bridal, based in Kandivali (Western Mumbai). It carries a 4.4/5 public rating from 3200 reviews.
 
+## Guides that mention this store
+
+- [Wedding Shopping From Andheri to Borivali: 10 Stores](https://bombay-bride.com/blog/andheri-to-borivali-wedding-shopping-western-suburbs)
+- [Mumbai Wedding Stores With 1,000+ Reviews: 17 Listed](https://bombay-bride.com/blog/most-reviewed-wedding-stores-mumbai-1000-plus-reviews)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.4 / 5 from 3200 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.

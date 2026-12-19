@@ -43,6 +43,11 @@ In Andheri West (Western Mumbai), Eliperi Fashion (India) Pvt. Ltd. lists under 
 
 "Shop has good, fabulous materials and superb quality dresses"
 
+## Guides that mention this store
+
+- [Wedding Shopping From Andheri to Borivali: 10 Stores](https://bombay-bride.com/blog/andheri-to-borivali-wedding-shopping-western-suburbs)
+- [Mumbai Wedding Stores: Which Close at 9:30 pm or Later](https://bombay-bride.com/blog/mumbai-wedding-stores-closing-times-late-evening)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.4 / 5 from 399 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
@@ -67,13 +72,13 @@ Beautiful Bride
 
 Andheri West · Bridal shop · 0.8 km from Eliperi Fashion (India) Pvt. Ltd. · ★ 4.7 (105 public ratings)
 
+P.K. Jewellers
+
+Andheri West · Jewellery Store · 1.0 km from Eliperi Fashion (India) Pvt. Ltd.
+
 Suman Rungta
 
 Mumbai · Bridal shop · 1.1 km from Eliperi Fashion (India) Pvt. Ltd.
-
-Sunita Gupta Jewellery
-
-Juhu · Jewellery Store · 1.3 km from Eliperi Fashion (India) Pvt. Ltd.
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

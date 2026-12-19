@@ -51,6 +51,10 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+P.K. Jewellers
+
+Andheri West · Jewellery Store · 1.1 km from Suman Rungta
+
 Eliperi Fashion (India) Pvt. Ltd.
 
 Andheri West · Clothing store · 1.1 km from Suman Rungta · ★ 4.4 (399 public ratings)
@@ -70,10 +74,6 @@ Andheri West · Bridal shop · 1.5 km from Suman Rungta · ★ 4.7 (105 public r
 Zohra Textiles Corporation
 
 Andheri West · Bridal shop · 1.7 km from Suman Rungta
-
-Sangeeta Jewellers
-
-Vile Parle · Jewellery Store · 1.7 km from Suman Rungta
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

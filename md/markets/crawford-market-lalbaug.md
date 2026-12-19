@@ -26,6 +26,11 @@ Editorial picks, not independently verified or drawn from our scraped store data
 - **Crawford Market** — dry fruit, gifting and trim wholesalers
 - **Mangaldas Market** — textile and blouse-piece wholesale hall
 
+## Guides to Crawford Market & Lalbaug
+
+- [Crawford Market & Lalbaug Bridal Decor Guide](https://bombay-bride.com/blog/crawford-market-lalbaug-bridal-decor-guide)
+- [Mumbai Wedding Shopping Budget Split by Market](https://bombay-bride.com/blog/mumbai-wedding-shopping-budget-splits)
+
 ## Real stores in our directory (3)
 
 [Brides R Us Bridal shop · Crawford Market ★ 4.4 (224 public ratings)](https://bombay-bride.com/stores/brides-r-us) [Queenie Bridal Shoppe Bridal shop · Crawford Market ★ 4.0 (69 public ratings)](https://bombay-bride.com/stores/queenie-bridal-shoppe) [Brides & Laaces Bridal shop · Crawford Market ★ 4.4 (57 public ratings)](https://bombay-bride.com/stores/brides-laaces)

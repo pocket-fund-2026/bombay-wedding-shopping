@@ -47,6 +47,10 @@ Karleo's listing on Bombay Bride covers indian-wear, wedding, bridal, gown, out 
 
 [Best Bridal Shops in Dadar & Matunga, Mumbai](https://bombay-bride.com/guides/bridal-shops-dadar)[Best Wedding Gown Shops in Mumbai](https://bombay-bride.com/guides/wedding-gown-shops-mumbai)
 
+## Guides that mention this store
+
+- [Christian Wedding Gowns in Mumbai: Shops](https://bombay-bride.com/blog/christian-wedding-gowns-mumbai-where-to-shop)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.3 / 5 from 127 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.

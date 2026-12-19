@@ -43,6 +43,11 @@ In Mumbai (South Mumbai), Tulsi Studio lists under indian-wear, wedding, bridal,
 
 "Hospitality is superb and the designer is top notch for bridal."
 
+## Guides that mention this store
+
+- [Mumbai Wedding Stores With 1,000+ Reviews: 17 Listed](https://bombay-bride.com/blog/most-reviewed-wedding-stores-mumbai-1000-plus-reviews)
+- [Best-Reviewed Bridal Stores in Mumbai (4.7+)](https://bombay-bride.com/blog/best-reviewed-bridal-stores-mumbai-public-ratings)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.8 / 5 from 12000 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are placed at the general area center because the address text didn't resolve to a specific street match — treat the pin as approximate only. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.

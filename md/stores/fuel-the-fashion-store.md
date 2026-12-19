@@ -63,13 +63,13 @@ Benzer for Men
 
 Breach Candy · Men's clothing store · 0.5 km from Fuel The Fashion Store · ★ 4.3 (1600 public ratings)
 
+Shobha Shringar Jewellers
+
+Malabar Hill · Jewellery Store · 0.5 km from Fuel The Fashion Store
+
 Ghanasingh Fine Jewels
 
 Mumbai · Jewellery Store · 0.7 km from Fuel The Fashion Store
-
-Aza Fashions, Altamount Road, Mumbai.
-
-Malabar Hill · Designer Clothing Store · 0.8 km from Fuel The Fashion Store · ★ 4.6 (824 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

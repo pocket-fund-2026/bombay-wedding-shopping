@@ -43,6 +43,12 @@ Tirumala Shopping Centre is tagged for fashion, based in Andheri West (Western M
 
 "Clothes are expensive but the quality and design are amazing."
 
+## Guides that mention this store
+
+- [Wedding Shopping From Andheri to Borivali: 10 Stores](https://bombay-bride.com/blog/andheri-to-borivali-wedding-shopping-western-suburbs)
+- [Mumbai Wedding Stores With 1,000+ Reviews: 17 Listed](https://bombay-bride.com/blog/most-reviewed-wedding-stores-mumbai-1000-plus-reviews)
+- [Mumbai Wedding Stores: Which Close at 9:30 pm or Later](https://bombay-bride.com/blog/mumbai-wedding-stores-closing-times-late-evening)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.1 / 5 from 5200 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
@@ -67,13 +73,13 @@ Beautiful Bride
 
 Andheri West · Bridal shop · 0.8 km from Tirumala Shopping Centre · ★ 4.7 (105 public ratings)
 
+P.K. Jewellers
+
+Andheri West · Jewellery Store · 1.0 km from Tirumala Shopping Centre
+
 Suman Rungta
 
 Mumbai · Bridal shop · 1.2 km from Tirumala Shopping Centre
-
-Sunita Gupta Jewellery
-
-Juhu · Jewellery Store · 1.3 km from Tirumala Shopping Centre
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

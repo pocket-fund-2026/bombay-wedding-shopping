@@ -51,6 +51,14 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+Malabar Gold & Diamonds
+
+Andheri West · Jewellery Store · 0.7 km from Ashu Collections, Malad West
+
+Kalyan Jewellers, Andheri West
+
+Andheri West · Jewellery Store · 0.7 km from Ashu Collections, Malad West
+
 Senco Gold & Diamonds, Lokhandwala
 
 Andheri West · Jewellery Store · 0.8 km from Ashu Collections, Malad West
@@ -66,14 +74,6 @@ Andheri West · Bridal shop · 0.8 km from Ashu Collections, Malad West
 Bharti's
 
 Andheri West · Bridal shop · 1.3 km from Ashu Collections, Malad West
-
-Riwaaya
-
-Goregaon · Bridal shop · 2.5 km from Ashu Collections, Malad West
-
-Tajore
-
-Andheri West · Bridal shop · 2.7 km from Ashu Collections, Malad West · ★ 4.8 (167 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

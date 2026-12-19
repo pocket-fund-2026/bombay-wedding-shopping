@@ -39,6 +39,10 @@ Bridal shop
 
 VaibhavLaxmi Designer Saree & Dresses is tagged for indian-wear, wedding, bridal, saree, designer, based in Govandi (Eastern Mumbai). It carries a 5.0/5 public rating from 56 reviews.
 
+## Guides that mention this store
+
+- [Wedding Shopping in Mulund, Ghatkopar and Chembur](https://bombay-bride.com/blog/ghatkopar-mulund-chembur-wedding-shopping-eastern-suburbs)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (5 / 5 from 56 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.

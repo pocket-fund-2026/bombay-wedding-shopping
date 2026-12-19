@@ -39,6 +39,10 @@ Jewellery Store
 
 Chikoo Bridal's listing on Bombay Bride covers jewellery, wedding, bridal, out of Ghatkopar (Eastern Mumbai).
 
+## Guides that mention this store
+
+- [Wedding Shopping in Mulund, Ghatkopar and Chembur](https://bombay-bride.com/blog/ghatkopar-mulund-chembur-wedding-shopping-eastern-suburbs)
+
 ## Evidence & sourcing
 
 Name, address, category and any phone number come from [this public page](https://www.weddingwire.in/bridal-jewellery/chikoo-bridal-ghatkopar-east--e102828), read on 2026-12-13. We have not visited or called the store, and we hold no rating or opening hours for it. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.

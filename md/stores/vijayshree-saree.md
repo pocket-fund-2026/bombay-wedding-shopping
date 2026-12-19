@@ -43,6 +43,12 @@ Vijayshree Saree's listing on Bombay Bride covers indian-wear, wedding, bridal, 
 
 [Best Bridal Shops in Dadar & Matunga, Mumbai](https://bombay-bride.com/guides/bridal-shops-dadar)
 
+## Guides that mention this store
+
+- [Best-Reviewed Bridal Stores in Mumbai (4.7+)](https://bombay-bride.com/blog/best-reviewed-bridal-stores-mumbai-public-ratings)
+- [Dadar–Matunga: Nauvari & Temple Jewellery Guide](https://bombay-bride.com/blog/dadar-matunga-nauvari-temple-jewellery-designer-guide)
+- [Saree or Lehenga? Where to Shop for Each in Mumbai](https://bombay-bride.com/blog/saree-or-lehenga-where-to-shop-mumbai)
+
 ## Evidence & sourcing
 
 Name, address, category and any phone number come from [this public page](https://www.weddingwire.in/bridal-lehenga/vijayshree-sare--e218185), read on 2026-12-16. We have not visited or called the store, and we hold no rating or opening hours for it. Coordinates are placed at the general area center because the address text didn't resolve to a specific street match — treat the pin as approximate only. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.

@@ -39,6 +39,10 @@ Designer Clothing Store
 
 In Malabar Hill (South Mumbai), Jajobaa lists under fashion, designer, indian-wear, wedding. It carries a 4.8/5 public rating from 138 reviews.
 
+## Guides that mention this store
+
+- [Where Mumbai's Wedding Stores Cluster, by Area](https://bombay-bride.com/blog/mumbai-wedding-stores-by-area-ratings)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.8 / 5 from 138 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
@@ -63,13 +67,13 @@ Benzer for Men
 
 Breach Candy · Men's clothing store · 0.5 km from Jajobaa · ★ 4.3 (1600 public ratings)
 
+Shobha Shringar Jewellers
+
+Malabar Hill · Jewellery Store · 0.6 km from Jajobaa
+
 Ghanasingh Fine Jewels
 
 Mumbai · Jewellery Store · 0.6 km from Jajobaa
-
-Aza Fashions, Altamount Road, Mumbai.
-
-Malabar Hill · Designer Clothing Store · 0.7 km from Jajobaa · ★ 4.6 (824 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

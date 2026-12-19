@@ -47,6 +47,11 @@ MANPASAND BRIDAL is tagged for indian-wear, wedding, bridal, lehenga, based in D
 
 [Best Bridal Shops in Dadar & Matunga, Mumbai](https://bombay-bride.com/guides/bridal-shops-dadar)[Best Bridal Lehenga Shops in Mumbai](https://bombay-bride.com/guides/bridal-lehenga-shops-mumbai)
 
+## Guides that mention this store
+
+- [Best-Reviewed Bridal Stores in Mumbai (4.7+)](https://bombay-bride.com/blog/best-reviewed-bridal-stores-mumbai-public-ratings)
+- [Saree or Lehenga? Where to Shop for Each in Mumbai](https://bombay-bride.com/blog/saree-or-lehenga-where-to-shop-mumbai)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.7 / 5 from 640 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.

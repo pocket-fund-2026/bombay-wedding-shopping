@@ -39,6 +39,10 @@ Bridal shop
 
 Queenie Bridal Shoppe is tagged for indian-wear, wedding, bridal, based in Crawford Market (South Mumbai). It sits within the [Crawford Market & Lalbaug](https://bombay-bride.com/markets/crawford-market-lalbaug) shopping quarter, rated 3.6/5 on the Buyer Score. It carries a 4.0/5 public rating from 69 reviews.
 
+## Guides that mention this store
+
+- [Crawford Market & Lalbaug Bridal Decor Guide](https://bombay-bride.com/blog/crawford-market-lalbaug-bridal-decor-guide)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4 / 5 from 69 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.

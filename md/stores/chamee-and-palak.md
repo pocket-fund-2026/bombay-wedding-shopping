@@ -47,6 +47,10 @@ Chamee and Palak's listing on Bombay Bride covers fashion, designer, indian-wear
 
 [Best Bridal Shops in Dadar & Matunga, Mumbai](https://bombay-bride.com/guides/bridal-shops-dadar)
 
+## Guides that mention this store
+
+- [Saree or Lehenga? Where to Shop for Each in Mumbai](https://bombay-bride.com/blog/saree-or-lehenga-where-to-shop-mumbai)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.6 / 5 from 647 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.

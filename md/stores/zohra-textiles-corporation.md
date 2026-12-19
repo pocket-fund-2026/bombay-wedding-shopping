@@ -71,9 +71,9 @@ Sunita Gupta Jewellery
 
 Juhu · Jewellery Store · 1.1 km from Zohra Textiles Corporation
 
-Suman Rungta
+P.K. Jewellers
 
-Mumbai · Bridal shop · 1.7 km from Zohra Textiles Corporation
+Andheri West · Jewellery Store · 1.3 km from Zohra Textiles Corporation
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

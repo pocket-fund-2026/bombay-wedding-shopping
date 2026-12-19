@@ -39,6 +39,10 @@ Clothing store
 
 Mogra Mumbai's listing on Bombay Bride covers fashion, out of Dadar-Matunga (Central Mumbai). It sits within the [Dadar–Matunga](https://bombay-bride.com/markets/dadar-matunga) shopping quarter, rated 4.0/5 on the Buyer Score. It carries a 3.6/5 public rating from 58 reviews.
 
+## Guides that mention this store
+
+- [Mumbai Wedding Stores: Which Close at 9:30 pm or Later](https://bombay-bride.com/blog/mumbai-wedding-stores-closing-times-late-evening)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (3.6 / 5 from 58 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.

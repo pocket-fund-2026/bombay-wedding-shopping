@@ -39,6 +39,10 @@ Designer Clothing Store
 
 In Worli (Central Mumbai), GINZA ROOM lists under fashion, designer, indian-wear, wedding. It carries a 4.9/5 public rating from 16 reviews.
 
+## Guides that mention this store
+
+- [Lower Parel & Worli Designer Wedding Shopping](https://bombay-bride.com/blog/lower-parel-worli-designer-wedding-shopping-mumbai)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.9 / 5 from 16 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.

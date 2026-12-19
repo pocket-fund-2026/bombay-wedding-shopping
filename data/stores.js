@@ -5685,5 +5685,308 @@ const STORES = [
     "geocodeConfidence": "area-level",
     "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/vijayshree-sare--e218185",
     "addedOn": "2026-12-16"
+  },
+  {
+    "id": "kalyan-jewellers-andheri-west",
+    "slug": "kalyan-jewellers-andheri-west",
+    "name": "Kalyan Jewellers, Andheri West",
+    "area": "Andheri West",
+    "region": "western-mumbai",
+    "address": "Idea Square, B-42, Opposite RBL Bank, Off New Link Road, Veera Desai Industrial Estate, Andheri West, Mumbai, 400053",
+    "phone": null,
+    "lat": 19.139248,
+    "lng": 72.829433,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal",
+      "gold",
+      "diamond"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://weddingwire.in/bridal-jewellery/kalyan-jewellers-andheri-west--e194083",
+    "addedOn": "2026-12-19"
+  },
+  {
+    "id": "p-k-jewellers",
+    "slug": "p-k-jewellers",
+    "name": "P.K. Jewellers",
+    "area": "Andheri West",
+    "region": "western-mumbai",
+    "address": "Osia Paradise 1, Dawood Baug Road, Andheri West 400058",
+    "phone": null,
+    "lat": 19.124896,
+    "lng": 72.837984,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal",
+      "gold"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://weddingwire.in/bridal-jewellery/p-k-jewellers--e40631",
+    "addedOn": "2026-12-19"
+  },
+  {
+    "id": "malabar-gold-diamonds",
+    "slug": "malabar-gold-diamonds",
+    "name": "Malabar Gold & Diamonds",
+    "area": "Andheri West",
+    "region": "western-mumbai",
+    "address": "G1, Landmark Building, New Link Road, Andheri West, Mumbai, 400053",
+    "phone": null,
+    "lat": 19.139548,
+    "lng": 72.829633,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal",
+      "gold",
+      "diamond"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/malabar-gold-&-diamonds--e96668",
+    "addedOn": "2026-12-19"
+  },
+  {
+    "id": "joyalukkas-bandra-west",
+    "slug": "joyalukkas-bandra-west",
+    "name": "Joyalukkas, Bandra West",
+    "area": "Bandra",
+    "region": "western-mumbai",
+    "address": "36, Ground Floor, Turner Road, Bandra (Mumbai), 400050",
+    "phone": null,
+    "lat": 19.059965,
+    "lng": 72.835768,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal",
+      "gold",
+      "diamond"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://weddingwire.in/bridal-jewellery/joyalukkas-bandra-west--e93996",
+    "addedOn": "2026-12-19"
+  },
+  {
+    "id": "shobha-shringar-jewellers",
+    "slug": "shobha-shringar-jewellers",
+    "name": "Shobha Shringar Jewellers",
+    "area": "Malabar Hill",
+    "region": "south-mumbai",
+    "address": "Mulchand Bhuvan, Ground Floor, 2/4 Walkeshwar Road, 400006 Mumbai",
+    "phone": null,
+    "lat": 18.955277,
+    "lng": 72.80779,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal",
+      "gold"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/shobha-shringar-jewellers--e68229",
+    "addedOn": "2026-12-19"
+  },
+  {
+    "id": "orra-bandra",
+    "slug": "orra-bandra",
+    "name": "Orra, Bandra",
+    "area": "Bandra",
+    "region": "western-mumbai",
+    "address": "Shop 1 & 2 Zainab Villa, 187 Water Field Road, 400050 Bandra (Mumbai)",
+    "phone": null,
+    "lat": 19.057628,
+    "lng": 72.829831,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal",
+      "diamond"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/orra-bandra--e131476",
+    "addedOn": "2026-12-19"
+  },
+  {
+    "id": "mahesh-notandass",
+    "slug": "mahesh-notandass",
+    "name": "Mahesh Notandass",
+    "area": "Bandra",
+    "region": "western-mumbai",
+    "address": "Notan Plaza, 898, Turner Road, Bandra West, 400050, Bandra (Mumbai)",
+    "phone": null,
+    "lat": 19.060265,
+    "lng": 72.835968,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal",
+      "diamond"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/mahesh-notandass--e10884",
+    "addedOn": "2026-12-19"
+  },
+  {
+    "id": "notandas-jewellers",
+    "slug": "notandas-jewellers",
+    "name": "Notandas Jewellers",
+    "area": "Bandra",
+    "region": "western-mumbai",
+    "address": "Mangal Darshan, Waterfield Road, Bandra West, 400050 Bandra (Mumbai)",
+    "phone": null,
+    "lat": 19.064066,
+    "lng": 72.834692,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal",
+      "gold"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/notandas-jewellers--e47085",
+    "addedOn": "2026-12-19"
+  },
+  {
+    "id": "rajneesh-nx",
+    "slug": "rajneesh-nx",
+    "name": "Rajneesh NX",
+    "area": "Dadar-Matunga",
+    "region": "central-mumbai",
+    "address": "Shop 112/113, Mahatma Gandhi Market, Kings Circle, Flank Road, 400022 Dadar (Mumbai)",
+    "phone": null,
+    "lat": 19.041615,
+    "lng": 72.865095,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "lehenga"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/rajneesh-nx--e246883",
+    "addedOn": "2026-12-19"
+  },
+  {
+    "id": "orra-turner-road",
+    "slug": "orra-turner-road",
+    "name": "Orra, Turner Road",
+    "area": "Bandra",
+    "region": "western-mumbai",
+    "address": "187, Turner Road, Bandra (Mumbai), 400050",
+    "phone": null,
+    "lat": 19.060565,
+    "lng": 72.836168,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal",
+      "diamond"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/orra-turner-road--e40794",
+    "addedOn": "2026-12-19"
   }
 ];

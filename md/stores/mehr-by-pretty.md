@@ -43,6 +43,10 @@ In Bandra (Western Mumbai), Mehr by Pretty lists under indian-wear, wedding, bri
 
 [Best Bridal Shops in Bandra & Khar, Mumbai](https://bombay-bride.com/guides/bridal-shops-bandra)
 
+## Guides that mention this store
+
+- [Designer Bridal Studios in Bandra and Kala Ghoda](https://bombay-bride.com/blog/designer-bridal-studios-bandra-kala-ghoda-mumbai)
+
 ## Evidence & sourcing
 
 Name, address, phone, category, and the public rating (4.4 / 5 from 14 ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
@@ -59,6 +63,14 @@ Kohar By Kanika
 
 Bandra · Jewellery Store · 0.2 km from Mehr by Pretty
 
+Joyalukkas, Bandra West
+
+Bandra · Jewellery Store · 0.2 km from Mehr by Pretty
+
+Mahesh Notandass
+
+Bandra · Jewellery Store · 0.2 km from Mehr by Pretty
+
 Papa Don't Preach
 
 Bandra · Designer Clothing Store · 0.2 km from Mehr by Pretty
@@ -66,14 +78,6 @@ Bandra · Designer Clothing Store · 0.2 km from Mehr by Pretty
 Golecha Jewels
 
 Bandra · Jewellery Store · 0.2 km from Mehr by Pretty
-
-Aza Fashions, Bandra, Mumbai.
-
-Bandra · Clothing Shop · 0.3 km from Mehr by Pretty · ★ 4.5 (1500 public ratings)
-
-Jet Gems
-
-Bandra · Jewellery Store · 0.3 km from Mehr by Pretty
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml
