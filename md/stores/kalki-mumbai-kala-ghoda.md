@@ -39,6 +39,10 @@ Bridal shop
 
 In Fort (South Mumbai), KALKI Mumbai Kala Ghoda lists under indian-wear, wedding, bridal.
 
+## Guides that mention this store
+
+- [Bridal Lehenga Shops in South Mumbai: Addresses and Prices](https://bombay-bride.com/blog/bridal-lehenga-shops-south-mumbai-prices)
+
 ## Evidence & sourcing
 
 Name, address, category and any phone number come from [this public page](https://in.kalkifashion.com/pages/our-stores/mumbai-kala-ghoda), read on 2026-12-16. We have not visited or called the store, and we hold no rating or opening hours for it. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
@@ -50,10 +54,6 @@ Name, address, category and any phone number come from [this public page](https:
 Kunal Rawal
 
 Fort · Fashion designer · 0.2 km from KALKI Mumbai Kala Ghoda · ★ 4.3 (21 public ratings)
-
-Sabyasachi, Kala Ghoda
-
-Fort · Designer Clothing Store · 0.2 km from KALKI Mumbai Kala Ghoda
 
 Jayanti Reddy
 
@@ -70,6 +70,10 @@ Fort · Clothing store · 0.4 km from KALKI Mumbai Kala Ghoda · ★ 4.5 (69 pub
 Gaurav Gupta Couture - Mumbai, Kala Ghoda
 
 Fort · Designer Clothing Store · 0.6 km from KALKI Mumbai Kala Ghoda · ★ 4.7 (87 public ratings)
+
+Sabyasachi, Fort
+
+Fort · Designer Clothing Store · 0.7 km from KALKI Mumbai Kala Ghoda
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

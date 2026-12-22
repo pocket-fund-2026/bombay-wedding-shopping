@@ -41,6 +41,7 @@ Aisha Rao, Kala Ghoda, Mumbai's listing on Bombay Bride covers fashion, designer
 
 ## Guides that mention this store
 
+- [Bridal Lehenga Shops in South Mumbai: Addresses and Prices](https://bombay-bride.com/blog/bridal-lehenga-shops-south-mumbai-prices)
 - [Designer Bridal Studios in Bandra and Kala Ghoda](https://bombay-bride.com/blog/designer-bridal-studios-bandra-kala-ghoda-mumbai)
 
 ## Evidence & sourcing
@@ -67,13 +68,13 @@ Aashni + Co
 
 Fort · Designer Clothing Store · 0.5 km from Aisha Rao, Kala Ghoda, Mumbai · ★ 4.3 (224 public ratings)
 
-Sabyasachi, Kala Ghoda
-
-Fort · Designer Clothing Store · 0.5 km from Aisha Rao, Kala Ghoda, Mumbai
-
 KALKI Mumbai Kala Ghoda
 
 Fort · Bridal shop · 0.7 km from Aisha Rao, Kala Ghoda, Mumbai
+
+Kunal Rawal
+
+Fort · Fashion designer · 0.7 km from Aisha Rao, Kala Ghoda, Mumbai · ★ 4.3 (21 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

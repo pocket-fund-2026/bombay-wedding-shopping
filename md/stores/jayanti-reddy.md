@@ -39,6 +39,10 @@ Designer Clothing Store
 
 In Fort (South Mumbai), Jayanti Reddy lists under fashion, designer, indian-wear, wedding, bridal.
 
+## Guides that mention this store
+
+- [Bridal Lehenga Shops in South Mumbai: Addresses and Prices](https://bombay-bride.com/blog/bridal-lehenga-shops-south-mumbai-prices)
+
 ## Evidence & sourcing
 
 Name, address, category and any phone number come from [this public page](https://www.timeout.com/mumbai/shopping/best-designer-boutiques-for-ethnic-wedding-wear), read on 2026-12-10. We have not visited or called the store, and we hold no rating or opening hours for it. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
@@ -51,10 +55,6 @@ Kunal Rawal
 
 Fort · Fashion designer · 0.1 km from Jayanti Reddy · ★ 4.3 (21 public ratings)
 
-Sabyasachi, Kala Ghoda
-
-Fort · Designer Clothing Store · 0.3 km from Jayanti Reddy
-
 KALKI Mumbai Kala Ghoda
 
 Fort · Bridal shop · 0.3 km from Jayanti Reddy
@@ -62,6 +62,10 @@ Fort · Bridal shop · 0.3 km from Jayanti Reddy
 Aashni + Co
 
 Fort · Designer Clothing Store · 0.3 km from Jayanti Reddy · ★ 4.3 (224 public ratings)
+
+Sabyasachi, Fort
+
+Fort · Designer Clothing Store · 0.4 km from Jayanti Reddy
 
 Le Mill
 

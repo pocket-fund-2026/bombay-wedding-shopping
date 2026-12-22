@@ -67,13 +67,13 @@ Aashni + Co
 
 Fort · Designer Clothing Store · 0.5 km from Bombaim · ★ 4.3 (224 public ratings)
 
-Sabyasachi, Kala Ghoda
-
-Fort · Designer Clothing Store · 0.6 km from Bombaim
-
 KALKI Mumbai Kala Ghoda
 
 Fort · Bridal shop · 0.7 km from Bombaim
+
+Kunal Rawal
+
+Fort · Fashion designer · 0.8 km from Bombaim · ★ 4.3 (21 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

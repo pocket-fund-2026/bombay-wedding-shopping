@@ -2814,13 +2814,13 @@ const STORES = [
   {
     "id": "sabyasachi-kala-ghoda",
     "slug": "sabyasachi-kala-ghoda",
-    "name": "Sabyasachi, Kala Ghoda",
+    "name": "Sabyasachi, Fort",
     "area": "Fort",
     "region": "south-mumbai",
-    "address": "Ador House, 6 K Dubash Marg, Kala Ghoda, Fort, Mumbai 400001",
+    "address": "ICP Fort Heritage, Veer Nariman Road, off Horniman Circle, Mumbai 400001",
     "phone": null,
-    "lat": 18.926593,
-    "lng": 72.833548,
+    "lat": 18.9322,
+    "lng": 72.8347,
     "categories": [
       "fashion",
       "indian-wear"

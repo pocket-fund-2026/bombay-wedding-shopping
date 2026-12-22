@@ -63,13 +63,13 @@ Rahul Mishra
 
 Fort · Designer Clothing Store · 0.1 km from House of Jade
 
+Sabyasachi, Fort
+
+Fort · Designer Clothing Store · 0.2 km from House of Jade
+
 Pernia's Pop-Up Studio, Fort, Mumbai
 
 Fort · Bridal shop · 0.2 km from House of Jade · ★ 4.8 (2200 public ratings)
-
-Jayanti Reddy
-
-Fort · Designer Clothing Store · 0.6 km from House of Jade
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

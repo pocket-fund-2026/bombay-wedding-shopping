@@ -45,6 +45,7 @@ Pernia's Pop-Up Studio, Fort, Mumbai is tagged for indian-wear, wedding, bridal,
 
 ## Guides that mention this store
 
+- [Bridal Lehenga Shops in South Mumbai: Addresses and Prices](https://bombay-bride.com/blog/bridal-lehenga-shops-south-mumbai-prices)
 - [Mumbai Wedding Stores With 1,000+ Reviews: 17 Listed](https://bombay-bride.com/blog/most-reviewed-wedding-stores-mumbai-1000-plus-reviews)
 - [Where Mumbai's Wedding Stores Cluster, by Area](https://bombay-bride.com/blog/mumbai-wedding-stores-by-area-ratings)
 - [Best-Reviewed Bridal Stores in Mumbai (4.7+)](https://bombay-bride.com/blog/best-reviewed-bridal-stores-mumbai-public-ratings)
@@ -78,9 +79,9 @@ Rahul Mishra
 
 Fort · Designer Clothing Store · 0.4 km from Pernia's Pop-Up Studio, Fort, Mumbai
 
-Jayanti Reddy
+Sabyasachi, Fort
 
-Fort · Designer Clothing Store · 0.7 km from Pernia's Pop-Up Studio, Fort, Mumbai
+Fort · Designer Clothing Store · 0.4 km from Pernia's Pop-Up Studio, Fort, Mumbai
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

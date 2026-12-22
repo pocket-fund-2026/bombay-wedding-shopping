@@ -39,6 +39,10 @@ Designer Clothing Store
 
 In Fort (South Mumbai), Tarun Tahiliani lists under fashion, designer, indian-wear, wedding, bridal.
 
+## Guides that mention this store
+
+- [Bridal Lehenga Shops in South Mumbai: Addresses and Prices](https://bombay-bride.com/blog/bridal-lehenga-shops-south-mumbai-prices)
+
 ## Evidence & sourcing
 
 Name, address, category and any phone number come from [this public page](https://www.timeout.com/mumbai/shopping/best-designer-boutiques-for-ethnic-wedding-wear), read on 2026-12-10. We have not visited or called the store, and we hold no rating or opening hours for it. Coordinates are placed at the general area center because the address text didn't resolve to a specific street match — treat the pin as approximate only. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.
@@ -63,13 +67,13 @@ Rahul Mishra
 
 Fort · Designer Clothing Store · 0.1 km from Tarun Tahiliani
 
+Sabyasachi, Fort
+
+Fort · Designer Clothing Store · 0.2 km from Tarun Tahiliani
+
 Pernia's Pop-Up Studio, Fort, Mumbai
 
 Fort · Bridal shop · 0.3 km from Tarun Tahiliani · ★ 4.8 (2200 public ratings)
-
-Jayanti Reddy
-
-Fort · Designer Clothing Store · 0.6 km from Tarun Tahiliani
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml
