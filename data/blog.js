@@ -1026,4 +1026,114 @@ const BLOG_POSTS = [
     faq: [{"q":"Which Mumbai shop is best for a Paithani wedding saree?","a":"Kulswamini Paithani in Matunga West is the one we would visit first. It is a Paithani specialist, it takes custom orders, and it has the strongest public rating of the two Paithani shops we list."},{"q":"Does the Silk Mark prove a saree is handwoven?","a":"No. It covers the purity of the silk only. Ask the shop separately whether the saree is handloom, and get the answer on the bill."},{"q":"Is there a Nalli store in Goregaon?","a":"Yes. Nalli lists one on Level 2 of Oberoi Mall, Goregaon East, open 11am to 9:30pm."}],
     related: ["saree-or-lehenga-where-to-shop-mumbai","mulji-jetha-kalbadevi-bridal-saree-fabric-guide","dadar-matunga-nauvari-temple-jewellery-designer-guide"],
   },
+  {
+    slug: "bridal-lehenga-shops-south-mumbai-prices",
+    title: "Bridal Lehenga Shops in South Mumbai: Addresses and Prices",
+    date: "2026-12-22",
+    excerpt: "Where to buy a bridal lehenga in Fort, Kala Ghoda and Altamount Road, with addresses, opening days and listed starting prices.",
+    tags: ["Lehenga","South Mumbai","Bridal"],
+    body: `
+      <p>For a bridal lehenga in South Mumbai, start in Fort and Kala Ghoda, then add Altamount Road if you have time. <a href="https://www.perniaspopupshop.com/store/fort-mumbai-store">Pernia&#39;s Fort store</a> says an average bridal lehenga or saree could be around ₹80,000 to ₹1,50,000. Single-designer bridal pieces can cost much more: Tarun Tahiliani&#39;s <a href="https://taruntahiliani.com/products/zubeda-bridal-lehenga-fall-winter-occassion-brawzzubkl3">Zubeda Bridal Lehenga</a> is listed at about ₹6 lakh.</p>
+      <p>Store details were checked on the brands&#39; own websites on 22 December 2026.</p>
+      <h2>Which South Mumbai stores sell bridal lehengas?</h2>
+      <table>
+      <thead>
+      <tr>
+      <th>Store</th>
+      <th>Address</th>
+      <th>Open</th>
+      </tr>
+      </thead>
+      <tbody><tr>
+      <td><a href="/stores/pernia-s-pop-up-studio-fort-mumbai" data-link>Pernia&#39;s Pop-Up Studio</a></td>
+      <td>Ismail Building, Flora Fountain, Fort</td>
+      <td><a href="https://www.perniaspopupshop.com/store/fort-mumbai-store">10am to 8pm</a></td>
+      </tr>
+      <tr>
+      <td><a href="/stores/kalki-mumbai-kala-ghoda" data-link>KALKI</a></td>
+      <td>Jehangir Building, M.G. Road, Kala Ghoda</td>
+      <td><a href="https://www.kalkifashion.com/pages/our-stores/kalki-fashion-designer-clothing-store-mumbai-kala-ghoda">All days, 10am to 9:30pm</a></td>
+      </tr>
+      <tr>
+      <td><a href="/stores/aisha-rao-kala-ghoda-mumbai" data-link>Aisha Rao</a></td>
+      <td>Yashwant Chambers, Military Square Lane, Kala Ghoda</td>
+      <td><a href="https://aisharao.com/pages/mumbai">Daily, shorter on Sunday</a></td>
+      </tr>
+      <tr>
+      <td><a href="/stores/rahul-mishra" data-link>Rahul Mishra</a></td>
+      <td>298 Perin Nariman Street, Fort</td>
+      <td><a href="https://rahulmishra.in/pages/flagship-stores">Daily, 11am to 8pm</a></td>
+      </tr>
+      <tr>
+      <td><a href="/stores/jayanti-reddy" data-link>Jayanti Reddy</a></td>
+      <td>Crossley House, British Hotel Lane, Fort</td>
+      <td><a href="https://jayantireddy.com/pages/stores">Hours not listed</a></td>
+      </tr>
+      <tr>
+      <td><a href="/stores/tarun-tahiliani" data-link>Tarun Tahiliani</a></td>
+      <td>Dubash House, JN Heredia Road, Ballard Estate</td>
+      <td><a href="https://taruntahiliani.com/pages/store-locator">Monday to Saturday, 11am to 7pm</a></td>
+      </tr>
+      <tr>
+      <td><a href="/stores/sabyasachi-kala-ghoda" data-link>Sabyasachi</a></td>
+      <td>Veer Nariman Road, off Horniman Circle</td>
+      <td><a href="https://sabyasachi.com/pages/stores">Daily, 11am to 7pm</a></td>
+      </tr>
+      <tr>
+      <td>Payal Singhal, inside Pernia&#39;s</td>
+      <td>381 Ismail Building, Fort</td>
+      <td><a href="https://www.payalsinghal.com/pages/store-locator">Daily from 10am; closes 9pm on Payal Singhal&#39;s page, 8pm on Pernia&#39;s</a></td>
+      </tr>
+      <tr>
+      <td><a href="/stores/payal-singhal" data-link>Payal Singhal</a></td>
+      <td>Raj Mahal Building, Altamount Road</td>
+      <td><a href="https://www.payalsinghal.com/pages/store-locator">Monday to Saturday, 10:30am to 7pm</a></td>
+      </tr>
+      </tbody></table>
+      <h2>What does a bridal lehenga cost in these stores?</h2>
+      <p>These are bridal collection prices on the brands&#39; own websites on 22 December 2026. A store may stock different pieces, and prices change, so ask before you travel.</p>
+      <table>
+      <thead>
+      <tr>
+      <th>Label</th>
+      <th>Listed online, about</th>
+      <th>Where we read it</th>
+      </tr>
+      </thead>
+      <tbody><tr>
+      <td>Aisha Rao</td>
+      <td>₹3 lakh to ₹5.5 lakh for lehengas in this collection</td>
+      <td><a href="https://aisharao.com/collections/bride-and-groom">Bride and groom collection</a></td>
+      </tr>
+      <tr>
+      <td>Jayanti Reddy</td>
+      <td>₹4.6 lakh to ₹7.5 lakh for lehengas in this collection</td>
+      <td><a href="https://jayantireddy.com/collections/luxe-bridal-2024">Luxe bridal collection</a></td>
+      </tr>
+      <tr>
+      <td>Rahul Mishra</td>
+      <td>₹6.3 lakh and up for lehengas in this collection</td>
+      <td><a href="https://rahulmishra.in/collections/bridal-wear">Bridal wear</a></td>
+      </tr>
+      <tr>
+      <td>Tarun Tahiliani</td>
+      <td>₹6 lakh for one piece, the Zubeda</td>
+      <td><a href="https://taruntahiliani.com/products/zubeda-bridal-lehenga-fall-winter-occassion-brawzzubkl3">Zubeda Bridal Lehenga</a></td>
+      </tr>
+      </tbody></table>
+      <h2>How should you plan one day of lehenga shopping?</h2>
+      <p>Start in Fort and Kala Ghoda, where most of the stores above are. Pernia&#39;s closing time differs: its own page says 8pm and Payal Singhal&#39;s page says 9pm, so plan for 8pm. Go on a day other than Sunday if Tarun Tahiliani is on your list. Book ahead where the store offers it: KALKI, Aisha Rao, Rahul Mishra, Payal Singhal and Pernia&#39;s all have an appointment option on their pages.</p>
+      <p>Aza Fashions, which carries many labels, has a Fort store at <a href="https://www.azafashions.com/store-locator">28 K. Dubash Marg, Kala Ghoda</a>, so you can add it to the same walk. Keep Altamount Road for a second stop, where Payal Singhal and <a href="/stores/aza-fashions-altamount-road-mumbai" data-link>Aza&#39;s other store</a> are. Ask which bridal lehengas are in the store, not only online.</p>
+      <p>Ask each store for the delivery date, the cost of fittings and blouse stitching, and what can be changed after you pay. If the prices above are more than you want to spend, read <a href="/blog/renting-vs-buying-wedding-outfits-mumbai" data-link>renting versus buying</a> or our list of <a href="/guides/bridal-lehenga-shops-mumbai" data-link>bridal lehenga shops across Mumbai</a>.</p>
+      <h2>Frequently asked questions</h2>
+      <h3>Where is the Sabyasachi store in South Mumbai?</h3>
+      <p>It is in Fort, on Veer Nariman Road off Horniman Circle. The brand lists it as open every day from 11am to 7pm.</p>
+      <h3>Which of these stores is closed on Sunday?</h3>
+      <p>Tarun Tahiliani in Ballard Estate and Payal Singhal&#39;s Altamount Road store list no Sunday opening. Payal Singhal&#39;s point inside Pernia&#39;s in Fort is listed as open on Sunday.</p>
+      <h3>Can you buy a bridal lehenga in South Mumbai for under ₹1.5 lakh?</h3>
+      <p>We cannot promise a particular piece. Pernia&#39;s Fort store gives ₹80,000 to ₹1,50,000 as an average for a bridal lehenga or saree, so ask what it has in your budget before you visit.</p>
+    `,
+    faq: [{"q":"Where is the Sabyasachi store in South Mumbai?","a":"It is in Fort, on Veer Nariman Road off Horniman Circle. The brand lists it as open every day from 11am to 7pm."},{"q":"Which of these stores is closed on Sunday?","a":"Tarun Tahiliani in Ballard Estate and Payal Singhal's Altamount Road store list no Sunday opening. Payal Singhal's point inside Pernia's in Fort is listed as open on Sunday."},{"q":"Can you buy a bridal lehenga in South Mumbai for under ₹1.5 lakh?","a":"We cannot promise a particular piece. Pernia's Fort store gives ₹80,000 to ₹1,50,000 as an average for a bridal lehenga or saree, so ask what it has in your budget before you visit."}],
+    related: ["saree-or-lehenga-where-to-shop-mumbai","designer-bridal-studios-bandra-kala-ghoda-mumbai","renting-vs-buying-wedding-outfits-mumbai"],
+  },
 ];
