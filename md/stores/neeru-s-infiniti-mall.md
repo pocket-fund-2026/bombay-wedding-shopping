@@ -63,15 +63,15 @@ POPIN - KANDIVALI
 
 Kandivali · Bridal shop · 1.7 km from Neeru's, Infiniti Mall · ★ 4.4 (3200 public ratings)
 
+Shyam Jewellers
+
+Kandivali · Jewellery Store · 2.1 km from Neeru's, Infiniti Mall
+
 Sushila Enterprises
 
 Kandivali · Bridal shop · 2.7 km from Neeru's, Infiniti Mall
 
 Manyavar and Mohey - SV Road - Borivali
-
-Borivali West · Bridal shop · 2.9 km from Neeru's, Infiniti Mall
-
-Dhaaga
 
 Borivali West · Bridal shop · 2.9 km from Neeru's, Infiniti Mall
 

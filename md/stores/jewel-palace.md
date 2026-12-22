@@ -59,17 +59,17 @@ Senco Gold & Diamonds, Borivali
 
 Borivali West · Jewellery Store · 0.1 km from Jewel Palace
 
+Kalyan Jewellers, Borivali West
+
+Borivali West · Jewellery Store · 0.1 km from Jewel Palace
+
 Pushkar Bridal
 
 Borivali West · Bridal shop · 0.1 km from Jewel Palace
 
-Waman Hari Pethe Sons, Borivali West
+Tribhovandas Bhimji Zaveri, Borivali
 
 Borivali West · Jewellery Store · 0.1 km from Jewel Palace
-
-Niki Jewels
-
-Borivali West · Jewellery Store · 0.2 km from Jewel Palace
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

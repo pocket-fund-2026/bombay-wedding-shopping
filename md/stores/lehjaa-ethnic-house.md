@@ -63,6 +63,10 @@ Aliishadliima - The Bridal Studio
 
 Mumbai · Bridal shop · 0.4 km from Lehjaa Ethnic House · ★ 4.8 (77 public ratings)
 
+Shyam Jewellers
+
+Kandivali · Jewellery Store · 1.1 km from Lehjaa Ethnic House
+
 Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
 
 Malad East · Bridal shop · 1.7 km from Lehjaa Ethnic House · ★ 4.4 (242 public ratings)
@@ -70,10 +74,6 @@ Malad East · Bridal shop · 1.7 km from Lehjaa Ethnic House · ★ 4.4 (242 pub
 Sneha Parekh
 
 Kandivali · Bridal shop · 2.1 km from Lehjaa Ethnic House
-
-Monika Srivastava
-
-Kandivali · Designer Clothing Store · 2.1 km from Lehjaa Ethnic House
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

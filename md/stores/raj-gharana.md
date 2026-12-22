@@ -63,6 +63,10 @@ Laxmi Jewellers
 
 Khar · Jewellery Store · 0.4 km from Raj Gharana
 
+Akashi Designer Studio
+
+Santacruz · Bridal shop · 0.6 km from Raj Gharana
+
 SagarCouture
 
 Khar · Bridal shop · 0.6 km from Raj Gharana
@@ -78,10 +82,6 @@ Mumbai · Bridal shop · 0.7 km from Raj Gharana · ★ 4.5 (60 public ratings)
 Anita Dongre Khar Flagship Store
 
 Khar · Designer Clothing Store · 0.7 km from Raj Gharana
-
-Notandas Jewellers
-
-Bandra · Jewellery Store · 0.7 km from Raj Gharana
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

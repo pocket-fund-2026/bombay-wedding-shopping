@@ -59,6 +59,10 @@ Name, address, phone, category, and the public rating (4.4 / 5 from 242 ratings)
 
 ##### Nearby stores
 
+B.R. Jewellers
+
+Malad East · Jewellery Store · 1.4 km from Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
+
 New Designer Fashion
 
 Malad East · Bridal shop · 1.7 km from Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
@@ -75,13 +79,9 @@ Nalli, Oberoi Mall
 
 Goregaon · Bridal shop · 1.7 km from Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
 
-Fizzy Goblet, Oberoi Mall
+Shankaram
 
-Goregaon · Clothing Accessories Store · 1.7 km from Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
-
-Aura Design Studio
-
-Goregaon · Bridal shop · 1.8 km from Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
+Goregaon · Jewellery Store · 1.7 km from Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

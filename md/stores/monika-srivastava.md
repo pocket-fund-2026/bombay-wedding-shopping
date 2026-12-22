@@ -59,6 +59,10 @@ Neeru's, Infiniti Mall
 
 Mumbai · Bridal shop · 0.9 km from Monika Srivastava
 
+Shyam Jewellers
+
+Kandivali · Jewellery Store · 1.2 km from Monika Srivastava
+
 POPIN - KANDIVALI
 
 Kandivali · Bridal shop · 1.3 km from Monika Srivastava · ★ 4.4 (3200 public ratings)
@@ -70,10 +74,6 @@ Malad East · Bridal shop · 2.0 km from Monika Srivastava
 Kalki Fashion, Goregaon
 
 Goregaon · Bridal shop · 2.1 km from Monika Srivastava
-
-Aliishadliima - The Bridal Studio
-
-Mumbai · Bridal shop · 2.1 km from Monika Srivastava · ★ 4.8 (77 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

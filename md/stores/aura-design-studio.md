@@ -55,25 +55,25 @@ Fizzy Goblet, Oberoi Mall
 
 Goregaon · Clothing Accessories Store · 0.1 km from Aura Design Studio
 
+Shankaram
+
+Goregaon · Jewellery Store · 0.1 km from Aura Design Studio
+
 Nalli, Oberoi Mall
 
 Goregaon · Bridal shop · 0.1 km from Aura Design Studio
 
-Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
+B.R. Jewellers
 
-Malad East · Bridal shop · 1.8 km from Aura Design Studio · ★ 4.4 (242 public ratings)
+Malad East · Jewellery Store · 0.9 km from Aura Design Studio
 
-Riwaaya
+Silver Art Jewellery
 
-Goregaon · Bridal shop · 2.2 km from Aura Design Studio
+Mumbai · Jewellery Store · 1.5 km from Aura Design Studio
 
-Lehjaa Ethnic House
+Madhuri Sarees
 
-Mumbai · Bridal shop · 3.2 km from Aura Design Studio
-
-Kalki Fashion, Goregaon
-
-Goregaon · Bridal shop · 3.2 km from Aura Design Studio
+Mumbai · Bridal shop · 1.7 km from Aura Design Studio
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -51,6 +51,10 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+Shankaram
+
+Goregaon · Jewellery Store · 0.0 km from Nalli, Oberoi Mall
+
 Fizzy Goblet, Oberoi Mall
 
 Goregaon · Clothing Accessories Store · 0.1 km from Nalli, Oberoi Mall
@@ -59,21 +63,17 @@ Aura Design Studio
 
 Goregaon · Bridal shop · 0.1 km from Nalli, Oberoi Mall
 
+B.R. Jewellers
+
+Malad East · Jewellery Store · 0.8 km from Nalli, Oberoi Mall
+
+Silver Art Jewellery
+
+Mumbai · Jewellery Store · 1.6 km from Nalli, Oberoi Mall
+
 Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
 
 Malad East · Bridal shop · 1.7 km from Nalli, Oberoi Mall · ★ 4.4 (242 public ratings)
-
-Riwaaya
-
-Goregaon · Bridal shop · 2.3 km from Nalli, Oberoi Mall
-
-Lehjaa Ethnic House
-
-Mumbai · Bridal shop · 3.1 km from Nalli, Oberoi Mall
-
-Kalki Fashion, Goregaon
-
-Goregaon · Bridal shop · 3.2 km from Nalli, Oberoi Mall
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

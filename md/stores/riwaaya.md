@@ -51,6 +51,14 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+Madhuri Sarees
+
+Mumbai · Bridal shop · 0.6 km from Riwaaya
+
+Silver Art Jewellery
+
+Mumbai · Jewellery Store · 0.7 km from Riwaaya
+
 Aura Design Studio
 
 Goregaon · Bridal shop · 2.2 km from Riwaaya
@@ -59,21 +67,13 @@ Fizzy Goblet, Oberoi Mall
 
 Goregaon · Clothing Accessories Store · 2.3 km from Riwaaya
 
+Shankaram
+
+Goregaon · Jewellery Store · 2.3 km from Riwaaya
+
 Nalli, Oberoi Mall
 
 Goregaon · Bridal shop · 2.3 km from Riwaaya
-
-Ashu Collections, Malad West
-
-Mumbai · Bridal shop · 2.5 km from Riwaaya
-
-Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
-
-Malad East · Bridal shop · 2.7 km from Riwaaya · ★ 4.4 (242 public ratings)
-
-Bharti's
-
-Andheri West · Bridal shop · 2.8 km from Riwaaya
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

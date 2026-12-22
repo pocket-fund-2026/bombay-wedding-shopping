@@ -47,6 +47,10 @@ Name, address, phone, category, and the public rating (4.5 / 5 from 60 ratings) 
 
 ##### Nearby stores
 
+Akashi Designer Studio
+
+Santacruz · Bridal shop · 0.1 km from White Maison de Couture
+
 Laxmi Jewellers
 
 Khar · Jewellery Store · 0.3 km from White Maison de Couture
@@ -66,10 +70,6 @@ Santacruz · Bridal shop · 0.3 km from White Maison de Couture · ★ 4.6 (588 
 ARHA world - Designer Studio
 
 Santacruz · Designer Clothing Store · 0.3 km from White Maison de Couture · ★ 4.7 (158 public ratings)
-
-Roopkala Heritage
-
-Santacruz · Bridal shop · 0.4 km from White Maison de Couture · ★ 4.3 (2200 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

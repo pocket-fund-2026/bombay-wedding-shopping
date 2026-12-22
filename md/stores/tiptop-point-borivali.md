@@ -67,7 +67,7 @@ Waman Hari Pethe Sons, Borivali West
 
 Borivali West · Jewellery Store · 0.1 km from TipTop Point Borivali
 
-Niki Jewels
+Kalyan Jewellers, Borivali West
 
 Borivali West · Jewellery Store · 0.1 km from TipTop Point Borivali
 

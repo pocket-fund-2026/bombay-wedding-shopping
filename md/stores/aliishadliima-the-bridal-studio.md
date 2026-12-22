@@ -63,6 +63,10 @@ New Designer Fashion
 
 Malad East · Bridal shop · 0.4 km from Aliishadliima - The Bridal Studio
 
+Shyam Jewellers
+
+Kandivali · Jewellery Store · 1.3 km from Aliishadliima - The Bridal Studio
+
 Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
 
 Malad East · Bridal shop · 2.0 km from Aliishadliima - The Bridal Studio · ★ 4.4 (242 public ratings)
@@ -70,10 +74,6 @@ Malad East · Bridal shop · 2.0 km from Aliishadliima - The Bridal Studio · �
 Sneha Parekh
 
 Kandivali · Bridal shop · 2.0 km from Aliishadliima - The Bridal Studio
-
-Monika Srivastava
-
-Kandivali · Designer Clothing Store · 2.1 km from Aliishadliima - The Bridal Studio
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

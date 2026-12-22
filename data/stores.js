@@ -5988,5 +5988,311 @@ const STORES = [
     "geocodeConfidence": "road-level",
     "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/orra-turner-road--e40794",
     "addedOn": "2026-12-19"
+  },
+  {
+    "id": "shankaram",
+    "slug": "shankaram",
+    "name": "Shankaram",
+    "area": "Goregaon",
+    "region": "western-mumbai",
+    "address": "23, Heena Gaurav Jewells, Kanyapada, Gokuldham Market, Goregaon (E), Mumbai 400063",
+    "phone": null,
+    "lat": 19.169571,
+    "lng": 72.86212,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal",
+      "diamond"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/shankaram--e71720",
+    "addedOn": "2026-12-22"
+  },
+  {
+    "id": "b-r-jewellers",
+    "slug": "b-r-jewellers",
+    "name": "B.R. Jewellers",
+    "area": "Malad East",
+    "region": "western-mumbai",
+    "address": "5, R.D. Building, Opposite Natraj Market, Next To The Mall, Station Road, Malad (West), Mumbai 400064",
+    "phone": null,
+    "lat": 19.175912,
+    "lng": 72.865411,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal",
+      "gold",
+      "diamond",
+      "custom"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/b-r-jewellers--e48888",
+    "addedOn": "2026-12-22"
+  },
+  {
+    "id": "surbhi-jewellers",
+    "slug": "surbhi-jewellers",
+    "name": "Surbhi Jewellers",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "Marve Road, Orlem Church, Malad, Mumbai 400064",
+    "phone": null,
+    "lat": 19.196668,
+    "lng": 72.814684,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal",
+      "gold",
+      "diamond",
+      "kundan",
+      "polki",
+      "custom"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/surbhi-jewellers--e41204",
+    "addedOn": "2026-12-22"
+  },
+  {
+    "id": "silver-art-jewellery",
+    "slug": "silver-art-jewellery",
+    "name": "Silver Art Jewellery",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "43, Natraj Market, Station Road, Malad West, Mumbai 400064",
+    "phone": null,
+    "lat": 19.165159,
+    "lng": 72.848018,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal",
+      "custom"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/silver-art-jewellery--e133804",
+    "addedOn": "2026-12-22"
+  },
+  {
+    "id": "shyam-jewellers",
+    "slug": "shyam-jewellers",
+    "name": "Shyam Jewellers",
+    "area": "Kandivali",
+    "region": "western-mumbai",
+    "address": "2-3-4, Guru Nanak Shopping Centre, Shankar Lane, Kandivali West, Mumbai 400067",
+    "phone": null,
+    "lat": 19.198163,
+    "lng": 72.844171,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal",
+      "gold",
+      "diamond",
+      "kundan",
+      "polki"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/shyam-jewellers-mumbai--e131252",
+    "addedOn": "2026-12-22"
+  },
+  {
+    "id": "desire-art-jewellery",
+    "slug": "desire-art-jewellery",
+    "name": "Desire Art Jewellery",
+    "area": "Kandivali",
+    "region": "western-mumbai",
+    "address": "Shop 29, Building 5, Evershine Millenium Paradise, Phase 1, Thakur Village, Kandivali East, Mumbai 400101",
+    "phone": null,
+    "lat": 19.205924,
+    "lng": 72.869929,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/desire-art-jewellery--e134036",
+    "addedOn": "2026-12-22"
+  },
+  {
+    "id": "kalyan-jewellers-borivali-west",
+    "slug": "kalyan-jewellers-borivali-west",
+    "name": "Kalyan Jewellers, Borivali West",
+    "area": "Borivali West",
+    "region": "western-mumbai",
+    "address": "S-4/S-8, Aura Complex, SV Road, Borivali West, Mumbai 400092",
+    "phone": null,
+    "lat": 19.243952,
+    "lng": 72.848977,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/kalyan-jewellers-borivali-west--e202261",
+    "addedOn": "2026-12-22"
+  },
+  {
+    "id": "tribhovandas-bhimji-zaveri-borivali",
+    "slug": "tribhovandas-bhimji-zaveri-borivali",
+    "name": "Tribhovandas Bhimji Zaveri, Borivali",
+    "area": "Borivali West",
+    "region": "western-mumbai",
+    "address": "Hirji Heritage, Opposite Vodafone Store, Off LT Road, Borivali West, Mumbai 400092",
+    "phone": null,
+    "lat": 19.244252,
+    "lng": 72.849177,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/tribhovandas-bhimji-zaveri-borivali--e133532",
+    "addedOn": "2026-12-22"
+  },
+  {
+    "id": "akashi-designer-studio",
+    "slug": "akashi-designer-studio",
+    "name": "Akashi Designer Studio",
+    "area": "Santacruz",
+    "region": "western-mumbai",
+    "address": "Shop 2, Dinar Building, Opposite Santacruz West, City Plaza, Station Road, Mumbai 400054",
+    "phone": null,
+    "lat": 19.072887,
+    "lng": 72.837653,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "lehenga"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/akashi-designer-studio--e234619",
+    "addedOn": "2026-12-22"
+  },
+  {
+    "id": "madhuri-sarees",
+    "slug": "madhuri-sarees",
+    "name": "Madhuri Sarees",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "Shop no.6, Sundervan S - 4 Hsg Scty, S.V.Road, Malad West, Mumbai 400064",
+    "phone": null,
+    "lat": 19.166436,
+    "lng": 72.845711,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "saree"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/madhuri-sarees--e46774",
+    "addedOn": "2026-12-22"
   }
 ];

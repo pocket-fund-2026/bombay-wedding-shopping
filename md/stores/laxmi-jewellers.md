@@ -59,6 +59,10 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+Akashi Designer Studio
+
+Santacruz · Bridal shop · 0.2 km from Laxmi Jewellers
+
 White Maison de Couture
 
 Mumbai · Bridal shop · 0.3 km from Laxmi Jewellers · ★ 4.5 (60 public ratings)
@@ -78,10 +82,6 @@ Santacruz · Bridal shop · 0.5 km from Laxmi Jewellers · ★ 4.6 (588 public r
 Ayra Bridal Couture
 
 Santacruz · Bridal shop · 0.5 km from Laxmi Jewellers · ★ 4.6 (357 public ratings)
-
-Roopkala Heritage
-
-Santacruz · Bridal shop · 0.5 km from Laxmi Jewellers · ★ 4.3 (2200 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

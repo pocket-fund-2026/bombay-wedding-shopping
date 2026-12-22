@@ -51,9 +51,17 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+Desire Art Jewellery
+
+Kandivali · Jewellery Store · 0.8 km from Sushila Enterprises
+
 POPIN - KANDIVALI
 
 Kandivali · Bridal shop · 1.3 km from Sushila Enterprises · ★ 4.4 (3200 public ratings)
+
+Shyam Jewellers
+
+Kandivali · Jewellery Store · 2.1 km from Sushila Enterprises
 
 Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
 
@@ -66,14 +74,6 @@ Kandivali · Designer Clothing Store · 2.5 km from Sushila Enterprises
 Sneha Parekh
 
 Kandivali · Bridal shop · 2.5 km from Sushila Enterprises
-
-Neeru's, Infiniti Mall
-
-Mumbai · Bridal shop · 2.7 km from Sushila Enterprises
-
-New Designer Fashion
-
-Malad East · Bridal shop · 2.9 km from Sushila Enterprises
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

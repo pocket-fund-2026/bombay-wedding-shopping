@@ -52,6 +52,10 @@ Name, address, phone, category, and the public rating (4.4 / 5 from 3200 ratings
 
 ##### Nearby stores
 
+Shyam Jewellers
+
+Kandivali · Jewellery Store · 1.0 km from POPIN - KANDIVALI
+
 Sushila Enterprises
 
 Kandivali · Bridal shop · 1.3 km from POPIN - KANDIVALI
@@ -68,13 +72,9 @@ Neeru's, Infiniti Mall
 
 Mumbai · Bridal shop · 1.7 km from POPIN - KANDIVALI
 
-New Designer Fashion
+Desire Art Jewellery
 
-Malad East · Bridal shop · 2.0 km from POPIN - KANDIVALI
-
-Kalki Fashion, Goregaon
-
-Goregaon · Bridal shop · 2.1 km from POPIN - KANDIVALI
+Kandivali · Jewellery Store · 2.0 km from POPIN - KANDIVALI
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml
