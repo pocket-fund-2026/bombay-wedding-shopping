@@ -63,6 +63,10 @@ Orra, Bandra
 
 Bandra · Jewellery Store · 0.3 km from Kresha Bajaj
 
+House of Neeta Lulla
+
+Bandra · Designer Clothing Store · 0.3 km from Kresha Bajaj
+
 Jouels by Jewel India
 
 Khar · Jewellery Store · 0.4 km from Kresha Bajaj
@@ -78,10 +82,6 @@ Bandra · Designer Clothing Store · 0.6 km from Kresha Bajaj
 Lasa wedding gown
 
 Bandra · Wedding store · 0.6 km from Kresha Bajaj · ★ 4.6 (351 public ratings)
-
-Shobhna Designer Wear - Womens Anarkali Gowns, Salwar Kameez, Wedding Wear, Gharara with kurta's, Casuals cottons n muslin
-
-Bandra · Women's clothing store · 0.6 km from Kresha Bajaj · ★ 4.9 (267 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

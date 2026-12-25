@@ -63,6 +63,10 @@ Papa Don't Preach
 
 Bandra · Designer Clothing Store · 0.0 km from Golecha Jewels
 
+House of Neeta Lulla
+
+Bandra · Designer Clothing Store · 0.2 km from Golecha Jewels
+
 Mehr by Pretty
 
 Bandra · Bridal shop · 0.2 km from Golecha Jewels · ★ 4.4 (14 public ratings)
@@ -76,10 +80,6 @@ Tribhovandas Bhimji Zaveri, Bandra
 Bandra · Jewellery Store · 0.4 km from Golecha Jewels
 
 Kohar By Kanika
-
-Bandra · Jewellery Store · 0.4 km from Golecha Jewels
-
-Joyalukkas, Bandra West
 
 Bandra · Jewellery Store · 0.4 km from Golecha Jewels
 

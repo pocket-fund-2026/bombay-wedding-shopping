@@ -55,6 +55,10 @@ Only Paithani
 
 Mulund · Bridal shop · 0.8 km from Label Bhavik
 
+D'Costa Creation
+
+Mumbai · Bridal shop · 0.9 km from Label Bhavik
+
 Unnati Doshi
 
 Mulund · Designer Clothing Store · 1.0 km from Label Bhavik
@@ -66,10 +70,6 @@ Mulund · Bridal shop · 1.2 km from Label Bhavik
 Waman Hari Pethe Sons, Mulund
 
 Mulund · Jewellery Store · 1.2 km from Label Bhavik
-
-Manoranjan Sarees
-
-Mulund · Bridal shop · 1.5 km from Label Bhavik
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -59,6 +59,10 @@ Unnati Doshi
 
 Mulund · Designer Clothing Store · 1.7 km from S. Kumar Jewellers
 
+D'Costa Creation
+
+Mumbai · Bridal shop · 1.9 km from S. Kumar Jewellers
+
 Only Paithani
 
 Mulund · Bridal shop · 2.0 km from S. Kumar Jewellers
@@ -70,10 +74,6 @@ Mulund · Jewellery Store · 2.0 km from S. Kumar Jewellers
 Mads Fashion House
 
 Mulund · Bridal shop · 2.1 km from S. Kumar Jewellers
-
-Waman Hari Pethe Sons, Mulund
-
-Mulund · Jewellery Store · 2.2 km from S. Kumar Jewellers
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

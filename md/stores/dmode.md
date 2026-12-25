@@ -51,6 +51,10 @@ Jain Collection
 
 Mumbai · Wedding dress rental service · 0.4 km from DMODE · ★ 4.5 (2900 public ratings)
 
+Vidya Silk Collections
+
+Mahim · Bridal shop · 0.5 km from DMODE
+
 MANPASAND BRIDAL
 
 Dadar-Matunga · Bridal shop · 0.7 km from DMODE · ★ 4.7 (640 public ratings)
@@ -66,10 +70,6 @@ Dadar-Matunga · Designer Clothing Store · 0.7 km from DMODE · ★ 4.7 (96 pub
 Aari
 
 Dadar-Matunga · Bridal shop · 0.7 km from DMODE · ★ 4.6 (8600 public ratings)
-
-Retail Mills Cloth Stores
-
-Dadar-Matunga · Women's clothing store · 0.8 km from DMODE · ★ 4.2 (791 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

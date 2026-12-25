@@ -70,17 +70,17 @@ Beautiful Bride
 
 Andheri West · Bridal shop · 1.6 km from Asbaab by Madiha farooq · ★ 4.7 (105 public ratings)
 
-Sunita Gupta Jewellery
+Inaara-Priya Dewnani
 
-Juhu · Jewellery Store · 1.9 km from Asbaab by Madiha farooq
+Juhu · Designer Clothing Store · 1.9 km from Asbaab by Madiha farooq
 
-Jhaveris
+Pallavi Goyal
 
-Santacruz · Jewellery Store · 1.9 km from Asbaab by Madiha farooq
+Juhu · Designer Clothing Store · 1.9 km from Asbaab by Madiha farooq
 
-Suman Rungta
+Nivedita Saboo Couture
 
-Mumbai · Bridal shop · 2.0 km from Asbaab by Madiha farooq
+Juhu · Designer Clothing Store · 1.9 km from Asbaab by Madiha farooq
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

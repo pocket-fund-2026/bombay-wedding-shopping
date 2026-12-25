@@ -55,6 +55,10 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+D'Costa Creation
+
+Mumbai · Bridal shop · 0.7 km from Manoranjan Sarees
+
 Unnati Doshi
 
 Mulund · Designer Clothing Store · 0.8 km from Manoranjan Sarees
@@ -74,10 +78,6 @@ Mulund · Jewellery Store · 1.2 km from Manoranjan Sarees
 Mads Fashion House
 
 Mulund · Bridal shop · 1.4 km from Manoranjan Sarees
-
-Waman Hari Pethe Sons, Mulund
-
-Mulund · Jewellery Store · 1.5 km from Manoranjan Sarees
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

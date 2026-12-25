@@ -58,6 +58,10 @@ Name, address, phone, category, and the public rating (4.5 / 5 from 2900 ratings
 
 ##### Nearby stores
 
+Vidya Silk Collections
+
+Mahim · Bridal shop · 0.2 km from Jain Collection
+
 DMODE
 
 Mahim · Men's clothing store · 0.4 km from Jain Collection · ★ 5.0 (20 public ratings)
@@ -77,10 +81,6 @@ Dadar-Matunga · Designer Clothing Store · 1.1 km from Jain Collection · ★ 4
 Aari
 
 Dadar-Matunga · Bridal shop · 1.1 km from Jain Collection · ★ 4.6 (8600 public ratings)
-
-Retail Mills Cloth Stores
-
-Dadar-Matunga · Women's clothing store · 1.1 km from Jain Collection · ★ 4.2 (791 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

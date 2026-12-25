@@ -70,6 +70,10 @@ Sandhya Shah Designer clothing store
 
 Dadar-Matunga · Designer Clothing Store · 0.2 km from Wear It Once Store · ★ 4.8 (370 public ratings)
 
+Sheetal Tipnis
+
+Dadar-Matunga · Jewellery Store · 0.8 km from Wear It Once Store
+
 Vijayshree Saree
 
 Dadar-Matunga · Bridal shop · 0.8 km from Wear It Once Store
@@ -77,10 +81,6 @@ Dadar-Matunga · Bridal shop · 0.8 km from Wear It Once Store
 Karleo
 
 Dadar-Matunga · Bridal shop · 1.1 km from Wear It Once Store · ★ 4.3 (127 public ratings)
-
-Mogra Mumbai
-
-Dadar-Matunga · Clothing store · 1.1 km from Wear It Once Store · ★ 3.6 (58 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

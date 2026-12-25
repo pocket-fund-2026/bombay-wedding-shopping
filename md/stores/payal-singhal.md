@@ -71,9 +71,9 @@ Jaipur Jewels
 
 Malabar Hill · Jewellery Store · 0.7 km from Payal Singhal
 
-Jajobaa
+Shyamal & Bhumika
 
-Malabar Hill · Designer Clothing Store · 0.8 km from Payal Singhal · ★ 4.8 (138 public ratings)
+Breach Candy · Designer Clothing Store · 0.8 km from Payal Singhal
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

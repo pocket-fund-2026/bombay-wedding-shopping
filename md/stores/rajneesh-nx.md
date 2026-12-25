@@ -57,6 +57,10 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+SIA Jewellery, Matunga
+
+Dadar-Matunga · Jewellery Store · 0.0 km from Rajneesh NX
+
 New Sangam Cloth Store
 
 Dadar-Matunga · Bridal shop · 2.2 km from Rajneesh NX
@@ -76,10 +80,6 @@ Dadar-Matunga · Bridal shop · 2.3 km from Rajneesh NX · ★ 4.9 (607 public r
 Novelty - Exclusive Lehenga Store
 
 Dadar-Matunga · Bridal shop · 2.3 km from Rajneesh NX · ★ 4.8 (33 public ratings)
-
-Sandhya Shah Designer clothing store
-
-Dadar-Matunga · Designer Clothing Store · 2.4 km from Rajneesh NX · ★ 4.8 (370 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

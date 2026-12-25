@@ -59,6 +59,10 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+House of Neeta Lulla
+
+Bandra · Designer Clothing Store · 0.1 km from Orra, Bandra
+
 Kresha Bajaj
 
 Bandra · Designer Clothing Store · 0.3 km from Orra, Bandra
@@ -78,10 +82,6 @@ Bandra · Designer Clothing Store · 0.3 km from Orra, Bandra
 Mehr by Pretty
 
 Bandra · Bridal shop · 0.5 km from Orra, Bandra · ★ 4.4 (14 public ratings)
-
-Tribhovandas Bhimji Zaveri, Bandra
-
-Bandra · Jewellery Store · 0.6 km from Orra, Bandra
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

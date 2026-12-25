@@ -71,13 +71,13 @@ Vijayshree Saree
 
 Dadar-Matunga · Bridal shop · 0.7 km from Simran
 
+Sheetal Tipnis
+
+Dadar-Matunga · Jewellery Store · 0.8 km from Simran
+
 P N Gadgil & Sons, Prabhadevi
 
 Prabhadevi · Jewellery Store · 1.1 km from Simran
-
-Kulswamini Paithani
-
-Dadar-Matunga · Women's clothing store · 1.2 km from Simran · ★ 4.9 (111 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

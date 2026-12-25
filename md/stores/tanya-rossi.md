@@ -47,6 +47,10 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+Shyamal & Bhumika
+
+Breach Candy · Designer Clothing Store · 0.0 km from Tanya Rossi
+
 Lustrous Gems
 
 Breach Candy · Jewellery Store · 0.4 km from Tanya Rossi
@@ -66,10 +70,6 @@ Mumbai · Jewellery Store · 1.3 km from Tanya Rossi
 Benzer for Men
 
 Breach Candy · Men's clothing store · 1.3 km from Tanya Rossi · ★ 4.3 (1600 public ratings)
-
-Jaipur Jewels
-
-Malabar Hill · Jewellery Store · 1.4 km from Tanya Rossi
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

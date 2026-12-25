@@ -63,6 +63,10 @@ Orra, Bandra
 
 Bandra · Jewellery Store · 0.3 km from Jouels by Jewel India
 
+House of Neeta Lulla
+
+Bandra · Designer Clothing Store · 0.3 km from Jouels by Jewel India
+
 Kresha Bajaj
 
 Bandra · Designer Clothing Store · 0.4 km from Jouels by Jewel India
@@ -78,10 +82,6 @@ Bandra · Designer Clothing Store · 0.6 km from Jouels by Jewel India
 Mehr by Pretty
 
 Bandra · Bridal shop · 0.8 km from Jouels by Jewel India · ★ 4.4 (14 public ratings)
-
-Tribhovandas Bhimji Zaveri, Bandra
-
-Bandra · Jewellery Store · 0.9 km from Jouels by Jewel India
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

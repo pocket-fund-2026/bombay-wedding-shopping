@@ -6294,5 +6294,313 @@ const STORES = [
     "geocodeConfidence": "road-level",
     "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/madhuri-sarees--e46774",
     "addedOn": "2026-12-22"
+  },
+  {
+    "id": "house-of-neeta-lulla",
+    "slug": "house-of-neeta-lulla",
+    "name": "House of Neeta Lulla",
+    "area": "Bandra",
+    "region": "western-mumbai",
+    "address": "Shop No. 1, Turner Heights, Junction of Turner Road, Prof. Almeda Pk Rd, Bandra West, Mumbai, Maharashtra 400050",
+    "phone": "+91 97694 25750",
+    "lat": 19.058115,
+    "lng": 72.830214,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "lehenga"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.neetalulla.com/pages/designer-lehengas-mumbai",
+    "addedOn": "2026-12-25"
+  },
+  {
+    "id": "nivedita-saboo-couture",
+    "slug": "nivedita-saboo-couture",
+    "name": "Nivedita Saboo Couture",
+    "area": "Juhu",
+    "region": "western-mumbai",
+    "address": "30-B, First Floor, High Tide Building, Juhu Tara Road, Juhu, Mumbai 400049",
+    "phone": null,
+    "lat": 19.104602,
+    "lng": 72.826833,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/nivedita-saboo-couture-mumbai--e240867",
+    "addedOn": "2026-12-25"
+  },
+  {
+    "id": "pallavi-goyal",
+    "slug": "pallavi-goyal",
+    "name": "Pallavi Goyal",
+    "area": "Juhu",
+    "region": "western-mumbai",
+    "address": "4 A, New Sujata CHS, Juhu Tara Road, Opposite Granth Book Store, Juhu, Mumbai 400049",
+    "phone": null,
+    "lat": 19.104902,
+    "lng": 72.827033,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/pallavi-goyal--e131264",
+    "addedOn": "2026-12-25"
+  },
+  {
+    "id": "inaara-priya-dewnani",
+    "slug": "inaara-priya-dewnani",
+    "name": "Inaara-Priya Dewnani",
+    "area": "Juhu",
+    "region": "western-mumbai",
+    "address": "5, Sea View, Juhu Tara Road, Juhu Koliwada Junction, Juhu, Mumbai 400049",
+    "phone": null,
+    "lat": 19.105202,
+    "lng": 72.827233,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/inaara-priya-dewnani-juhu-tara-road--e102932",
+    "addedOn": "2026-12-25"
+  },
+  {
+    "id": "shyamal-bhumika",
+    "slug": "shyamal-bhumika",
+    "name": "Shyamal & Bhumika",
+    "area": "Breach Candy",
+    "region": "south-mumbai",
+    "address": "Ground Floor, Mohammedbhai Mansion, N.S. Patkar Marg, Cumbala Hill, Mumbai 400026",
+    "phone": null,
+    "lat": 18.971467,
+    "lng": 72.808529,
+    "categories": [
+      "fashion",
+      "indian-wear"
+    ],
+    "tags": [
+      "fashion",
+      "designer",
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Designer Clothing Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/shyamal-&-bhumika-mumbai--e86846",
+    "addedOn": "2026-12-25"
+  },
+  {
+    "id": "vidya-silk-collections",
+    "slug": "vidya-silk-collections",
+    "name": "Vidya Silk Collections",
+    "area": "Mahim",
+    "region": "central-mumbai",
+    "address": "Ratanmai Mahal, 4th Floor, R.No.39, Mahim, L.J. Road, Mumbai 400025",
+    "phone": null,
+    "lat": 19.040502,
+    "lng": 72.842226,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/vidya-silk-collections--e49059",
+    "addedOn": "2026-12-25"
+  },
+  {
+    "id": "shrimati-saree-centre",
+    "slug": "shrimati-saree-centre",
+    "name": "Shrimati Saree Centre",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "40.B, Veerdarshan Bldg, G.D. Ambedkar Marg, Parel Bhoiwada, Near Jain Temple, Mumbai 400012",
+    "phone": null,
+    "lat": 19.010185,
+    "lng": 72.848222,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "saree"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/shrimati-saree-centre--e54732",
+    "addedOn": "2026-12-25"
+  },
+  {
+    "id": "d-costa-creation",
+    "slug": "d-costa-creation",
+    "name": "D'Costa Creation",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "5, Khatri Compound, Dr Ambedkar Road, Parel East, Mumbai 400012",
+    "phone": null,
+    "lat": 19.171331,
+    "lng": 72.951577,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/dcosta-creation-mumbai--e216797",
+    "addedOn": "2026-12-25"
+  },
+  {
+    "id": "sia-jewellery-matunga",
+    "slug": "sia-jewellery-matunga",
+    "name": "SIA Jewellery, Matunga",
+    "area": "Dadar-Matunga",
+    "region": "central-mumbai",
+    "address": "2, Sukh Castle, Bhandarkar Road, Matunga CR, Mumbai 400022",
+    "phone": null,
+    "lat": 19.041825,
+    "lng": 72.86538,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal",
+      "kundan",
+      "polki"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/sia-jewellery-matunga-cr--e194465",
+    "addedOn": "2026-12-25"
+  },
+  {
+    "id": "sheetal-tipnis",
+    "slug": "sheetal-tipnis",
+    "name": "Sheetal Tipnis",
+    "area": "Dadar-Matunga",
+    "region": "central-mumbai",
+    "address": "Shop 7, 2nd Floor, Plot 131, Shree Mahalaxmi Society, Khareghatt Road, Dadar East, Mumbai 400014",
+    "phone": null,
+    "lat": 19.018115,
+    "lng": 72.849756,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal",
+      "gold",
+      "diamond",
+      "kundan",
+      "polki"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/sheetal-tipnis--e133872",
+    "addedOn": "2026-12-25"
   }
 ];

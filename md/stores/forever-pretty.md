@@ -60,6 +60,10 @@ Label Bhavik
 
 Mumbai · Designer Clothing Store · 5.0 km from Forever Pretty · ★ 5.0 (26 public ratings)
 
+D'Costa Creation
+
+Mumbai · Bridal shop · 5.5 km from Forever Pretty
+
 RJ Jeweller
 
 Mulund · Jewellery Store · 5.8 km from Forever Pretty
@@ -71,10 +75,6 @@ Mulund · Bridal shop · 5.8 km from Forever Pretty
 Unnati Doshi
 
 Mulund · Designer Clothing Store · 5.9 km from Forever Pretty
-
-Manoranjan Sarees
-
-Mulund · Bridal shop · 6.0 km from Forever Pretty
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

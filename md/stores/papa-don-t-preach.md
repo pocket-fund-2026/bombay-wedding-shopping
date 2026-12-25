@@ -67,6 +67,10 @@ Mehr by Pretty
 
 Bandra · Bridal shop · 0.2 km from Papa Don't Preach · ★ 4.4 (14 public ratings)
 
+House of Neeta Lulla
+
+Bandra · Designer Clothing Store · 0.3 km from Papa Don't Preach
+
 Orra, Bandra
 
 Bandra · Jewellery Store · 0.3 km from Papa Don't Preach
@@ -76,10 +80,6 @@ Tribhovandas Bhimji Zaveri, Bandra
 Bandra · Jewellery Store · 0.4 km from Papa Don't Preach
 
 Kohar By Kanika
-
-Bandra · Jewellery Store · 0.4 km from Papa Don't Preach
-
-Joyalukkas, Bandra West
 
 Bandra · Jewellery Store · 0.4 km from Papa Don't Preach
 

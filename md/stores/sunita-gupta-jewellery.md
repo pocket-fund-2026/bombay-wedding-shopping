@@ -47,6 +47,18 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+Inaara-Priya Dewnani
+
+Juhu · Designer Clothing Store · 0.2 km from Sunita Gupta Jewellery
+
+Pallavi Goyal
+
+Juhu · Designer Clothing Store · 0.2 km from Sunita Gupta Jewellery
+
+Nivedita Saboo Couture
+
+Juhu · Designer Clothing Store · 0.3 km from Sunita Gupta Jewellery
+
 Beautiful Bride
 
 Andheri West · Bridal shop · 0.7 km from Sunita Gupta Jewellery · ★ 4.7 (105 public ratings)
@@ -58,18 +70,6 @@ Andheri West · Bridal shop · 1.1 km from Sunita Gupta Jewellery
 Tirumala Shopping Centre
 
 Andheri West · Clothing store · 1.3 km from Sunita Gupta Jewellery · ★ 4.1 (5200 public ratings)
-
-Eliperi Fashion (India) Pvt. Ltd.
-
-Andheri West · Clothing store · 1.3 km from Sunita Gupta Jewellery · ★ 4.4 (399 public ratings)
-
-Tajore
-
-Andheri West · Bridal shop · 1.4 km from Sunita Gupta Jewellery · ★ 4.8 (167 public ratings)
-
-Asbaab by Madiha farooq
-
-Vile Parle · Bridal shop · 1.9 km from Sunita Gupta Jewellery · ★ 4.8 (1900 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

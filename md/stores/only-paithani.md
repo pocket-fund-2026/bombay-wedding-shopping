@@ -60,6 +60,10 @@ Unnati Doshi
 
 Mulund · Designer Clothing Store · 0.2 km from Only Paithani
 
+D'Costa Creation
+
+Mumbai · Bridal shop · 0.4 km from Only Paithani
+
 Mads Fashion House
 
 Mulund · Bridal shop · 0.7 km from Only Paithani
@@ -71,10 +75,6 @@ Mulund · Jewellery Store · 0.7 km from Only Paithani
 Label Bhavik
 
 Mumbai · Designer Clothing Store · 0.8 km from Only Paithani · ★ 5.0 (26 public ratings)
-
-Manoranjan Sarees
-
-Mulund · Bridal shop · 0.9 km from Only Paithani
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml
