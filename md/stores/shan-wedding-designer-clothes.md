@@ -45,7 +45,7 @@ In Santacruz (Western Mumbai), Shan Wedding & Designer Clothes lists under india
 
 ## Guides that mention this store
 
-- [Santacruz SV Road & Natraj Market Wedding Shopping](https://bombay-bride.com/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai)
+- [Santacruz Wedding Shopping: Bridal Shops on SV Road](https://bombay-bride.com/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai)
 
 ## Evidence & sourcing
 
@@ -54,10 +54,6 @@ Name, address, phone, category, and the public rating (4.3 / 5 from 711 ratings)
 [Open in Google Maps](https://www.google.com/maps/dir/?api=1&destination=19.07929,72.84463) [View on map](https://bombay-bride.com/map?store=shan-wedding-designer-clothes)
 
 ##### Nearby stores
-
-NATRAJ MARKET
-
-Santacruz · Market · 0.0 km from Shan Wedding & Designer Clothes · ★ 4.2 (8700 public ratings)
 
 Seasons
 
@@ -78,6 +74,10 @@ Santacruz · Bridal shop · 0.8 km from Shan Wedding & Designer Clothes · ★ 4
 Roopkala Heritage
 
 Santacruz · Bridal shop · 0.8 km from Shan Wedding & Designer Clothes · ★ 4.3 (2200 public ratings)
+
+Fashion Designer Studio x RISA BY RINKESH AND SANCHI
+
+Santacruz · Bridal shop · 0.8 km from Shan Wedding & Designer Clothes · ★ 4.6 (588 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

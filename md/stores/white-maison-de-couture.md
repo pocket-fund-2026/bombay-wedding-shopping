@@ -55,10 +55,6 @@ Laxmi Jewellers
 
 Khar · Jewellery Store · 0.3 km from White Maison de Couture
 
-Vivaaha
-
-Santacruz · Outlet mall · 0.3 km from White Maison de Couture · ★ 4.2 (562 public ratings)
-
 Ayra Bridal Couture
 
 Santacruz · Bridal shop · 0.3 km from White Maison de Couture · ★ 4.6 (357 public ratings)
@@ -70,6 +66,10 @@ Santacruz · Bridal shop · 0.3 km from White Maison de Couture · ★ 4.6 (588 
 ARHA world - Designer Studio
 
 Santacruz · Designer Clothing Store · 0.3 km from White Maison de Couture · ★ 4.7 (158 public ratings)
+
+Roopkala Heritage
+
+Santacruz · Bridal shop · 0.4 km from White Maison de Couture · ★ 4.3 (2200 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

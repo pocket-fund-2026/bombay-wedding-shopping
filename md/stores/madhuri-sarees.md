@@ -52,10 +52,6 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
-Silver Art Jewellery
-
-Mumbai · Jewellery Store · 0.3 km from Madhuri Sarees
-
 Riwaaya
 
 Goregaon · Bridal shop · 0.6 km from Madhuri Sarees
@@ -75,6 +71,10 @@ Goregaon · Jewellery Store · 1.8 km from Madhuri Sarees
 Nalli, Oberoi Mall
 
 Goregaon · Bridal shop · 1.8 km from Madhuri Sarees
+
+Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
+
+Malad East · Bridal shop · 2.2 km from Madhuri Sarees · ★ 4.4 (242 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -5,6 +5,7 @@ const REGIONS = [
   { key: 'central-mumbai', label: 'Central Mumbai' },
   { key: 'western-mumbai', label: 'Western Mumbai' },
   { key: 'eastern-mumbai', label: 'Eastern Mumbai' },
+  { key: 'mumbai-region', label: 'Mumbai Metropolitan Region' },
 ];
 
 const AREAS = [

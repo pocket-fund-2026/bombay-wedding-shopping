@@ -55,10 +55,6 @@ Name, address, phone, category, and the public rating (5 / 5 from 31 ratings) we
 
 ##### Nearby stores
 
-Tulsi Studio
-
-Mumbai · Bridal shop · 0.2 km from Indian Art Ethnic Wear · ★ 4.8 (12000 public ratings)
-
 Desi India
 
 Mumbai · Clothing store · 0.3 km from Indian Art Ethnic Wear · ★ 4.9 (23 public ratings)
@@ -78,6 +74,10 @@ Mumbai · Bridal shop · 0.9 km from Indian Art Ethnic Wear · ★ 4.5 (466 publ
 Janamaakshar
 
 Mumbai · Clothing store · 1.1 km from Indian Art Ethnic Wear · ★ 4.3 (377 public ratings)
+
+Q's bridal
+
+Mumbai · Bridal shop · 1.3 km from Indian Art Ethnic Wear · ★ 4.3 (93 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

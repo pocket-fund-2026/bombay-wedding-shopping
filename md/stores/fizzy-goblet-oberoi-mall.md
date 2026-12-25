@@ -63,17 +63,17 @@ Nalli, Oberoi Mall
 
 Goregaon · Bridal shop · 0.1 km from Fizzy Goblet, Oberoi Mall
 
-B.R. Jewellers
-
-Malad East · Jewellery Store · 0.8 km from Fizzy Goblet, Oberoi Mall
-
-Silver Art Jewellery
-
-Mumbai · Jewellery Store · 1.5 km from Fizzy Goblet, Oberoi Mall
-
 Madhuri Sarees
 
 Mumbai · Bridal shop · 1.7 km from Fizzy Goblet, Oberoi Mall
+
+Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
+
+Malad East · Bridal shop · 1.7 km from Fizzy Goblet, Oberoi Mall · ★ 4.4 (242 public ratings)
+
+Riwaaya
+
+Goregaon · Bridal shop · 2.3 km from Fizzy Goblet, Oberoi Mall
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

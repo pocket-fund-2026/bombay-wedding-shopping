@@ -45,7 +45,7 @@ Ayra Bridal Couture's listing on Bombay Bride covers indian-wear, wedding, brida
 
 ## Guides that mention this store
 
-- [Santacruz SV Road & Natraj Market Wedding Shopping](https://bombay-bride.com/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai)
+- [Santacruz Wedding Shopping: Bridal Shops on SV Road](https://bombay-bride.com/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai)
 
 ## Evidence & sourcing
 
@@ -54,10 +54,6 @@ Name, address, phone, category, and the public rating (4.6 / 5 from 357 ratings)
 [Open in Google Maps](https://www.google.com/maps/dir/?api=1&destination=19.076023,72.837443) [View on map](https://bombay-bride.com/map?store=ayra-bridal-couture)
 
 ##### Nearby stores
-
-Vivaaha
-
-Santacruz · Outlet mall · 0.0 km from Ayra Bridal Couture · ★ 4.2 (562 public ratings)
 
 ARHA world - Designer Studio
 
@@ -75,9 +71,13 @@ Roopkala Heritage
 
 Santacruz · Bridal shop · 0.1 km from Ayra Bridal Couture · ★ 4.3 (2200 public ratings)
 
-Bmby Wear
+Feathership Design Couture: Best Bridal Store in Santacruz, Mumbai
 
-Santacruz · Bridal shop · 0.1 km from Ayra Bridal Couture · ★ 4.8 (2500 public ratings)
+Santacruz · Bridal shop · 0.1 km from Ayra Bridal Couture · ★ 4.9 (334 public ratings)
+
+White Maison de Couture
+
+Mumbai · Bridal shop · 0.3 km from Ayra Bridal Couture · ★ 4.5 (60 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

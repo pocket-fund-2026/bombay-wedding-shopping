@@ -15,16 +15,16 @@ Planning · Ratings · Areas · 11 Nov 2026
 
 109 listings across 21 neighbourhoods: where the wedding-shopping stores actually sit, how many have a trustworthy review count, and the best-rated store in each cluster.
 
-Our directory lists 109 Mumbai wedding-shopping stores. Counted by neighbourhood, they cluster in six places: Santacruz, Dadar-Matunga, Kalbadevi, Lower Parel, Bandra and Fort. Ratings below are public Google ratings as captured in the directory; we have not verified prices, stock or hours. A store is only called a standout where it has 100 or more ratings.
+Our directory lists 109 Mumbai wedding-shopping stores. Counted by neighbourhood, they cluster in six places: Dadar-Matunga, Kalbadevi, Lower Parel, Santacruz, Bandra and Fort. Ratings below are public Google ratings as captured in the directory; we have not verified prices, stock or hours. A store is only called a standout where it has 100 or more ratings.
 
-*Last updated 11 November 2026.*
+*Counts are from 11 November 2026, corrected on 25 December 2026: three shops we had listed in Santacruz are in Malad West, and Tulsi Studio is in Thane. Stores added since are not counted.*
 
 ## The six biggest clusters
 
-- **Santacruz (13 stores):** every one has 100+ ratings. Top rated: [Feathership Design Couture](https://bombay-bride.com/stores/feathership-design-couture-best-bridal-store-in-santacruz-mu), 4.9 from 334 ratings. See the [SV Road and Natraj Market guide](https://bombay-bride.com/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai).
 - **Dadar-Matunga (12 stores):** 9 have 100+ ratings. Top rated: [Wear It Once Store](https://bombay-bride.com/stores/wear-it-once-store), 4.9 from 607 ratings. See the [Dadar-Matunga guide](https://bombay-bride.com/blog/dadar-matunga-nauvari-temple-jewellery-designer-guide).
 - **Kalbadevi (11 stores):** 4 have 100+ ratings, and one listing has no rating. Top rated: [Sony Bridals](https://bombay-bride.com/stores/sony-bridals), 4.9 from 1,100 ratings. See the [Mulji Jetha and Kalbadevi guide](https://bombay-bride.com/blog/mulji-jetha-kalbadevi-bridal-saree-fabric-guide).
 - **Lower Parel (11 stores):** 3 have 100+ ratings. Top rated: [Veera](https://bombay-bride.com/stores/veera), 4.9 from 248 ratings. See the [Lower Parel and Worli guide](https://bombay-bride.com/blog/lower-parel-worli-designer-wedding-shopping-mumbai).
+- **Santacruz (10 stores):** every one has 100+ ratings. Top rated: [Feathership Design Couture](https://bombay-bride.com/stores/feathership-design-couture-best-bridal-store-in-santacruz-mu), 4.9 from 334 ratings. See the [Santacruz guide](https://bombay-bride.com/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai).
 - **Bandra (8 stores):** 5 have 100+ ratings. Top rated: [Shobhna Designer Wear](https://bombay-bride.com/stores/shobhna-designer-wear-womens-anarkali-gowns-salwar-kameez-we), 4.9 from 267 ratings. See the [Bandra and Kala Ghoda guide](https://bombay-bride.com/blog/designer-bridal-studios-bandra-kala-ghoda-mumbai).
 - **Fort (8 stores):** 2 have 100+ ratings, and one listing has no rating. Top rated: [Pernia's Pop-Up Studio](https://bombay-bride.com/stores/pernia-s-pop-up-studio-fort-mumbai), 4.8 from 2,200 ratings.
 
@@ -36,7 +36,7 @@ Our directory lists 109 Mumbai wedding-shopping stores. Counted by neighbourhood
 
 ## The listings with no neighbourhood
 
-20 listings carry only a city-level address, so we cannot place them in a cluster. 10 of them have 100+ ratings; the best rated is [3M Fashion](https://bombay-bride.com/stores/3m-fashion-wedding-collection-bridal-wear-lehenga-choli-indo), 4.9 from 541 ratings. Check the address on each store page before you plan a route.
+19 listings carry only a city-level address, so we cannot place them in a cluster. 9 of them have 100+ ratings; the best rated is [3M Fashion](https://bombay-bride.com/stores/3m-fashion-wedding-collection-bridal-wear-lehenga-choli-indo), 4.9 from 541 ratings. Check the address on each store page before you plan a route.
 
 ## How to use this
 
@@ -46,7 +46,7 @@ Pick one or two clusters per trip rather than crossing the city. Santacruz is th
 
 ### Which Mumbai area has the most wedding-shopping stores?
 
-In our directory, Santacruz has the most stores tied to a named neighbourhood (13), followed by Dadar-Matunga (12), Kalbadevi (11) and Lower Parel (11). 20 more listings only carry a city-level address.
+In our November count, Dadar-Matunga had the most stores tied to a named neighbourhood (12), followed by Kalbadevi (11), Lower Parel (11) and Santacruz (10). 19 more listings only carry a city-level address.
 
 ### Are these ratings from Bombay Bride?
 

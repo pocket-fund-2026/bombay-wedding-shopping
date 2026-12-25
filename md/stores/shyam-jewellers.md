@@ -67,13 +67,13 @@ Lehjaa Ethnic House
 
 Mumbai · Bridal shop · 1.1 km from Shyam Jewellers
 
-Sneha Parekh
+Bmby Wear
 
-Kandivali · Bridal shop · 1.2 km from Shyam Jewellers
+Malad West · Bridal shop · 1.2 km from Shyam Jewellers · ★ 4.8 (2500 public ratings)
 
-Monika Srivastava
+Vivaaha
 
-Kandivali · Designer Clothing Store · 1.2 km from Shyam Jewellers
+Malad West · Outlet mall · 1.2 km from Shyam Jewellers · ★ 4.2 (562 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -68,7 +68,7 @@ Not by our directory's tags. They are listed as designer clothing, women's cloth
 
 ##### Related reading
 
-[Designer Bridal Studios in Bandra and Kala Ghoda Designer · Bandra · Kala Ghoda](https://bombay-bride.com/blog/designer-bridal-studios-bandra-kala-ghoda-mumbai) [Santacruz SV Road & Natraj Market Wedding Shopping Bridal · Santacruz · Indian wear](https://bombay-bride.com/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai) [Saree or Lehenga? Where to Shop for Each in Mumbai Sarees · Lehengas · Indian Wear](https://bombay-bride.com/blog/saree-or-lehenga-where-to-shop-mumbai)
+[Designer Bridal Studios in Bandra and Kala Ghoda Designer · Bandra · Kala Ghoda](https://bombay-bride.com/blog/designer-bridal-studios-bandra-kala-ghoda-mumbai) [Santacruz Wedding Shopping: Bridal Shops on SV Road Bridal · Santacruz · Indian wear](https://bombay-bride.com/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai) [Saree or Lehenga? Where to Shop for Each in Mumbai Sarees · Lehengas · Indian Wear](https://bombay-bride.com/blog/saree-or-lehenga-where-to-shop-mumbai)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

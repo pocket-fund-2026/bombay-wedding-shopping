@@ -75,13 +75,13 @@ JADE by Monica and Karishma
 
 Mumbai · Fashion designer · 0.7 km from Heritage Bridal Gown · ★ 4.4 (91 public ratings)
 
-Tulsi Studio
-
-Mumbai · Bridal shop · 0.7 km from Heritage Bridal Gown · ★ 4.8 (12000 public ratings)
-
 3M Fashion - Wedding Collection Bridal Wear Lehenga Choli Indo Western Chaniya Choli Pre Wedding Gown on hire on rent
 
 Mumbai · Bridal shop · 0.8 km from Heritage Bridal Gown · ★ 4.9 (541 public ratings)
+
+Indian Art Ethnic Wear
+
+Mumbai · Men's clothing store · 0.9 km from Heritage Bridal Gown · ★ 5.0 (31 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

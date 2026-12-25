@@ -42,7 +42,7 @@ In Santacruz (Western Mumbai), KALKI Flagship Store Santacruz lists under fashio
 ## Guides that mention this store
 
 - [Mumbai Wedding Stores With 1,000+ Reviews: 17 Listed](https://bombay-bride.com/blog/most-reviewed-wedding-stores-mumbai-1000-plus-reviews)
-- [Santacruz SV Road & Natraj Market Wedding Shopping](https://bombay-bride.com/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai)
+- [Santacruz Wedding Shopping: Bridal Shops on SV Road](https://bombay-bride.com/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai)
 
 ## Evidence & sourcing
 
@@ -51,10 +51,6 @@ Name, address, phone, category, and the public rating (4.5 / 5 from 6200 ratings
 [Open in Google Maps](https://www.google.com/maps/dir/?api=1&destination=19.076517,72.837443) [View on map](https://bombay-bride.com/map?store=kalki-flagship-store-santacruz)
 
 ##### Nearby stores
-
-Bmby Wear
-
-Santacruz · Bridal shop · 0.0 km from KALKI Flagship Store Santacruz · ★ 4.8 (2500 public ratings)
 
 ARHA world - Designer Studio
 
@@ -72,9 +68,13 @@ Roopkala Heritage
 
 Santacruz · Bridal shop · 0.1 km from KALKI Flagship Store Santacruz · ★ 4.3 (2200 public ratings)
 
-Vivaaha
+Fashion Designer Studio x RISA BY RINKESH AND SANCHI
 
-Santacruz · Outlet mall · 0.1 km from KALKI Flagship Store Santacruz · ★ 4.2 (562 public ratings)
+Santacruz · Bridal shop · 0.1 km from KALKI Flagship Store Santacruz · ★ 4.6 (588 public ratings)
+
+Tausha design's
+
+Bandra · Designer Clothing Store · 0.4 km from KALKI Flagship Store Santacruz · ★ 4.6 (81 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

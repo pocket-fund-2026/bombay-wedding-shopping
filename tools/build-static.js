@@ -592,7 +592,7 @@ for (const s of STORES) {
     {
       '@context': 'https://schema.org', '@type': schemaType(s), name: s.name, url: canonical,
       image: `${BASE_URL}/img/${heroImage(s)}.jpg?v=${IMG_HASH}`,
-      address: { '@type': 'PostalAddress', streetAddress: s.address, addressLocality: 'Mumbai', addressRegion: 'Maharashtra', addressCountry: 'IN' },
+      address: { '@type': 'PostalAddress', streetAddress: s.address, addressLocality: s.area === 'Thane' ? 'Thane' : 'Mumbai', addressRegion: 'Maharashtra', addressCountry: 'IN' },
       ...(toE164India(s.phone) ? { telephone: toE164India(s.phone) } : {}),
       geo: { '@type': 'GeoCoordinates', latitude: s.lat, longitude: s.lng },
       ...(s.publicRating ? { aggregateRating: { '@type': 'AggregateRating', ratingValue: s.publicRating, reviewCount: s.publicReviewCount, bestRating: 5, worstRating: 1 } } : {}),

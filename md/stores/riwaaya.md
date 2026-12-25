@@ -59,10 +59,6 @@ Madhuri Sarees
 
 Mumbai · Bridal shop · 0.6 km from Riwaaya
 
-Silver Art Jewellery
-
-Mumbai · Jewellery Store · 0.7 km from Riwaaya
-
 Aura Design Studio
 
 Goregaon · Bridal shop · 2.2 km from Riwaaya
@@ -78,6 +74,10 @@ Goregaon · Jewellery Store · 2.3 km from Riwaaya
 Nalli, Oberoi Mall
 
 Goregaon · Bridal shop · 2.3 km from Riwaaya
+
+Ashu Collections, Malad West
+
+Mumbai · Bridal shop · 2.5 km from Riwaaya
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

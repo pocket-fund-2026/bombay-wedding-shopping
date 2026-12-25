@@ -71,9 +71,9 @@ Insha's Fashion Hub
 
 Mumbai · Clothing store · 1.0 km from Q's bridal · ★ 5.0 (58 public ratings)
 
-Tulsi Studio
+Desi India
 
-Mumbai · Bridal shop · 1.1 km from Q's bridal · ★ 4.8 (12000 public ratings)
+Mumbai · Clothing store · 1.3 km from Q's bridal · ★ 4.9 (23 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -71,10 +71,6 @@ Raj Gharana
 
 Khar · Bridal shop · 0.4 km from Laxmi Jewellers · ★ 4.4 (870 public ratings)
 
-Vivaaha
-
-Santacruz · Outlet mall · 0.5 km from Laxmi Jewellers · ★ 4.2 (562 public ratings)
-
 Fashion Designer Studio x RISA BY RINKESH AND SANCHI
 
 Santacruz · Bridal shop · 0.5 km from Laxmi Jewellers · ★ 4.6 (588 public ratings)
@@ -82,6 +78,10 @@ Santacruz · Bridal shop · 0.5 km from Laxmi Jewellers · ★ 4.6 (588 public r
 Ayra Bridal Couture
 
 Santacruz · Bridal shop · 0.5 km from Laxmi Jewellers · ★ 4.6 (357 public ratings)
+
+Roopkala Heritage
+
+Santacruz · Bridal shop · 0.5 km from Laxmi Jewellers · ★ 4.3 (2200 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

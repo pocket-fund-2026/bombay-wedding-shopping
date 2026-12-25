@@ -75,9 +75,9 @@ Christian Heritage
 
 Mumbai · Bridal shop · 0.9 km from Janamaakshar · ★ 4.9 (51 public ratings)
 
-Tulsi Studio
+Desi India
 
-Mumbai · Bridal shop · 1.0 km from Janamaakshar · ★ 4.8 (12000 public ratings)
+Mumbai · Clothing store · 1.0 km from Janamaakshar · ★ 4.9 (23 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

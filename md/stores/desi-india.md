@@ -51,10 +51,6 @@ Indian Art Ethnic Wear
 
 Mumbai · Men's clothing store · 0.3 km from Desi India · ★ 5.0 (31 public ratings)
 
-Tulsi Studio
-
-Mumbai · Bridal shop · 0.3 km from Desi India · ★ 4.8 (12000 public ratings)
-
 Christian Heritage
 
 Mumbai · Bridal shop · 0.4 km from Desi India · ★ 4.9 (51 public ratings)
@@ -70,6 +66,10 @@ Mumbai · Bridal shop · 0.9 km from Desi India · ★ 4.5 (466 public ratings)
 Janamaakshar
 
 Mumbai · Clothing store · 1.0 km from Desi India · ★ 4.3 (377 public ratings)
+
+Q's bridal
+
+Mumbai · Bridal shop · 1.3 km from Desi India · ★ 4.3 (93 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

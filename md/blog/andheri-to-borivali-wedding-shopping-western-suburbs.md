@@ -15,23 +15,26 @@ Western Suburbs · Bridal · Planning · 1 Dec 2026
 
 Bridal shops and jewellers from Vile Parle and Juhu up to Borivali, listed by suburb with addresses, and which ones to call before you travel.
 
-**Quick answer:** For clothes, start in Andheri West, Malad or Borivali West, which have the most bridal shops in our directory for this side of the city. For jewellery, go to Borivali West, where we list nine jewellers. Seven stores between Vile Parle and Borivali have a public rating, led by Tajore in Andheri West and Asbaab in Vile Parle at 4.8.
+**Quick answer:** For clothes, start in Andheri West, Malad or Borivali West, which have the most bridal shops in our directory for this side of the city. For jewellery, go to Borivali West, where we list nine jewellers. Ten listings between Vile Parle and Borivali have a public rating, led by Tajore in Andheri West, Asbaab in Vile Parle and Bmby Wear in Malad West at 4.8.
 
 *Last updated 25 December 2026, with the stores added to our directory during December.*
 
 ## Stores with a public rating
 
-Only these seven have a rating and a closing time in our data. For every other store below, we have an address but no rating or hours.
+Only these ten have a rating and listed hours in our data. For every other store below, we have an address but no rating or hours.
 
 | Store | Suburb | Rating | Listed closing |
 |---|---|---|---|
 | [Tajore](https://bombay-bride.com/stores/tajore) | Andheri West | 4.8 from 167 | 8 pm |
 | [Asbaab by Madiha Farooq](https://bombay-bride.com/stores/asbaab-by-madiha-farooq) | Vile Parle | 4.8 from about 1,900 | 8:30 pm |
+| [Bmby Wear](https://bombay-bride.com/stores/bmby-wear) | Malad West | 4.8 from about 2,500 | 9 pm |
 | [Beautiful Bride](https://bombay-bride.com/stores/beautiful-bride) | Andheri West | 4.7 from 105 | 6 pm |
 | [POPIN](https://bombay-bride.com/stores/popin-kandivali) | Kandivali | 4.4 from about 3,200 | 9 pm |
 | [Eliperi Fashion](https://bombay-bride.com/stores/eliperi-fashion-india-pvt-ltd) | Andheri West | 4.4 from 399 | 9:30 pm |
 | [Gangore Bridal Studio](https://bombay-bride.com/stores/gangore-bridal-studio-best-ethnic-wear-store-gown-shop-and-d) | Malad East | 4.4 from 242 | 8:30 pm |
 | [Tirumala Shopping Centre](https://bombay-bride.com/stores/tirumala-shopping-centre) | Andheri West | 4.1 from about 5,200 | 9:30 pm |
+| [Natraj Market](https://bombay-bride.com/stores/natraj-market) | Malad West | 4.2 from about 8,700 | Listed as open 24 hours |
+| [Vivaaha](https://bombay-bride.com/stores/vivaaha) | Malad West | 4.2 from 562 | 9 pm |
 
 ## Vile Parle and Juhu
 
@@ -61,6 +64,7 @@ Only these seven have a rating and a closing time in our data. For every other s
 
 ## Malad
 
+- [Natraj Market](https://bombay-bride.com/stores/natraj-market), opposite Kasturba Talkies, Malad West: a market of ethnic wear shops, 4.2 from about 8,700 ratings. [Vivaaha](https://bombay-bride.com/stores/vivaaha) (4.2 from 562) is inside, and [Bmby Wear](https://bombay-bride.com/stores/bmby-wear) (4.8 from about 2,500) is next door in Prabhu Plaza
 - [Neeru's](https://bombay-bride.com/stores/neeru-s-infiniti-mall) and [Manyavar and Mohey](https://bombay-bride.com/stores/manyavar-and-mohey-infiniti-mall-malad), Infiniti Mall, Malad West: bridal wear under one roof
 - [Suman Rungta](https://bombay-bride.com/stores/suman-rungta), near Sainath Shopping Centre, SV Road: listed as a bridal shop
 - [Madhuri Sarees](https://bombay-bride.com/stores/madhuri-sarees), Sundervan, SV Road: listed for sarees
@@ -110,13 +114,13 @@ Yes. We list nine jewellers in Borivali West, including Manubhai Jewellers, PNG 
 
 ### Which of these stores closes latest?
 
-Of the seven with a closing time in our directory, Eliperi Fashion and Tirumala Shopping Centre in Andheri West are latest, at 9:30 pm. Listed hours are a snapshot, so call before you go.
+Of the nine with a closing time in our directory, Eliperi Fashion and Tirumala Shopping Centre in Andheri West are latest, at 9:30 pm. Listed hours are a snapshot, so call before you go.
 
 Browse the full [wedding directory](https://bombay-bride.com/categories/wedding) or open the [map](https://bombay-bride.com/map).
 
 ##### Related reading
 
-[Santacruz SV Road & Natraj Market Wedding Shopping Bridal · Santacruz · Indian wear](https://bombay-bride.com/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai) [Mumbai Wedding Stores: Which Close at 9:30 pm or Later Timing · Planning](https://bombay-bride.com/blog/mumbai-wedding-stores-closing-times-late-evening) [Mumbai Wedding Stores With 1,000+ Reviews: 17 Listed Directory · Ratings · Planning](https://bombay-bride.com/blog/most-reviewed-wedding-stores-mumbai-1000-plus-reviews)
+[Santacruz Wedding Shopping: Bridal Shops on SV Road Bridal · Santacruz · Indian wear](https://bombay-bride.com/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai) [Mumbai Wedding Stores: Which Close at 9:30 pm or Later Timing · Planning](https://bombay-bride.com/blog/mumbai-wedding-stores-closing-times-late-evening) [Mumbai Wedding Stores With 1,000+ Reviews: 17 Listed Directory · Ratings · Planning](https://bombay-bride.com/blog/most-reviewed-wedding-stores-mumbai-1000-plus-reviews)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

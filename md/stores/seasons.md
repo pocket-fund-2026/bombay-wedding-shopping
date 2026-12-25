@@ -42,7 +42,7 @@ Seasons's listing on Bombay Bride covers fashion, out of Santacruz (Western Mumb
 ## Guides that mention this store
 
 - [Mumbai Wedding Stores With 1,000+ Reviews: 17 Listed](https://bombay-bride.com/blog/most-reviewed-wedding-stores-mumbai-1000-plus-reviews)
-- [Santacruz SV Road & Natraj Market Wedding Shopping](https://bombay-bride.com/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai)
+- [Santacruz Wedding Shopping: Bridal Shops on SV Road](https://bombay-bride.com/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai)
 
 ## Evidence & sourcing
 
@@ -60,10 +60,6 @@ Styleyug - Bridal Wear Lehengas, Sarees, Salwar Suits And Gowns Store In Santacr
 
 Santacruz · Bridal shop · 0.0 km from Seasons · ★ 4.8 (262 public ratings)
 
-NATRAJ MARKET
-
-Santacruz · Market · 0.1 km from Seasons · ★ 4.2 (8700 public ratings)
-
 Pernia's Pop-up Studio, Linking Road, Santacruz West
 
 Santacruz · Bridal shop · 0.1 km from Seasons · ★ 4.8 (1600 public ratings)
@@ -75,6 +71,10 @@ Santacruz · Bridal shop · 0.8 km from Seasons · ★ 4.9 (334 public ratings)
 Roopkala Heritage
 
 Santacruz · Bridal shop · 0.8 km from Seasons · ★ 4.3 (2200 public ratings)
+
+Fashion Designer Studio x RISA BY RINKESH AND SANCHI
+
+Santacruz · Bridal shop · 0.8 km from Seasons · ★ 4.6 (588 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

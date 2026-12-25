@@ -55,10 +55,6 @@ Desi India
 
 Mumbai · Clothing store · 0.4 km from Christian Heritage · ★ 4.9 (23 public ratings)
 
-Tulsi Studio
-
-Mumbai · Bridal shop · 0.6 km from Christian Heritage · ★ 4.8 (12000 public ratings)
-
 Indian Art Ethnic Wear
 
 Mumbai · Men's clothing store · 0.7 km from Christian Heritage · ★ 5.0 (31 public ratings)
@@ -74,6 +70,10 @@ Mumbai · Bridal shop · 1.1 km from Christian Heritage · ★ 4.5 (466 public r
 Insha's Fashion Hub
 
 Mumbai · Clothing store · 1.2 km from Christian Heritage · ★ 5.0 (58 public ratings)
+
+Q's bridal
+
+Mumbai · Bridal shop · 1.3 km from Christian Heritage · ★ 4.3 (93 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

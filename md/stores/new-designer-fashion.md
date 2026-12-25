@@ -67,17 +67,17 @@ Aliishadliima - The Bridal Studio
 
 Mumbai · Bridal shop · 0.4 km from New Designer Fashion · ★ 4.8 (77 public ratings)
 
-Shyam Jewellers
+Bmby Wear
 
-Kandivali · Jewellery Store · 1.0 km from New Designer Fashion
+Malad West · Bridal shop · 0.7 km from New Designer Fashion · ★ 4.8 (2500 public ratings)
 
-Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
+Vivaaha
 
-Malad East · Bridal shop · 1.7 km from New Designer Fashion · ★ 4.4 (242 public ratings)
+Malad West · Outlet mall · 0.7 km from New Designer Fashion · ★ 4.2 (562 public ratings)
 
-Sneha Parekh
+NATRAJ MARKET
 
-Kandivali · Bridal shop · 2.0 km from New Designer Fashion
+Malad West · Market · 0.7 km from New Designer Fashion · ★ 4.2 (8700 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

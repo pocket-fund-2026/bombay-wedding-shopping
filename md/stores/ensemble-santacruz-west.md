@@ -79,9 +79,9 @@ Tausha design's
 
 Bandra · Designer Clothing Store · 0.7 km from Ensemble, Santacruz West · ★ 4.6 (81 public ratings)
 
-Bmby Wear
+KALKI Flagship Store Santacruz
 
-Santacruz · Bridal shop · 0.7 km from Ensemble, Santacruz West · ★ 4.8 (2500 public ratings)
+Santacruz · Designer Clothing Store · 0.7 km from Ensemble, Santacruz West · ★ 4.5 (6200 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

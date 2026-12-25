@@ -37,9 +37,9 @@ Of the 99 stores in our directory with a captured closing time, 21 show 9:30 pm 
 - [Ritu Kumar](https://bombay-bride.com/stores/ritu-kumar): closes 10 pm
 - [Label Ritu Kumar](https://bombay-bride.com/stores/label-ritu-kumar): closes 10 pm
 
-### Santacruz, Andheri West, Dadar-Matunga and Khar
+### Santacruz, Malad West, Andheri West, Dadar-Matunga and Khar
 
-- [Natraj Market](https://bombay-bride.com/stores/natraj-market), Santacruz: open 24 hours
+- [Natraj Market](https://bombay-bride.com/stores/natraj-market), Malad West: listed as open 24 hours
 - [Styleyug](https://bombay-bride.com/stores/styleyug-bridal-wear-lehengas-sarees-salwar-suits-and-gowns), Santacruz: closes 9:30 pm
 - [Tirumala Shopping Centre](https://bombay-bride.com/stores/tirumala-shopping-centre), Andheri West: closes 9:30 pm
 - [Eliperi Fashion (India) Pvt. Ltd.](https://bombay-bride.com/stores/eliperi-fashion-india-pvt-ltd), Andheri West: closes 9:30 pm

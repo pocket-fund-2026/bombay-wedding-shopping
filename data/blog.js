@@ -447,15 +447,15 @@ const BLOG_POSTS = [
       <li><strong><a href="/stores/wear-it-once-store" data-link>Wear It Once Store</a>, Dadar-Matunga:</strong> 4.9 from 607 reviews.</li>
       <li><strong><a href="/stores/3m-fashion-wedding-collection-bridal-wear-lehenga-choli-indo" data-link>3M Fashion</a>, listed under Mumbai:</strong> 4.9 from 541 reviews. The listing mentions pre-wedding gowns on hire.</li>
       <li><strong><a href="/stores/feathership-design-couture-best-bridal-store-in-santacruz-mu" data-link>Feathership Design Couture</a>, Santacruz:</strong> 4.9 from 334 reviews. A reviewer calls it good for classy and stylish wedding wear.</li>
-      <li><strong><a href="/stores/tulsi-studio" data-link>Tulsi Studio</a>, listed under Mumbai:</strong> 4.8 from 12,000 reviews, the largest count here. One reviewer praised the hospitality and the designer.</li>
-      <li><strong><a href="/stores/bmby-wear" data-link>Bmby Wear</a>, Santacruz:</strong> 4.8 from 2,500 reviews. A reviewer said the service made wedding shopping quick and stress-free.</li>
+      <li><strong><a href="/stores/tulsi-studio" data-link>Tulsi Studio</a>, Thane West:</strong> 4.8 from 12,000 reviews, the largest count here. One reviewer praised the hospitality and the designer.</li>
+      <li><strong><a href="/stores/bmby-wear" data-link>Bmby Wear</a>, Malad West:</strong> 4.8 from 2,500 reviews. A reviewer said the service made wedding shopping quick and stress-free.</li>
       <li><strong><a href="/stores/pernia-s-pop-up-studio-fort-mumbai" data-link>Pernia&#39;s Pop-Up Studio, Fort</a>:</strong> 4.8 from 2,200 reviews.</li>
       <li><strong><a href="/stores/asbaab-by-madiha-farooq" data-link>Asbaab by Madiha Farooq</a>, Vile Parle:</strong> 4.8 from 1,900 reviews.</li>
       <li><strong><a href="/stores/pernia-s-pop-up-studio-linking-road-santacruz-west" data-link>Pernia&#39;s Pop-up Studio, Linking Road</a>, Santacruz West:</strong> 4.8 from 1,600 reviews.</li>
       <li><strong><a href="/stores/manpasand-bridal" data-link>Manpasand Bridal</a>, Dadar-Matunga:</strong> 4.7 from 640 reviews. A reviewer liked the lehenga range for all wedding functions at reasonable prices.</li>
       </ul>
       <h2>Where these stores cluster</h2>
-      <p>Santacruz has three of the ten, which fits the designer-led cluster around Linking Road described in our <a href="/markets/bandra-hill-linking-road" data-link>Bandra Hill and Linking Road guide</a>. Dadar-Matunga has two, and its wider market is covered in the <a href="/markets/dadar-matunga" data-link>Dadar-Matunga guide</a>. Kalbadevi, Fort and Vile Parle have one each, and two listings carry only a city-level &quot;Mumbai&quot; location, so check the address before you travel. For the Kalbadevi bazaar lanes, see the <a href="/markets/mulji-jetha-kalbadevi" data-link>Mulji Jetha and Kalbadevi guide</a>.</p>
+      <p>Santacruz has two of the ten, which fits the designer-led cluster around Linking Road described in our <a href="/markets/bandra-hill-linking-road" data-link>Bandra Hill and Linking Road guide</a>. Dadar-Matunga has two, and its wider market is covered in the <a href="/markets/dadar-matunga" data-link>Dadar-Matunga guide</a>. Kalbadevi, Fort and Vile Parle have one each, and two listings carry only a city-level &quot;Mumbai&quot; location, so check the address before you travel. For the Kalbadevi bazaar lanes, see the <a href="/markets/mulji-jetha-kalbadevi" data-link>Mulji Jetha and Kalbadevi guide</a>.</p>
       <h2>What a public rating cannot tell you</h2>
       <ul>
       <li><strong>Budget:</strong> a 4.9 says nothing about whether the store fits your budget. See <a href="/blog/mumbai-wedding-shopping-budget-splits" data-link>wedding shopping budget splits</a> before you shortlist.</li>
@@ -467,7 +467,7 @@ const BLOG_POSTS = [
       <h3>Which bridal store in Mumbai has the highest public rating?</h3>
       <p>Four stores share the top rating of 4.9 in the Bombay Bride directory: Sony Bridals, Wear It Once Store, 3M Fashion and Feathership Design Couture. Sony Bridals has the largest review count of the four, at 1,100.</p>
       <h3>Where are Mumbai&#39;s best-reviewed bridal stores?</h3>
-      <p>Santacruz has three of the ten, Dadar-Matunga has two, and Kalbadevi, Fort and Vile Parle have one each. Two more are listed only under Mumbai, so confirm the address.</p>
+      <p>Santacruz and Dadar-Matunga have two each, and Kalbadevi, Fort, Vile Parle, Malad West and Thane have one each. One more is listed only under Mumbai, so confirm the address.</p>
       <h3>Is a 4.9 rating on 300 reviews better than a 4.7 on 600?</h3>
       <p>Not necessarily. A higher rating on fewer reviews is a weaker signal than a slightly lower rating on many. Use the rating to build a shortlist, then judge fit, price and fitting availability yourself.</p>
       <h3>How current are these ratings?</h3>
@@ -480,56 +480,56 @@ const BLOG_POSTS = [
   },
   {
     slug: 'santacruz-sv-road-natraj-market-wedding-shopping-mumbai',
-    title: 'Santacruz SV Road & Natraj Market Wedding Shopping',
+    title: 'Santacruz Wedding Shopping: Bridal Shops on SV Road',
     date: '2026-10-22',
-    excerpt: "Fourteen bridal and designer stores along Swami Vivekanand Road in Santacruz and Vile Parle, plus Natraj Market, with public ratings, closing times and how to plan one evening there.",
+    updated: '2026-12-25',
+    excerpt: "Eleven bridal and designer stores on and around Swami Vivekanand Road in Santacruz and Vile Parle, with public ratings, closing times and how to plan one evening there.",
     tags: ['Bridal', 'Santacruz', 'Indian wear'],
     faq: [
-      { q: 'Where is the best place for wedding shopping in Santacruz, Mumbai?', a: "Swami Vivekanand (SV) Road is the spine: our directory lists Bmby Wear, Feathership Design Couture, Roopkala Heritage, RISA by Rinkesh and Sanchi, Ayra Bridal Couture, KALKI and ARHA on or beside it, with Natraj Market for lower-priced lehengas. Pernia's Pop-up Studio is a short distance away on Linking Road." },
-      { q: 'Which Santacruz bridal shop has the highest public rating?', a: "Among listings with at least 100 public ratings, Feathership Design Couture shows 4.9 from 334 ratings, and Bmby Wear, Styleyug and Pernia's Pop-up Studio show 4.8. These are public Google ratings as captured in our directory, not our own scores, and they change." },
-      { q: 'How late are Santacruz wedding stores open?', a: "Per the listing notes, most close between 8pm and 9:30pm, and Natraj Market is listed as open 24 hours. Hours may be out of date, so call before travelling." },
-      { q: 'Is Santacruz cheaper than Bandra or Kala Ghoda for bridal wear?', a: "Our directory does not record prices. One reviewer says lehengas at Natraj Market start from Rs 1,500 and another calls Roopkala Heritage affordable for wedding outfits, but treat those as individual opinions and confirm prices in store." },
+      { q: 'Where is the best place for wedding shopping in Santacruz, Mumbai?', a: "Swami Vivekanand (SV) Road is the spine: our directory lists Feathership Design Couture, Roopkala Heritage, RISA by Rinkesh and Sanchi, Ayra Bridal Couture, KALKI and ARHA on or beside it. Pernia's Pop-up Studio is a short distance away on Linking Road." },
+      { q: 'Which Santacruz bridal shop has the highest public rating?', a: "Among listings with at least 100 public ratings, Feathership Design Couture shows 4.9 from 334 ratings, and Styleyug and Pernia's Pop-up Studio show 4.8. These are public Google ratings as captured in our directory, not our own scores, and they change." },
+      { q: 'How late are Santacruz wedding stores open?', a: "Per the listing notes, most close between 8pm and 9:30pm. Hours may be out of date, so call before travelling." },
+      { q: 'Is Santacruz cheaper than Bandra or Kala Ghoda for bridal wear?', a: "Our directory does not record prices. One reviewer calls Roopkala Heritage affordable for wedding outfits, but treat that as one person's opinion and confirm prices in store." },
     ],
     body: `
-      <p>Santacruz is where a lot of Mumbai's suburban wedding shopping happens: our directory lists 13 stores here and one more in neighbouring Vile Parle, most of them on or just off Swami Vivekanand (SV) Road. Ratings are public Google ratings as captured in the directory, closing times are the listing note and may be out of date, and we have not verified prices or stock.</p>
-      <p><em>Last updated 22 October 2026.</em></p>
+      <p>Santacruz is where a lot of Mumbai's suburban wedding shopping happens: this guide covers ten stores here and one more in neighbouring Vile Parle, most of them on or just off Swami Vivekanand (SV) Road. Ratings are public Google ratings as captured in the directory, closing times are the listing note and may be out of date, and we have not verified prices or stock.</p>
+      <p><em>Last updated 25 December 2026. Correction: earlier versions placed Natraj Market, Vivaaha and Bmby Wear in Santacruz. All three are in Malad West, so we have moved them out of the main list.</em></p>
       <h2>Bridal wear on SV Road</h2>
       <p>The stores below are the ones our directory tags as bridal shops. Most are on upper floors, so look for the building name rather than a street-level sign.</p>
       <ul>
-        <li><a href="/stores/bmby-wear" data-link>Bmby Wear</a> (Prabhu Plaza): 4.8 from 2,500 ratings, the most-rated bridal shop here; closes 9pm. One reviewer says the service made wedding shopping &ldquo;quick, smooth, and stress-free.&rdquo;</li>
         <li><a href="/stores/feathership-design-couture-best-bridal-store-in-santacruz-mu" data-link>Feathership Design Couture</a> (Le Magasin): 4.9 from 334 ratings, the highest rating of any bridal shop in this guide with more than 100 ratings; closes 8pm.</li>
-        <li><a href="/stores/roopkala-heritage" data-link>Roopkala Heritage</a>: 4.3 from 2,200 ratings; a reviewer recommends it for &ldquo;affordable wedding outfits.&rdquo; Closes 8pm.</li>
+        <li><a href="/stores/roopkala-heritage" data-link>Roopkala Heritage</a>: 4.3 from 2,200 ratings, the most-rated bridal shop here; a reviewer recommends it for &ldquo;affordable wedding outfits.&rdquo; Closes 8pm.</li>
         <li><a href="/stores/fashion-designer-studio-x-risa-by-rinkesh-and-sanchi" data-link>RISA by Rinkesh and Sanchi</a> (Kothari Milestone): 4.6 from 588 ratings; a reviewer mentions &ldquo;timely delivery.&rdquo; Closes 9pm.</li>
         <li><a href="/stores/ayra-bridal-couture" data-link>Ayra Bridal Couture</a> (4.6, 357 ratings; closes 8:30pm) and <a href="/stores/styleyug-bridal-wear-lehengas-sarees-salwar-suits-and-gowns" data-link>Styleyug</a> (4.8, 262 ratings; closes 9:30pm, the latest of the group).</li>
         <li><a href="/stores/shan-wedding-designer-clothes" data-link>Shan Wedding &amp; Designer Clothes</a> is on CST Road rather than SV Road: 4.3 from 711 ratings; closes 8pm.</li>
       </ul>
       <h2>Designer labels</h2>
       <ul>
-        <li><a href="/stores/kalki-flagship-store-santacruz" data-link>KALKI Flagship Store</a>: 4.5 from 6,200 ratings, the most-rated listing in the area apart from Natraj Market; closes 9pm.</li>
+        <li><a href="/stores/kalki-flagship-store-santacruz" data-link>KALKI Flagship Store</a>: 4.5 from 6,200 ratings, the most-rated listing in the area; closes 9pm.</li>
         <li><a href="/stores/arha-world-designer-studio" data-link>ARHA world</a>: 4.7 from 158 ratings; closes 7:30pm, the earliest of the group.</li>
         <li><a href="/stores/pernia-s-pop-up-studio-linking-road-santacruz-west" data-link>Pernia's Pop-up Studio, Linking Road</a>: 4.8 from 1,600 ratings; closes 9pm. For the other designer studios, see our <a href="/blog/designer-bridal-studios-bandra-kala-ghoda-mumbai" data-link>Bandra and Kala Ghoda guide</a>.</li>
         <li><a href="/stores/seasons" data-link>Seasons</a> is listed as a women's clothing store rather than a bridal shop: 4.1 from 4,100 ratings.</li>
       </ul>
-      <h2>Natraj Market and Vivaaha</h2>
-      <p><a href="/stores/natraj-market" data-link>Natraj Market</a> is listed as open 24 hours and has 4.2 from 8,700 ratings, the most of any listing in this guide. One reviewer says lehengas there &ldquo;start from rs 1500.&rdquo; Inside the market, <a href="/stores/vivaaha" data-link>Vivaaha</a> (shop 30, first floor) is rated 4.2 from 562 ratings and closes at 9pm. Treat the quoted price as one person's experience, not a rate card.</p>
+      <h2>Natraj Market is in Malad West, not Santacruz</h2>
+      <p><a href="/stores/natraj-market" data-link>Natraj Market</a> is on the Station Road and SV Road side of Malad West, several stations north, so give it its own trip. It has 4.2 from 8,700 ratings. It is listed as open 24 hours, which is unlikely to hold for every shop, so call first. One reviewer says lehengas there &ldquo;start from rs 1500.&rdquo; Inside the market, <a href="/stores/vivaaha" data-link>Vivaaha</a> (shop 30, first floor) is rated 4.2 from 562 ratings and closes at 9pm. <a href="/stores/bmby-wear" data-link>Bmby Wear</a> (Prabhu Plaza, next to the market) is rated 4.8 from 2,500 ratings and closes at 9pm. Treat the quoted price as one person's experience, not a rate card.</p>
       <h2>Just over the border in Vile Parle</h2>
       <p><a href="/stores/asbaab-by-madiha-farooq" data-link>Asbaab by Madiha Farooq</a> is rated 4.8 from 1,900 ratings and closes at 8:30pm. A reviewer calls it a &ldquo;perfect place for wedding shopping.&rdquo; It sits on Pandit Jawaharlal Nehru Road, so plan it as a separate stop. For shops further north, see <a href="/blog/andheri-to-borivali-wedding-shopping-western-suburbs" data-link>Andheri to Borivali by suburb</a>.</p>
       <h2>How to plan one evening</h2>
       <ul>
-        <li>Start the stores with the earliest closing times (ARHA at 7:30pm, Feathership and Roopkala at 8pm) and finish with Styleyug (9:30pm) or Natraj Market.</li>
+        <li>Start the stores with the earliest closing times (ARHA at 7:30pm, Feathership and Roopkala at 8pm) and finish with Styleyug (9:30pm).</li>
         <li>Treat ratings under about 30 reviews as weak signals; the stores above all have more than 100.</li>
         <li>The directory holds hours, not appointment policies or prices, so call ahead for a bridal trial slot.</li>
         <li>If you are comparing against the old bazaars, read the <a href="/blog/six-market-mumbai-wedding-shopping-checklist" data-link>six-market checklist</a> and the <a href="/blog/mumbai-wedding-shopping-budget-splits" data-link>budget split guide</a>, and browse every listing on the <a href="/map" data-link>map</a>.</li>
       </ul>
       <h2>Frequently asked questions</h2>
       <h3>Where is the best place for wedding shopping in Santacruz, Mumbai?</h3>
-      <p>Swami Vivekanand (SV) Road is the spine: our directory lists Bmby Wear, Feathership Design Couture, Roopkala Heritage, RISA by Rinkesh and Sanchi, Ayra Bridal Couture, KALKI and ARHA on or beside it, with Natraj Market for lower-priced lehengas. Pernia's Pop-up Studio is a short distance away on Linking Road.</p>
+      <p>Swami Vivekanand (SV) Road is the spine: our directory lists Feathership Design Couture, Roopkala Heritage, RISA by Rinkesh and Sanchi, Ayra Bridal Couture, KALKI and ARHA on or beside it. Pernia's Pop-up Studio is a short distance away on Linking Road.</p>
       <h3>Which Santacruz bridal shop has the highest public rating?</h3>
-      <p>Among listings with at least 100 public ratings, Feathership Design Couture shows 4.9 from 334 ratings, and Bmby Wear, Styleyug and Pernia's Pop-up Studio show 4.8. These are public Google ratings as captured in our directory, not our own scores.</p>
+      <p>Among listings with at least 100 public ratings, Feathership Design Couture shows 4.9 from 334 ratings, and Styleyug and Pernia's Pop-up Studio show 4.8. These are public Google ratings as captured in our directory, not our own scores.</p>
       <h3>How late are Santacruz wedding stores open?</h3>
-      <p>Per the listing notes, most close between 8pm and 9:30pm, and Natraj Market is listed as open 24 hours. Hours may be out of date, so call before travelling.</p>
+      <p>Per the listing notes, most close between 8pm and 9:30pm. Hours may be out of date, so call before travelling.</p>
       <h3>Is Santacruz cheaper than Bandra or Kala Ghoda for bridal wear?</h3>
-      <p>Our directory does not record prices. One reviewer says lehengas at Natraj Market start from Rs 1,500 and another calls Roopkala Heritage affordable for wedding outfits, but treat those as individual opinions and confirm prices in store.</p>
+      <p>Our directory does not record prices. One reviewer calls Roopkala Heritage affordable for wedding outfits, but treat that as one person's opinion and confirm prices in store.</p>
     `,
     related: ['designer-bridal-studios-bandra-kala-ghoda-mumbai', 'saree-or-lehenga-where-to-shop-mumbai', 'mumbai-wedding-shopping-budget-splits'],
   },
@@ -592,23 +592,24 @@ const BLOG_POSTS = [
     slug: 'mumbai-wedding-stores-by-area-ratings',
     title: "Where Mumbai's Wedding Stores Cluster, by Area",
     date: '2026-11-11',
+    updated: '2026-12-25',
     excerpt: "109 listings across 21 neighbourhoods: where the wedding-shopping stores actually sit, how many have a trustworthy review count, and the best-rated store in each cluster.",
     tags: ['Planning', 'Ratings', 'Areas'],
     faq: [
-      { q: 'Which Mumbai area has the most wedding-shopping stores?', a: "In our directory, Santacruz has the most stores tied to a named neighbourhood (13), followed by Dadar-Matunga (12), Kalbadevi (11) and Lower Parel (11). 20 more listings only carry a city-level address, so they are not counted under any neighbourhood." },
-      { q: 'Which area has the most reliably rated stores?', a: "All 13 Santacruz listings show 100 or more public ratings, which makes its scores the easiest to trust. Malabar Hill (4 of 5) and Andheri West (4 of 4) also have mostly well-reviewed stores." },
+      { q: 'Which Mumbai area has the most wedding-shopping stores?', a: "In our November count, Dadar-Matunga had the most stores tied to a named neighbourhood (12), followed by Kalbadevi (11), Lower Parel (11) and Santacruz (10). 19 more listings only carry a city-level address, so they are not counted under any neighbourhood." },
+      { q: 'Which area has the most reliably rated stores?', a: "All 10 Santacruz listings show 100 or more public ratings, which makes its scores the easiest to trust. Malabar Hill (4 of 5) and Andheri West (4 of 4) also have mostly well-reviewed stores." },
       { q: 'Are these ratings from Bombay Bride?', a: "No. They are public Google ratings as captured in our directory. We have not visited the stores or verified prices, stock or hours, so call ahead before travelling." },
       { q: 'What does a rating from fewer than 100 reviews mean?', a: "It is a weak signal. A handful of reviews can swing a score, so we only name a standout where at least 100 people have rated the store." },
     ],
     body: `
-      <p>Our directory lists 109 Mumbai wedding-shopping stores. Counted by neighbourhood, they cluster in six places: Santacruz, Dadar-Matunga, Kalbadevi, Lower Parel, Bandra and Fort. Ratings below are public Google ratings as captured in the directory; we have not verified prices, stock or hours. A store is only called a standout where it has 100 or more ratings.</p>
-      <p><em>Last updated 11 November 2026.</em></p>
+      <p>Our directory lists 109 Mumbai wedding-shopping stores. Counted by neighbourhood, they cluster in six places: Dadar-Matunga, Kalbadevi, Lower Parel, Santacruz, Bandra and Fort. Ratings below are public Google ratings as captured in the directory; we have not verified prices, stock or hours. A store is only called a standout where it has 100 or more ratings.</p>
+      <p><em>Counts are from 11 November 2026, corrected on 25 December 2026: three shops we had listed in Santacruz are in Malad West, and Tulsi Studio is in Thane. Stores added since are not counted.</em></p>
       <h2>The six biggest clusters</h2>
       <ul>
-        <li><strong>Santacruz (13 stores):</strong> every one has 100+ ratings. Top rated: <a href="/stores/feathership-design-couture-best-bridal-store-in-santacruz-mu" data-link>Feathership Design Couture</a>, 4.9 from 334 ratings. See the <a href="/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai" data-link>SV Road and Natraj Market guide</a>.</li>
         <li><strong>Dadar-Matunga (12 stores):</strong> 9 have 100+ ratings. Top rated: <a href="/stores/wear-it-once-store" data-link>Wear It Once Store</a>, 4.9 from 607 ratings. See the <a href="/blog/dadar-matunga-nauvari-temple-jewellery-designer-guide" data-link>Dadar-Matunga guide</a>.</li>
         <li><strong>Kalbadevi (11 stores):</strong> 4 have 100+ ratings, and one listing has no rating. Top rated: <a href="/stores/sony-bridals" data-link>Sony Bridals</a>, 4.9 from 1,100 ratings. See the <a href="/blog/mulji-jetha-kalbadevi-bridal-saree-fabric-guide" data-link>Mulji Jetha and Kalbadevi guide</a>.</li>
         <li><strong>Lower Parel (11 stores):</strong> 3 have 100+ ratings. Top rated: <a href="/stores/veera" data-link>Veera</a>, 4.9 from 248 ratings. See the <a href="/blog/lower-parel-worli-designer-wedding-shopping-mumbai" data-link>Lower Parel and Worli guide</a>.</li>
+        <li><strong>Santacruz (10 stores):</strong> every one has 100+ ratings. Top rated: <a href="/stores/feathership-design-couture-best-bridal-store-in-santacruz-mu" data-link>Feathership Design Couture</a>, 4.9 from 334 ratings. See the <a href="/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai" data-link>Santacruz guide</a>.</li>
         <li><strong>Bandra (8 stores):</strong> 5 have 100+ ratings. Top rated: <a href="/stores/shobhna-designer-wear-womens-anarkali-gowns-salwar-kameez-we" data-link>Shobhna Designer Wear</a>, 4.9 from 267 ratings. See the <a href="/blog/designer-bridal-studios-bandra-kala-ghoda-mumbai" data-link>Bandra and Kala Ghoda guide</a>.</li>
         <li><strong>Fort (8 stores):</strong> 2 have 100+ ratings, and one listing has no rating. Top rated: <a href="/stores/pernia-s-pop-up-studio-fort-mumbai" data-link>Pernia's Pop-Up Studio</a>, 4.8 from 2,200 ratings.</li>
       </ul>
@@ -619,12 +620,12 @@ const BLOG_POSTS = [
         <li><strong>Crawford Market (3 stores):</strong> 1 has 100+ ratings: <a href="/stores/brides-r-us" data-link>Brides R Us</a>, 4.4 from 224 ratings. See the <a href="/blog/crawford-market-lalbaug-bridal-decor-guide" data-link>Crawford Market guide</a>.</li>
       </ul>
       <h2>The listings with no neighbourhood</h2>
-      <p>20 listings carry only a city-level address, so we cannot place them in a cluster. 10 of them have 100+ ratings; the best rated is <a href="/stores/3m-fashion-wedding-collection-bridal-wear-lehenga-choli-indo" data-link>3M Fashion</a>, 4.9 from 541 ratings. Check the address on each store page before you plan a route.</p>
+      <p>19 listings carry only a city-level address, so we cannot place them in a cluster. 9 of them have 100+ ratings; the best rated is <a href="/stores/3m-fashion-wedding-collection-bridal-wear-lehenga-choli-indo" data-link>3M Fashion</a>, 4.9 from 541 ratings. Check the address on each store page before you plan a route.</p>
       <h2>How to use this</h2>
       <p>Pick one or two clusters per trip rather than crossing the city. Santacruz is the safest place to start if you want a review count you can lean on, and Kalbadevi and Fort reward a closer look at each store's rating count before you commit. For timing, see <a href="/blog/when-to-shop-mumbai-wedding-season-guide" data-link>when to shop</a>, and browse every listing on the <a href="/stores" data-link>stores page</a> or the <a href="/map" data-link>map</a>.</p>
       <h2>Frequently asked questions</h2>
       <h3>Which Mumbai area has the most wedding-shopping stores?</h3>
-      <p>In our directory, Santacruz has the most stores tied to a named neighbourhood (13), followed by Dadar-Matunga (12), Kalbadevi (11) and Lower Parel (11). 20 more listings only carry a city-level address.</p>
+      <p>In our November count, Dadar-Matunga had the most stores tied to a named neighbourhood (12), followed by Kalbadevi (11), Lower Parel (11) and Santacruz (10). 19 more listings only carry a city-level address.</p>
       <h3>Are these ratings from Bombay Bride?</h3>
       <p>No. They are public Google ratings as captured in our directory. We have not visited the stores or verified prices, stock or hours, so call ahead before travelling.</p>
     `,
@@ -676,13 +677,14 @@ const BLOG_POSTS = [
     slug: 'mumbai-wedding-stores-closing-times-late-evening',
     title: "Mumbai Wedding Stores: Which Close at 9:30 pm or Later",
     date: '2026-11-23',
+    updated: '2026-12-25',
     excerpt: "Of 99 listed stores with a closing time, 21 show 9:30 pm or later, 25 show 8 pm and 19 show 7:30 pm or earlier. Which are which, and how to plan an evening trip.",
     tags: ['Timing', 'Planning'],
     faq: [
-      { q: 'Which Mumbai wedding stores stay open late?', a: "21 of the 99 stores in our directory with a captured closing time show 9:30 pm or later or open 24 hours. They include Natraj Market in Santacruz (open 24 hours), Sony Bridals and Ayesha Designer Studio in Kalbadevi, and Ritu Kumar, Jaypore and Rareism in Lower Parel." },
+      { q: 'Which Mumbai wedding stores stay open late?', a: "21 of the 99 stores in our directory with a captured closing time show 9:30 pm or later or open 24 hours. They include Natraj Market in Malad West (listed as open 24 hours), Sony Bridals and Ayesha Designer Studio in Kalbadevi, and Ritu Kumar, Jaypore and Rareism in Lower Parel." },
       { q: 'What time do most Mumbai wedding stores close?', a: "8 pm is the most common closing time: 25 of 99 stores. Another 59 close between 8 pm and 9:15 pm in total, 19 close by 7:30 pm and 21 close at 9:30 pm or later." },
       { q: 'Are these hours reliable?', a: "Treat them as a guide. Each store's closing time is the one shown on its public listing on the day we captured it, not a full weekly schedule, and 10 stores had none captured. Hours change around festivals and Sundays, so call before a long trip." },
-      { q: 'Which area has the most late-closing wedding stores?', a: "Lower Parel and Kalbadevi have five each of the 21, ahead of Santacruz, Andheri West and Dadar-Matunga with two each. Four more are listed under Mumbai without a specific area." },
+      { q: 'Which area has the most late-closing wedding stores?', a: "Lower Parel and Kalbadevi have five each of the 21, ahead of Andheri West and Dadar-Matunga with two each. Four more are listed under Mumbai without a specific area." },
     ],
     body: `
       <p>Of the 99 stores in our directory with a captured closing time, 21 show 9:30 pm or later, including two listed as open 24 hours. The most common closing time is 8 pm (25 stores), and 19 stores close by 7:30 pm. If you can only shop after work, that is a short list, and it is worth knowing before you cross the city. Closing times are the ones shown on each public listing on the day we captured them; we have not verified weekly hours.</p>
@@ -704,9 +706,9 @@ const BLOG_POSTS = [
         <li><a href="/stores/ritu-kumar" data-link>Ritu Kumar</a>: closes 10 pm</li>
         <li><a href="/stores/label-ritu-kumar" data-link>Label Ritu Kumar</a>: closes 10 pm</li>
       </ul>
-      <h3>Santacruz, Andheri West, Dadar-Matunga and Khar</h3>
+      <h3>Santacruz, Malad West, Andheri West, Dadar-Matunga and Khar</h3>
       <ul>
-        <li><a href="/stores/natraj-market" data-link>Natraj Market</a>, Santacruz: open 24 hours</li>
+        <li><a href="/stores/natraj-market" data-link>Natraj Market</a>, Malad West: listed as open 24 hours</li>
         <li><a href="/stores/styleyug-bridal-wear-lehengas-sarees-salwar-suits-and-gowns" data-link>Styleyug</a>, Santacruz: closes 9:30 pm</li>
         <li><a href="/stores/tirumala-shopping-centre" data-link>Tirumala Shopping Centre</a>, Andheri West: closes 9:30 pm</li>
         <li><a href="/stores/eliperi-fashion-india-pvt-ltd" data-link>Eliperi Fashion (India) Pvt. Ltd.</a>, Andheri West: closes 9:30 pm</li>
@@ -748,29 +750,30 @@ const BLOG_POSTS = [
     slug: 'most-reviewed-wedding-stores-mumbai-1000-plus-reviews',
     title: "Mumbai Wedding Stores With 1,000+ Reviews: 17 Listed",
     date: '2026-11-25',
+    updated: '2026-12-25',
     excerpt: "17 of 102 Mumbai wedding stores hold 1,000+ public reviews, about 80% of all reviews in our directory. Who they are, where they sit, and what a big count means.",
     tags: ['Directory', 'Ratings', 'Planning'],
     faq: [
-      { q: 'Which Mumbai wedding store has the most public reviews?', a: "Tulsi Studio, listed under Mumbai, has the most in our directory at about 12,000 reviews and a 4.8 rating. Natraj Market in Santacruz is second at about 8,700 and Aari in Dadar-Matunga third at about 8,600." },
-      { q: 'How many stores have 1,000 or more reviews?', a: "17 of the 102 stores with a public review count. Santacruz has six of them. Between them they hold about 66,700 of the 83,700 reviews in the directory, roughly 80%." },
+      { q: 'Which Mumbai wedding store has the most public reviews?', a: "Tulsi Studio in Thane West has the most in our directory at about 12,000 reviews and a 4.8 rating. Natraj Market in Malad West is second at about 8,700 and Aari in Dadar-Matunga third at about 8,600." },
+      { q: 'How many stores have 1,000 or more reviews?', a: "17 of the 102 stores with a public review count. Santacruz has four of them. Between them they hold about 66,700 of the 83,700 reviews in the directory, roughly 80%." },
       { q: 'Does a high review count mean a store is better?', a: "No. It means more people have rated it, which usually reflects footfall, size or years in business. The 17 range from 4.1 to 4.9, so a big count can sit next to a modest rating." },
       { q: 'How reliable are these numbers?', a: "They are public Google Maps values supplied to the site operator, rounded on the listing for large counts, and not independently re-verified. Counts change daily, so check the live listing." },
     ],
     body: `
-      <p><strong>Quick answer:</strong> 17 of the 102 stores in the Bombay Bride directory with a public review count hold 1,000 or more reviews, and together they carry about 66,700 of the 83,700 reviews, roughly 80%. Tulsi Studio leads at about 12,000, then Natraj Market and Aari. Santacruz has six of the 17. A big count means a lot of people have rated a store; it does not mean the store is right for you.</p>
-      <p><em>Last updated 25 November 2026.</em></p>
+      <p><strong>Quick answer:</strong> 17 of the 102 stores in the Bombay Bride directory with a public review count hold 1,000 or more reviews, and together they carry about 66,700 of the 83,700 reviews, roughly 80%. Tulsi Studio leads at about 12,000, then Natraj Market and Aari. Santacruz has four of the 17. A big count means a lot of people have rated a store; it does not mean the store is right for you.</p>
+      <p><em>Counts are from 25 November 2026. Locations for Tulsi Studio, Natraj Market and Bmby Wear corrected on 25 December 2026.</em></p>
       <h2>The 17 stores with 1,000+ public reviews</h2>
       <p>Ordered by review count. Counts and ratings are the public Google Maps values captured for each listing, and the larger counts are rounded on the listing itself.</p>
       <ol>
-        <li><a href="/stores/tulsi-studio" data-link>Tulsi Studio</a>, listed under Mumbai: 4.8 from about 12,000 reviews</li>
-        <li><a href="/stores/natraj-market" data-link>Natraj Market</a>, Santacruz: 4.2 from about 8,700 (a market, not a single store)</li>
+        <li><a href="/stores/tulsi-studio" data-link>Tulsi Studio</a>, Thane West: 4.8 from about 12,000 reviews</li>
+        <li><a href="/stores/natraj-market" data-link>Natraj Market</a>, Malad West: 4.2 from about 8,700 (a market, not a single store)</li>
         <li><a href="/stores/aari" data-link>Aari</a>, Dadar-Matunga: 4.6 from about 8,600</li>
         <li><a href="/stores/kalki-flagship-store-santacruz" data-link>KALKI Flagship Store</a>, Santacruz: 4.5 from about 6,200</li>
         <li><a href="/stores/tirumala-shopping-centre" data-link>Tirumala Shopping Centre</a>, Andheri West: 4.1 from about 5,200</li>
         <li><a href="/stores/seasons" data-link>Seasons</a>, Santacruz: 4.1 from about 4,100</li>
         <li><a href="/stores/popin-kandivali" data-link>POPIN, Kandivali</a>: 4.4 from about 3,200</li>
         <li><a href="/stores/jain-collection" data-link>Jain Collection</a>, listed under Mumbai: 4.5 from about 2,900 (listed as a wedding dress rental service)</li>
-        <li><a href="/stores/bmby-wear" data-link>Bmby Wear</a>, Santacruz: 4.8 from about 2,500</li>
+        <li><a href="/stores/bmby-wear" data-link>Bmby Wear</a>, Malad West: 4.8 from about 2,500</li>
         <li><a href="/stores/roopkala-heritage" data-link>Roopkala Heritage</a>, Santacruz: 4.3 from about 2,200</li>
         <li><a href="/stores/pernia-s-pop-up-studio-fort-mumbai" data-link>Pernia&#39;s Pop-Up Studio, Fort</a>: 4.8 from about 2,200</li>
         <li><a href="/stores/asbaab-by-madiha-farooq" data-link>Asbaab by Madiha Farooq</a>, Vile Parle: 4.8 from about 1,900</li>
@@ -782,7 +785,7 @@ const BLOG_POSTS = [
       </ol>
       <h2>How lopsided the review counts are</h2>
       <p>The 102 stores with a count split four ways: 22 have under 50 reviews, 31 have 50 to 199, 32 have 200 to 999 and 17 have 1,000 or more. The median store has about 167 reviews. Ten of the 17 are in our wedding category (50 stores in all); the rest are general fashion, men&#39;s wear, a market and a rental service.</p>
-      <p>Santacruz has six of the 17, the strongest concentration; see the <a href="/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai" data-link>Santacruz and Natraj Market guide</a>. Three more are listed only under Mumbai, so confirm their addresses before you travel.</p>
+      <p>Santacruz has four of the 17, the strongest concentration; see the <a href="/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai" data-link>Santacruz guide</a>. Two more are listed only under Mumbai, so confirm their addresses before you travel.</p>
       <h2>Why a big count is not the same as a good fit</h2>
       <ul>
         <li><strong>Size, not quality:</strong> a count mostly reflects footfall, size and years trading. A busy market will out-count a boutique that does one fitting at a time.</li>
@@ -794,9 +797,9 @@ const BLOG_POSTS = [
       <p>Ratings and counts are public Google Maps values supplied to the site operator and not independently re-verified. Hours, prices and stock can change, so call before you go.</p>
       <h2>Frequently asked questions</h2>
       <h3>Which Mumbai wedding store has the most public reviews?</h3>
-      <p>Tulsi Studio, listed under Mumbai, with about 12,000 reviews and a 4.8 rating. Natraj Market (about 8,700) and Aari (about 8,600) follow.</p>
+      <p>Tulsi Studio in Thane West, with about 12,000 reviews and a 4.8 rating. Natraj Market (about 8,700) and Aari (about 8,600) follow.</p>
       <h3>How many stores have 1,000 or more reviews?</h3>
-      <p>17 of the 102 stores with a public review count, six of them in Santacruz. They hold roughly 80% of all reviews in the directory.</p>
+      <p>17 of the 102 stores with a public review count, four of them in Santacruz. They hold roughly 80% of all reviews in the directory.</p>
       <h3>Does a high review count mean a store is better?</h3>
       <p>No. It means more people have rated it. The 17 range from 4.1 to 4.9, so use the count to see how much evidence sits behind a rating, then judge fit, price and fitting availability yourself.</p>
       <h3>How reliable are these numbers?</h3>
@@ -816,23 +819,26 @@ const BLOG_POSTS = [
       { q: "Where can I shop for bridal wear in Andheri West?", a: "Tajore (4.8 from 167 reviews) and Beautiful Bride (4.7 from 105) are the two bridal shops we list with public ratings. Dezaki in Lokhandwala, Bharti's and Soniya Creation are also listed as bridal shops, without ratings." },
       { q: "Which bridal shops are listed in Borivali West?", a: "Manyavar and Mohey on SV Road, Pushkar Bridal, Dhaaga, and two in IC Colony: Shubh Wedding Collection and Elle Bridal Creations. We hold no public rating for any of them." },
       { q: "Is there a bridal jeweller in Borivali?", a: "Yes. We list nine jewellers in Borivali West, including Manubhai Jewellers, PNG Jewellers, Senco Gold & Diamonds, Kalyan Jewellers and Tribhovandas Bhimji Zaveri." },
-      { q: "Which of these stores closes latest?", a: "Of the seven with a closing time in our directory, Eliperi Fashion and Tirumala Shopping Centre in Andheri West are latest, at 9:30 pm. Listed hours are a snapshot, so call before you go." },
+      { q: "Which of these stores closes latest?", a: "Of the nine with a closing time in our directory, Eliperi Fashion and Tirumala Shopping Centre in Andheri West are latest, at 9:30 pm. Listed hours are a snapshot, so call before you go." },
     ],
     body: `
-      <p><strong>Quick answer:</strong> For clothes, start in Andheri West, Malad or Borivali West, which have the most bridal shops in our directory for this side of the city. For jewellery, go to Borivali West, where we list nine jewellers. Seven stores between Vile Parle and Borivali have a public rating, led by Tajore in Andheri West and Asbaab in Vile Parle at 4.8.</p>
+      <p><strong>Quick answer:</strong> For clothes, start in Andheri West, Malad or Borivali West, which have the most bridal shops in our directory for this side of the city. For jewellery, go to Borivali West, where we list nine jewellers. Ten listings between Vile Parle and Borivali have a public rating, led by Tajore in Andheri West, Asbaab in Vile Parle and Bmby Wear in Malad West at 4.8.</p>
       <p><em>Last updated 25 December 2026, with the stores added to our directory during December.</em></p>
       <h2>Stores with a public rating</h2>
-      <p>Only these seven have a rating and a closing time in our data. For every other store below, we have an address but no rating or hours.</p>
+      <p>Only these ten have a rating and listed hours in our data. For every other store below, we have an address but no rating or hours.</p>
       <div class="table-scroll"><table>
       <thead><tr><th>Store</th><th>Suburb</th><th>Rating</th><th>Listed closing</th></tr></thead>
       <tbody>
       <tr><td><a href="/stores/tajore" data-link>Tajore</a></td><td>Andheri West</td><td>4.8 from 167</td><td>8 pm</td></tr>
       <tr><td><a href="/stores/asbaab-by-madiha-farooq" data-link>Asbaab by Madiha Farooq</a></td><td>Vile Parle</td><td>4.8 from about 1,900</td><td>8:30 pm</td></tr>
+      <tr><td><a href="/stores/bmby-wear" data-link>Bmby Wear</a></td><td>Malad West</td><td>4.8 from about 2,500</td><td>9 pm</td></tr>
       <tr><td><a href="/stores/beautiful-bride" data-link>Beautiful Bride</a></td><td>Andheri West</td><td>4.7 from 105</td><td>6 pm</td></tr>
       <tr><td><a href="/stores/popin-kandivali" data-link>POPIN</a></td><td>Kandivali</td><td>4.4 from about 3,200</td><td>9 pm</td></tr>
       <tr><td><a href="/stores/eliperi-fashion-india-pvt-ltd" data-link>Eliperi Fashion</a></td><td>Andheri West</td><td>4.4 from 399</td><td>9:30 pm</td></tr>
       <tr><td><a href="/stores/gangore-bridal-studio-best-ethnic-wear-store-gown-shop-and-d" data-link>Gangore Bridal Studio</a></td><td>Malad East</td><td>4.4 from 242</td><td>8:30 pm</td></tr>
       <tr><td><a href="/stores/tirumala-shopping-centre" data-link>Tirumala Shopping Centre</a></td><td>Andheri West</td><td>4.1 from about 5,200</td><td>9:30 pm</td></tr>
+      <tr><td><a href="/stores/natraj-market" data-link>Natraj Market</a></td><td>Malad West</td><td>4.2 from about 8,700</td><td>Listed as open 24 hours</td></tr>
+      <tr><td><a href="/stores/vivaaha" data-link>Vivaaha</a></td><td>Malad West</td><td>4.2 from 562</td><td>9 pm</td></tr>
       </tbody></table></div>
       <h2>Vile Parle and Juhu</h2>
       <ul>
@@ -862,6 +868,7 @@ const BLOG_POSTS = [
       </ul>
       <h2>Malad</h2>
       <ul>
+        <li><a href="/stores/natraj-market" data-link>Natraj Market</a>, opposite Kasturba Talkies, Malad West: a market of ethnic wear shops, 4.2 from about 8,700 ratings. <a href="/stores/vivaaha" data-link>Vivaaha</a> (4.2 from 562) is inside, and <a href="/stores/bmby-wear" data-link>Bmby Wear</a> (4.8 from about 2,500) is next door in Prabhu Plaza</li>
         <li><a href="/stores/neeru-s-infiniti-mall" data-link>Neeru&#39;s</a> and <a href="/stores/manyavar-and-mohey-infiniti-mall-malad" data-link>Manyavar and Mohey</a>, Infiniti Mall, Malad West: bridal wear under one roof</li>
         <li><a href="/stores/suman-rungta" data-link>Suman Rungta</a>, near Sainath Shopping Centre, SV Road: listed as a bridal shop</li>
         <li><a href="/stores/madhuri-sarees" data-link>Madhuri Sarees</a>, Sundervan, SV Road: listed for sarees</li>
@@ -902,7 +909,7 @@ const BLOG_POSTS = [
       <h3>Is there a bridal jeweller in Borivali?</h3>
       <p>Yes. We list nine jewellers in Borivali West, including Manubhai Jewellers, PNG Jewellers, Senco Gold &amp; Diamonds, Kalyan Jewellers and Tribhovandas Bhimji Zaveri.</p>
       <h3>Which of these stores closes latest?</h3>
-      <p>Of the seven with a closing time in our directory, Eliperi Fashion and Tirumala Shopping Centre in Andheri West are latest, at 9:30 pm. Listed hours are a snapshot, so call before you go.</p>
+      <p>Of the nine with a closing time in our directory, Eliperi Fashion and Tirumala Shopping Centre in Andheri West are latest, at 9:30 pm. Listed hours are a snapshot, so call before you go.</p>
       <p>Browse the full <a href="/categories/wedding" data-link>wedding directory</a> or open the <a href="/map" data-link>map</a>.</p>
     `,
     related: ['santacruz-sv-road-natraj-market-wedding-shopping-mumbai', 'mumbai-wedding-stores-closing-times-late-evening', 'most-reviewed-wedding-stores-mumbai-1000-plus-reviews'],

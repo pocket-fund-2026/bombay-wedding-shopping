@@ -67,9 +67,9 @@ Insha's Fashion Hub
 
 Mumbai · Clothing store · 1.2 km from JADE by Monica and Karishma · ★ 5.0 (58 public ratings)
 
-Tulsi Studio
+Christian Heritage
 
-Mumbai · Bridal shop · 1.3 km from JADE by Monica and Karishma · ★ 4.8 (12000 public ratings)
+Mumbai · Bridal shop · 1.4 km from JADE by Monica and Karishma · ★ 4.9 (51 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

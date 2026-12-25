@@ -63,17 +63,17 @@ Aura Design Studio
 
 Goregaon · Bridal shop · 0.1 km from Shankaram
 
-B.R. Jewellers
-
-Malad East · Jewellery Store · 0.8 km from Shankaram
-
-Silver Art Jewellery
-
-Mumbai · Jewellery Store · 1.6 km from Shankaram
-
 Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
 
 Malad East · Bridal shop · 1.7 km from Shankaram · ★ 4.4 (242 public ratings)
+
+Madhuri Sarees
+
+Mumbai · Bridal shop · 1.8 km from Shankaram
+
+Riwaaya
+
+Goregaon · Bridal shop · 2.3 km from Shankaram
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

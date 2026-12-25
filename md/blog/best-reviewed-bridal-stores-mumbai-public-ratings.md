@@ -33,8 +33,8 @@ Listed from the highest rating, with the larger review count first when ratings 
 - **[Wear It Once Store](https://bombay-bride.com/stores/wear-it-once-store), Dadar-Matunga:** 4.9 from 607 reviews.
 - **[3M Fashion](https://bombay-bride.com/stores/3m-fashion-wedding-collection-bridal-wear-lehenga-choli-indo), listed under Mumbai:** 4.9 from 541 reviews. The listing mentions pre-wedding gowns on hire.
 - **[Feathership Design Couture](https://bombay-bride.com/stores/feathership-design-couture-best-bridal-store-in-santacruz-mu), Santacruz:** 4.9 from 334 reviews. A reviewer calls it good for classy and stylish wedding wear.
-- **[Tulsi Studio](https://bombay-bride.com/stores/tulsi-studio), listed under Mumbai:** 4.8 from 12,000 reviews, the largest count here. One reviewer praised the hospitality and the designer.
-- **[Bmby Wear](https://bombay-bride.com/stores/bmby-wear), Santacruz:** 4.8 from 2,500 reviews. A reviewer said the service made wedding shopping quick and stress-free.
+- **[Tulsi Studio](https://bombay-bride.com/stores/tulsi-studio), Thane West:** 4.8 from 12,000 reviews, the largest count here. One reviewer praised the hospitality and the designer.
+- **[Bmby Wear](https://bombay-bride.com/stores/bmby-wear), Malad West:** 4.8 from 2,500 reviews. A reviewer said the service made wedding shopping quick and stress-free.
 - **[Pernia's Pop-Up Studio, Fort](https://bombay-bride.com/stores/pernia-s-pop-up-studio-fort-mumbai):** 4.8 from 2,200 reviews.
 - **[Asbaab by Madiha Farooq](https://bombay-bride.com/stores/asbaab-by-madiha-farooq), Vile Parle:** 4.8 from 1,900 reviews.
 - **[Pernia's Pop-up Studio, Linking Road](https://bombay-bride.com/stores/pernia-s-pop-up-studio-linking-road-santacruz-west), Santacruz West:** 4.8 from 1,600 reviews.
@@ -42,7 +42,7 @@ Listed from the highest rating, with the larger review count first when ratings 
 
 ## Where these stores cluster
 
-Santacruz has three of the ten, which fits the designer-led cluster around Linking Road described in our [Bandra Hill and Linking Road guide](https://bombay-bride.com/markets/bandra-hill-linking-road). Dadar-Matunga has two, and its wider market is covered in the [Dadar-Matunga guide](https://bombay-bride.com/markets/dadar-matunga). Kalbadevi, Fort and Vile Parle have one each, and two listings carry only a city-level "Mumbai" location, so check the address before you travel. For the Kalbadevi bazaar lanes, see the [Mulji Jetha and Kalbadevi guide](https://bombay-bride.com/markets/mulji-jetha-kalbadevi).
+Santacruz has two of the ten, which fits the designer-led cluster around Linking Road described in our [Bandra Hill and Linking Road guide](https://bombay-bride.com/markets/bandra-hill-linking-road). Dadar-Matunga has two, and its wider market is covered in the [Dadar-Matunga guide](https://bombay-bride.com/markets/dadar-matunga). Kalbadevi, Fort and Vile Parle have one each, and two listings carry only a city-level "Mumbai" location, so check the address before you travel. For the Kalbadevi bazaar lanes, see the [Mulji Jetha and Kalbadevi guide](https://bombay-bride.com/markets/mulji-jetha-kalbadevi).
 
 ## What a public rating cannot tell you
 
@@ -59,7 +59,7 @@ Four stores share the top rating of 4.9 in the Bombay Bride directory: Sony Brid
 
 ### Where are Mumbai's best-reviewed bridal stores?
 
-Santacruz has three of the ten, Dadar-Matunga has two, and Kalbadevi, Fort and Vile Parle have one each. Two more are listed only under Mumbai, so confirm the address.
+Santacruz and Dadar-Matunga have two each, and Kalbadevi, Fort, Vile Parle, Malad West and Thane have one each. One more is listed only under Mumbai, so confirm the address.
 
 ### Is a 4.9 rating on 300 reviews better than a 4.7 on 600?
 

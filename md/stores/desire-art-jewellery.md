@@ -67,13 +67,13 @@ Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga S
 
 Malad East · Bridal shop · 2.9 km from Desire Art Jewellery · ★ 4.4 (242 public ratings)
 
-Manubhai Jewellers
+Bmby Wear
 
-Borivali West · Jewellery Store · 3.1 km from Desire Art Jewellery
+Malad West · Bridal shop · 3.1 km from Desire Art Jewellery · ★ 4.8 (2500 public ratings)
 
-Monika Srivastava
+Vivaaha
 
-Kandivali · Designer Clothing Store · 3.3 km from Desire Art Jewellery
+Malad West · Outlet mall · 3.1 km from Desire Art Jewellery · ★ 4.2 (562 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -103,7 +103,7 @@ Read the full guide →
 
 Bandra's Hill & Linking Road quarter is the place for designer ateliers and boutique studios, with fixed prices and the shortest tailoring turnaround in the city.
 
-Our directory lists 44 stores for this quarter; 23 have public ratings, averaging 4.5/5 per store across 31,855 ratings.
+Our directory lists 41 stores for this quarter; 20 have public ratings, averaging 4.5/5 per store across 20,093 ratings.
 
 Best for: designer lehenga, groom's sherwani, styled fittings
 

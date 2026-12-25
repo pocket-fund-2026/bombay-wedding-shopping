@@ -67,17 +67,17 @@ Nalli, Oberoi Mall
 
 Goregaon · Bridal shop · 0.1 km from Aura Design Studio
 
-B.R. Jewellers
-
-Malad East · Jewellery Store · 0.9 km from Aura Design Studio
-
-Silver Art Jewellery
-
-Mumbai · Jewellery Store · 1.5 km from Aura Design Studio
-
 Madhuri Sarees
 
 Mumbai · Bridal shop · 1.7 km from Aura Design Studio
+
+Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga Shop in Mumbai
+
+Malad East · Bridal shop · 1.8 km from Aura Design Studio · ★ 4.4 (242 public ratings)
+
+Riwaaya
+
+Goregaon · Bridal shop · 2.2 km from Aura Design Studio
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

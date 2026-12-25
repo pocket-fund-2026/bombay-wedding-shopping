@@ -50,7 +50,7 @@ In Santacruz (Western Mumbai), Feathership Design Couture: Best Bridal Store in 
 ## Guides that mention this store
 
 - [Where Mumbai's Wedding Stores Cluster, by Area](https://bombay-bride.com/blog/mumbai-wedding-stores-by-area-ratings)
-- [Santacruz SV Road & Natraj Market Wedding Shopping](https://bombay-bride.com/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai)
+- [Santacruz Wedding Shopping: Bridal Shops on SV Road](https://bombay-bride.com/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai)
 - [Best-Reviewed Bridal Stores in Mumbai (4.7+)](https://bombay-bride.com/blog/best-reviewed-bridal-stores-mumbai-public-ratings)
 
 ## Evidence & sourcing
@@ -60,10 +60,6 @@ Name, address, phone, category, and the public rating (4.9 / 5 from 334 ratings)
 [Open in Google Maps](https://www.google.com/maps/dir/?api=1&destination=19.076517,72.837937) [View on map](https://bombay-bride.com/map?store=feathership-design-couture-best-bridal-store-in-santacruz-mu)
 
 ##### Nearby stores
-
-Bmby Wear
-
-Santacruz · Bridal shop · 0.0 km from Feathership Design Couture: Best Bridal Store in Santacruz, Mumbai · ★ 4.8 (2500 public ratings)
 
 Roopkala Heritage
 
@@ -81,9 +77,13 @@ ARHA world - Designer Studio
 
 Santacruz · Designer Clothing Store · 0.1 km from Feathership Design Couture: Best Bridal Store in Santacruz, Mumbai · ★ 4.7 (158 public ratings)
 
-Vivaaha
+Ayra Bridal Couture
 
-Santacruz · Outlet mall · 0.1 km from Feathership Design Couture: Best Bridal Store in Santacruz, Mumbai · ★ 4.2 (562 public ratings)
+Santacruz · Bridal shop · 0.1 km from Feathership Design Couture: Best Bridal Store in Santacruz, Mumbai · ★ 4.6 (357 public ratings)
+
+White Maison de Couture
+
+Mumbai · Bridal shop · 0.4 km from Feathership Design Couture: Best Bridal Store in Santacruz, Mumbai · ★ 4.5 (60 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

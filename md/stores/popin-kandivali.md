@@ -72,9 +72,9 @@ Neeru's, Infiniti Mall
 
 Mumbai · Bridal shop · 1.7 km from POPIN - KANDIVALI
 
-Desire Art Jewellery
+Bmby Wear
 
-Kandivali · Jewellery Store · 2.0 km from POPIN - KANDIVALI
+Malad West · Bridal shop · 2.0 km from POPIN - KANDIVALI · ★ 4.8 (2500 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

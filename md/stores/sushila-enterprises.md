@@ -71,13 +71,13 @@ Gangore Bridal Studio - Best Ethnic Wear Store, Gown shop and Designer Lehenga S
 
 Malad East · Bridal shop · 2.5 km from Sushila Enterprises · ★ 4.4 (242 public ratings)
 
-Monika Srivastava
+Bmby Wear
 
-Kandivali · Designer Clothing Store · 2.5 km from Sushila Enterprises
+Malad West · Bridal shop · 2.5 km from Sushila Enterprises · ★ 4.8 (2500 public ratings)
 
-Sneha Parekh
+Vivaaha
 
-Kandivali · Bridal shop · 2.5 km from Sushila Enterprises
+Malad West · Outlet mall · 2.5 km from Sushila Enterprises · ★ 4.2 (562 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

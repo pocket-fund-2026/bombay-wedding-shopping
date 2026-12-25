@@ -50,7 +50,7 @@ Pernia's Pop-up Studio, Linking Road, Santacruz West is tagged for indian-wear, 
 ## Guides that mention this store
 
 - [Mumbai Wedding Stores With 1,000+ Reviews: 17 Listed](https://bombay-bride.com/blog/most-reviewed-wedding-stores-mumbai-1000-plus-reviews)
-- [Santacruz SV Road & Natraj Market Wedding Shopping](https://bombay-bride.com/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai)
+- [Santacruz Wedding Shopping: Bridal Shops on SV Road](https://bombay-bride.com/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai)
 - [Best-Reviewed Bridal Stores in Mumbai (4.7+)](https://bombay-bride.com/blog/best-reviewed-bridal-stores-mumbai-public-ratings)
 
 ## Evidence & sourcing
@@ -64,10 +64,6 @@ Name, address, phone, category, and the public rating (4.8 / 5 from 1600 ratings
 Styleyug - Bridal Wear Lehengas, Sarees, Salwar Suits And Gowns Store In Santacruz
 
 Santacruz · Bridal shop · 0.0 km from Pernia's Pop-up Studio, Linking Road, Santacruz West · ★ 4.8 (262 public ratings)
-
-NATRAJ MARKET
-
-Santacruz · Market · 0.0 km from Pernia's Pop-up Studio, Linking Road, Santacruz West · ★ 4.2 (8700 public ratings)
 
 Seasons
 
@@ -84,6 +80,10 @@ Santacruz · Bridal shop · 0.7 km from Pernia's Pop-up Studio, Linking Road, Sa
 Feathership Design Couture: Best Bridal Store in Santacruz, Mumbai
 
 Santacruz · Bridal shop · 0.7 km from Pernia's Pop-up Studio, Linking Road, Santacruz West · ★ 4.9 (334 public ratings)
+
+Fashion Designer Studio x RISA BY RINKESH AND SANCHI
+
+Santacruz · Bridal shop · 0.7 km from Pernia's Pop-up Studio, Linking Road, Santacruz West · ★ 4.6 (588 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

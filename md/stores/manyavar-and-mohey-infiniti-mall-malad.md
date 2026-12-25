@@ -75,9 +75,9 @@ ARHA world - Designer Studio
 
 Santacruz · Designer Clothing Store · 0.4 km from Manyavar and Mohey - Infiniti Mall Malad · ★ 4.7 (158 public ratings)
 
-Bmby Wear
+Ayra Bridal Couture
 
-Santacruz · Bridal shop · 0.4 km from Manyavar and Mohey - Infiniti Mall Malad · ★ 4.8 (2500 public ratings)
+Santacruz · Bridal shop · 0.4 km from Manyavar and Mohey - Infiniti Mall Malad · ★ 4.6 (357 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

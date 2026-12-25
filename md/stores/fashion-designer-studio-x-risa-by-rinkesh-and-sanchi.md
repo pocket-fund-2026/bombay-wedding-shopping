@@ -49,7 +49,7 @@ In Santacruz (Western Mumbai), Fashion Designer Studio x RISA BY RINKESH AND SAN
 
 ## Guides that mention this store
 
-- [Santacruz SV Road & Natraj Market Wedding Shopping](https://bombay-bride.com/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai)
+- [Santacruz Wedding Shopping: Bridal Shops on SV Road](https://bombay-bride.com/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai)
 
 ## Evidence & sourcing
 
@@ -58,10 +58,6 @@ Name, address, phone, category, and the public rating (4.6 / 5 from 588 ratings)
 [Open in Google Maps](https://www.google.com/maps/dir/?api=1&destination=19.076023,72.837937) [View on map](https://bombay-bride.com/map?store=fashion-designer-studio-x-risa-by-rinkesh-and-sanchi)
 
 ##### Nearby stores
-
-Vivaaha
-
-Santacruz · Outlet mall · 0.0 km from Fashion Designer Studio x RISA BY RINKESH AND SANCHI · ★ 4.2 (562 public ratings)
 
 Roopkala Heritage
 
@@ -79,9 +75,13 @@ ARHA world - Designer Studio
 
 Santacruz · Designer Clothing Store · 0.1 km from Fashion Designer Studio x RISA BY RINKESH AND SANCHI · ★ 4.7 (158 public ratings)
 
-Bmby Wear
+KALKI Flagship Store Santacruz
 
-Santacruz · Bridal shop · 0.1 km from Fashion Designer Studio x RISA BY RINKESH AND SANCHI · ★ 4.8 (2500 public ratings)
+Santacruz · Designer Clothing Store · 0.1 km from Fashion Designer Studio x RISA BY RINKESH AND SANCHI · ★ 4.5 (6200 public ratings)
+
+White Maison de Couture
+
+Mumbai · Bridal shop · 0.3 km from Fashion Designer Studio x RISA BY RINKESH AND SANCHI · ★ 4.5 (60 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml
