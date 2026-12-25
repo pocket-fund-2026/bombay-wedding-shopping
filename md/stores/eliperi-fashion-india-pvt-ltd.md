@@ -45,7 +45,7 @@ In Andheri West (Western Mumbai), Eliperi Fashion (India) Pvt. Ltd. lists under 
 
 ## Guides that mention this store
 
-- [Wedding Shopping From Andheri to Borivali: 10 Stores](https://bombay-bride.com/blog/andheri-to-borivali-wedding-shopping-western-suburbs)
+- [Wedding Shopping From Andheri to Borivali, by Suburb](https://bombay-bride.com/blog/andheri-to-borivali-wedding-shopping-western-suburbs)
 - [Mumbai Wedding Stores: Which Close at 9:30 pm or Later](https://bombay-bride.com/blog/mumbai-wedding-stores-closing-times-late-evening)
 
 ## Evidence & sourcing

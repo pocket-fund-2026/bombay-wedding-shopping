@@ -45,6 +45,7 @@ Manoranjan Sarees is tagged for indian-wear, wedding, bridal, saree, lehenga, go
 
 ## Guides that mention this store
 
+- [Wedding Saree Shops in Mumbai: Paithani, Banarasi, Silk](https://bombay-bride.com/blog/wedding-saree-shops-mumbai-paithani-banarasi-silk)
 - [Wedding Shopping in Mulund, Ghatkopar and Chembur](https://bombay-bride.com/blog/ghatkopar-mulund-chembur-wedding-shopping-eastern-suburbs)
 
 ## Evidence & sourcing

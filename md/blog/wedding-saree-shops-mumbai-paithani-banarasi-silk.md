@@ -43,6 +43,20 @@ Nalli's [store list](https://www.nalli.com/pages/india-stores) shows three in an
 
 The mall stores suit you if you can only shop after work. Older directories also list [Nalli's in Matunga East](https://lbb.in/mumbai/saris-in-matunga-shopping-mumbai/), on Telang Road. It is not on the brand's own list, so call before you travel.
 
+## Which other saree shops are listed by area?
+
+These are in our directory for sarees. We have not checked which weaves they stock, so call and ask before you travel.
+
+| Area | Shop | Address |
+|---|---|---|
+| Dadar East | [Vijayshree Saree](https://bombay-bride.com/stores/vijayshree-saree) | 6, Shri Krisna Building, Dada Saheb Phalke Road |
+| Parel | [Shrimati Saree Centre](https://bombay-bride.com/stores/shrimati-saree-centre) | Veerdarshan Building, G.D. Ambedkar Marg, near the Jain Temple |
+| Mulund | [Manoranjan Sarees](https://bombay-bride.com/stores/manoranjan-sarees) | Pachrasta, Purushottam Kheraj Road |
+| Malad West | [Madhuri Sarees](https://bombay-bride.com/stores/madhuri-sarees) | Shop 6, Sundervan, SV Road |
+| Govandi | [VaibhavLaxmi Designer Saree & Dresses](https://bombay-bride.com/stores/vaibhavlaxmi-designer-saree-dresses) | Shop 2, Rajaput, Kori Dnyati Mahal, Govandi Station Road |
+
+VaibhavLaxmi is the only one of the five with a public rating in our data, 5.0 from 56 reviews. For more shops near Malad and Goregaon, see [Andheri to Borivali by suburb](https://bombay-bride.com/blog/andheri-to-borivali-wedding-shopping-western-suburbs).
+
 ## How do I tell a Paithani from a Banarasi or a Kanchipuram?
 
 Look at the border and the end piece first. Carry this table with you:

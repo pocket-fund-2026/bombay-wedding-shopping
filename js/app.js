@@ -255,6 +255,8 @@ Pages.marketDetail = function (slug) {
           <ul>${m.notableNames.map(n => `<li><strong>${n.name}</strong> — ${n.note}</li>`).join('')}</ul>
         </div>
 
+        ${guideLinksHtml(postsLinking(`/markets/${m.slug}`), `Guides to ${hubEsc(m.name)}`)}
+
         <h2>Real stores in our directory${matches.length ? ` (${matches.length})` : ''}</h2>
         ${matches.length ? `
         <div class="dir-grid">
@@ -310,7 +312,7 @@ Pages.storeDetail = function (slug, query) {
   const s = STORES.find(x => x.slug === slug);
   const root = document.getElementById('app-root');
   if (!s) { setPageMeta('Store Not Found', null); renderCrumbs(null); root.innerHTML = `<div class="wrap" style="padding:80px 0"><p>Store not found. <a href="/stores" data-link>Back to directory</a></p></div>`; return; }
-  setPageMeta(`${s.name} — ${s.sourceCategory} in ${s.area}, Mumbai`, `${s.name}, a ${s.sourceCategory.toLowerCase()} in ${s.area}, Mumbai for wedding shopping.${s.publicRating ? ` Rated ${s.publicRating}/5 from ${s.publicReviewCount} public ratings.` : ''} Address, phone, hours and directions.`);
+  setPageMeta(s.metaTitle || `${s.name} — ${s.sourceCategory} in ${s.area}, Mumbai`, s.metaDescription || `${s.name}, a ${s.sourceCategory.toLowerCase()} in ${s.area}, Mumbai for wedding shopping.${s.publicRating ? ` Rated ${s.publicRating}/5 from ${s.publicReviewCount} public ratings.` : ''} Address, phone, hours and directions.`);
   renderCrumbs([{ name: 'Home', url: '/' }, { name: 'Stores', url: '/stores' }, { name: s.name, url: `/stores/${s.slug}` }]);
   const nearby = STORES.filter(x => x.id !== s.id).map(x => ({ x, d: haversine(s, x) })).sort((a, b) => a.d - b.d).slice(0, 6);
   const areaMatches = MARKETS.filter(m => m.areaKeys.includes(s.area));
@@ -341,6 +343,7 @@ Pages.storeDetail = function (slug, query) {
             ${s.reviewQuote ? `<h2>What a public review said</h2><p class="store-quote">"${s.reviewQuote}"</p>` : ''}
 
             ${hubLinksHtml(hubsForStore(s), 'Ranked guides featuring this store')}
+            ${storeGuideLinksHtml(s, market)}
             <h2>Evidence &amp; sourcing</h2>
             <p class="store-desc">${s.sourceUrl ? `Name, address, category and any phone number come from <a href="${s.sourceUrl}" target="_blank" rel="nofollow noopener">this public page</a>, read on ${s.addedOn}. We have not visited or called the store, and we hold no rating or opening hours for it.` : `Name, address, phone, category, and the public rating (${s.publicRating ?? '—'} / 5 from ${s.publicReviewCount ?? 0} ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us.`} Coordinates are ${s.geocodeConfidence === 'road-level' ? 'geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate' : "placed at the general area center because the address text didn't resolve to a specific street match — treat the pin as approximate only"}. No curated/editorial score is attached to individual stores in this dataset — see the site's own <a href="/#method" data-link>Buyer Score</a> for how we rate the six shopping quarters editorially.</p>
 

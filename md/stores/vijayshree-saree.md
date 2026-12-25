@@ -45,9 +45,7 @@ Vijayshree Saree's listing on Bombay Bride covers indian-wear, wedding, bridal, 
 
 ## Guides that mention this store
 
-- [Best-Reviewed Bridal Stores in Mumbai (4.7+)](https://bombay-bride.com/blog/best-reviewed-bridal-stores-mumbai-public-ratings)
-- [Dadar–Matunga: Nauvari & Temple Jewellery Guide](https://bombay-bride.com/blog/dadar-matunga-nauvari-temple-jewellery-designer-guide)
-- [Saree or Lehenga? Where to Shop for Each in Mumbai](https://bombay-bride.com/blog/saree-or-lehenga-where-to-shop-mumbai)
+- [Wedding Saree Shops in Mumbai: Paithani, Banarasi, Silk](https://bombay-bride.com/blog/wedding-saree-shops-mumbai-paithani-banarasi-silk)
 
 ## Evidence & sourcing
 

@@ -23,7 +23,7 @@ Our directory lists 12 stores in Dadar–Matunga, and the density of designer-la
 
 ## Nauvari, Kanjeevaram and temple jewellery
 
-For the traditional Maharashtrian nauvari drape specifically, or a Kanjeevaram silk saree, Matunga is the stronger half of the quarter — [Nalli's in Matunga East](https://lbb.in/mumbai/saris-in-matunga-shopping-mumbai/), on Telang Road, is the name to start with. It is not on the Nalli brand's [own store list](https://www.nalli.com/pages/india-stores), so call before you travel. [Kulswamini Paithani](https://bombay-bride.com/stores/kulswamini-paithani) (4.9/5, 111 reviews) is listed here too, for Paithani specifically rather than Kanjeevaram or nauvari cotton.
+For the traditional Maharashtrian nauvari drape specifically, or a Kanjeevaram silk saree, Matunga is the stronger half of the quarter — [Nalli's in Matunga East](https://lbb.in/mumbai/saris-in-matunga-shopping-mumbai/), on Telang Road, is the name to start with. It is not on the Nalli brand's [own store list](https://www.nalli.com/pages/india-stores), so call before you travel. [Kulswamini Paithani](https://bombay-bride.com/stores/kulswamini-paithani) (4.9/5, 111 reviews) is listed here too, for Paithani specifically rather than Kanjeevaram or nauvari cotton. See [where to buy a Paithani or Banarasi saree](https://bombay-bride.com/blog/wedding-saree-shops-mumbai-paithani-banarasi-silk) for its opening days and how to check the silk.
 
 ## Kabutar Khana: the morning-of flower run
 

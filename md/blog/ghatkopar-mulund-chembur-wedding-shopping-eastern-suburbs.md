@@ -91,7 +91,7 @@ Browse the full [wedding directory](https://bombay-bride.com/categories/wedding)
 
 ##### Related reading
 
-[Wedding Shopping From Andheri to Borivali: 10 Stores Western Suburbs · Bridal · Planning](https://bombay-bride.com/blog/andheri-to-borivali-wedding-shopping-western-suburbs) [Dadar–Matunga: Nauvari & Temple Jewellery Guide Dadar-Matunga · Maharashtrian · Designer](https://bombay-bride.com/blog/dadar-matunga-nauvari-temple-jewellery-designer-guide) [Saree or Lehenga? Where to Shop for Each in Mumbai Sarees · Lehengas · Indian Wear](https://bombay-bride.com/blog/saree-or-lehenga-where-to-shop-mumbai)
+[Wedding Shopping From Andheri to Borivali, by Suburb Western Suburbs · Bridal · Planning](https://bombay-bride.com/blog/andheri-to-borivali-wedding-shopping-western-suburbs) [Dadar–Matunga: Nauvari & Temple Jewellery Guide Dadar-Matunga · Maharashtrian · Designer](https://bombay-bride.com/blog/dadar-matunga-nauvari-temple-jewellery-designer-guide) [Saree or Lehenga? Where to Shop for Each in Mumbai Sarees · Lehengas · Indian Wear](https://bombay-bride.com/blog/saree-or-lehenga-where-to-shop-mumbai)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

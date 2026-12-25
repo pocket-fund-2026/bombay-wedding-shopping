@@ -42,7 +42,7 @@ Bandra's listings are more spread out, across Hill Road, Linking Road and Turner
 
 ## How to use this list
 
-- Treat ratings with few reviews (under about 30) as weak signals.
+- Treat ratings with few reviews (under about 30) as weak signals. Our list of [best-reviewed bridal stores](https://bombay-bride.com/blog/best-reviewed-bridal-stores-mumbai-public-ratings) only counts shops with 300 or more.
 - Call before travelling: the directory holds hours, not appointment policies or prices.
 - Pair Kala Ghoda with a Zaveri Bazaar or Colaba trip; see the [six-market checklist](https://bombay-bride.com/blog/six-market-mumbai-wedding-shopping-checklist) and the [budget split guide](https://bombay-bride.com/blog/mumbai-wedding-shopping-budget-splits).
 

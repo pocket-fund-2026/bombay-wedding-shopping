@@ -1,9 +1,9 @@
 ---
-title: "Tulsi Studio — Bridal shop in Mumbai, Mumbai | Bombay Bride"
+title: "Tulsi Studio, Mumbai: Reviews, Phone and Hours | Bombay Bride"
 url: https://bombay-bride.com/stores/tulsi-studio
 ---
 
-> "Hospitality is superb and the designer is top notch for bridal." — a real review of Tulsi Studio, a bridal shop in Mumbai, Mumbai.
+> Tulsi Studio is a Mumbai bridal shop rated 4.8/5 from about 12,000 public ratings. See its phone number, listed closing time and a shopper's comment.
 
 Skip to content
 

@@ -843,6 +843,8 @@ const STORES = [
   {
     "id": "tulsi-studio",
     "slug": "tulsi-studio",
+    "metaTitle": "Tulsi Studio, Mumbai: Reviews, Phone and Hours",
+    "metaDescription": "Tulsi Studio is a Mumbai bridal shop rated 4.8/5 from about 12,000 public ratings. See its phone number, listed closing time and a shopper's comment.",
     "name": "Tulsi Studio",
     "area": "Mumbai",
     "region": "south-mumbai",
@@ -4139,6 +4141,8 @@ const STORES = [
   {
     "id": "ensemble-santacruz-west",
     "slug": "ensemble-santacruz-west",
+    "metaTitle": "Ensemble, Santacruz West: Address and Map",
+    "metaDescription": "Ensemble in Santacruz West is a designer clothing store at 11, Span Center, South Avenue, Mumbai 400054. See the map and other bridal shops nearby.",
     "name": "Ensemble, Santacruz West",
     "area": "Santacruz",
     "region": "western-mumbai",

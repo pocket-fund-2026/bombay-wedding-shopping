@@ -1,9 +1,9 @@
 ---
-title: "Ensemble, Santacruz West — Designer Clothing Store | Bombay Bride"
+title: "Ensemble, Santacruz West: Address and Map | Bombay Bride"
 url: https://bombay-bride.com/stores/ensemble-santacruz-west
 ---
 
-> Wedding shopping at Ensemble, Santacruz West in Santacruz, Mumbai — a designer clothing store. See address, phone and opening hours.
+> Ensemble in Santacruz West is a designer clothing store at 11, Span Center, South Avenue, Mumbai 400054. See the map and other bridal shops nearby.
 
 Skip to content
 

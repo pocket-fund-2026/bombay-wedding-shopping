@@ -55,7 +55,7 @@ function loadData() {
   }
   // top-level `const` in a vm script doesn't attach to the context object -- pull the
   // known names out explicitly via one more statement evaluated in the same context.
-  const names = ['AREAS', 'REGIONS', 'PRIMARY_CATEGORIES', 'SECONDARY_CATEGORIES', 'FILTER_DRAWER', 'STORES', 'BLOG_POSTS', 'MARKETS', 'HUBS', 'hubStores', 'hubsForStore', 'hubBodyHtml', 'hubLinksHtml'];
+  const names = ['AREAS', 'REGIONS', 'PRIMARY_CATEGORIES', 'SECONDARY_CATEGORIES', 'FILTER_DRAWER', 'STORES', 'BLOG_POSTS', 'MARKETS', 'HUBS', 'hubStores', 'hubsForStore', 'hubBodyHtml', 'hubLinksHtml', 'postsLinking', 'guideLinksHtml', 'storeGuideLinksHtml'];
   return vm.runInContext(`({ ${names.join(', ')} })`, sandbox, { filename: 'extract' });
 }
 
@@ -132,7 +132,7 @@ function buildStoreTitle(name, category, area) {
   return `${truncate(name, room).replace(/…$/, '')}${brand}`;
 }
 
-const { AREAS, REGIONS, PRIMARY_CATEGORIES, STORES, BLOG_POSTS, MARKETS, HUBS, hubStores, hubsForStore, hubBodyHtml, hubLinksHtml } = loadData();
+const { AREAS, REGIONS, PRIMARY_CATEGORIES, STORES, BLOG_POSTS, MARKETS, HUBS, hubStores, hubsForStore, hubBodyHtml, hubLinksHtml, postsLinking, guideLinksHtml, storeGuideLinksHtml } = loadData();
 const REGION_LABEL = Object.fromEntries(REGIONS.map(r => [r.key, r.label]));
 
 const SCHEMA_TYPE_BY_TAG = [
@@ -395,16 +395,6 @@ function findMarketForStore(s) {
 }
 
 /* ---------- templates (mirrors js/app.js so pre-render == client render) ---------- */
-// Reverse links: posts that already link to a store/market page. Gives Google a path from
-// the 200 store pages into the blog (most posts sat "Discovered - not indexed").
-function postsLinking(href) {
-  return BLOG_POSTS.filter(p => p.body.includes(`"${href}"`)).sort((a, b) => b.date.localeCompare(a.date));
-}
-function guideLinksHtml(posts, heading) {
-  if (!posts.length) return '';
-  return `<h2>${heading}</h2><ul class="guide-links">${posts.slice(0, 5).map(p => `<li><a href="/blog/${p.slug}" data-link>${esc(p.title)}</a></li>`).join('')}</ul>`;
-}
-
 function storeDetailHtml(s) {
   const nearby = STORES.filter(x => x.id !== s.id).map(x => ({ x, d: haversine(s, x) })).sort((a, b) => a.d - b.d).slice(0, 6);
   const market = findMarketForStore(s);
@@ -430,7 +420,7 @@ function storeDetailHtml(s) {
             <p class="store-desc">${relevanceText(s, market, esc(REGION_LABEL[s.region] || s.region))}</p>
             ${s.reviewQuote ? `<h2>What a public review said</h2><p class="store-quote">"${esc(s.reviewQuote)}"</p>` : ''}
             ${hubLinksHtml(hubsForStore(s), 'Ranked guides featuring this store')}
-            ${guideLinksHtml(postsLinking(`/stores/${s.slug}`).length ? postsLinking(`/stores/${s.slug}`) : (market ? postsLinking(`/markets/${market.slug}`) : []), 'Guides that mention this store')}
+            ${storeGuideLinksHtml(s, market)}
             <h2>Evidence &amp; sourcing</h2>
             <p class="store-desc">${s.sourceUrl ? `Name, address, category and any phone number come from <a href="${esc(s.sourceUrl)}" target="_blank" rel="nofollow noopener">this public page</a>, read on ${s.addedOn}. We have not visited or called the store, and we hold no rating or opening hours for it.` : `Name, address, phone, category, and the public rating (${s.publicRating ?? '—'} / 5 from ${s.publicReviewCount ?? 0} ratings) were supplied by the user from a Google Maps search and reproduced as given, not independently re-verified by us.`} Coordinates are ${s.geocodeConfidence === 'road-level' ? 'geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate' : "placed at the general area center because the address text didn't resolve to a specific street match — treat the pin as approximate only"}. No curated/editorial score is attached to individual stores in this dataset — see the site's own <a href="/#method" data-link>Buyer Score</a> for how we rate the six shopping quarters editorially.</p>
             <div class="mx-links" style="margin-top:20px;">
@@ -578,7 +568,7 @@ sitemapUrls.push({ loc: `${BASE_URL}/about`, priority: '0.4', changefreq: 'yearl
 for (const s of STORES) {
   const canonical = `${BASE_URL}/stores/${s.slug}`;
   const cleanName = cleanStoreName(s.name);
-  const title = buildStoreTitle(cleanName, s.sourceCategory, s.area);
+  const title = s.metaTitle ? `${s.metaTitle} | Bombay Bride` : buildStoreTitle(cleanName, s.sourceCategory, s.area);
   // Stores sharing an area + category otherwise produce near-identical descriptions since only
   // 3-4 variables differ; rotate through a few sentence shapes (deterministic by slug, not
   // random, so rebuilds are stable) to reduce templated-duplicate risk across the 99 pages.
@@ -596,7 +586,7 @@ for (const s of STORES) {
     () => [`${cleanName} is a ${s.sourceCategory.toLowerCase()} in ${s.area}, Mumbai.`, ratingClause, ' Find its address, contact number and directions here.'],
   ];
   const templateIndex = [...s.slug].reduce((h, c) => (h + c.charCodeAt(0)) % descTemplates.length, 0);
-  const description = composeWithinBudget(descTemplates[templateIndex](), 155);
+  const description = s.metaDescription || composeWithinBudget(descTemplates[templateIndex](), 155);
   const crumbItems = [{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Stores', url: `${BASE_URL}/stores` }, { name: s.name, url: canonical }];
   const ld = [
     {
@@ -765,7 +755,7 @@ for (const post of BLOG_POSTS) {
         '@context': 'https://schema.org', '@type': 'BlogPosting',
         headline: post.title, description: post.excerpt, url: canonical,
         image: `${BASE_URL}/og-image.png?v=noir2`,
-        datePublished: post.date, dateModified: post.date,
+        datePublished: post.date, dateModified: post.updated || post.date,
         author: { '@type': 'Organization', name: 'Bombay Bride', url: BASE_URL },
         publisher: { '@type': 'Organization', name: 'Bombay Bride', url: BASE_URL, logo: { '@type': 'ImageObject', url: `${BASE_URL}/og-image.png?v=noir2` } },
         mainEntityOfPage: canonical,
@@ -775,7 +765,7 @@ for (const post of BLOG_POSTS) {
     bodyHtml: blogPostHtml(post),
     crumbs: crumbItems,
   }));
-  sitemapUrls.push({ loc: canonical, priority: '0.7', changefreq: 'monthly', lastmod: post.date });
+  sitemapUrls.push({ loc: canonical, priority: '0.7', changefreq: 'monthly', lastmod: post.updated || post.date });
 }
 
 // /map — no real content to pre-render (it's a canvas), but give it real meta + a noscript index

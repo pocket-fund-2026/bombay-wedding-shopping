@@ -41,7 +41,7 @@ POPIN - KANDIVALI is tagged for indian-wear, wedding, bridal, based in Kandivali
 
 ## Guides that mention this store
 
-- [Wedding Shopping From Andheri to Borivali: 10 Stores](https://bombay-bride.com/blog/andheri-to-borivali-wedding-shopping-western-suburbs)
+- [Wedding Shopping From Andheri to Borivali, by Suburb](https://bombay-bride.com/blog/andheri-to-borivali-wedding-shopping-western-suburbs)
 - [Mumbai Wedding Stores With 1,000+ Reviews: 17 Listed](https://bombay-bride.com/blog/most-reviewed-wedding-stores-mumbai-1000-plus-reviews)
 
 ## Evidence & sourcing

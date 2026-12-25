@@ -39,6 +39,11 @@ Bridal shop
 
 Madhuri Sarees is tagged for indian-wear, wedding, bridal, saree, based in Mumbai (South Mumbai).
 
+## Guides that mention this store
+
+- [Wedding Saree Shops in Mumbai: Paithani, Banarasi, Silk](https://bombay-bride.com/blog/wedding-saree-shops-mumbai-paithani-banarasi-silk)
+- [Wedding Shopping From Andheri to Borivali, by Suburb](https://bombay-bride.com/blog/andheri-to-borivali-wedding-shopping-western-suburbs)
+
 ## Evidence & sourcing
 
 Name, address, category and any phone number come from [this public page](https://www.weddingwire.in/bridal-lehenga/madhuri-sarees--e46774), read on 2026-12-22. We have not visited or called the store, and we hold no rating or opening hours for it. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.

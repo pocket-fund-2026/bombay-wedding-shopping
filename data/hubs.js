@@ -90,6 +90,20 @@ function hubLinksHtml(hubs, heading) {
   if (!hubs.length) return '';
   return `<div class="hub-links"><h5>${hubEsc(heading || 'Best-of guides')}</h5><div class="hub-link-row">${hubs.map(h => `<a href="/guides/${h.slug}" data-link>${hubEsc(h.h1)}</a>`).join('')}</div></div>`;
 }
+// Reverse links: posts that already link to a store/market page. Gives Google a path from
+// the store pages into the blog (most posts sat "Discovered - not indexed"). Shared, because
+// js/app.js re-renders on load and would otherwise drop these links from the rendered page.
+function postsLinking(href) {
+  return BLOG_POSTS.filter(p => p.body.includes(`"${href}"`)).sort((a, b) => b.date.localeCompare(a.date));
+}
+function guideLinksHtml(posts, heading) {
+  if (!posts.length) return '';
+  return `<h2>${heading}</h2><ul class="guide-links">${posts.slice(0, 5).map(p => `<li><a href="/blog/${p.slug}" data-link>${hubEsc(p.title)}</a></li>`).join('')}</ul>`;
+}
+function storeGuideLinksHtml(s, market) {
+  const own = postsLinking(`/stores/${s.slug}`);
+  return guideLinksHtml(own.length ? own : (market ? postsLinking(`/markets/${market.slug}`) : []), 'Guides that mention this store');
+}
 function hubBodyHtml(h, cardHtml) {
   const list = hubStores(h);
   const blogs = h.blogs.map(slug => BLOG_POSTS.find(p => p.slug === slug)).filter(Boolean);

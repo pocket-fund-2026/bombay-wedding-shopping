@@ -42,6 +42,7 @@ Nalli, Oberoi Mall is tagged for indian-wear, wedding, bridal, saree, based in G
 ## Guides that mention this store
 
 - [Wedding Saree Shops in Mumbai: Paithani, Banarasi, Silk](https://bombay-bride.com/blog/wedding-saree-shops-mumbai-paithani-banarasi-silk)
+- [Wedding Shopping From Andheri to Borivali, by Suburb](https://bombay-bride.com/blog/andheri-to-borivali-wedding-shopping-western-suburbs)
 
 ## Evidence & sourcing
 

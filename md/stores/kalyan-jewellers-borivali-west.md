@@ -39,6 +39,10 @@ Jewellery Store
 
 In Borivali West (Western Mumbai), Kalyan Jewellers, Borivali West lists under jewellery, wedding, bridal.
 
+## Guides that mention this store
+
+- [Wedding Shopping From Andheri to Borivali, by Suburb](https://bombay-bride.com/blog/andheri-to-borivali-wedding-shopping-western-suburbs)
+
 ## Evidence & sourcing
 
 Name, address, category and any phone number come from [this public page](https://www.weddingwire.in/bridal-jewellery/kalyan-jewellers-borivali-west--e202261), read on 2026-12-22. We have not visited or called the store, and we hold no rating or opening hours for it. Coordinates are placed at the general area center because the address text didn't resolve to a specific street match — treat the pin as approximate only. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.

@@ -39,6 +39,10 @@ Jewellery Store
 
 Silver Art Jewellery's listing on Bombay Bride covers jewellery, wedding, bridal, custom, out of Mumbai (South Mumbai).
 
+## Guides that mention this store
+
+- [Wedding Shopping From Andheri to Borivali, by Suburb](https://bombay-bride.com/blog/andheri-to-borivali-wedding-shopping-western-suburbs)
+
 ## Evidence & sourcing
 
 Name, address, category and any phone number come from [this public page](https://www.weddingwire.in/bridal-jewellery/silver-art-jewellery--e133804), read on 2026-12-22. We have not visited or called the store, and we hold no rating or opening hours for it. Coordinates are geocoded from the listed address (OpenStreetMap Nominatim) and should be close, but treat the pin as approximate. No curated/editorial score is attached to individual stores in this dataset — see the site's own [Buyer Score](https://bombay-bride.com/#method) for how we rate the six shopping quarters editorially.

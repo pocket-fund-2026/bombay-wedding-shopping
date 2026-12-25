@@ -43,7 +43,7 @@ The stores below are the ones our directory tags as bridal shops. Most are on up
 
 ## Just over the border in Vile Parle
 
-[Asbaab by Madiha Farooq](https://bombay-bride.com/stores/asbaab-by-madiha-farooq) is rated 4.8 from 1,900 ratings and closes at 8:30pm. A reviewer calls it a “perfect place for wedding shopping.” It sits on Pandit Jawaharlal Nehru Road, so plan it as a separate stop.
+[Asbaab by Madiha Farooq](https://bombay-bride.com/stores/asbaab-by-madiha-farooq) is rated 4.8 from 1,900 ratings and closes at 8:30pm. A reviewer calls it a “perfect place for wedding shopping.” It sits on Pandit Jawaharlal Nehru Road, so plan it as a separate stop. For shops further north, see [Andheri to Borivali by suburb](https://bombay-bride.com/blog/andheri-to-borivali-wedding-shopping-western-suburbs).
 
 ## How to plan one evening
 

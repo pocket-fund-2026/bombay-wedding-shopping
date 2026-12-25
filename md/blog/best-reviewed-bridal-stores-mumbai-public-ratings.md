@@ -15,15 +15,15 @@ Bridal Stores · Directory · Planning · 19 Oct 2026
 
 Ten Mumbai bridal stores hold a 4.7 or higher public rating on 300+ reviews. Where they are, what shoppers say, and what a star rating cannot tell you.
 
-**Quick answer:** Of the 50 wedding-category stores in the Bombay Bride directory, ten hold a public rating of 4.7 or higher on at least 300 reviews. Sony Bridals in Kalbadevi, Wear It Once Store in Dadar-Matunga, 3M Fashion and Feathership Design Couture share the top rating of 4.9. Treat the stars as a shortlist, not a verdict.
+**Quick answer:** Ten bridal stores in the Bombay Bride directory hold a public rating of 4.7 or higher on at least 300 reviews. Sony Bridals in Kalbadevi, Wear It Once Store in Dadar-Matunga, 3M Fashion and Feathership Design Couture share the top rating of 4.9. Treat the stars as a shortlist, not a verdict.
 
 Ask ten brides where to buy a lehenga and you will hear ten different names. A public rating is at least a number you can compare. This guide sorts the directory's bridal listings by that number, adds a review-count floor so a handful of friendly reviews cannot dominate, and says plainly what the numbers leave out.
 
 ## How we picked these ten
 
-The Bombay Bride directory lists 109 real stores, and 50 of them fall in the wedding category. We kept stores with a public rating of 4.7 or higher and at least 300 public reviews. Ratings and review counts are the public Google Maps values supplied to the site operator and reproduced as given. We have not re-verified them, and they change. Store coordinates are approximate.
+On 25 December 2026 our wedding category had 151 stores, and only 45 of them had a public rating. Most of the others were added in December from shop and directory pages. We hold no rating for them, so they cannot appear here however good they are. From the 45, we kept stores with a public rating of 4.7 or higher and at least 300 public reviews. Ratings and review counts are the public Google Maps values supplied to the site operator and reproduced as given. We have not re-verified them, and they change. Store coordinates are approximate.
 
-Our own Buyer Score rates the six shopping quarters, not individual stores, so nothing below is a store score from us.
+Our own Buyer Score rates the six shopping quarters, not individual stores, so nothing below is a store score from us. This list is about rating first. If you want to know which stores the most people have rated, see [stores with 1,000+ reviews](https://bombay-bride.com/blog/most-reviewed-wedding-stores-mumbai-1000-plus-reviews).
 
 ## The ten best-reviewed bridal stores
 

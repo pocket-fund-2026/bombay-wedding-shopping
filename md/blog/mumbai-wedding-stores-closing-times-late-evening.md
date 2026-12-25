@@ -65,6 +65,7 @@ Of the 99 stores with a captured time, 19 close by 7:30 pm, 59 close between 8 p
 - Call ahead on Sundays and around festivals. We only hold one closing time per store, not a weekly schedule.
 - Pair this with ratings: [wedding stores by area and public rating](https://bombay-bride.com/blog/mumbai-wedding-stores-by-area-ratings) shows how many reviews sit behind each area.
 - Planning a full day instead? The [out-of-towners itinerary](https://bombay-bride.com/blog/mumbai-wedding-shopping-itinerary-out-of-towners) covers the daytime route.
+- Shopping near home in the western suburbs? See the shops listed from [Andheri to Borivali](https://bombay-bride.com/blog/andheri-to-borivali-wedding-shopping-western-suburbs).
 
 ## Frequently asked questions
 

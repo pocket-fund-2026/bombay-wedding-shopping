@@ -41,7 +41,7 @@ In Borivali West (Western Mumbai), Manubhai Jewellers lists under jewellery, wed
 
 ## Guides that mention this store
 
-- [Wedding Shopping From Andheri to Borivali: 10 Stores](https://bombay-bride.com/blog/andheri-to-borivali-wedding-shopping-western-suburbs)
+- [Wedding Shopping From Andheri to Borivali, by Suburb](https://bombay-bride.com/blog/andheri-to-borivali-wedding-shopping-western-suburbs)
 - [Mumbai Wedding Jewellers: 5 Listed, 1 Public Rating](https://bombay-bride.com/blog/mumbai-wedding-jewellers-listed-ratings-gap)
 
 ## Evidence & sourcing

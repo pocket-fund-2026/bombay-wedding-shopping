@@ -71,7 +71,7 @@ const BLOG_POSTS = [
       <p>The bridal saree and the bridal lehenga pull from two genuinely different parts of Mumbai's wedding-shopping map &mdash; different quarters, different buying logic, and different kinds of trip. Neither is the "right" answer; it depends on what the rest of the wedding looks like.</p>
       <h2>The case for a saree: Mulji Jetha &amp; Kalbadevi</h2>
       <p>Mumbai's wholesale saree and fabric core sits one lane over from Zaveri Bazaar's gold, in <a href="/markets/mulji-jetha-kalbadevi" data-link><strong>Mulji Jetha &amp; Kalbadevi</strong></a> &mdash; textile halls stacked floor to ceiling with Banarasi, Paithani and Kanjeevaram silk, sold by people who've been measuring out zari for decades. <strong>Mulji Jetha Cloth Market</strong> is the wholesale hall itself, hundreds of stalls under one roof; <strong>Kimatrai Fabrics</strong> specialises in bridal fabric and dupattas. This is a fabric-by-the-metre, blouse-piece-haggling kind of trip &mdash; it rewards knowing roughly what you want and having room in the schedule to compare.</p>
-      <p>For a more curated, temple-jewellery-adjacent saree trip, <a href="/markets/dadar-matunga" data-link><strong>Dadar&ndash;Matunga</strong></a> is the other real option &mdash; <a href="https://lbb.in/mumbai/saris-in-matunga-shopping-mumbai/">Nalli's in Matunga East</a>, on Telang Road, is a long-listed stop for South Indian silk. Call first: the Nalli brand's <a href="https://www.nalli.com/pages/india-stores">own store list</a> shows Mahalakshmi, Goregaon and Thane, not Matunga.</p>
+      <p>For a more curated, temple-jewellery-adjacent saree trip, <a href="/markets/dadar-matunga" data-link><strong>Dadar&ndash;Matunga</strong></a> is the other real option &mdash; <a href="https://lbb.in/mumbai/saris-in-matunga-shopping-mumbai/">Nalli's in Matunga East</a>, on Telang Road, is a long-listed stop for South Indian silk. Call first: the Nalli brand's <a href="https://www.nalli.com/pages/india-stores">own store list</a> shows Mahalakshmi, Goregaon and Thane, not Matunga. Our <a href="/blog/wedding-saree-shops-mumbai-paithani-banarasi-silk" data-link>guide to Paithani, Banarasi and silk saree shops</a> has addresses and hours for each.</p>
       <h2>The case for a lehenga: Bandra's Hill &amp; Linking Road</h2>
       <p>Designer ateliers and boutique lehenga studios cluster in <a href="/markets/bandra-hill-linking-road" data-link><strong>Bandra</strong></a> rather than open bazaar lanes &mdash; fixed prices, an appointment culture, and the shortest tailoring turnaround in the city if you're paying for it. It's the strongest quarter for a styled, made-to-measure lehenga fitting, though it means booking ahead rather than walking in, especially in wedding season.</p>
       <p>Individual bridal-wear stores worth knowing across the city's lehenga-focused listings include <a href="/stores/manpasand-bridal" data-link>Manpasand Bridal</a> and <a href="/stores/chamee-and-palak" data-link>Chamee and Palak</a> in Dadar&ndash;Matunga, and <a href="/stores/zarkash-bridals" data-link>Zarkash Bridals</a> and <a href="/stores/sony-bridals" data-link>Sony Bridals</a> in Kalbadevi for a more bazaar-adjacent option at a different price point than Bandra's ateliers.</p>
@@ -168,7 +168,7 @@ const BLOG_POSTS = [
       <h2>The designer cluster</h2>
       <p>Our directory lists 12 stores in Dadar&ndash;Matunga, and the density of designer-labelled bridal wear here is real, not padding. <a href="/stores/aari" data-link>Aari</a> carries the area's biggest public review count by far &mdash; 8,600 reviews at a 4.6 rating &mdash; alongside smaller, equally well-rated studios like <a href="/stores/sandhya-shah-designer-clothing-store" data-link>Sandhya Shah Designer Clothing Store</a> (4.8/5, 370 reviews) and <a href="/stores/novelty-exclusive-lehenga-store" data-link>Novelty &ndash; Exclusive Lehenga Store</a> (4.8/5). If Bandra's ateliers feel priced beyond the budget, this is the quarter worth checking before assuming a designer lehenga is out of reach entirely.</p>
       <h2>Nauvari, Kanjeevaram and temple jewellery</h2>
-      <p>For the traditional Maharashtrian nauvari drape specifically, or a Kanjeevaram silk saree, Matunga is the stronger half of the quarter &mdash; <a href="https://lbb.in/mumbai/saris-in-matunga-shopping-mumbai/">Nalli's in Matunga East</a>, on Telang Road, is the name to start with. It is not on the Nalli brand's <a href="https://www.nalli.com/pages/india-stores">own store list</a>, so call before you travel. <a href="/stores/kulswamini-paithani" data-link>Kulswamini Paithani</a> (4.9/5, 111 reviews) is listed here too, for Paithani specifically rather than Kanjeevaram or nauvari cotton.</p>
+      <p>For the traditional Maharashtrian nauvari drape specifically, or a Kanjeevaram silk saree, Matunga is the stronger half of the quarter &mdash; <a href="https://lbb.in/mumbai/saris-in-matunga-shopping-mumbai/">Nalli's in Matunga East</a>, on Telang Road, is the name to start with. It is not on the Nalli brand's <a href="https://www.nalli.com/pages/india-stores">own store list</a>, so call before you travel. <a href="/stores/kulswamini-paithani" data-link>Kulswamini Paithani</a> (4.9/5, 111 reviews) is listed here too, for Paithani specifically rather than Kanjeevaram or nauvari cotton. See <a href="/blog/wedding-saree-shops-mumbai-paithani-banarasi-silk" data-link>where to buy a Paithani or Banarasi saree</a> for its opening days and how to check the silk.</p>
       <h2>Kabutar Khana: the morning-of flower run</h2>
       <p>Kabutar Khana's flower stalls are a Dadar institution for gajra, garlands and mandap phool, and they're a morning-of errand by design &mdash; flowers bought a day ahead wilt before the ceremony. If Dadar&ndash;Matunga is already on the shopping itinerary for saree or jewellery, it's worth timing the trip so a flower run can happen the same morning as the wedding, not days before.</p>
       <h2>Renting instead of buying, right here in the quarter</h2>
@@ -413,7 +413,7 @@ const BLOG_POSTS = [
       </ul>
       <h2>How to use this list</h2>
       <ul>
-        <li>Treat ratings with few reviews (under about 30) as weak signals.</li>
+        <li>Treat ratings with few reviews (under about 30) as weak signals. Our list of <a href="/blog/best-reviewed-bridal-stores-mumbai-public-ratings" data-link>best-reviewed bridal stores</a> only counts shops with 300 or more.</li>
         <li>Call before travelling: the directory holds hours, not appointment policies or prices.</li>
         <li>Pair Kala Ghoda with a Zaveri Bazaar or Colaba trip; see the <a href="/blog/six-market-mumbai-wedding-shopping-checklist" data-link>six-market checklist</a> and the <a href="/blog/mumbai-wedding-shopping-budget-splits" data-link>budget split guide</a>.</li>
       </ul>
@@ -431,14 +431,15 @@ const BLOG_POSTS = [
     slug: "best-reviewed-bridal-stores-mumbai-public-ratings",
     title: "Best-Reviewed Bridal Stores in Mumbai (4.7+)",
     date: "2026-10-19",
+    updated: "2026-12-25",
     excerpt: "Ten Mumbai bridal stores hold a 4.7 or higher public rating on 300+ reviews. Where they are, what shoppers say, and what a star rating cannot tell you.",
     tags: ["Bridal Stores","Directory","Planning"],
     body: `
-      <p><strong>Quick answer:</strong> Of the 50 wedding-category stores in the Bombay Bride directory, ten hold a public rating of 4.7 or higher on at least 300 reviews. Sony Bridals in Kalbadevi, Wear It Once Store in Dadar-Matunga, 3M Fashion and Feathership Design Couture share the top rating of 4.9. Treat the stars as a shortlist, not a verdict.</p>
+      <p><strong>Quick answer:</strong> Ten bridal stores in the Bombay Bride directory hold a public rating of 4.7 or higher on at least 300 reviews. Sony Bridals in Kalbadevi, Wear It Once Store in Dadar-Matunga, 3M Fashion and Feathership Design Couture share the top rating of 4.9. Treat the stars as a shortlist, not a verdict.</p>
       <p>Ask ten brides where to buy a lehenga and you will hear ten different names. A public rating is at least a number you can compare. This guide sorts the directory&#39;s bridal listings by that number, adds a review-count floor so a handful of friendly reviews cannot dominate, and says plainly what the numbers leave out.</p>
       <h2>How we picked these ten</h2>
-      <p>The Bombay Bride directory lists 109 real stores, and 50 of them fall in the wedding category. We kept stores with a public rating of 4.7 or higher and at least 300 public reviews. Ratings and review counts are the public Google Maps values supplied to the site operator and reproduced as given. We have not re-verified them, and they change. Store coordinates are approximate.</p>
-      <p>Our own Buyer Score rates the six shopping quarters, not individual stores, so nothing below is a store score from us.</p>
+      <p>On 25 December 2026 our wedding category had 151 stores, and only 45 of them had a public rating. Most of the others were added in December from shop and directory pages. We hold no rating for them, so they cannot appear here however good they are. From the 45, we kept stores with a public rating of 4.7 or higher and at least 300 public reviews. Ratings and review counts are the public Google Maps values supplied to the site operator and reproduced as given. We have not re-verified them, and they change. Store coordinates are approximate.</p>
+      <p>Our own Buyer Score rates the six shopping quarters, not individual stores, so nothing below is a store score from us. This list is about rating first. If you want to know which stores the most people have rated, see <a href="/blog/most-reviewed-wedding-stores-mumbai-1000-plus-reviews" data-link>stores with 1,000+ reviews</a>.</p>
       <h2>The ten best-reviewed bridal stores</h2>
       <p>Listed from the highest rating, with the larger review count first when ratings tie.</p>
       <ul>
@@ -512,7 +513,7 @@ const BLOG_POSTS = [
       <h2>Natraj Market and Vivaaha</h2>
       <p><a href="/stores/natraj-market" data-link>Natraj Market</a> is listed as open 24 hours and has 4.2 from 8,700 ratings, the most of any listing in this guide. One reviewer says lehengas there &ldquo;start from rs 1500.&rdquo; Inside the market, <a href="/stores/vivaaha" data-link>Vivaaha</a> (shop 30, first floor) is rated 4.2 from 562 ratings and closes at 9pm. Treat the quoted price as one person's experience, not a rate card.</p>
       <h2>Just over the border in Vile Parle</h2>
-      <p><a href="/stores/asbaab-by-madiha-farooq" data-link>Asbaab by Madiha Farooq</a> is rated 4.8 from 1,900 ratings and closes at 8:30pm. A reviewer calls it a &ldquo;perfect place for wedding shopping.&rdquo; It sits on Pandit Jawaharlal Nehru Road, so plan it as a separate stop.</p>
+      <p><a href="/stores/asbaab-by-madiha-farooq" data-link>Asbaab by Madiha Farooq</a> is rated 4.8 from 1,900 ratings and closes at 8:30pm. A reviewer calls it a &ldquo;perfect place for wedding shopping.&rdquo; It sits on Pandit Jawaharlal Nehru Road, so plan it as a separate stop. For shops further north, see <a href="/blog/andheri-to-borivali-wedding-shopping-western-suburbs" data-link>Andheri to Borivali by suburb</a>.</p>
       <h2>How to plan one evening</h2>
       <ul>
         <li>Start the stores with the earliest closing times (ARHA at 7:30pm, Feathership and Roopkala at 8pm) and finish with Styleyug (9:30pm) or Natraj Market.</li>
@@ -729,6 +730,7 @@ const BLOG_POSTS = [
         <li>Call ahead on Sundays and around festivals. We only hold one closing time per store, not a weekly schedule.</li>
         <li>Pair this with ratings: <a href="/blog/mumbai-wedding-stores-by-area-ratings" data-link>wedding stores by area and public rating</a> shows how many reviews sit behind each area.</li>
         <li>Planning a full day instead? The <a href="/blog/mumbai-wedding-shopping-itinerary-out-of-towners" data-link>out-of-towners itinerary</a> covers the daytime route.</li>
+        <li>Shopping near home in the western suburbs? See the shops listed from <a href="/blog/andheri-to-borivali-wedding-shopping-western-suburbs" data-link>Andheri to Borivali</a>.</li>
       </ul>
       <h2>Frequently asked questions</h2>
       <h3>Which Mumbai wedding stores stay open late?</h3>
@@ -805,55 +807,102 @@ const BLOG_POSTS = [
   },
   {
     slug: 'andheri-to-borivali-wedding-shopping-western-suburbs',
-    title: "Wedding Shopping From Andheri to Borivali: 10 Stores",
+    title: "Wedding Shopping From Andheri to Borivali, by Suburb",
     date: '2026-12-01',
-    excerpt: "10 stores in the Bombay Bride directory sit between Vile Parle and Borivali. Ratings, closing times, which are bridal shops, and where listing data is missing.",
+    updated: '2026-12-25',
+    excerpt: "Bridal shops and jewellers from Vile Parle and Juhu up to Borivali, listed by suburb with addresses, and which ones to call before you travel.",
     tags: ['Western Suburbs', 'Bridal', 'Planning'],
     faq: [
-      { q: 'Where can I shop for bridal wear in Andheri West?', a: "Our directory lists four stores in Andheri West. Two are listed as bridal shops, Tajore (4.8 from 167 reviews) and Beautiful Bride (4.7 from 105). Tirumala Shopping Centre and Eliperi Fashion are listed as clothing stores." },
-      { q: 'Which western suburbs store has the most public reviews?', a: "Tirumala Shopping Centre in Andheri West, with about 5,200 reviews at 4.1, followed by POPIN in Kandivali with about 3,200 at 4.4." },
-      { q: 'Which of these stores closes latest?', a: "Eliperi Fashion and Tirumala Shopping Centre, both in Andheri West, are listed as closing at 9:30 pm. Listed hours are a snapshot, so call before you go." },
-      { q: 'Is there a bridal jeweller in Borivali?', a: "We list Manubhai Jewellers on Lokmanya Tilak Road, Borivali West. The listing has no public rating or closing time." },
+      { q: "Where can I shop for bridal wear in Andheri West?", a: "Tajore (4.8 from 167 reviews) and Beautiful Bride (4.7 from 105) are the two bridal shops we list with public ratings. Dezaki in Lokhandwala, Bharti's and Soniya Creation are also listed as bridal shops, without ratings." },
+      { q: "Which bridal shops are listed in Borivali West?", a: "Manyavar and Mohey on SV Road, Pushkar Bridal, Dhaaga, and two in IC Colony: Shubh Wedding Collection and Elle Bridal Creations. We hold no public rating for any of them." },
+      { q: "Is there a bridal jeweller in Borivali?", a: "Yes. We list nine jewellers in Borivali West, including Manubhai Jewellers, PNG Jewellers, Senco Gold & Diamonds, Kalyan Jewellers and Tribhovandas Bhimji Zaveri." },
+      { q: "Which of these stores closes latest?", a: "Of the seven with a closing time in our directory, Eliperi Fashion and Tirumala Shopping Centre in Andheri West are latest, at 9:30 pm. Listed hours are a snapshot, so call before you go." },
     ],
     body: `
-      <p><strong>Quick answer:</strong> The Bombay Bride directory lists 10 stores from Vile Parle north to Borivali: four in Andheri West, two in Juhu and one each in Vile Parle, Malad East, Kandivali and Borivali West. Six are listed as bridal shops. Seven have a public rating, from 4.1 to 4.8. The other three, both Juhu studios and the Borivali jeweller, show no rating or hours.</p>
-      <p><em>Last updated 1 December 2026.</em></p>
-      <h2>Andheri West</h2>
-      <ul>
-        <li><a href="/stores/tajore" data-link>Tajore</a>, New Link Road: bridal shop, 4.8 from 167 reviews, listed closing 8 pm</li>
-        <li><a href="/stores/beautiful-bride" data-link>Beautiful Bride</a>, Sahar: bridal shop, 4.7 from 105 reviews, listed closing 6 pm</li>
-        <li><a href="/stores/eliperi-fashion-india-pvt-ltd" data-link>Eliperi Fashion</a>, opposite Adani Western Heights: clothing store, 4.4 from 399 reviews, listed closing 9:30 pm</li>
-        <li><a href="/stores/tirumala-shopping-centre" data-link>Tirumala Shopping Centre</a>, JP Road: clothing store, 4.1 from about 5,200 reviews, listed closing 9:30 pm</li>
-      </ul>
+      <p><strong>Quick answer:</strong> For clothes, start in Andheri West, Malad or Borivali West, which have the most bridal shops in our directory for this side of the city. For jewellery, go to Borivali West, where we list nine jewellers. Seven stores between Vile Parle and Borivali have a public rating, led by Tajore in Andheri West and Asbaab in Vile Parle at 4.8.</p>
+      <p><em>Last updated 25 December 2026, with the stores added to our directory during December.</em></p>
+      <h2>Stores with a public rating</h2>
+      <p>Only these seven have a rating and a closing time in our data. For every other store below, we have an address but no rating or hours.</p>
+      <div class="table-scroll"><table>
+      <thead><tr><th>Store</th><th>Suburb</th><th>Rating</th><th>Listed closing</th></tr></thead>
+      <tbody>
+      <tr><td><a href="/stores/tajore" data-link>Tajore</a></td><td>Andheri West</td><td>4.8 from 167</td><td>8 pm</td></tr>
+      <tr><td><a href="/stores/asbaab-by-madiha-farooq" data-link>Asbaab by Madiha Farooq</a></td><td>Vile Parle</td><td>4.8 from about 1,900</td><td>8:30 pm</td></tr>
+      <tr><td><a href="/stores/beautiful-bride" data-link>Beautiful Bride</a></td><td>Andheri West</td><td>4.7 from 105</td><td>6 pm</td></tr>
+      <tr><td><a href="/stores/popin-kandivali" data-link>POPIN</a></td><td>Kandivali</td><td>4.4 from about 3,200</td><td>9 pm</td></tr>
+      <tr><td><a href="/stores/eliperi-fashion-india-pvt-ltd" data-link>Eliperi Fashion</a></td><td>Andheri West</td><td>4.4 from 399</td><td>9:30 pm</td></tr>
+      <tr><td><a href="/stores/gangore-bridal-studio-best-ethnic-wear-store-gown-shop-and-d" data-link>Gangore Bridal Studio</a></td><td>Malad East</td><td>4.4 from 242</td><td>8:30 pm</td></tr>
+      <tr><td><a href="/stores/tirumala-shopping-centre" data-link>Tirumala Shopping Centre</a></td><td>Andheri West</td><td>4.1 from about 5,200</td><td>9:30 pm</td></tr>
+      </tbody></table></div>
       <h2>Vile Parle and Juhu</h2>
       <ul>
-        <li><a href="/stores/asbaab-by-madiha-farooq" data-link>Asbaab by Madiha Farooq</a>, Vile Parle: bridal shop, 4.8 from about 1,900 reviews, listed closing 8:30 pm</li>
-        <li><a href="/stores/pernia-s-pop-up-studio-juhu" data-link>Pernia&#39;s Pop-Up Studio, Juhu</a>, Juhu Tara Road: listed as a bridal shop, no rating or hours in our data</li>
-        <li><a href="/stores/kimaya-juhu" data-link>Kimaya, Juhu</a>, Juhu Tara Road: designer clothing store, no rating or hours in our data</li>
+        <li><a href="/stores/pernia-s-pop-up-studio-juhu" data-link>Pernia&#39;s Pop-Up Studio, Juhu</a> and <a href="/stores/nivedita-saboo-couture" data-link>Nivedita Saboo Couture</a>: both give 30B, High Tide, Juhu Tara Road, so you can see them in one stop</li>
+        <li><a href="/stores/kimaya-juhu" data-link>Kimaya, Juhu</a>, opposite Hotel Sea Princess, Juhu Tara Road: designer clothing store</li>
+        <li><a href="/stores/pallavi-goyal" data-link>Pallavi Goyal</a> and <a href="/stores/inaara-priya-dewnani" data-link>Inaara-Priya Dewnani</a>, also on Juhu Tara Road: designer clothing stores</li>
+        <li><a href="/stores/chheda-jewellers" data-link>Chheda Jewellers</a> and <a href="/stores/sangeeta-jewellers" data-link>Sangeeta Jewellers</a>: both on Monghibai Road, Vile Parle East</li>
+        <li><a href="/stores/sunita-gupta-jewellery" data-link>Sunita Gupta Jewellery</a>, 1st Gulmohar Cross Road, JVPD: third floor</li>
       </ul>
-      <h2>Malad, Kandivali and Borivali</h2>
+      <h2>Andheri West and Jogeshwari</h2>
       <ul>
-        <li><a href="/stores/gangore-bridal-studio-best-ethnic-wear-store-gown-shop-and-d" data-link>Gangore Bridal Studio</a>, Malad East: bridal shop listing lehengas and gowns, 4.4 from 242 reviews, listed closing 8:30 pm</li>
-        <li><a href="/stores/popin-kandivali" data-link>POPIN, Kandivali</a>: bridal shop, 4.4 from about 3,200 reviews, listed closing 9 pm</li>
-        <li><a href="/stores/manubhai-jewellers" data-link>Manubhai Jewellers</a>, Borivali West: jewellery store, no rating or hours in our data</li>
+        <li><a href="/stores/dezaki-andheri-lokhandwala" data-link>Dezaki</a>, RNA Arcade, Lokhandwala Complex: listed as a bridal shop</li>
+        <li><a href="/stores/bharti-s" data-link>Bharti&#39;s</a>, Vastu Precinct, Lokhandwala Complex Road: listed as a bridal shop</li>
+        <li><a href="/stores/soniya-creation" data-link>Soniya Creation</a>, Yamuna Nagar: listed as a bridal shop, at a fourth-floor flat address</li>
+        <li><a href="/stores/zohra-textiles-corporation" data-link>Zohra Textiles Corporation</a>, Station Road, Jogeshwari West: listed as a bridal shop, on a fourth floor</li>
+        <li><a href="/stores/senco-gold-diamonds-lokhandwala" data-link>Senco Gold &amp; Diamonds, Lokhandwala</a>, <a href="/stores/malabar-gold-diamonds" data-link>Malabar Gold &amp; Diamonds</a> and <a href="/stores/kalyan-jewellers-andheri-west" data-link>Kalyan Jewellers</a>: jewellers on or just off New Link Road</li>
+        <li><a href="/stores/p-k-jewellers" data-link>P.K. Jewellers</a>, Dawood Baug Road: jeweller</li>
+      </ul>
+      <h2>Goregaon</h2>
+      <ul>
+        <li><a href="/stores/nalli-oberoi-mall" data-link>Nalli</a>, second floor, Oberoi Mall, Goregaon East: silk sarees. See our <a href="/blog/wedding-saree-shops-mumbai-paithani-banarasi-silk" data-link>wedding saree shops guide</a> for its hours</li>
+        <li><a href="/stores/fizzy-goblet-oberoi-mall" data-link>Fizzy Goblet</a>, first floor, Oberoi Mall: accessories, in the same building as Nalli</li>
+        <li><a href="/stores/aura-design-studio" data-link>Aura Design Studio</a>, Atlanta Estate, off the Western Express Highway: listed as a bridal shop</li>
+        <li><a href="/stores/kalki-fashion-goregaon" data-link>Kalki Fashion, Goregaon</a>, Ease Zone Mall, Sunder Nagar: listed as a bridal shop</li>
+        <li><a href="/stores/riwaaya" data-link>Riwaaya</a>, Siddhartha Nagar, Goregaon West: listed as a bridal shop</li>
+        <li><a href="/stores/shankaram" data-link>Shankaram</a>, Gokuldham Market, Goregaon East: jeweller</li>
+      </ul>
+      <h2>Malad</h2>
+      <ul>
+        <li><a href="/stores/neeru-s-infiniti-mall" data-link>Neeru&#39;s</a> and <a href="/stores/manyavar-and-mohey-infiniti-mall-malad" data-link>Manyavar and Mohey</a>, Infiniti Mall, Malad West: bridal wear under one roof</li>
+        <li><a href="/stores/suman-rungta" data-link>Suman Rungta</a>, near Sainath Shopping Centre, SV Road: listed as a bridal shop</li>
+        <li><a href="/stores/madhuri-sarees" data-link>Madhuri Sarees</a>, Sundervan, SV Road: listed for sarees</li>
+        <li><a href="/stores/ashu-collections-malad-west" data-link>Ashu Collections</a>, Evershine Nagar, and <a href="/stores/new-designer-fashion" data-link>New Designer Fashion</a>, Marve Road: listed as bridal shops</li>
+        <li><a href="/stores/lehjaa-ethnic-house" data-link>Lehjaa Ethnic House</a> and <a href="/stores/mamta-creation" data-link>Mamta Creation</a>, Malad West: listed as bridal shops, both at apartment addresses</li>
+        <li><a href="/stores/b-r-jewellers" data-link>B.R. Jewellers</a>, <a href="/stores/silver-art-jewellery" data-link>Silver Art Jewellery</a> and <a href="/stores/surbhi-jewellers" data-link>Surbhi Jewellers</a>: jewellers, the first two on Station Road, Malad West</li>
+      </ul>
+      <h2>Kandivali</h2>
+      <ul>
+        <li><a href="/stores/sneha-parekh" data-link>Sneha Parekh</a> and <a href="/stores/sushila-enterprises" data-link>Sushila Enterprises</a> (Kandivali East): listed as bridal shops</li>
+        <li><a href="/stores/monika-srivastava" data-link>Monika Srivastava</a>, Galaxy Heights, near Atharva College: designer clothing store</li>
+        <li><a href="/stores/shyam-jewellers" data-link>Shyam Jewellers</a>, Shankar Lane, Kandivali West, and <a href="/stores/desire-art-jewellery" data-link>Desire Art Jewellery</a>, Thakur Village, Kandivali East: jewellers</li>
+      </ul>
+      <h2>Borivali West</h2>
+      <ul>
+        <li><a href="/stores/manyavar-and-mohey-sv-road-borivali" data-link>Manyavar and Mohey</a>, Aura Biplex, SV Road: lehengas, sarees and groom&#39;s wear</li>
+        <li><a href="/stores/pushkar-bridal" data-link>Pushkar Bridal</a>, Shroff Tower, Sodawala Lane corner: lehengas, sarees and gowns</li>
+        <li><a href="/stores/shubh-wedding-collection" data-link>Shubh Wedding Collection</a> and <a href="/stores/elle-bridal-creations" data-link>Elle Bridal Creations</a>: both in IC Colony, so pair them</li>
+        <li><a href="/stores/dhaaga" data-link>Dhaaga</a>, Chandavarkar Cross Road 1: listed for custom work, at an apartment address</li>
+        <li><a href="/stores/manubhai-jewellers" data-link>Manubhai Jewellers</a>, <a href="/stores/png-jewellers-borivali-west" data-link>PNG Jewellers</a> and <a href="/stores/tribhovandas-bhimji-zaveri-borivali" data-link>Tribhovandas Bhimji Zaveri</a>: jewellers on or just off Lokmanya Tilak Road</li>
+        <li><a href="/stores/waman-hari-pethe-sons-borivali-west" data-link>Waman Hari Pethe Sons</a>, <a href="/stores/niki-jewels" data-link>Niki Jewels</a> and <a href="/stores/tiptop-point-borivali" data-link>TipTop Point</a>: jewellers on Shimpoli Road</li>
+        <li><a href="/stores/kalyan-jewellers-borivali-west" data-link>Kalyan Jewellers</a> and <a href="/stores/jewel-palace" data-link>Jewel Palace</a> on SV Road, and <a href="/stores/senco-gold-diamonds-borivali" data-link>Senco Gold &amp; Diamonds</a> on Chandavarkar Lane: jewellers</li>
       </ul>
       <h2>How to plan the day</h2>
       <ul>
-        <li><strong>Early start:</strong> Beautiful Bride has the earliest listed closing time at 6 pm, so visit it first.</li>
-        <li><strong>Evening:</strong> Eliperi Fashion and Tirumala Shopping Centre are listed open to 9:30 pm. See <a href="/blog/mumbai-wedding-stores-closing-times-late-evening" data-link>stores by closing time</a>.</li>
-        <li><strong>Pick one direction:</strong> the stores spread from Juhu to Borivali, so group visits by locality instead of crossing back and forth.</li>
-        <li><strong>Compare with Santacruz:</strong> it has more listings in one place; see the <a href="/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai" data-link>Santacruz and Natraj Market guide</a>.</li>
+        <li><strong>Call the apartment addresses first.</strong> Soniya Creation, Zohra Textiles, Lehjaa, Mamta Creation and Dhaaga all list an upper floor or flat, so check that they take visitors and when.</li>
+        <li><strong>Compare jewellers in Borivali West.</strong> Three are on or just off Lokmanya Tilak Road and three on Shimpoli Road. Read the <a href="/blog/zaveri-bazaar-gold-buying-guide" data-link>gold buying guide</a> before you settle on a set.</li>
+        <li><strong>Start with Beautiful Bride if it is on your list.</strong> It has the earliest listed closing time here, 6 pm. For later options, see <a href="/blog/mumbai-wedding-stores-closing-times-late-evening" data-link>stores by closing time</a>.</li>
+        <li><strong>Work in one direction.</strong> Pick two or three neighbouring suburbs for a day instead of crossing back and forth.</li>
+        <li><strong>Want more shops close together?</strong> See the <a href="/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai" data-link>Santacruz guide</a>. For the other side of the city, see <a href="/blog/ghatkopar-mulund-chembur-wedding-shopping-eastern-suburbs" data-link>Mulund, Ghatkopar and Chembur</a>.</li>
       </ul>
-      <p>Ratings, counts and hours are public Google Maps values supplied to the site operator and not independently re-verified. This list covers only stores in our directory, not every shop in these suburbs. Call before you go.</p>
+      <p>Ratings and hours are public Google Maps values supplied to the site operator and not independently re-verified. The unrated stores come from public shop or wedding directory pages, linked on each store page. We have not visited them or checked prices or stock. This covers only stores in our directory, not every shop in these suburbs.</p>
       <h2>Frequently asked questions</h2>
       <h3>Where can I shop for bridal wear in Andheri West?</h3>
-      <p>Tajore (4.8) and Beautiful Bride (4.7) are the two listed as bridal shops. Tirumala Shopping Centre and Eliperi Fashion are listed as clothing stores.</p>
-      <h3>Which western suburbs store has the most public reviews?</h3>
-      <p>Tirumala Shopping Centre with about 5,200, then POPIN Kandivali with about 3,200.</p>
-      <h3>Which of these stores closes latest?</h3>
-      <p>Eliperi Fashion and Tirumala Shopping Centre, both listed at 9:30 pm.</p>
+      <p>Tajore (4.8 from 167 reviews) and Beautiful Bride (4.7 from 105) are the two bridal shops we list with public ratings. Dezaki in Lokhandwala, Bharti&#39;s and Soniya Creation are also listed as bridal shops, without ratings.</p>
+      <h3>Which bridal shops are listed in Borivali West?</h3>
+      <p>Manyavar and Mohey on SV Road, Pushkar Bridal, Dhaaga, and two in IC Colony: Shubh Wedding Collection and Elle Bridal Creations. We hold no public rating for any of them.</p>
       <h3>Is there a bridal jeweller in Borivali?</h3>
-      <p>Manubhai Jewellers on Lokmanya Tilak Road is listed, without a public rating or closing time.</p>
+      <p>Yes. We list nine jewellers in Borivali West, including Manubhai Jewellers, PNG Jewellers, Senco Gold &amp; Diamonds, Kalyan Jewellers and Tribhovandas Bhimji Zaveri.</p>
+      <h3>Which of these stores closes latest?</h3>
+      <p>Of the seven with a closing time in our directory, Eliperi Fashion and Tirumala Shopping Centre in Andheri West are latest, at 9:30 pm. Listed hours are a snapshot, so call before you go.</p>
       <p>Browse the full <a href="/categories/wedding" data-link>wedding directory</a> or open the <a href="/map" data-link>map</a>.</p>
     `,
     related: ['santacruz-sv-road-natraj-market-wedding-shopping-mumbai', 'mumbai-wedding-stores-closing-times-late-evening', 'most-reviewed-wedding-stores-mumbai-1000-plus-reviews'],
@@ -939,6 +988,7 @@ const BLOG_POSTS = [
     slug: "wedding-saree-shops-mumbai-paithani-banarasi-silk",
     title: "Wedding Saree Shops in Mumbai: Paithani, Banarasi, Silk",
     date: "2026-12-15",
+    updated: "2026-12-25",
     excerpt: "Where to buy a Paithani, Banarasi or South Indian silk wedding saree in Mumbai, with addresses, opening days and how to check that the silk is pure.",
     tags: ["Sarees","Paithani","Banarasi"],
     body: `
@@ -977,6 +1027,18 @@ const BLOG_POSTS = [
       </tr>
       </tbody></table>
       </div><p>The mall stores suit you if you can only shop after work. Older directories also list <a href="https://lbb.in/mumbai/saris-in-matunga-shopping-mumbai/">Nalli's in Matunga East</a>, on Telang Road. It is not on the brand's own list, so call before you travel.</p>
+      <h2>Which other saree shops are listed by area?</h2>
+      <p>These are in our directory for sarees. We have not checked which weaves they stock, so call and ask before you travel.</p>
+      <div class="table-scroll"><table>
+      <thead><tr><th>Area</th><th>Shop</th><th>Address</th></tr></thead>
+      <tbody>
+      <tr><td>Dadar East</td><td><a href="/stores/vijayshree-saree" data-link>Vijayshree Saree</a></td><td>6, Shri Krisna Building, Dada Saheb Phalke Road</td></tr>
+      <tr><td>Parel</td><td><a href="/stores/shrimati-saree-centre" data-link>Shrimati Saree Centre</a></td><td>Veerdarshan Building, G.D. Ambedkar Marg, near the Jain Temple</td></tr>
+      <tr><td>Mulund</td><td><a href="/stores/manoranjan-sarees" data-link>Manoranjan Sarees</a></td><td>Pachrasta, Purushottam Kheraj Road</td></tr>
+      <tr><td>Malad West</td><td><a href="/stores/madhuri-sarees" data-link>Madhuri Sarees</a></td><td>Shop 6, Sundervan, SV Road</td></tr>
+      <tr><td>Govandi</td><td><a href="/stores/vaibhavlaxmi-designer-saree-dresses" data-link>VaibhavLaxmi Designer Saree &amp; Dresses</a></td><td>Shop 2, Rajaput, Kori Dnyati Mahal, Govandi Station Road</td></tr>
+      </tbody></table></div>
+      <p>VaibhavLaxmi is the only one of the five with a public rating in our data, 5.0 from 56 reviews. For more shops near Malad and Goregaon, see <a href="/blog/andheri-to-borivali-wedding-shopping-western-suburbs" data-link>Andheri to Borivali by suburb</a>.</p>
       <h2>How do I tell a Paithani from a Banarasi or a Kanchipuram?</h2>
       <p>Look at the border and the end piece first. Carry this table with you:</p>
       <div class="table-scroll"><table>

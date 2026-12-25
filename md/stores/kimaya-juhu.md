@@ -41,7 +41,7 @@ Kimaya, Juhu is tagged for fashion, designer, indian-wear, wedding, based in Juh
 
 ## Guides that mention this store
 
-- [Wedding Shopping From Andheri to Borivali: 10 Stores](https://bombay-bride.com/blog/andheri-to-borivali-wedding-shopping-western-suburbs)
+- [Wedding Shopping From Andheri to Borivali, by Suburb](https://bombay-bride.com/blog/andheri-to-borivali-wedding-shopping-western-suburbs)
 
 ## Evidence & sourcing
 
