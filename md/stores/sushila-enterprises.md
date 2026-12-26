@@ -3,7 +3,7 @@ title: "Sushila Enterprises — Bridal shop in Kandivali | Bombay Bride"
 url: https://bombay-bride.com/stores/sushila-enterprises
 ---
 
-> Sushila Enterprises, a bridal shop in Kandivali, Mumbai for wedding shopping. Address, phone, hours and directions.
+> Sushila Enterprises, a bridal shop in Kandivali, Mumbai for wedding shopping. Address, phone, hours and directions. See the map and directions.
 
 Skip to content
 

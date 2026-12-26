@@ -3,7 +3,7 @@ title: "Fashion Wedding Stores in Mumbai: 79 Mapped | Bombay Bride"
 url: https://bombay-bride.com/categories/fashion
 ---
 
-> 79 real fashion stores for Bombay (Mumbai) wedding shopping, mapped with address, hours and public ratings.
+> 79 real fashion stores for Bombay (Mumbai) wedding shopping, mapped with address, hours and public ratings. Includes stores in Bandra, Fort, Dadar-Matunga.
 
 Skip to content
 

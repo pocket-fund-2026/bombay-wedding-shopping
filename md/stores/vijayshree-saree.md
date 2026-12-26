@@ -3,7 +3,7 @@ title: "Vijayshree Saree — Bridal shop in Dadar-Matunga | Bombay Bride"
 url: https://bombay-bride.com/stores/vijayshree-saree
 ---
 
-> Vijayshree Saree is a bridal shop in Dadar-Matunga, Mumbai. Find its address, contact number and directions here.
+> Vijayshree Saree is a bridal shop in Dadar-Matunga, Mumbai. Find its address, contact number and directions here. See the map and directions.
 
 Skip to content
 

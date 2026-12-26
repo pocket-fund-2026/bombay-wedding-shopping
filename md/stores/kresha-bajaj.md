@@ -3,7 +3,7 @@ title: "Kresha Bajaj — Designer Clothing Store in Bandra | Bombay Bride"
 url: https://bombay-bride.com/stores/kresha-bajaj
 ---
 
-> Kresha Bajaj is a designer clothing store in Bandra, Mumbai. Find its address, contact number and directions here.
+> Kresha Bajaj is a designer clothing store in Bandra, Mumbai. Find its address, contact number and directions here. See the map and directions.
 
 Skip to content
 

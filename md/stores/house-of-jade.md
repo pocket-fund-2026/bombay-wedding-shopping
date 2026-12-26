@@ -3,7 +3,7 @@ title: "House of Jade — Designer Clothing Store in Fort | Bombay Bride"
 url: https://bombay-bride.com/stores/house-of-jade
 ---
 
-> Wedding shopping at House of Jade in Fort, Mumbai — a designer clothing store. See address, phone and opening hours.
+> Wedding shopping at House of Jade in Fort, Mumbai — a designer clothing store. See address, phone and opening hours. See the map and directions.
 
 Skip to content
 

@@ -3,7 +3,7 @@ title: "Heritage Bridal Gown — Bridal shop in Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/heritage-bridal-gown
 ---
 
-> "Best designer wedding gown in mumbai the designer is polite and…" — a real review of Heritage Bridal Gown, a bridal shop in Mumbai, Mumbai.
+> "Best designer wedding gown in mumbai the designer is polite and…" — a real review of Heritage Bridal Gown, a bridal shop in Mumbai.
 
 Skip to content
 

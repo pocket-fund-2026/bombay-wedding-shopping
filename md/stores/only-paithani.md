@@ -3,7 +3,7 @@ title: "Only Paithani — Bridal shop in Mulund, Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/only-paithani
 ---
 
-> Only Paithani, a bridal shop in Mulund, Mumbai for wedding shopping. Address, phone, hours and directions.
+> Only Paithani, a bridal shop in Mulund, Mumbai for wedding shopping. Address, phone, hours and directions. Listed under indian-wear, wedding, bridal, saree.
 
 Skip to content
 

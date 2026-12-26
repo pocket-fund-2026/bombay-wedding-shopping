@@ -3,7 +3,7 @@ title: "Kalki Fashion, Goregaon — Bridal shop in Goregaon | Bombay Bride"
 url: https://bombay-bride.com/stores/kalki-fashion-goregaon
 ---
 
-> Kalki Fashion, Goregaon, a bridal shop in Goregaon, Mumbai for wedding shopping. Address, phone, hours and directions.
+> Kalki Fashion, Goregaon, a bridal shop in Goregaon, Mumbai for wedding shopping. Address, phone, hours and directions. See the map and directions.
 
 Skip to content
 

@@ -3,7 +3,7 @@ title: "Renting vs Buying Wedding Outfits in Mumbai | Bombay Bride"
 url: https://bombay-bride.com/blog/renting-vs-buying-wedding-outfits-mumbai
 ---
 
-> A wedding wardrobe is rarely one purchase decision — it's several, and the right call changes by occasion. Here's how to think about renting versus buying, occasion by occasion.
+> A wedding wardrobe is rarely one purchase decision — it's several, and the right call changes by occasion. Here's how to think about renting versus buying…
 
 Skip to content
 

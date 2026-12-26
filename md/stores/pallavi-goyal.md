@@ -3,7 +3,7 @@ title: "Pallavi Goyal — Designer Clothing Store in Juhu | Bombay Bride"
 url: https://bombay-bride.com/stores/pallavi-goyal
 ---
 
-> Wedding shopping at Pallavi Goyal in Juhu, Mumbai — a designer clothing store. See address, phone and opening hours.
+> Wedding shopping at Pallavi Goyal in Juhu, Mumbai — a designer clothing store. See address, phone and opening hours. See the map and directions.
 
 Skip to content
 

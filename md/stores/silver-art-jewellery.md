@@ -3,7 +3,7 @@ title: "Silver Art Jewellery — Jewellery Store | Bombay Bride"
 url: https://bombay-bride.com/stores/silver-art-jewellery
 ---
 
-> Silver Art Jewellery is a jewellery store in Malad West, Mumbai. Find its address, contact number and directions here.
+> Silver Art Jewellery is a jewellery store in Malad West, Mumbai. Find its address, contact number and directions here. See the map and directions.
 
 Skip to content
 

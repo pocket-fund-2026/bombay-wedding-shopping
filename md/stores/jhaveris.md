@@ -3,7 +3,7 @@ title: "Jhaveris — Jewellery Store in Santacruz, Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/jhaveris
 ---
 
-> Jhaveris is a jewellery store in Santacruz, Mumbai. Find its address, contact number and directions here.
+> Jhaveris is a jewellery store in Santacruz, Mumbai. Find its address, contact number and directions here. See the map and directions.
 
 Skip to content
 

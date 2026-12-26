@@ -3,7 +3,7 @@ title: "Ashu Collections, Malad West — Bridal shop | Bombay Bride"
 url: https://bombay-bride.com/stores/ashu-collections-malad-west
 ---
 
-> Wedding shopping at Ashu Collections, Malad West in Mumbai, Mumbai — a bridal shop. See address, phone and opening hours.
+> Wedding shopping at Ashu Collections, Malad West in Mumbai — a bridal shop. See address, phone and opening hours. See the map and directions.
 
 Skip to content
 

@@ -3,7 +3,7 @@ title: "Best Bridal Shops in Santacruz, Mumbai — Ranked | Bombay Bride"
 url: https://bombay-bride.com/guides/bridal-shops-santacruz
 ---
 
-> 10 bridal shops in Santacruz, ranked by public rating. Address, phone and directions for each.
+> 10 bridal shops in Santacruz, ranked by public rating. Address, phone and directions for each. Includes stores in Santacruz.
 
 Skip to content
 

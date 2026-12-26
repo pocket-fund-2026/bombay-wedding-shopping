@@ -3,7 +3,7 @@ title: "Viraj Jewellers — Jewellery Store in Ghatkopar | Bombay Bride"
 url: https://bombay-bride.com/stores/viraj-jewellers
 ---
 
-> Wedding shopping at Viraj Jewellers in Ghatkopar, Mumbai — a jewellery store. See address, phone and opening hours.
+> Wedding shopping at Viraj Jewellers in Ghatkopar, Mumbai — a jewellery store. See address, phone and opening hours. Listed under jewellery, wedding, bridal.
 
 Skip to content
 

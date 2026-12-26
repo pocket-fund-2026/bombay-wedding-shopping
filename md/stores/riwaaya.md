@@ -3,7 +3,7 @@ title: "Riwaaya — Bridal shop in Goregaon, Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/riwaaya
 ---
 
-> Riwaaya, a bridal shop in Goregaon, Mumbai for wedding shopping. Address, phone, hours and directions.
+> Riwaaya, a bridal shop in Goregaon, Mumbai for wedding shopping. Address, phone, hours and directions. See the map and directions.
 
 Skip to content
 

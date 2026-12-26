@@ -3,7 +3,7 @@ title: "Tilfi — Bridal shop in Fort, Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/tilfi
 ---
 
-> Tilfi is a bridal shop in Fort, Mumbai. Find its address, contact number and directions here.
+> Tilfi is a bridal shop in Fort, Mumbai. Find its address, contact number and directions here. Listed address: Vakils House, Ballard Estate, Fort, Mumbai 400001.
 
 Skip to content
 

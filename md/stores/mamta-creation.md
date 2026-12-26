@@ -3,7 +3,7 @@ title: "Mamta Creation — Bridal shop in Mumbai, Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/mamta-creation
 ---
 
-> Wedding shopping at Mamta Creation in Mumbai, Mumbai — a bridal shop. See address, phone and opening hours.
+> Wedding shopping at Mamta Creation in Mumbai — a bridal shop. See address, phone and opening hours. Listed under indian-wear, wedding, bridal, lehenga.
 
 Skip to content
 

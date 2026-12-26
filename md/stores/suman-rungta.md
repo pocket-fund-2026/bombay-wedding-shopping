@@ -3,7 +3,7 @@ title: "Suman Rungta — Bridal shop in Mumbai, Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/suman-rungta
 ---
 
-> Suman Rungta is a bridal shop in Mumbai, Mumbai. Find its address, contact number and directions here.
+> Suman Rungta is a bridal shop in Mumbai. Find its address, contact number and directions here. Listed under indian-wear, wedding, bridal, lehenga.
 
 Skip to content
 

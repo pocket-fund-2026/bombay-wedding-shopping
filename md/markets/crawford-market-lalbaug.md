@@ -3,7 +3,7 @@ title: "Crawford Market & Lalbaug Wedding Shopping Guide | Bombay Bride"
 url: https://bombay-bride.com/markets/crawford-market-lalbaug
 ---
 
-> Crawford Market & Lalbaug isn't glamorous, but it's unbeatable for décor, invitation cards, gifting and the hundred small things a wedding list forgets — dry fruit, mandap trims, and wholesale blouse-piece runs.
+> Crawford Market & Lalbaug isn't glamorous, but it's unbeatable for décor, invitation cards, gifting and the hundred small things a wedding list forgets — dry…
 
 Skip to content
 

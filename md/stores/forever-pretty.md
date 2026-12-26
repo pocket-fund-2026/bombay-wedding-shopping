@@ -3,7 +3,7 @@ title: "Forever Pretty — Women's clothing store in Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/forever-pretty
 ---
 
-> Wedding shopping at Forever Pretty in Mumbai, Mumbai — a women's clothing store. Rated 4.9/5 from 1200 ratings. See address, phone and opening hours.
+> Wedding shopping at Forever Pretty in Mumbai — a women's clothing store. Rated 4.9/5 from 1200 ratings. See address, phone and opening hours.
 
 Skip to content
 

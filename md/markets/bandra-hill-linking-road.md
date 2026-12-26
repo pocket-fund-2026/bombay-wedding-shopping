@@ -3,7 +3,7 @@ title: "Bandra — Hill & Linking Road Wedding Shopping Guide | Bombay Bride"
 url: https://bombay-bride.com/markets/bandra-hill-linking-road
 ---
 
-> Bandra's Hill & Linking Road quarter is Mumbai's designer-atelier belt — fixed prices, the shortest tailoring turnaround in the city, and the strongest pick for a made-to-measure groom's sherwani or a styled fitting. Our directory also carries real listings from the adjoining Santacruz and Khar studios that share the same footfall.
+> Bandra's Hill & Linking Road quarter is Mumbai's designer-atelier belt — fixed prices, the shortest tailoring turnaround in the city, and the strongest pick…
 
 Skip to content
 

@@ -3,7 +3,7 @@ title: "Shankaram — Jewellery Store in Goregaon, Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/shankaram
 ---
 
-> Shankaram is a jewellery store in Goregaon, Mumbai. Find its address, contact number and directions here.
+> Shankaram is a jewellery store in Goregaon, Mumbai. Find its address, contact number and directions here. Listed under jewellery, wedding, bridal, diamond.
 
 Skip to content
 

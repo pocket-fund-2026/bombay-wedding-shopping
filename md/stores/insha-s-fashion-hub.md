@@ -3,7 +3,7 @@ title: "Insha's Fashion Hub — Clothing store in Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/insha-s-fashion-hub
 ---
 
-> Insha's Fashion Hub is a clothing store in Mumbai, Mumbai. Rated 5/5 from 58 ratings. Find its address, contact number and directions here.
+> Insha's Fashion Hub is a clothing store in Mumbai. Rated 5/5 from 58 ratings. Find its address, contact number and directions here.
 
 Skip to content
 

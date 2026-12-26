@@ -3,7 +3,7 @@ title: "Status India Fashion — Clothing Accessories Store | Bombay Bride"
 url: https://bombay-bride.com/stores/status-india-fashion
 ---
 
-> Status India Fashion is a clothing accessories store in Lower Parel, Mumbai. Rated 4.4/5 from 37 ratings.
+> Status India Fashion is a clothing accessories store in Lower Parel, Mumbai. Rated 4.4/5 from 37 ratings. Listed under fashion, accessories.
 
 Skip to content
 

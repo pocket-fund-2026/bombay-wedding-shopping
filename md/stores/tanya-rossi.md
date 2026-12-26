@@ -3,7 +3,7 @@ title: "Tanya Rossi — Jewellery Store in Breach Candy | Bombay Bride"
 url: https://bombay-bride.com/stores/tanya-rossi
 ---
 
-> Tanya Rossi, a jewellery store in Breach Candy, Mumbai for wedding shopping. Address, phone, hours and directions.
+> Tanya Rossi, a jewellery store in Breach Candy, Mumbai for wedding shopping. Address, phone, hours and directions. Listed under jewellery, wedding, bridal.
 
 Skip to content
 

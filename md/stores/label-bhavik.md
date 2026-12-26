@@ -3,7 +3,7 @@ title: "Label Bhavik — Designer Clothing Store in Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/label-bhavik
 ---
 
-> Wedding shopping at Label Bhavik in Mumbai, Mumbai — a designer clothing store. Rated 5/5 from 26 ratings. See address, phone and opening hours.
+> Wedding shopping at Label Bhavik in Mumbai — a designer clothing store. Rated 5/5 from 26 ratings. See address, phone and opening hours.
 
 Skip to content
 

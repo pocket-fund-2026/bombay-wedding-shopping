@@ -3,7 +3,7 @@ title: "Akashi Designer Studio — Bridal shop in Santacruz | Bombay Bride"
 url: https://bombay-bride.com/stores/akashi-designer-studio
 ---
 
-> Akashi Designer Studio is a bridal shop in Santacruz, Mumbai. Find its address, contact number and directions here.
+> Akashi Designer Studio is a bridal shop in Santacruz, Mumbai. Find its address, contact number and directions here. See the map and directions.
 
 Skip to content
 

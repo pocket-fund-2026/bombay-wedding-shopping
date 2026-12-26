@@ -112,6 +112,28 @@ function composeWithinBudget(parts, budget) {
   return out.trimEnd();
 }
 
+// Meta description window Bing/Google show in full: 120-160. Over 160 is cut at a sentence end (or a
+// whole word); under 120 takes clauses from the page's own data, in order, while they fit.
+function fitDesc(base, extras = []) {
+  let out = base.trim();
+  if (out.length > 160) {
+    const head = out.slice(0, 161);
+    const stop = Math.max(head.lastIndexOf('. '), head.lastIndexOf('? '));
+    out = stop >= 119 ? head.slice(0, stop + 1) : truncate(out, 160).replace(/[\s,;:—-]+…$/, '…');
+  }
+  for (const e of extras) {
+    if (out.length >= 120) break;
+    if (out.length + 1 + e.length <= 160) out += ` ${e}`;
+  }
+  return out;
+}
+
+function areaExtras(list) {
+  const areas = [...new Set(list.map(s => s.area))].filter(a => a !== 'Mumbai');
+  const names = n => areas.slice(0, n).join(', ');
+  return [`Includes stores in ${names(3)}.`, `Includes ${names(1)}.`, 'Compare them by area.'];
+}
+
 // Build a store <title> that fits Google's practical SERP display budget (~60-65
 // chars) by dropping suffix clauses in order of least-important-first, instead of the
 // old approach of just hard-capping the name -- which still left the full suffix
@@ -346,7 +368,10 @@ function crumbsHtml(crumbs) {
     : `<a href="${rel(c.url)}" data-link>${esc(c.name)}</a><span class="crumb-sep" aria-hidden="true">/</span>`).join('')}</div></nav>`;
 }
 
-function page({ routeClass, title, description, canonical, extraLd = [], bodyHtml, ogImage, crumbs }) {
+function page({ routeClass, title, description, canonical, extraLd = [], bodyHtml, ogImage, crumbs, descExtras }) {
+  if (title.length > 70) title = title.replace(/ \| Bombay Bride$/, '');
+  description = fitDesc(description, descExtras);
+  if (title.length > 70 || description.length < 120 || description.length > 160) console.warn(`meta out of range (title ${title.length}, description ${description.length}): ${canonical}`);
   const ld = extraLd.map(obj => `<script type="application/ld+json">${JSON.stringify(obj)}</script>`).join('\n');
   return `<!doctype html>
 <html lang="en">
@@ -586,7 +611,13 @@ for (const s of STORES) {
     () => [`${cleanName} is a ${s.sourceCategory.toLowerCase()} in ${s.area}, Mumbai.`, ratingClause, ' Find its address, contact number and directions here.'],
   ];
   const templateIndex = [...s.slug].reduce((h, c) => (h + c.charCodeAt(0)) % descTemplates.length, 0);
-  const description = s.metaDescription || composeWithinBudget(descTemplates[templateIndex](), 155);
+  const description = (s.metaDescription || composeWithinBudget(descTemplates[templateIndex](), 155)).replace('Mumbai, Mumbai', 'Mumbai');
+  const descExtras = [
+    ...(s.address ? [`Listed address: ${s.address.replace(/[\s.,]+$/, '')}.`] : []),
+    `Listed under ${(s.tags || []).join(', ')}.`,
+    'See the map and directions.',
+    `One of ${STORES.length} Mumbai wedding-shopping stores on Bombay Bride.`,
+  ];
   const crumbItems = [{ name: 'Home', url: `${BASE_URL}/` }, { name: 'Stores', url: `${BASE_URL}/stores` }, { name: s.name, url: canonical }];
   const ld = [
     {
@@ -601,7 +632,7 @@ for (const s of STORES) {
     breadcrumbLd(crumbItems),
   ];
   write(`stores/${s.slug}/index.html`, page({
-    routeClass: 'route-store', title, description, canonical, extraLd: ld, bodyHtml: storeDetailHtml(s), crumbs: crumbItems,
+    routeClass: 'route-store', title, description, descExtras, canonical, extraLd: ld, bodyHtml: storeDetailHtml(s), crumbs: crumbItems,
   }));
   sitemapUrls.push({ loc: canonical, priority: '0.7', changefreq: 'monthly' });
 }
@@ -715,6 +746,7 @@ for (const c of PRIMARY_CATEGORIES) {
     routeClass: 'route-category',
     title: `${titleLabel} Wedding Stores in Mumbai: ${list.length} Mapped | Bombay Bride`,
     description: `${list.length} real ${c.label.toLowerCase()} stores for Bombay (Mumbai) wedding shopping, mapped with address, hours and public ratings.`,
+    descExtras: areaExtras(list),
     canonical,
     extraLd: [breadcrumbLd(crumbItems), itemListLd(canonical, `${c.label} wedding shopping in Bombay (Mumbai)`, list), faqLd(faq)],
     bodyHtml: directoryHtml(list, { title: `${list.length} ${titleLabel} Stores`, eyebrow: 'Category', intro, introIsHtml: c.key === 'markets', faq }),
@@ -835,6 +867,7 @@ for (const m of MARKETS) {
       routeClass: 'route-hub',
       title: `${h.title} | Bombay Bride`,
       description,
+      descExtras: areaExtras(list),
       canonical,
       extraLd: [breadcrumbLd(crumbItems), itemListLd(canonical, h.h1, list)],
       bodyHtml: hubBodyHtml(h, storeCardHtml),

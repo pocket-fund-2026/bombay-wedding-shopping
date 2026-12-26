@@ -3,7 +3,7 @@ title: "Shyam Jewellers — Jewellery Store in Kandivali | Bombay Bride"
 url: https://bombay-bride.com/stores/shyam-jewellers
 ---
 
-> Wedding shopping at Shyam Jewellers in Kandivali, Mumbai — a jewellery store. See address, phone and opening hours.
+> Wedding shopping at Shyam Jewellers in Kandivali, Mumbai — a jewellery store. See address, phone and opening hours. See the map and directions.
 
 Skip to content
 

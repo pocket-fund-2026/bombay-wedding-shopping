@@ -3,7 +3,7 @@ title: "Indian Wear Wedding Stores in Mumbai: 135 Mapped | Bombay Bride"
 url: https://bombay-bride.com/categories/indian-wear
 ---
 
-> 135 real indian wear stores for Bombay (Mumbai) wedding shopping, mapped with address, hours and public ratings.
+> 135 real indian wear stores for Bombay (Mumbai) wedding shopping, mapped with address, hours and public ratings. Includes Fort.
 
 Skip to content
 

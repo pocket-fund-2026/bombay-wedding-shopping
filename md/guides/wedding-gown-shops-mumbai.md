@@ -3,7 +3,7 @@ title: "Best Wedding Gown Shops in Mumbai — Ranked | Bombay Bride"
 url: https://bombay-bride.com/guides/wedding-gown-shops-mumbai
 ---
 
-> 20 wedding gown shops in Mumbai, ranked by public rating. Address, phone and directions for each.
+> 20 wedding gown shops in Mumbai, ranked by public rating. Address, phone and directions for each. Includes stores in Bandra, Santacruz, Malad East.
 
 Skip to content
 

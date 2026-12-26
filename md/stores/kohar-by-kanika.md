@@ -3,7 +3,7 @@ title: "Kohar By Kanika — Jewellery Store in Bandra | Bombay Bride"
 url: https://bombay-bride.com/stores/kohar-by-kanika
 ---
 
-> Wedding shopping at Kohar By Kanika in Bandra, Mumbai — a jewellery store. See address, phone and opening hours.
+> Wedding shopping at Kohar By Kanika in Bandra, Mumbai — a jewellery store. See address, phone and opening hours. Listed under jewellery, wedding, bridal.
 
 Skip to content
 

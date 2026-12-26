@@ -3,7 +3,7 @@ title: "Shreeya Ethnic Couture — Bridal shop in Chembur | Bombay Bride"
 url: https://bombay-bride.com/stores/shreeya-ethnic-couture
 ---
 
-> Shreeya Ethnic Couture, a bridal shop in Chembur, Mumbai for wedding shopping. Address, phone, hours and directions.
+> Shreeya Ethnic Couture, a bridal shop in Chembur, Mumbai for wedding shopping. Address, phone, hours and directions. See the map and directions.
 
 Skip to content
 

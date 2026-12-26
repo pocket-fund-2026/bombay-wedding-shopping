@@ -3,7 +3,7 @@ title: "Orra, Bandra — Jewellery Store in Bandra, Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/orra-bandra
 ---
 
-> Orra, Bandra is a jewellery store in Bandra, Mumbai. Find its address, contact number and directions here.
+> Orra, Bandra is a jewellery store in Bandra, Mumbai. Find its address, contact number and directions here. Listed under jewellery, wedding, bridal, diamond.
 
 Skip to content
 

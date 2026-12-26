@@ -3,7 +3,7 @@ title: "SagarCouture — Bridal shop in Khar, Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/sagarcouture
 ---
 
-> SagarCouture is a bridal shop in Khar, Mumbai. Find its address, contact number and directions here.
+> SagarCouture is a bridal shop in Khar, Mumbai. Find its address, contact number and directions here. See the map and directions.
 
 Skip to content
 

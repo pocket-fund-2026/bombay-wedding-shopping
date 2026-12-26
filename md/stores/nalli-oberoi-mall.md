@@ -3,7 +3,7 @@ title: "Nalli, Oberoi Mall — Bridal shop in Goregaon | Bombay Bride"
 url: https://bombay-bride.com/stores/nalli-oberoi-mall
 ---
 
-> Nalli, Oberoi Mall, a bridal shop in Goregaon, Mumbai for wedding shopping. Address, phone, hours and directions.
+> Nalli, Oberoi Mall, a bridal shop in Goregaon, Mumbai for wedding shopping. Address, phone, hours and directions. See the map and directions.
 
 Skip to content
 

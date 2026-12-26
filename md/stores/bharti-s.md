@@ -3,7 +3,7 @@ title: "Bharti's — Bridal shop in Andheri West, Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/bharti-s
 ---
 
-> Bharti's is a bridal shop in Andheri West, Mumbai. Find its address, contact number and directions here.
+> Bharti's is a bridal shop in Andheri West, Mumbai. Find its address, contact number and directions here. Listed under indian-wear, wedding, bridal, lehenga.
 
 Skip to content
 

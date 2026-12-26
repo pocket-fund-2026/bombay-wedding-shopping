@@ -1,9 +1,9 @@
 ---
-title: "The Six Bombay (Mumbai) Wedding Shopping Quarters, Rated | Bombay Bride"
+title: "The Six Bombay (Mumbai) Wedding Shopping Quarters, Rated"
 url: https://bombay-bride.com/markets
 ---
 
-> The six real Mumbai wedding-shopping quarters, each rated on the Bombay Bride Buyer Score -- Zaveri Bazaar, Kalbadevi, Dadar-Matunga, Crawford Market, Bandra and Colaba Causeway.
+> The six real Mumbai wedding-shopping quarters, each rated on the Bombay Bride Buyer Score -- Zaveri Bazaar, Kalbadevi, Dadar-Matunga, Crawford Market, Bandra…
 
 Skip to content
 

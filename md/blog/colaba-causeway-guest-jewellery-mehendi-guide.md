@@ -3,7 +3,7 @@ title: "Colaba Causeway Wedding Guest Jewellery Guide | Bombay Bride"
 url: https://bombay-bride.com/blog/colaba-causeway-guest-jewellery-mehendi-guide
 ---
 
-> Not the place for the main list, and that's exactly what makes it useful — here's how to shop Colaba Causeway for accessories, guest jewellery and last-minute mehendi.
+> Not the place for the main list, and that's exactly what makes it useful — here's how to shop Colaba Causeway for accessories, guest jewellery and last-minute…
 
 Skip to content
 

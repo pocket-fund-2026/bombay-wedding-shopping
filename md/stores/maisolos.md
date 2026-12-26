@@ -3,7 +3,7 @@ title: "Maisolos — Bridal shop in Chembur, Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/maisolos
 ---
 
-> Wedding shopping at Maisolos in Chembur, Mumbai — a bridal shop. See address, phone and opening hours.
+> Wedding shopping at Maisolos in Chembur, Mumbai — a bridal shop. See address, phone and opening hours. Listed under indian-wear, wedding, bridal.
 
 Skip to content
 

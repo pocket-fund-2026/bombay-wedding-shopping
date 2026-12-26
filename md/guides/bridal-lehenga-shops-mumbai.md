@@ -3,7 +3,7 @@ title: "Best Bridal Lehenga Shops in Mumbai — Ranked | Bombay Bride"
 url: https://bombay-bride.com/guides/bridal-lehenga-shops-mumbai
 ---
 
-> 36 bridal lehenga shops in Mumbai, ranked by public rating. Address, phone and directions for each.
+> 36 bridal lehenga shops in Mumbai, ranked by public rating. Address, phone and directions for each. Includes stores in Santacruz, Dadar-Matunga, Malad East.
 
 Skip to content
 

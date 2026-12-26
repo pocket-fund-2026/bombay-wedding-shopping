@@ -3,7 +3,7 @@ title: "Sangeeta Jewellers — Jewellery Store in Vile Parle | Bombay Bride"
 url: https://bombay-bride.com/stores/sangeeta-jewellers
 ---
 
-> Wedding shopping at Sangeeta Jewellers in Vile Parle, Mumbai — a jewellery store. See address, phone and opening hours.
+> Wedding shopping at Sangeeta Jewellers in Vile Parle, Mumbai — a jewellery store. See address, phone and opening hours. Listed under jewellery, wedding, bridal.
 
 Skip to content
 

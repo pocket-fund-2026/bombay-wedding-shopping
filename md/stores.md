@@ -3,7 +3,7 @@ title: "Mumbai Wedding Shopping: 229 Bridal & Designer Stores | Bombay Bride"
 url: https://bombay-bride.com/stores
 ---
 
-> 229 real Bombay (Mumbai) wedding-shopping stores, mapped — bridal, designer and jewellery boutiques across Bandra, Lower Parel, Kalbadevi, Fort and more, each with address, hours and public ratings.
+> 229 real Bombay (Mumbai) wedding-shopping stores, mapped — bridal, designer and jewellery boutiques across Bandra, Lower Parel, Kalbadevi, Fort and more, each…
 
 Skip to content
 

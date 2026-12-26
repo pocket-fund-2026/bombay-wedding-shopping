@@ -3,7 +3,7 @@ title: "Mulji Jetha & Kalbadevi Wedding Shopping Guide | Bombay Bride"
 url: https://bombay-bride.com/markets/mulji-jetha-kalbadevi
 ---
 
-> For wholesale bridal sarees, fabric and dupattas, Mulji Jetha & Kalbadevi is the city's textile core — Banarasi, Paithani and Kanjeevaram, sold by the metre, with the widest range of blouse-piece haggling in Mumbai.
+> For wholesale bridal sarees, fabric and dupattas, Mulji Jetha & Kalbadevi is the city's textile core — Banarasi, Paithani and Kanjeevaram, sold by the metre…
 
 Skip to content
 

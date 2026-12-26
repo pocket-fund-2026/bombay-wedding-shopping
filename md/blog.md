@@ -3,7 +3,7 @@ title: "Mumbai Wedding Shopping Blog: Guides & Checklists | Bombay Bride"
 url: https://bombay-bride.com/blog
 ---
 
-> Season-by-season timing, market-by-market buying guides and practical checklists for shopping a Bombay (Mumbai) wedding, from the team behind Bombay Bride's 229-store directory.
+> Season-by-season timing, market-by-market buying guides and practical checklists for shopping a Bombay (Mumbai) wedding, from the team behind Bombay Bride's…
 
 Skip to content
 

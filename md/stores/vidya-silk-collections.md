@@ -3,7 +3,7 @@ title: "Vidya Silk Collections — Bridal shop in Mahim | Bombay Bride"
 url: https://bombay-bride.com/stores/vidya-silk-collections
 ---
 
-> Vidya Silk Collections is a bridal shop in Mahim, Mumbai. Find its address, contact number and directions here.
+> Vidya Silk Collections is a bridal shop in Mahim, Mumbai. Find its address, contact number and directions here. Listed under indian-wear, wedding, bridal.
 
 Skip to content
 

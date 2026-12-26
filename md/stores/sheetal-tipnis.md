@@ -3,7 +3,7 @@ title: "Sheetal Tipnis — Jewellery Store in Dadar-Matunga | Bombay Bride"
 url: https://bombay-bride.com/stores/sheetal-tipnis
 ---
 
-> Wedding shopping at Sheetal Tipnis in Dadar-Matunga, Mumbai — a jewellery store. See address, phone and opening hours.
+> Wedding shopping at Sheetal Tipnis in Dadar-Matunga, Mumbai — a jewellery store. See address, phone and opening hours. See the map and directions.
 
 Skip to content
 

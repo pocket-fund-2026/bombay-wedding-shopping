@@ -3,7 +3,7 @@ title: "Niki Jewels — Jewellery Store in Borivali West | Bombay Bride"
 url: https://bombay-bride.com/stores/niki-jewels
 ---
 
-> Niki Jewels, a jewellery store in Borivali West, Mumbai for wedding shopping. Address, phone, hours and directions.
+> Niki Jewels, a jewellery store in Borivali West, Mumbai for wedding shopping. Address, phone, hours and directions. Listed under jewellery, wedding, bridal.
 
 Skip to content
 

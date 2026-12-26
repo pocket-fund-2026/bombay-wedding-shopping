@@ -3,7 +3,7 @@ title: "Manyavar and Mohey — Bridal shop in Lower Parel | Bombay Bride"
 url: https://bombay-bride.com/stores/manyavar-and-mohey-lower-parel-opp-palladium-phoenix
 ---
 
-> Wedding shopping at Manyavar and Mohey in Lower Parel, Mumbai — a bridal shop. See address, phone and opening hours.
+> Wedding shopping at Manyavar and Mohey in Lower Parel, Mumbai — a bridal shop. See address, phone and opening hours. See the map and directions.
 
 Skip to content
 

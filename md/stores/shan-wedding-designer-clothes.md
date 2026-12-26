@@ -3,7 +3,7 @@ title: "Shan Wedding & Designer Clothes — Bridal shop | Bombay Bride"
 url: https://bombay-bride.com/stores/shan-wedding-designer-clothes
 ---
 
-> Wedding shopping at Shan Wedding & Designer Clothes in Santacruz, Mumbai — a bridal shop. Rated 4.3/5 from 711 ratings.
+> Wedding shopping at Shan Wedding & Designer Clothes in Santacruz, Mumbai — a bridal shop. Rated 4.3/5 from 711 ratings. See the map and directions.
 
 Skip to content
 

@@ -3,7 +3,7 @@ title: "Mumbai Wedding Jewellers: 5 Listed, 1 Public Rating | Bombay Bride"
 url: https://bombay-bride.com/blog/mumbai-wedding-jewellers-listed-ratings-gap
 ---
 
-> Our directory lists five wedding-tagged jewellers in Mumbai. Only one has a public rating, from 23 reviews. What that means for choosing a jeweller, and what to check instead.
+> Our directory lists five wedding-tagged jewellers in Mumbai. Only one has a public rating, from 23 reviews. What that means for choosing a jeweller, and what…
 
 Skip to content
 

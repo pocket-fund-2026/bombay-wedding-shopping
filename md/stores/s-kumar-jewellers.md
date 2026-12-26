@@ -3,7 +3,7 @@ title: "S. Kumar Jewellers — Jewellery Store in Mulund | Bombay Bride"
 url: https://bombay-bride.com/stores/s-kumar-jewellers
 ---
 
-> S. Kumar Jewellers, a jewellery store in Mulund, Mumbai for wedding shopping. Address, phone, hours and directions.
+> S. Kumar Jewellers, a jewellery store in Mulund, Mumbai for wedding shopping. Address, phone, hours and directions. Listed under jewellery, wedding, bridal.
 
 Skip to content
 

@@ -3,7 +3,7 @@ title: "Jouels by Jewel India — Jewellery Store in Khar | Bombay Bride"
 url: https://bombay-bride.com/stores/jouels-by-jewel-india
 ---
 
-> Jouels by Jewel India, a jewellery store in Khar, Mumbai for wedding shopping. Address, phone, hours and directions.
+> Jouels by Jewel India, a jewellery store in Khar, Mumbai for wedding shopping. Address, phone, hours and directions. Listed under jewellery, wedding, bridal.
 
 Skip to content
 

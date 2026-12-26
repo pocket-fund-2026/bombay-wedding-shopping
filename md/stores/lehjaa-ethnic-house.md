@@ -3,7 +3,7 @@ title: "Lehjaa Ethnic House — Bridal shop in Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/lehjaa-ethnic-house
 ---
 
-> Lehjaa Ethnic House is a bridal shop in Mumbai, Mumbai. Find its address, contact number and directions here.
+> Lehjaa Ethnic House is a bridal shop in Mumbai. Find its address, contact number and directions here. Listed under indian-wear, wedding, bridal, lehenga.
 
 Skip to content
 

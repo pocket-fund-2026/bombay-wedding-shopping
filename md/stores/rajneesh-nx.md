@@ -3,7 +3,7 @@ title: "Rajneesh NX — Bridal shop in Dadar-Matunga, Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/rajneesh-nx
 ---
 
-> Wedding shopping at Rajneesh NX in Dadar-Matunga, Mumbai — a bridal shop. See address, phone and opening hours.
+> Wedding shopping at Rajneesh NX in Dadar-Matunga, Mumbai — a bridal shop. See address, phone and opening hours. See the map and directions.
 
 Skip to content
 

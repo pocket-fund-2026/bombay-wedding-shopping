@@ -3,7 +3,7 @@ title: "Jain Collection — Wedding dress rental service | Bombay Bride"
 url: https://bombay-bride.com/stores/jain-collection
 ---
 
-> "They provide wedding clothes on rent for bride and groom" — a real review of Jain Collection, a wedding dress rental service in Mumbai, Mumbai.
+> "They provide wedding clothes on rent for bride and groom" — a real review of Jain Collection, a wedding dress rental service in Mumbai.
 
 Skip to content
 

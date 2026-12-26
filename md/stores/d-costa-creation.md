@@ -3,7 +3,7 @@ title: "D'Costa Creation — Bridal shop in Mumbai, Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/d-costa-creation
 ---
 
-> D'Costa Creation, a bridal shop in Mumbai, Mumbai for wedding shopping. Address, phone, hours and directions.
+> D'Costa Creation, a bridal shop in Mumbai for wedding shopping. Address, phone, hours and directions. Listed under indian-wear, wedding, bridal.
 
 Skip to content
 

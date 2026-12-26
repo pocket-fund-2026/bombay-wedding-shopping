@@ -3,7 +3,7 @@ title: "Chheda Jewellers — Jewellery Store in Vile Parle | Bombay Bride"
 url: https://bombay-bride.com/stores/chheda-jewellers
 ---
 
-> Chheda Jewellers, a jewellery store in Vile Parle, Mumbai for wedding shopping. Address, phone, hours and directions.
+> Chheda Jewellers, a jewellery store in Vile Parle, Mumbai for wedding shopping. Address, phone, hours and directions. See the map and directions.
 
 Skip to content
 

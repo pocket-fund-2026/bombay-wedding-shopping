@@ -3,7 +3,7 @@ title: "Surbhi Jewellers — Jewellery Store in Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/surbhi-jewellers
 ---
 
-> Surbhi Jewellers, a jewellery store in Mumbai, Mumbai for wedding shopping. Address, phone, hours and directions.
+> Surbhi Jewellers, a jewellery store in Mumbai for wedding shopping. Address, phone, hours and directions. See the map and directions.
 
 Skip to content
 

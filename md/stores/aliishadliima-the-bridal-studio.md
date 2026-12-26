@@ -3,7 +3,7 @@ title: "Aliishadliima — Bridal shop in Mumbai, Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/aliishadliima-the-bridal-studio
 ---
 
-> "... me so well, and I received many compliments at the wedding." — a real review of Aliishadliima, a bridal shop in Mumbai, Mumbai.
+> "... me so well, and I received many compliments at the wedding." — a real review of Aliishadliima, a bridal shop in Mumbai.
 
 Skip to content
 

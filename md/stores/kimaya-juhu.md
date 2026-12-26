@@ -3,7 +3,7 @@ title: "Kimaya, Juhu — Designer Clothing Store in Juhu | Bombay Bride"
 url: https://bombay-bride.com/stores/kimaya-juhu
 ---
 
-> Kimaya, Juhu, a designer clothing store in Juhu, Mumbai for wedding shopping. Address, phone, hours and directions.
+> Kimaya, Juhu, a designer clothing store in Juhu, Mumbai for wedding shopping. Address, phone, hours and directions. See the map and directions.
 
 Skip to content
 

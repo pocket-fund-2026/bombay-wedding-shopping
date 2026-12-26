@@ -3,7 +3,7 @@ title: "B.R. Jewellers — Jewellery Store in Malad West | Bombay Bride"
 url: https://bombay-bride.com/stores/b-r-jewellers
 ---
 
-> B.R. Jewellers, a jewellery store in Malad West, Mumbai for wedding shopping. Address, phone, hours and directions.
+> B.R. Jewellers, a jewellery store in Malad West, Mumbai for wedding shopping. Address, phone, hours and directions. See the map and directions.
 
 Skip to content
 

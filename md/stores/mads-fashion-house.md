@@ -3,7 +3,7 @@ title: "Mads Fashion House — Bridal shop in Mulund, Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/mads-fashion-house
 ---
 
-> Mads Fashion House, a bridal shop in Mulund, Mumbai for wedding shopping. Address, phone, hours and directions.
+> Mads Fashion House, a bridal shop in Mulund, Mumbai for wedding shopping. Address, phone, hours and directions. See the map and directions.
 
 Skip to content
 

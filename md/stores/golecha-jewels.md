@@ -3,7 +3,7 @@ title: "Golecha Jewels — Jewellery Store in Bandra, Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/golecha-jewels
 ---
 
-> Golecha Jewels is a jewellery store in Bandra, Mumbai. Find its address, contact number and directions here.
+> Golecha Jewels is a jewellery store in Bandra, Mumbai. Find its address, contact number and directions here. See the map and directions.
 
 Skip to content
 

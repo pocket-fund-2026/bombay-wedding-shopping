@@ -3,7 +3,7 @@ title: "Manoranjan Sarees — Bridal shop in Mulund, Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/manoranjan-sarees
 ---
 
-> Manoranjan Sarees, a bridal shop in Mulund, Mumbai for wedding shopping. Address, phone, hours and directions.
+> Manoranjan Sarees, a bridal shop in Mulund, Mumbai for wedding shopping. Address, phone, hours and directions. See the map and directions.
 
 Skip to content
 

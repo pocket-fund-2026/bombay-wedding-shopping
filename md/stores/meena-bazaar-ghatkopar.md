@@ -3,7 +3,7 @@ title: "Meena Bazaar, Ghatkopar — Bridal shop in Ghatkopar | Bombay Bride"
 url: https://bombay-bride.com/stores/meena-bazaar-ghatkopar
 ---
 
-> Wedding shopping at Meena Bazaar, Ghatkopar in Ghatkopar, Mumbai — a bridal shop. See address, phone and opening hours.
+> Wedding shopping at Meena Bazaar, Ghatkopar in Ghatkopar, Mumbai — a bridal shop. See address, phone and opening hours. See the map and directions.
 
 Skip to content
 

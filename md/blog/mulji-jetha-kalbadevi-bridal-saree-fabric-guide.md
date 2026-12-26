@@ -3,7 +3,7 @@ title: "Mulji Jetha & Kalbadevi Saree and Fabric Guide | Bombay Bride"
 url: https://bombay-bride.com/blog/mulji-jetha-kalbadevi-bridal-saree-fabric-guide
 ---
 
-> Banarasi, Paithani and Kanjeevaram sold by the metre, plus a dense run of bridal shops around Kalbadevi — here is how to work the quarter, and which listed stores to start with.
+> Banarasi, Paithani and Kanjeevaram sold by the metre, plus a dense run of bridal shops around Kalbadevi — here is how to work the quarter, and which listed…
 
 Skip to content
 

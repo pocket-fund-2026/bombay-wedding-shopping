@@ -3,7 +3,7 @@ title: "Jaipur Jewels — Jewellery Store in Malabar Hill | Bombay Bride"
 url: https://bombay-bride.com/stores/jaipur-jewels
 ---
 
-> Jaipur Jewels is a jewellery store in Malabar Hill, Mumbai. Find its address, contact number and directions here.
+> Jaipur Jewels is a jewellery store in Malabar Hill, Mumbai. Find its address, contact number and directions here. See the map and directions.
 
 Skip to content
 

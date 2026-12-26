@@ -3,7 +3,7 @@ title: "Aura Design Studio — Bridal shop in Goregaon | Bombay Bride"
 url: https://bombay-bride.com/stores/aura-design-studio
 ---
 
-> Wedding shopping at Aura Design Studio in Goregaon, Mumbai — a bridal shop. See address, phone and opening hours.
+> Wedding shopping at Aura Design Studio in Goregaon, Mumbai — a bridal shop. See address, phone and opening hours. See the map and directions.
 
 Skip to content
 

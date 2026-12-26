@@ -3,7 +3,7 @@ title: "SDS SATYAM DESIGNER STUDIO | Bombay Bride"
 url: https://bombay-bride.com/stores/sds-satyam-designer-studio
 ---
 
-> SDS SATYAM DESIGNER STUDIO is a designer clothing store in Dadar-Matunga, Mumbai. Rated 4.7/5 from 96 ratings.
+> SDS SATYAM DESIGNER STUDIO is a designer clothing store in Dadar-Matunga, Mumbai. Rated 4.7/5 from 96 ratings. See the map and directions.
 
 Skip to content
 

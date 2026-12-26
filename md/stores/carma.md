@@ -3,7 +3,7 @@ title: "Carma — Designer Clothing Store in Fort, Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/carma
 ---
 
-> Carma, a designer clothing store in Fort, Mumbai for wedding shopping. Address, phone, hours and directions.
+> Carma, a designer clothing store in Fort, Mumbai for wedding shopping. Address, phone, hours and directions. See the map and directions.
 
 Skip to content
 

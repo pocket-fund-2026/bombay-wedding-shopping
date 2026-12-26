@@ -3,7 +3,7 @@ title: "Q's bridal — Bridal shop in Mumbai, Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/q-s-bridal
 ---
 
-> "I found my perfect wedding dress here." — a real review of Q's bridal, a bridal shop in Mumbai, Mumbai. Rated 4.3/5 from 93 ratings.
+> "I found my perfect wedding dress here." — a real review of Q's bridal, a bridal shop in Mumbai. Rated 4.3/5 from 93 ratings.
 
 Skip to content
 

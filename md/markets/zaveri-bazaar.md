@@ -3,7 +3,7 @@ title: "Zaveri Bazaar: Mumbai Wedding Shopping Guide | Bombay Bride"
 url: https://bombay-bride.com/markets/zaveri-bazaar
 ---
 
-> Zaveri Bazaar, Mumbai's gold and diamond spine since the 18th century, rated 4.3/5 on the Bombay Bride Buyer Score. It has the deepest stock of bridal gold sets, kundan and diamond in the city — bring someone who can read a hallmark, and expect the first quote to move.
+> Zaveri Bazaar, Mumbai's gold and diamond spine since the 18th century, rated 4.3/5 on the Bombay Bride Buyer Score. It has the deepest stock of bridal gold…
 
 Skip to content
 

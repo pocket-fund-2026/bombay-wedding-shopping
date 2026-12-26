@@ -3,7 +3,7 @@ title: "Rajkumari by Richa Haware — Bridal shop in Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/rajkumari-by-richa-haware
 ---
 
-> "Amazing collection, must visit for all type of wedding attire ✨" — a real review of Rajkumari by Richa Haware, a bridal shop in Mumbai, Mumbai.
+> "Amazing collection, must visit for all type of wedding attire ✨" — a real review of Rajkumari by Richa Haware, a bridal shop in Mumbai.
 
 Skip to content
 

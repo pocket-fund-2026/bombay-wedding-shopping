@@ -3,7 +3,7 @@ title: "Chikoo Bridal — Jewellery Store in Ghatkopar | Bombay Bride"
 url: https://bombay-bride.com/stores/chikoo-bridal
 ---
 
-> Chikoo Bridal is a jewellery store in Ghatkopar, Mumbai. Find its address, contact number and directions here.
+> Chikoo Bridal is a jewellery store in Ghatkopar, Mumbai. Find its address, contact number and directions here. Listed under jewellery, wedding, bridal.
 
 Skip to content
 

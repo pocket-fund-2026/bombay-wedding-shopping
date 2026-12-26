@@ -3,7 +3,7 @@ title: "Aisha Rao, Kala Ghoda, Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/aisha-rao-kala-ghoda-mumbai
 ---
 
-> Aisha Rao, Kala Ghoda, Mumbai is a designer clothing store in Fort, Mumbai. Rated 4.5/5 from 25 ratings.
+> Aisha Rao, Kala Ghoda, Mumbai is a designer clothing store in Fort, Mumbai. Rated 4.5/5 from 25 ratings. Listed under fashion, designer, indian-wear, wedding.
 
 Skip to content
 

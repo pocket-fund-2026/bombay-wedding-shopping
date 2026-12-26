@@ -3,7 +3,7 @@ title: "Rahul Mishra — Designer Clothing Store in Fort | Bombay Bride"
 url: https://bombay-bride.com/stores/rahul-mishra
 ---
 
-> Rahul Mishra is a designer clothing store in Fort, Mumbai. Find its address, contact number and directions here.
+> Rahul Mishra is a designer clothing store in Fort, Mumbai. Find its address, contact number and directions here. See the map and directions.
 
 Skip to content
 

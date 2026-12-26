@@ -3,7 +3,7 @@ title: "Jewel Palace — Jewellery Store in Borivali West | Bombay Bride"
 url: https://bombay-bride.com/stores/jewel-palace
 ---
 
-> Jewel Palace, a jewellery store in Borivali West, Mumbai for wedding shopping. Address, phone, hours and directions.
+> Jewel Palace, a jewellery store in Borivali West, Mumbai for wedding shopping. Address, phone, hours and directions. Listed under jewellery, wedding, bridal.
 
 Skip to content
 

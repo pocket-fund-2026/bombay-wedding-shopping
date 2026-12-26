@@ -3,7 +3,7 @@ title: "JADE by Monica and Karishma — Fashion designer | Bombay Bride"
 url: https://bombay-bride.com/stores/jade-by-monica-and-karishma
 ---
 
-> JADE by Monica and Karishma, a fashion designer in Mumbai, Mumbai for wedding shopping. Rated 4.4/5 from 91 ratings. Address, phone, hours and directions.
+> JADE by Monica and Karishma, a fashion designer in Mumbai for wedding shopping. Rated 4.4/5 from 91 ratings. Address, phone, hours and directions.
 
 Skip to content
 

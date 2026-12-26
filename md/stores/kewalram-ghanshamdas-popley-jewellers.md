@@ -3,7 +3,7 @@ title: "Kewalram Ghanshamdas Popley Jewellers | Bombay Bride"
 url: https://bombay-bride.com/stores/kewalram-ghanshamdas-popley-jewellers
 ---
 
-> Kewalram Ghanshamdas Popley Jewellers is a jewellery store in Kalbadevi, Mumbai. Rated 4.1/5 from 23 ratings.
+> Kewalram Ghanshamdas Popley Jewellers is a jewellery store in Kalbadevi, Mumbai. Rated 4.1/5 from 23 ratings. Listed under jewellery, wedding, bridal, gold.
 
 Skip to content
 

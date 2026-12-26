@@ -3,7 +3,7 @@ title: "Mumbai Wedding Stores: Which Close at 9:30 pm or Later | Bombay Bride"
 url: https://bombay-bride.com/blog/mumbai-wedding-stores-closing-times-late-evening
 ---
 
-> Of 99 listed stores with a closing time, 21 show 9:30 pm or later, 25 show 8 pm and 19 show 7:30 pm or earlier. Which are which, and how to plan an evening trip.
+> Of 99 listed stores with a closing time, 21 show 9:30 pm or later, 25 show 8 pm and 19 show 7:30 pm or earlier. Which are which, and how to plan an evening…
 
 Skip to content
 

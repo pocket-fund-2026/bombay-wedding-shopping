@@ -3,7 +3,7 @@ title: "Laxmi Jewellers — Jewellery Store in Khar, Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/laxmi-jewellers
 ---
 
-> Laxmi Jewellers, a jewellery store in Khar, Mumbai for wedding shopping. Address, phone, hours and directions.
+> Laxmi Jewellers, a jewellery store in Khar, Mumbai for wedding shopping. Address, phone, hours and directions. See the map and directions.
 
 Skip to content
 

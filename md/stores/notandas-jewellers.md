@@ -3,7 +3,7 @@ title: "Notandas Jewellers — Jewellery Store in Bandra | Bombay Bride"
 url: https://bombay-bride.com/stores/notandas-jewellers
 ---
 
-> Notandas Jewellers is a jewellery store in Bandra, Mumbai. Find its address, contact number and directions here.
+> Notandas Jewellers is a jewellery store in Bandra, Mumbai. Find its address, contact number and directions here. Listed under jewellery, wedding, bridal, gold.
 
 Skip to content
 

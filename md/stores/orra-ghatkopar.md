@@ -3,7 +3,7 @@ title: "Orra, Ghatkopar — Jewellery Store in Ghatkopar | Bombay Bride"
 url: https://bombay-bride.com/stores/orra-ghatkopar
 ---
 
-> Orra, Ghatkopar is a jewellery store in Ghatkopar, Mumbai. Find its address, contact number and directions here.
+> Orra, Ghatkopar is a jewellery store in Ghatkopar, Mumbai. Find its address, contact number and directions here. Listed under jewellery, wedding, bridal.
 
 Skip to content
 

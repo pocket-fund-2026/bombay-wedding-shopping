@@ -3,7 +3,7 @@ title: "Mahesh Notandass — Jewellery Store in Bandra | Bombay Bride"
 url: https://bombay-bride.com/stores/mahesh-notandass
 ---
 
-> Mahesh Notandass is a jewellery store in Bandra, Mumbai. Find its address, contact number and directions here.
+> Mahesh Notandass is a jewellery store in Bandra, Mumbai. Find its address, contact number and directions here. Listed under jewellery, wedding, bridal, diamond.
 
 Skip to content
 

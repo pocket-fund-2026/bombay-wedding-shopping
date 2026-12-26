@@ -3,7 +3,7 @@ title: "Tarun Tahiliani — Designer Clothing Store in Fort | Bombay Bride"
 url: https://bombay-bride.com/stores/tarun-tahiliani
 ---
 
-> Wedding shopping at Tarun Tahiliani in Fort, Mumbai — a designer clothing store. See address, phone and opening hours.
+> Wedding shopping at Tarun Tahiliani in Fort, Mumbai — a designer clothing store. See address, phone and opening hours. See the map and directions.
 
 Skip to content
 

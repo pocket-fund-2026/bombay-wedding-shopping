@@ -3,7 +3,7 @@ title: "Pernia's Pop-Up Studio, Juhu — Bridal shop in Juhu | Bombay Bride"
 url: https://bombay-bride.com/stores/pernia-s-pop-up-studio-juhu
 ---
 
-> Pernia's Pop-Up Studio, Juhu is a bridal shop in Juhu, Mumbai. Find its address, contact number and directions here.
+> Pernia's Pop-Up Studio, Juhu is a bridal shop in Juhu, Mumbai. Find its address, contact number and directions here. Listed under indian-wear, wedding, bridal.
 
 Skip to content
 

@@ -3,7 +3,7 @@ title: "KALKI Mumbai Kala Ghoda — Bridal shop in Fort | Bombay Bride"
 url: https://bombay-bride.com/stores/kalki-mumbai-kala-ghoda
 ---
 
-> Wedding shopping at KALKI Mumbai Kala Ghoda in Fort, Mumbai — a bridal shop. See address, phone and opening hours.
+> Wedding shopping at KALKI Mumbai Kala Ghoda in Fort, Mumbai — a bridal shop. See address, phone and opening hours. Listed under indian-wear, wedding, bridal.
 
 Skip to content
 

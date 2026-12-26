@@ -3,7 +3,7 @@ title: "Ghanasingh Fine Jewels — Jewellery Store in Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/ghanasingh-fine-jewels
 ---
 
-> Wedding shopping at Ghanasingh Fine Jewels in Mumbai, Mumbai — a jewellery store. See address, phone and opening hours.
+> Wedding shopping at Ghanasingh Fine Jewels in Mumbai — a jewellery store. See address, phone and opening hours. Listed under jewellery, wedding, bridal.
 
 Skip to content
 

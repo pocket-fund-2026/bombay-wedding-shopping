@@ -3,7 +3,7 @@ title: "Dhaaga — Bridal shop in Borivali West, Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/dhaaga
 ---
 
-> Wedding shopping at Dhaaga in Borivali West, Mumbai — a bridal shop. See address, phone and opening hours.
+> Wedding shopping at Dhaaga in Borivali West, Mumbai — a bridal shop. See address, phone and opening hours. See the map and directions.
 
 Skip to content
 

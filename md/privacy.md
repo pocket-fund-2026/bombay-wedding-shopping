@@ -3,7 +3,7 @@ title: "Privacy | Bombay Bride"
 url: https://bombay-bride.com/privacy
 ---
 
-> Privacy information for bombay-bride.com: analytics, third-party services, and how location is used on the map.
+> Privacy information for bombay-bride.com: analytics, third-party services, and how location is used on the map, and where store information comes from.
 
 # Privacy
 

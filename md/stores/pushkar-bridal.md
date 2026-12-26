@@ -3,7 +3,7 @@ title: "Pushkar Bridal — Bridal shop in Borivali West | Bombay Bride"
 url: https://bombay-bride.com/stores/pushkar-bridal
 ---
 
-> Pushkar Bridal is a bridal shop in Borivali West, Mumbai. Find its address, contact number and directions here.
+> Pushkar Bridal is a bridal shop in Borivali West, Mumbai. Find its address, contact number and directions here. See the map and directions.
 
 Skip to content
 

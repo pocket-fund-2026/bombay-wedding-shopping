@@ -3,7 +3,7 @@ title: "Mumbai Wedding-Shopping Itinerary for NRIs | Bombay Bride"
 url: https://bombay-bride.com/blog/mumbai-wedding-shopping-itinerary-out-of-towners
 ---
 
-> A short, dedicated trip to shop for a Mumbai wedding needs a different plan than a local's weekend-by-weekend approach. Here's how many days to budget and what to book before you land.
+> A short, dedicated trip to shop for a Mumbai wedding needs a different plan than a local's weekend-by-weekend approach. Here's how many days to budget and…
 
 Skip to content
 

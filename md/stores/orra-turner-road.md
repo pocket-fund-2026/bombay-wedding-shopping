@@ -3,7 +3,7 @@ title: "Orra, Turner Road — Jewellery Store in Bandra | Bombay Bride"
 url: https://bombay-bride.com/stores/orra-turner-road
 ---
 
-> Orra, Turner Road, a jewellery store in Bandra, Mumbai for wedding shopping. Address, phone, hours and directions.
+> Orra, Turner Road, a jewellery store in Bandra, Mumbai for wedding shopping. Address, phone, hours and directions. See the map and directions.
 
 Skip to content
 

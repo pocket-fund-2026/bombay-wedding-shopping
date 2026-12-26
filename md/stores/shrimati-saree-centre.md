@@ -3,7 +3,7 @@ title: "Shrimati Saree Centre — Bridal shop in Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/shrimati-saree-centre
 ---
 
-> Shrimati Saree Centre, a bridal shop in Mumbai, Mumbai for wedding shopping. Address, phone, hours and directions.
+> Shrimati Saree Centre, a bridal shop in Mumbai for wedding shopping. Address, phone, hours and directions. Listed under indian-wear, wedding, bridal, saree.
 
 Skip to content
 

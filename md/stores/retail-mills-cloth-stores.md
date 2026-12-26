@@ -3,7 +3,7 @@ title: "Retail Mills Cloth Stores — Women's clothing store | Bombay Bride"
 url: https://bombay-bride.com/stores/retail-mills-cloth-stores
 ---
 
-> Retail Mills Cloth Stores is a women's clothing store in Dadar-Matunga, Mumbai. Rated 4.2/5 from 791 ratings.
+> Retail Mills Cloth Stores is a women's clothing store in Dadar-Matunga, Mumbai. Rated 4.2/5 from 791 ratings. Listed under fashion.
 
 Skip to content
 

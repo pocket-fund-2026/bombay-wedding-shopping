@@ -3,7 +3,7 @@ title: "Nishly Fashion House — Women's clothing store | Bombay Bride"
 url: https://bombay-bride.com/stores/nishly-fashion-house
 ---
 
-> Nishly Fashion House is a women's clothing store in Mumbai, Mumbai. Rated 4.4/5 from 323 ratings. Find its address, contact number and directions here.
+> Nishly Fashion House is a women's clothing store in Mumbai. Rated 4.4/5 from 323 ratings. Find its address, contact number and directions here.
 
 Skip to content
 

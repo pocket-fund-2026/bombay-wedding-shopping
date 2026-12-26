@@ -3,7 +3,7 @@ title: "Lower Parel & Worli Designer Wedding Shopping | Bombay Bride"
 url: https://bombay-bride.com/blog/lower-parel-worli-designer-wedding-shopping-mumbai
 ---
 
-> Twelve designer and Indian wear stores around Phoenix Palladium, Raghuvanshi Mills and Sayani Road, with public ratings, closing times and a note on which have too few reviews to trust.
+> Twelve designer and Indian wear stores around Phoenix Palladium, Raghuvanshi Mills and Sayani Road, with public ratings, closing times and a note on which…
 
 Skip to content
 

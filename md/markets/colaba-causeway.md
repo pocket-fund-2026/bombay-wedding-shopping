@@ -3,7 +3,7 @@ title: "Colaba Causeway: Mumbai Wedding Shopping Guide | Bombay Bride"
 url: https://bombay-bride.com/markets/colaba-causeway
 ---
 
-> Colaba Causeway is best treated as accessory shopping, not the main wedding list — export-surplus stalls, independent mehendi artists near the Cusrow Baug corner, and the widest range of guest-outfit jewellery per rupee in the city.
+> Colaba Causeway is best treated as accessory shopping, not the main wedding list — export-surplus stalls, independent mehendi artists near the Cusrow Baug…
 
 Skip to content
 

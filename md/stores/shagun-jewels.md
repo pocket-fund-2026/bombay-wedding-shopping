@@ -3,7 +3,7 @@ title: "Shagun Jewels — Jewellery Store in Kalbadevi | Bombay Bride"
 url: https://bombay-bride.com/stores/shagun-jewels
 ---
 
-> Shagun Jewels, a jewellery store in Kalbadevi, Mumbai for wedding shopping. Address, phone, hours and directions.
+> Shagun Jewels, a jewellery store in Kalbadevi, Mumbai for wedding shopping. Address, phone, hours and directions. Listed under jewellery, wedding, bridal.
 
 Skip to content
 

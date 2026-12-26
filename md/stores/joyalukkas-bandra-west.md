@@ -3,7 +3,7 @@ title: "Joyalukkas, Bandra West — Jewellery Store | Bombay Bride"
 url: https://bombay-bride.com/stores/joyalukkas-bandra-west
 ---
 
-> Joyalukkas, Bandra West is a jewellery store in Bandra, Mumbai. Find its address, contact number and directions here.
+> Joyalukkas, Bandra West is a jewellery store in Bandra, Mumbai. Find its address, contact number and directions here. See the map and directions.
 
 Skip to content
 

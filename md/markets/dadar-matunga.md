@@ -3,7 +3,7 @@ title: "Dadar–Matunga: Mumbai Wedding Shopping Guide | Bombay Bride"
 url: https://bombay-bride.com/markets/dadar-matunga
 ---
 
-> Dadar–Matunga is Mumbai's quarter for Maharashtrian and South Indian bridal wear — nauvari and Kanjeevaram silk, temple jewellery, and Kabutar Khana's flower stalls for a last-minute garland or mandap phool run.
+> Dadar–Matunga is Mumbai's quarter for Maharashtrian and South Indian bridal wear — nauvari and Kanjeevaram silk, temple jewellery, and Kabutar Khana's flower…
 
 Skip to content
 

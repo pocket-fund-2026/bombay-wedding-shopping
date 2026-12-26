@@ -3,7 +3,7 @@ title: "Jayanti Reddy — Designer Clothing Store in Fort | Bombay Bride"
 url: https://bombay-bride.com/stores/jayanti-reddy
 ---
 
-> Wedding shopping at Jayanti Reddy in Fort, Mumbai — a designer clothing store. See address, phone and opening hours.
+> Wedding shopping at Jayanti Reddy in Fort, Mumbai — a designer clothing store. See address, phone and opening hours. See the map and directions.
 
 Skip to content
 

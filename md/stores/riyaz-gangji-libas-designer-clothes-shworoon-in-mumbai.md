@@ -3,7 +3,7 @@ title: "RIYAZ GANGJI LIBAS — Designer Clothing Store | Bombay Bride"
 url: https://bombay-bride.com/stores/riyaz-gangji-libas-designer-clothes-shworoon-in-mumbai
 ---
 
-> RIYAZ GANGJI LIBAS is a designer clothing store in Malabar Hill, Mumbai. Rated 4.4/5 from 126 ratings.
+> RIYAZ GANGJI LIBAS is a designer clothing store in Malabar Hill, Mumbai. Rated 4.4/5 from 126 ratings. Listed under fashion, designer, indian-wear, wedding.
 
 Skip to content
 

@@ -3,7 +3,7 @@ title: "Lustrous Gems — Jewellery Store in Breach Candy | Bombay Bride"
 url: https://bombay-bride.com/stores/lustrous-gems
 ---
 
-> Lustrous Gems, a jewellery store in Breach Candy, Mumbai for wedding shopping. Address, phone, hours and directions.
+> Lustrous Gems, a jewellery store in Breach Candy, Mumbai for wedding shopping. Address, phone, hours and directions. See the map and directions.
 
 Skip to content
 

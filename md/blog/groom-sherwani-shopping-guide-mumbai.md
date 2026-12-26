@@ -3,7 +3,7 @@ title: "A Groom's Guide to Sherwani Shopping in Mumbai | Bombay Bride"
 url: https://bombay-bride.com/blog/groom-sherwani-shopping-guide-mumbai
 ---
 
-> Most Mumbai wedding-shopping coverage skews bridal. Here's the groom's side of the list — sherwani, suiting, and where made-to-measure actually beats off-the-rack.
+> Most Mumbai wedding-shopping coverage skews bridal. Here's the groom's side of the list — sherwani, suiting, and where made-to-measure actually beats…
 
 Skip to content
 

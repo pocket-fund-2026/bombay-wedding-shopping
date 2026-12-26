@@ -3,7 +3,7 @@ title: "Sunita Gupta Jewellery — Jewellery Store in Juhu | Bombay Bride"
 url: https://bombay-bride.com/stores/sunita-gupta-jewellery
 ---
 
-> Sunita Gupta Jewellery, a jewellery store in Juhu, Mumbai for wedding shopping. Address, phone, hours and directions.
+> Sunita Gupta Jewellery, a jewellery store in Juhu, Mumbai for wedding shopping. Address, phone, hours and directions. Listed under jewellery, wedding, bridal.
 
 Skip to content
 

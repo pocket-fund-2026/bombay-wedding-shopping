@@ -1,5 +1,5 @@
 ---
-title: "Bridal Lehenga Shops in South Mumbai: Addresses and Prices | Bombay Bride"
+title: "Bridal Lehenga Shops in South Mumbai: Addresses and Prices"
 url: https://bombay-bride.com/blog/bridal-lehenga-shops-south-mumbai-prices
 ---
 

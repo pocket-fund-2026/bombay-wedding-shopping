@@ -3,7 +3,7 @@ title: "Arpita Mehta — Designer Clothing Store in Khar | Bombay Bride"
 url: https://bombay-bride.com/stores/arpita-mehta
 ---
 
-> Wedding shopping at Arpita Mehta in Khar, Mumbai — a designer clothing store. See address, phone and opening hours.
+> Wedding shopping at Arpita Mehta in Khar, Mumbai — a designer clothing store. See address, phone and opening hours. See the map and directions.
 
 Skip to content
 

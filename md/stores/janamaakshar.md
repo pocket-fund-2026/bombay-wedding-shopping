@@ -3,7 +3,7 @@ title: "Janamaakshar — Clothing store in Mumbai, Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/janamaakshar
 ---
 
-> "Must shop here for any wedding functions." — a real review of Janamaakshar, a clothing store in Mumbai, Mumbai. Rated 4.3/5 from 377 ratings.
+> "Must shop here for any wedding functions." — a real review of Janamaakshar, a clothing store in Mumbai. Rated 4.3/5 from 377 ratings.
 
 Skip to content
 

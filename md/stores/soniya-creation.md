@@ -3,7 +3,7 @@ title: "Soniya Creation — Bridal shop in Andheri West | Bombay Bride"
 url: https://bombay-bride.com/stores/soniya-creation
 ---
 
-> Soniya Creation, a bridal shop in Andheri West, Mumbai for wedding shopping. Address, phone, hours and directions.
+> Soniya Creation, a bridal shop in Andheri West, Mumbai for wedding shopping. Address, phone, hours and directions. See the map and directions.
 
 Skip to content
 

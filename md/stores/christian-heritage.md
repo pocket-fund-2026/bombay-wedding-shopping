@@ -3,7 +3,7 @@ title: "Christian Heritage — Bridal shop in Mumbai, Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/christian-heritage
 ---
 
-> Christian Heritage, a bridal shop in Mumbai, Mumbai for wedding shopping. Rated 4.9/5 from 51 ratings. Address, phone, hours and directions.
+> Christian Heritage, a bridal shop in Mumbai for wedding shopping. Rated 4.9/5 from 51 ratings. Address, phone, hours and directions.
 
 Skip to content
 

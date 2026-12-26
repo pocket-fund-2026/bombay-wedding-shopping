@@ -3,7 +3,7 @@ title: "Indian Art Ethnic Wear — Men's clothing store | Bombay Bride"
 url: https://bombay-bride.com/stores/indian-art-ethnic-wear
 ---
 
-> "Good quality with good collection and good price." — a real review of Indian Art Ethnic Wear, a men's clothing store in Mumbai, Mumbai.
+> "Good quality with good collection and good price." — a real review of Indian Art Ethnic Wear, a men's clothing store in Mumbai.
 
 Skip to content
 

@@ -3,7 +3,7 @@ title: "Where Mumbai's Wedding Stores Cluster, by Area | Bombay Bride"
 url: https://bombay-bride.com/blog/mumbai-wedding-stores-by-area-ratings
 ---
 
-> 109 listings across 21 neighbourhoods: where the wedding-shopping stores actually sit, how many have a trustworthy review count, and the best-rated store in each cluster.
+> 109 listings across 21 neighbourhoods: where the wedding-shopping stores actually sit, how many have a trustworthy review count, and the best-rated store in…
 
 Skip to content
 

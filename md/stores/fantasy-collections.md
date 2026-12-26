@@ -3,7 +3,7 @@ title: "Fantasy Collections — Bridal shop in Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/fantasy-collections
 ---
 
-> Fantasy Collections, a bridal shop in Mumbai, Mumbai for wedding shopping. Rated 4.3/5 from 129 ratings. Address, phone, hours and directions.
+> Fantasy Collections, a bridal shop in Mumbai for wedding shopping. Rated 4.3/5 from 129 ratings. Address, phone, hours and directions.
 
 Skip to content
 

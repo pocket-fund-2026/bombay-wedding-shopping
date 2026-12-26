@@ -3,7 +3,7 @@ title: "OOTD Fashion Studio — Bridal shop in Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/ootd-fashion-studio
 ---
 
-> Wedding shopping at OOTD Fashion Studio in Mumbai, Mumbai — a bridal shop. See address, phone and opening hours.
+> Wedding shopping at OOTD Fashion Studio in Mumbai — a bridal shop. See address, phone and opening hours. Listed under indian-wear, wedding, bridal.
 
 Skip to content
 

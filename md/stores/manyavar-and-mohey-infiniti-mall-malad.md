@@ -3,7 +3,7 @@ title: "Manyavar and Mohey — Bridal shop in Mumbai, Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/manyavar-and-mohey-infiniti-mall-malad
 ---
 
-> Manyavar and Mohey, a bridal shop in Mumbai, Mumbai for wedding shopping. Address, phone, hours and directions.
+> Manyavar and Mohey, a bridal shop in Mumbai for wedding shopping. Address, phone, hours and directions. See the map and directions.
 
 Skip to content
 

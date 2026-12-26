@@ -3,7 +3,7 @@ title: "Neeru's, Infiniti Mall — Bridal shop in Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/neeru-s-infiniti-mall
 ---
 
-> Neeru's, Infiniti Mall, a bridal shop in Mumbai, Mumbai for wedding shopping. Address, phone, hours and directions.
+> Neeru's, Infiniti Mall, a bridal shop in Mumbai for wedding shopping. Address, phone, hours and directions. Listed under indian-wear, wedding, bridal, lehenga.
 
 Skip to content
 

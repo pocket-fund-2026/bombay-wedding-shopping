@@ -3,7 +3,7 @@ title: "RJ Jeweller — Jewellery Store in Mulund, Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/rj-jeweller
 ---
 
-> Wedding shopping at RJ Jeweller in Mulund, Mumbai — a jewellery store. See address, phone and opening hours.
+> Wedding shopping at RJ Jeweller in Mulund, Mumbai — a jewellery store. See address, phone and opening hours. Listed under jewellery, wedding, bridal, gold.
 
 Skip to content
 

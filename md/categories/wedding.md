@@ -3,7 +3,7 @@ title: "Wedding Wedding Stores in Mumbai: 198 Mapped | Bombay Bride"
 url: https://bombay-bride.com/categories/wedding
 ---
 
-> 198 real wedding stores for Bombay (Mumbai) wedding shopping, mapped with address, hours and public ratings.
+> 198 real wedding stores for Bombay (Mumbai) wedding shopping, mapped with address, hours and public ratings. Includes stores in Fort, Vile Parle, Malad West.
 
 Skip to content
 

@@ -3,7 +3,7 @@ title: "Lp designer studio — Clothing store in Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/lp-designer-studio
 ---
 
-> Lp designer studio is a clothing store in Mumbai, Mumbai. Rated 4.9/5 from 120 ratings. Find its address, contact number and directions here.
+> Lp designer studio is a clothing store in Mumbai. Rated 4.9/5 from 120 ratings. Find its address, contact number and directions here.
 
 Skip to content
 

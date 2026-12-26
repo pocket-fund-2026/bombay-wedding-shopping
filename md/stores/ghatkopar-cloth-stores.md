@@ -3,7 +3,7 @@ title: "Ghatkopar Cloth Stores — Bridal shop in Ghatkopar | Bombay Bride"
 url: https://bombay-bride.com/stores/ghatkopar-cloth-stores
 ---
 
-> Ghatkopar Cloth Stores is a bridal shop in Ghatkopar, Mumbai. Find its address, contact number and directions here.
+> Ghatkopar Cloth Stores is a bridal shop in Ghatkopar, Mumbai. Find its address, contact number and directions here. See the map and directions.
 
 Skip to content
 

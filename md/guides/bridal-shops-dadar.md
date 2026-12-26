@@ -3,7 +3,7 @@ title: "Best Bridal Shops in Dadar & Matunga, Mumbai — Ranked | Bombay Bride"
 url: https://bombay-bride.com/guides/bridal-shops-dadar
 ---
 
-> 15 bridal shops in Dadar and Matunga, ranked by public rating. Address, phone and directions for each.
+> 15 bridal shops in Dadar and Matunga, ranked by public rating. Address, phone and directions for each. Includes stores in Dadar-Matunga.
 
 Skip to content
 

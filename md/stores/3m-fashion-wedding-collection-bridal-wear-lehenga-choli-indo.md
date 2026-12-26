@@ -3,7 +3,7 @@ title: "3M Fashion — Bridal shop in Mumbai, Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/3m-fashion-wedding-collection-bridal-wear-lehenga-choli-indo
 ---
 
-> Wedding shopping at 3M Fashion in Mumbai, Mumbai — a bridal shop. Rated 4.9/5 from 541 ratings. See address, phone and opening hours.
+> Wedding shopping at 3M Fashion in Mumbai — a bridal shop. Rated 4.9/5 from 541 ratings. See address, phone and opening hours.
 
 Skip to content
 

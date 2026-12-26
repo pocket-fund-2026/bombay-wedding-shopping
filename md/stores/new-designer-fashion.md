@@ -3,7 +3,7 @@ title: "New Designer Fashion — Bridal shop in Malad East | Bombay Bride"
 url: https://bombay-bride.com/stores/new-designer-fashion
 ---
 
-> New Designer Fashion, a bridal shop in Malad East, Mumbai for wedding shopping. Address, phone, hours and directions.
+> New Designer Fashion, a bridal shop in Malad East, Mumbai for wedding shopping. Address, phone, hours and directions. See the map and directions.
 
 Skip to content
 

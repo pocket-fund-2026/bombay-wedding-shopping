@@ -3,7 +3,7 @@ title: "HS SARA Fashion Boutique — Boutique in Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/hs-sara-fashion-boutique
 ---
 
-> HS SARA Fashion Boutique is a boutique in Mumbai, Mumbai. Rated 5/5 from 4 ratings. Find its address, contact number and directions here.
+> HS SARA Fashion Boutique is a boutique in Mumbai. Rated 5/5 from 4 ratings. Find its address, contact number and directions here.
 
 Skip to content
 

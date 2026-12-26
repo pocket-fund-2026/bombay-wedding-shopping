@@ -3,7 +3,7 @@ title: "P.K. Jewellers — Jewellery Store in Andheri West | Bombay Bride"
 url: https://bombay-bride.com/stores/p-k-jewellers
 ---
 
-> Wedding shopping at P.K. Jewellers in Andheri West, Mumbai — a jewellery store. See address, phone and opening hours.
+> Wedding shopping at P.K. Jewellers in Andheri West, Mumbai — a jewellery store. See address, phone and opening hours. See the map and directions.
 
 Skip to content
 

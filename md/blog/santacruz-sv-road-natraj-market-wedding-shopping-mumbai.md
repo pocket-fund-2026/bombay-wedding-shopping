@@ -3,7 +3,7 @@ title: "Santacruz Wedding Shopping: Bridal Shops on SV Road | Bombay Bride"
 url: https://bombay-bride.com/blog/santacruz-sv-road-natraj-market-wedding-shopping-mumbai
 ---
 
-> Eleven bridal and designer stores on and around Swami Vivekanand Road in Santacruz and Vile Parle, with public ratings, closing times and how to plan one evening there.
+> Eleven bridal and designer stores on and around Swami Vivekanand Road in Santacruz and Vile Parle, with public ratings, closing times and how to plan one…
 
 Skip to content
 

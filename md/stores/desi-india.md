@@ -3,7 +3,7 @@ title: "Desi India — Clothing store in Mumbai, Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/desi-india
 ---
 
-> Desi India is a clothing store in Mumbai, Mumbai. Rated 4.9/5 from 23 ratings. Find its address, contact number and directions here.
+> Desi India is a clothing store in Mumbai. Rated 4.9/5 from 23 ratings. Find its address, contact number and directions here.
 
 Skip to content
 

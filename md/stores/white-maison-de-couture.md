@@ -3,7 +3,7 @@ title: "White Maison de Couture — Bridal shop in Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/white-maison-de-couture
 ---
 
-> White Maison de Couture is a bridal shop in Mumbai, Mumbai. Rated 4.5/5 from 60 ratings. Find its address, contact number and directions here.
+> White Maison de Couture is a bridal shop in Mumbai. Rated 4.5/5 from 60 ratings. Find its address, contact number and directions here.
 
 Skip to content
 

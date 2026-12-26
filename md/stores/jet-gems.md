@@ -3,7 +3,7 @@ title: "Jet Gems — Jewellery Store in Bandra, Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/jet-gems
 ---
 
-> Wedding shopping at Jet Gems in Bandra, Mumbai — a jewellery store. See address, phone and opening hours.
+> Wedding shopping at Jet Gems in Bandra, Mumbai — a jewellery store. See address, phone and opening hours. See the map and directions.
 
 Skip to content
 

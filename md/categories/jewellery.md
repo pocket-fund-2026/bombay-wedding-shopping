@@ -3,7 +3,7 @@ title: "Jewellery Wedding Stores in Mumbai: 61 Mapped | Bombay Bride"
 url: https://bombay-bride.com/categories/jewellery
 ---
 
-> 61 real jewellery stores for Bombay (Mumbai) wedding shopping, mapped with address, hours and public ratings.
+> 61 real jewellery stores for Bombay (Mumbai) wedding shopping, mapped with address, hours and public ratings. Includes Kalbadevi.
 
 Skip to content
 

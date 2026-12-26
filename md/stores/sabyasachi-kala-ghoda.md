@@ -3,7 +3,7 @@ title: "Sabyasachi, Fort — Designer Clothing Store in Fort | Bombay Bride"
 url: https://bombay-bride.com/stores/sabyasachi-kala-ghoda
 ---
 
-> Wedding shopping at Sabyasachi, Fort in Fort, Mumbai — a designer clothing store. See address, phone and opening hours.
+> Wedding shopping at Sabyasachi, Fort in Fort, Mumbai — a designer clothing store. See address, phone and opening hours. See the map and directions.
 
 Skip to content
 

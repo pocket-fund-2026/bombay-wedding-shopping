@@ -3,7 +3,7 @@ title: "Sneha Parekh — Bridal shop in Kandivali, Mumbai | Bombay Bride"
 url: https://bombay-bride.com/stores/sneha-parekh
 ---
 
-> Wedding shopping at Sneha Parekh in Kandivali, Mumbai — a bridal shop. See address, phone and opening hours.
+> Wedding shopping at Sneha Parekh in Kandivali, Mumbai — a bridal shop. See address, phone and opening hours. Listed under indian-wear, wedding, bridal.
 
 Skip to content
 

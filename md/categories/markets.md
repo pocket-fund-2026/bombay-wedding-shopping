@@ -3,7 +3,7 @@ title: "Market Wedding Stores in Mumbai: 3 Mapped | Bombay Bride"
 url: https://bombay-bride.com/categories/markets
 ---
 
-> 3 real markets stores for Bombay (Mumbai) wedding shopping, mapped with address, hours and public ratings.
+> 3 real markets stores for Bombay (Mumbai) wedding shopping, mapped with address, hours and public ratings. Includes stores in Malad West, Lower Parel.
 
 Skip to content
 

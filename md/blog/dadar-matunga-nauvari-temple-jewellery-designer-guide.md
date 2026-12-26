@@ -3,7 +3,7 @@ title: "Dadar–Matunga: Nauvari & Temple Jewellery Guide | Bombay Bride"
 url: https://bombay-bride.com/blog/dadar-matunga-nauvari-temple-jewellery-designer-guide
 ---
 
-> Twelve listed stores, a flower market that opens before dawn, and the widest spread of Maharashtrian and South Indian bridal wear in the city — here's how to actually shop Dadar–Matunga.
+> Twelve listed stores, a flower market that opens before dawn, and the widest spread of Maharashtrian and South Indian bridal wear in the city — here's how to…
 
 Skip to content
 
