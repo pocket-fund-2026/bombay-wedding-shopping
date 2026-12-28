@@ -59,6 +59,10 @@ Payal Singhal
 
 Malabar Hill · Designer Clothing Store · 1.1 km from Lustrous Gems · ★ 4.3 (94 public ratings)
 
+Poonam Soni
+
+Malabar Hill · Jewellery Store · 1.2 km from Lustrous Gems
+
 Aza Fashions, Altamount Road, Mumbai.
 
 Malabar Hill · Designer Clothing Store · 1.2 km from Lustrous Gems · ★ 4.6 (824 public ratings)
@@ -66,10 +70,6 @@ Malabar Hill · Designer Clothing Store · 1.2 km from Lustrous Gems · ★ 4.6 
 Ghanasingh Fine Jewels
 
 Mumbai · Jewellery Store · 1.7 km from Lustrous Gems
-
-Benzer for Men
-
-Breach Candy · Men's clothing store · 1.7 km from Lustrous Gems · ★ 4.3 (1600 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

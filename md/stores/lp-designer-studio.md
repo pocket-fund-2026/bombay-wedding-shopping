@@ -51,6 +51,10 @@ Waman Hari Pethe Jewellers, Girgaon
 
 Girgaon · Jewellery Store · 0.3 km from Lp designer studio
 
+Dassani Brothers
+
+Girgaon · Jewellery Store · 0.4 km from Lp designer studio
+
 Pravi Collection
 
 Kalbadevi · Clothing store · 0.4 km from Lp designer studio · ★ 4.6 (16 public ratings)
@@ -66,10 +70,6 @@ Kalbadevi · Men's clothing store · 1.1 km from Lp designer studio · ★ 4.5 (
 Tribhovandas Bhimji Zaveri (TBZ) - The Original
 
 Kalbadevi · Jewellery Store · 1.1 km from Lp designer studio
-
-Mubarak Baug by Abu Jani Sandeep Khosla
-
-Kalbadevi · Designer Clothing Store · 1.4 km from Lp designer studio
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -51,6 +51,10 @@ Name, address, phone, category, and the public rating (4.6 / 5 from 824 ratings)
 
 ##### Nearby stores
 
+Poonam Soni
+
+Malabar Hill · Jewellery Store · 0.0 km from Aza Fashions, Altamount Road, Mumbai.
+
 Payal Singhal
 
 Malabar Hill · Designer Clothing Store · 0.1 km from Aza Fashions, Altamount Road, Mumbai. · ★ 4.3 (94 public ratings)
@@ -70,10 +74,6 @@ Malabar Hill · Jewellery Store · 0.7 km from Aza Fashions, Altamount Road, Mum
 Jajobaa
 
 Malabar Hill · Designer Clothing Store · 0.7 km from Aza Fashions, Altamount Road, Mumbai. · ★ 4.8 (138 public ratings)
-
-RIYAZ GANGJI LIBAS - Designer Clothes Shworoon in Mumbai
-
-Malabar Hill · Designer Clothing Store · 0.8 km from Aza Fashions, Altamount Road, Mumbai. · ★ 4.4 (126 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

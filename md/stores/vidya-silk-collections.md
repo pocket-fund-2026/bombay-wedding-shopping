@@ -47,6 +47,10 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+MM Jewellers
+
+Mahim · Jewellery Store · 0.0 km from Vidya Silk Collections
+
 Jain Collection
 
 Mumbai · Wedding dress rental service · 0.2 km from Vidya Silk Collections · ★ 4.5 (2900 public ratings)
@@ -66,10 +70,6 @@ Dadar-Matunga · Designer Clothing Store · 1.1 km from Vidya Silk Collections �
 SDS SATYAM DESIGNER STUDIO
 
 Dadar-Matunga · Designer Clothing Store · 1.1 km from Vidya Silk Collections · ★ 4.7 (96 public ratings)
-
-Aari
-
-Dadar-Matunga · Bridal shop · 1.2 km from Vidya Silk Collections · ★ 4.6 (8600 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

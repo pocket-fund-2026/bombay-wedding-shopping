@@ -59,21 +59,21 @@ Tribhovandas Bhimji Zaveri (TBZ) - The Original
 
 Kalbadevi · Jewellery Store · 0.3 km from Stylein Studio
 
+Bhavesh Jewellers
+
+Kalbadevi · Jewellery Store · 0.4 km from Stylein Studio
+
+Dwarkadas Chandumal Jewellers
+
+Kalbadevi · Jewellery Store · 0.5 km from Stylein Studio
+
+Shri Chintamani Jewellers
+
+Kalbadevi · Jewellery Store · 0.5 km from Stylein Studio
+
 Pravi Collection
 
 Kalbadevi · Clothing store · 0.7 km from Stylein Studio · ★ 4.6 (16 public ratings)
-
-Sony Bridals
-
-Kalbadevi · Bridal shop · 0.7 km from Stylein Studio · ★ 4.9 (1100 public ratings)
-
-Khan`s Collection
-
-Kalbadevi · Bridal shop · 0.7 km from Stylein Studio · ★ 4.3 (60 public ratings)
-
-Ziaaz Designs
-
-Kalbadevi · Women's clothing store · 0.8 km from Stylein Studio · ★ 3.0 (77 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

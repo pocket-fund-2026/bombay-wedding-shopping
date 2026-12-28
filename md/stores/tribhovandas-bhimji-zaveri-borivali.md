@@ -51,6 +51,10 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+Man Mandir Silks
+
+Borivali West · Bridal shop · 0.0 km from Tribhovandas Bhimji Zaveri, Borivali
+
 Kalyan Jewellers, Borivali West
 
 Borivali West · Jewellery Store · 0.0 km from Tribhovandas Bhimji Zaveri, Borivali
@@ -70,10 +74,6 @@ Borivali West · Jewellery Store · 0.2 km from Tribhovandas Bhimji Zaveri, Bori
 Senco Gold & Diamonds, Borivali
 
 Borivali West · Jewellery Store · 0.2 km from Tribhovandas Bhimji Zaveri, Borivali
-
-Pushkar Bridal
-
-Borivali West · Bridal shop · 0.2 km from Tribhovandas Bhimji Zaveri, Borivali
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -63,21 +63,21 @@ Brides R Us
 
 Crawford Market · Bridal shop · 0.1 km from Brides & Laaces · ★ 4.4 (224 public ratings)
 
+Shri Chintamani Jewellers
+
+Kalbadevi · Jewellery Store · 0.6 km from Brides & Laaces
+
+Dwarkadas Chandumal Jewellers
+
+Kalbadevi · Jewellery Store · 0.6 km from Brides & Laaces
+
 Kewalram Ghanshamdas Popley Jewellers
 
 Kalbadevi · Jewellery Store · 0.6 km from Brides & Laaces · ★ 4.1 (23 public ratings)
 
-Ghazali bridals
+Bhavesh Jewellers
 
-Kalbadevi · Bridal shop · 0.7 km from Brides & Laaces · ★ 4.3 (43 public ratings)
-
-Khan`s Collection
-
-Kalbadevi · Bridal shop · 0.7 km from Brides & Laaces · ★ 4.3 (60 public ratings)
-
-The Wedding Knot
-
-Kalbadevi · Fashion designer · 0.7 km from Brides & Laaces · ★ 4.1 (51 public ratings)
+Kalbadevi · Jewellery Store · 0.6 km from Brides & Laaces
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

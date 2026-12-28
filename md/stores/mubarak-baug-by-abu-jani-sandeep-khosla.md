@@ -55,9 +55,21 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+Bhavesh Jewellers
+
+Kalbadevi · Jewellery Store · 0.2 km from Mubarak Baug by Abu Jani Sandeep Khosla
+
+Dwarkadas Chandumal Jewellers
+
+Kalbadevi · Jewellery Store · 0.3 km from Mubarak Baug by Abu Jani Sandeep Khosla
+
 Stylein Studio
 
 Kalbadevi · Men's clothing store · 0.3 km from Mubarak Baug by Abu Jani Sandeep Khosla · ★ 4.5 (354 public ratings)
+
+Shri Chintamani Jewellers
+
+Kalbadevi · Jewellery Store · 0.3 km from Mubarak Baug by Abu Jani Sandeep Khosla
 
 Tribhovandas Bhimji Zaveri (TBZ) - The Original
 
@@ -66,18 +78,6 @@ Kalbadevi · Jewellery Store · 0.5 km from Mubarak Baug by Abu Jani Sandeep Kho
 Khan`s Collection
 
 Kalbadevi · Bridal shop · 0.6 km from Mubarak Baug by Abu Jani Sandeep Khosla · ★ 4.3 (60 public ratings)
-
-Sony Bridals
-
-Kalbadevi · Bridal shop · 0.6 km from Mubarak Baug by Abu Jani Sandeep Khosla · ★ 4.9 (1100 public ratings)
-
-Ghazali bridals
-
-Kalbadevi · Bridal shop · 0.6 km from Mubarak Baug by Abu Jani Sandeep Khosla · ★ 4.3 (43 public ratings)
-
-Kewalram Ghanshamdas Popley Jewellers
-
-Kalbadevi · Jewellery Store · 0.6 km from Mubarak Baug by Abu Jani Sandeep Khosla · ★ 4.1 (23 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

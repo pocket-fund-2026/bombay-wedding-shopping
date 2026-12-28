@@ -51,6 +51,10 @@ Name, address, phone, category, and the public rating (4.6 / 5 from 16 ratings) 
 
 ##### Nearby stores
 
+Dassani Brothers
+
+Girgaon · Jewellery Store · 0.3 km from Pravi Collection
+
 Shagun Jewels
 
 Kalbadevi · Jewellery Store · 0.4 km from Pravi Collection
@@ -70,10 +74,6 @@ Kalbadevi · Jewellery Store · 0.7 km from Pravi Collection
 Waman Hari Pethe Jewellers, Girgaon
 
 Girgaon · Jewellery Store · 0.7 km from Pravi Collection
-
-Mubarak Baug by Abu Jani Sandeep Khosla
-
-Kalbadevi · Designer Clothing Store · 1.0 km from Pravi Collection
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

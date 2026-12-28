@@ -63,17 +63,17 @@ Stylein Studio
 
 Kalbadevi · Men's clothing store · 0.8 km from Fantasy Collections · ★ 4.5 (354 public ratings)
 
+Bhavesh Jewellers
+
+Kalbadevi · Jewellery Store · 0.9 km from Fantasy Collections
+
 Brides R Us
 
 Crawford Market · Bridal shop · 0.9 km from Fantasy Collections · ★ 4.4 (224 public ratings)
 
-Queenie Bridal Shoppe
+Dwarkadas Chandumal Jewellers
 
-Crawford Market · Bridal shop · 0.9 km from Fantasy Collections · ★ 4.0 (69 public ratings)
-
-Brides & Laaces
-
-Crawford Market · Bridal shop · 0.9 km from Fantasy Collections · ★ 4.4 (57 public ratings)
+Kalbadevi · Jewellery Store · 0.9 km from Fantasy Collections
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -59,6 +59,10 @@ Shobha Shringar Jewellers
 
 Malabar Hill · Jewellery Store · 0.5 km from Ghanasingh Fine Jewels
 
+Poonam Soni
+
+Malabar Hill · Jewellery Store · 0.6 km from Ghanasingh Fine Jewels
+
 Payal Singhal
 
 Malabar Hill · Designer Clothing Store · 0.6 km from Ghanasingh Fine Jewels · ★ 4.3 (94 public ratings)
@@ -66,10 +70,6 @@ Malabar Hill · Designer Clothing Store · 0.6 km from Ghanasingh Fine Jewels ·
 Jaipur Jewels
 
 Malabar Hill · Jewellery Store · 0.6 km from Ghanasingh Fine Jewels
-
-Jajobaa
-
-Malabar Hill · Designer Clothing Store · 0.6 km from Ghanasingh Fine Jewels · ★ 4.8 (138 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

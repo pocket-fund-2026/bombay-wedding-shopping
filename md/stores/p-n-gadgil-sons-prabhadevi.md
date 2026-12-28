@@ -55,6 +55,10 @@ Manyavar and Mohey - Lower Parel Opp Palladium Phoenix
 
 Lower Parel · Bridal shop · 0.5 km from P N Gadgil & Sons, Prabhadevi
 
+Mridu Jewels
+
+Prabhadevi · Jewellery Store · 0.9 km from P N Gadgil & Sons, Prabhadevi
+
 PNG Jewellers, Prabhadevi
 
 Prabhadevi · Jewellery Store · 0.9 km from P N Gadgil & Sons, Prabhadevi
@@ -70,10 +74,6 @@ Dadar-Matunga · Jewellery Store · 1.1 km from P N Gadgil & Sons, Prabhadevi
 Mogra Mumbai
 
 Dadar-Matunga · Clothing store · 1.1 km from P N Gadgil & Sons, Prabhadevi · ★ 3.6 (58 public ratings)
-
-Karleo
-
-Dadar-Matunga · Bridal shop · 1.2 km from P N Gadgil & Sons, Prabhadevi · ★ 4.3 (127 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

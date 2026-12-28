@@ -6606,5 +6606,296 @@ const STORES = [
     "geocodeConfidence": "area-level",
     "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/sheetal-tipnis--e133872",
     "addedOn": "2026-12-25"
+  },
+  {
+    "id": "shri-chintamani-jewellers",
+    "slug": "shri-chintamani-jewellers",
+    "name": "Shri Chintamani Jewellers",
+    "area": "Kalbadevi",
+    "region": "south-mumbai",
+    "address": "Zaveri Bazaar, Sheikh Memon street, 198, Mumbai 400002",
+    "phone": null,
+    "lat": 18.951036,
+    "lng": 72.830737,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/shri-chintamani-jewellers--e47167",
+    "addedOn": "2026-12-28"
+  },
+  {
+    "id": "dwarkadas-chandumal-jewellers",
+    "slug": "dwarkadas-chandumal-jewellers",
+    "name": "Dwarkadas Chandumal Jewellers",
+    "area": "Kalbadevi",
+    "region": "south-mumbai",
+    "address": "Zaveri Bazaar, 196, Mumbai 400002",
+    "phone": null,
+    "lat": 18.951336,
+    "lng": 72.830937,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/dwarkadas-chandumal-jewellers--e4616",
+    "addedOn": "2026-12-28"
+  },
+  {
+    "id": "bhavesh-jewellers",
+    "slug": "bhavesh-jewellers",
+    "name": "Bhavesh Jewellers",
+    "area": "Kalbadevi",
+    "region": "south-mumbai",
+    "address": "Shop No: 18, Gada House, Opp. Bank of India, Above Picasa Jewellery, Zaveri Bazaar, Mumbai 400002",
+    "phone": null,
+    "lat": 18.951636,
+    "lng": 72.831137,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/bhavesh-jewellers--e54817",
+    "addedOn": "2026-12-28"
+  },
+  {
+    "id": "dassani-brothers",
+    "slug": "dassani-brothers",
+    "name": "Dassani Brothers",
+    "area": "Girgaon",
+    "region": "south-mumbai",
+    "address": "901, Majestic Shopping Centre, Girgaon, Mumbai 400004",
+    "phone": null,
+    "lat": 18.961349,
+    "lng": 72.82501,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/dassani-brothers--e131614",
+    "addedOn": "2026-12-28"
+  },
+  {
+    "id": "mridu-jewels",
+    "slug": "mridu-jewels",
+    "name": "Mridu Jewels",
+    "area": "Prabhadevi",
+    "region": "central-mumbai",
+    "address": "Old Prabhadevi Road, Mumbai 400025",
+    "phone": null,
+    "lat": 19.015785,
+    "lng": 72.82904,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/mridu-jewels--e69390",
+    "addedOn": "2026-12-28"
+  },
+  {
+    "id": "mm-jewellers",
+    "slug": "mm-jewellers",
+    "name": "MM Jewellers",
+    "area": "Mahim",
+    "region": "central-mumbai",
+    "address": "9/10, Ratan Mahal Building, L.J. Road, Mumbai 400016",
+    "phone": null,
+    "lat": 19.040802,
+    "lng": 72.842426,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/mm-jewellers--e41379",
+    "addedOn": "2026-12-28"
+  },
+  {
+    "id": "poonam-soni",
+    "slug": "poonam-soni",
+    "name": "Poonam Soni",
+    "area": "Malabar Hill",
+    "region": "south-mumbai",
+    "address": "Altamount Rd, Rajmahal Building, Mumbai 400026",
+    "phone": null,
+    "lat": 18.964381,
+    "lng": 72.807864,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/poonam-soni--e68228",
+    "addedOn": "2026-12-28"
+  },
+  {
+    "id": "anmol-jewellers",
+    "slug": "anmol-jewellers",
+    "name": "Anmol Jewellers",
+    "area": "Bandra",
+    "region": "western-mumbai",
+    "address": "Shop No. 2, Kakad Palace, Turner Rd, Bandra West, Mumbai 400050",
+    "phone": null,
+    "lat": 19.056342,
+    "lng": 72.839158,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://anmoljewellers.in/blogs/anmol-blogs/best-diamond-jewellers-in-bandra-mumbai-to-explore",
+    "addedOn": "2026-12-28"
+  },
+  {
+    "id": "parampara",
+    "slug": "parampara",
+    "name": "Parampara",
+    "area": "Thane",
+    "region": "mumbai-region",
+    "address": "Opposite Nauka Vihar, Talav Pali, Ganeshwadi, Thane West 400601",
+    "phone": null,
+    "lat": 19.210641,
+    "lng": 72.982565,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal",
+      "lehenga"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/parampara-thane-west--e307553",
+    "addedOn": "2026-12-28"
+  },
+  {
+    "id": "man-mandir-silks",
+    "slug": "man-mandir-silks",
+    "name": "Man Mandir Silks",
+    "area": "Borivali West",
+    "region": "western-mumbai",
+    "address": "SV Road, Borivali West, Mumbai 400092",
+    "phone": null,
+    "lat": 19.244552,
+    "lng": 72.849377,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/man-mandir-silks--e129926",
+    "addedOn": "2026-12-28"
   }
 ];

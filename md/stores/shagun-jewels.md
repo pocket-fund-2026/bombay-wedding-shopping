@@ -54,6 +54,10 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+Dassani Brothers
+
+Girgaon · Jewellery Store · 0.1 km from Shagun Jewels
+
 Pravi Collection
 
 Kalbadevi · Clothing store · 0.4 km from Shagun Jewels · ★ 4.6 (16 public ratings)
@@ -73,10 +77,6 @@ Kalbadevi · Jewellery Store · 0.8 km from Shagun Jewels
 Stylein Studio
 
 Kalbadevi · Men's clothing store · 0.9 km from Shagun Jewels · ★ 4.5 (354 public ratings)
-
-Mubarak Baug by Abu Jani Sandeep Khosla
-
-Kalbadevi · Designer Clothing Store · 1.2 km from Shagun Jewels
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

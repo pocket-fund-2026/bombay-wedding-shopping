@@ -55,6 +55,10 @@ Vidya Silk Collections
 
 Mahim · Bridal shop · 0.5 km from DMODE
 
+MM Jewellers
+
+Mahim · Jewellery Store · 0.6 km from DMODE
+
 MANPASAND BRIDAL
 
 Dadar-Matunga · Bridal shop · 0.7 km from DMODE · ★ 4.7 (640 public ratings)
@@ -66,10 +70,6 @@ Dadar-Matunga · Designer Clothing Store · 0.7 km from DMODE · ★ 4.6 (647 pu
 SDS SATYAM DESIGNER STUDIO
 
 Dadar-Matunga · Designer Clothing Store · 0.7 km from DMODE · ★ 4.7 (96 public ratings)
-
-Aari
-
-Dadar-Matunga · Bridal shop · 0.7 km from DMODE · ★ 4.6 (8600 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

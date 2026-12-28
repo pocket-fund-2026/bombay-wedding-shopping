@@ -59,6 +59,10 @@ PNG Jewellers, Borivali West
 
 Borivali West · Jewellery Store · 0.0 km from Kalyan Jewellers, Borivali West
 
+Man Mandir Silks
+
+Borivali West · Bridal shop · 0.1 km from Kalyan Jewellers, Borivali West
+
 Jewel Palace
 
 Borivali West · Jewellery Store · 0.1 km from Kalyan Jewellers, Borivali West
@@ -70,10 +74,6 @@ Borivali West · Jewellery Store · 0.1 km from Kalyan Jewellers, Borivali West
 Senco Gold & Diamonds, Borivali
 
 Borivali West · Jewellery Store · 0.1 km from Kalyan Jewellers, Borivali West
-
-Pushkar Bridal
-
-Borivali West · Bridal shop · 0.2 km from Kalyan Jewellers, Borivali West
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

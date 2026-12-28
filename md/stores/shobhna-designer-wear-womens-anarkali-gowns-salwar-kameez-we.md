@@ -60,6 +60,10 @@ Lasa wedding gown
 
 Bandra · Wedding store · 0.1 km from Shobhna Designer Wear - Womens Anarkali Gowns, Salwar Kameez, Wedding Wear, Gharara with kurta's, Casuals cottons n muslin · ★ 4.6 (351 public ratings)
 
+Anmol Jewellers
+
+Bandra · Jewellery Store · 0.3 km from Shobhna Designer Wear - Womens Anarkali Gowns, Salwar Kameez, Wedding Wear, Gharara with kurta's, Casuals cottons n muslin
+
 Tribhovandas Bhimji Zaveri, Bandra
 
 Bandra · Jewellery Store · 0.4 km from Shobhna Designer Wear - Womens Anarkali Gowns, Salwar Kameez, Wedding Wear, Gharara with kurta's, Casuals cottons n muslin
@@ -75,10 +79,6 @@ Bandra · Clothing Shop · 0.4 km from Shobhna Designer Wear - Womens Anarkali G
 Mehr by Pretty
 
 Bandra · Bridal shop · 0.4 km from Shobhna Designer Wear - Womens Anarkali Gowns, Salwar Kameez, Wedding Wear, Gharara with kurta's, Casuals cottons n muslin · ★ 4.4 (14 public ratings)
-
-Kohar By Kanika
-
-Bandra · Jewellery Store · 0.4 km from Shobhna Designer Wear - Womens Anarkali Gowns, Salwar Kameez, Wedding Wear, Gharara with kurta's, Casuals cottons n muslin
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

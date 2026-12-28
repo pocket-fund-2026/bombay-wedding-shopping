@@ -56,6 +56,10 @@ Name, address, phone, category, and the public rating (4.8 / 5 from 12000 rating
 
 ##### Nearby stores
 
+Parampara
+
+Thane · Bridal shop · 0.0 km from Tulsi Studio
+
 Label Bhavik
 
 Mumbai · Designer Clothing Store · 4.7 km from Tulsi Studio · ★ 5.0 (26 public ratings)
@@ -75,10 +79,6 @@ Mulund · Jewellery Store · 5.1 km from Tulsi Studio
 Only Paithani
 
 Mulund · Bridal shop · 5.1 km from Tulsi Studio
-
-Unnati Doshi
-
-Mulund · Designer Clothing Store · 5.3 km from Tulsi Studio
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

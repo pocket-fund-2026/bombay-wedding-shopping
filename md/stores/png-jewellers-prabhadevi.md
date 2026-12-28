@@ -47,6 +47,10 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+Mridu Jewels
+
+Prabhadevi · Jewellery Store · 0.0 km from PNG Jewellers, Prabhadevi
+
 Manyavar and Mohey - Lower Parel Opp Palladium Phoenix
 
 Lower Parel · Bridal shop · 0.8 km from PNG Jewellers, Prabhadevi
@@ -66,10 +70,6 @@ Dadar-Matunga · Designer Clothing Store · 1.5 km from PNG Jewellers, Prabhadev
 Waman Hari Pethe Sons, Dadar
 
 Dadar-Matunga · Jewellery Store · 1.6 km from PNG Jewellers, Prabhadevi
-
-Mogra Mumbai
-
-Dadar-Matunga · Clothing store · 1.6 km from PNG Jewellers, Prabhadevi · ★ 3.6 (58 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

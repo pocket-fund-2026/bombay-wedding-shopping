@@ -51,6 +51,10 @@ Name, address, phone, category, and the public rating (4.3 / 5 from 94 ratings) 
 
 ##### Nearby stores
 
+Poonam Soni
+
+Malabar Hill · Jewellery Store · 0.0 km from Payal Singhal
+
 Aza Fashions, Altamount Road, Mumbai.
 
 Malabar Hill · Designer Clothing Store · 0.1 km from Payal Singhal · ★ 4.6 (824 public ratings)
@@ -70,10 +74,6 @@ Breach Candy · Jewellery Store · 0.7 km from Payal Singhal
 Jaipur Jewels
 
 Malabar Hill · Jewellery Store · 0.7 km from Payal Singhal
-
-Shyamal & Bhumika
-
-Breach Candy · Designer Clothing Store · 0.8 km from Payal Singhal
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

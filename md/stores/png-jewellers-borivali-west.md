@@ -71,7 +71,7 @@ Senco Gold & Diamonds, Borivali
 
 Borivali West · Jewellery Store · 0.1 km from PNG Jewellers, Borivali West
 
-Pushkar Bridal
+Man Mandir Silks
 
 Borivali West · Bridal shop · 0.1 km from PNG Jewellers, Borivali West
 

@@ -59,21 +59,21 @@ Brides R Us
 
 Crawford Market · Bridal shop · 0.1 km from Queenie Bridal Shoppe · ★ 4.4 (224 public ratings)
 
+Shri Chintamani Jewellers
+
+Kalbadevi · Jewellery Store · 0.6 km from Queenie Bridal Shoppe
+
+Dwarkadas Chandumal Jewellers
+
+Kalbadevi · Jewellery Store · 0.6 km from Queenie Bridal Shoppe
+
+Bhavesh Jewellers
+
+Kalbadevi · Jewellery Store · 0.6 km from Queenie Bridal Shoppe
+
 Kewalram Ghanshamdas Popley Jewellers
 
 Kalbadevi · Jewellery Store · 0.6 km from Queenie Bridal Shoppe · ★ 4.1 (23 public ratings)
-
-Mubarak Baug by Abu Jani Sandeep Khosla
-
-Kalbadevi · Designer Clothing Store · 0.7 km from Queenie Bridal Shoppe
-
-Ghazali bridals
-
-Kalbadevi · Bridal shop · 0.7 km from Queenie Bridal Shoppe · ★ 4.3 (43 public ratings)
-
-Khan`s Collection
-
-Kalbadevi · Bridal shop · 0.7 km from Queenie Bridal Shoppe · ★ 4.3 (60 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

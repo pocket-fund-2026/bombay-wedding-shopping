@@ -3,7 +3,7 @@ title: "Bombay Bride — Mumbai Wedding Shopping, Mapped"
 url: https://bombay-bride.com/
 ---
 
-> Bombay wedding shopping, mapped: 229 real, rated stores — bridal lehengas, sarees, sherwanis and jewellery, with address, hours and directions.
+> Bombay wedding shopping, mapped: 239 real, rated stores — bridal lehengas, sarees, sherwanis and jewellery, with address, hours and directions.
 
 18.9524° N 72.8323° E · South & Central Mumbai
 
@@ -35,7 +35,7 @@ Every wedding list eventually runs through one of these. Scores are out of 5, on
 
 Zaveri Bazaar is the city's jewellery spine since the 18th century, with the deepest stock of bridal gold, kundan and diamond anywhere.
 
-Our directory lists 3 stores for this quarter; one has a public rating, 4.1/5 from 23 ratings.
+Our directory lists 6 stores for this quarter; one has a public rating, 4.1/5 from 23 ratings.
 
 Best for: bridal gold sets, kundan, diamond
 
@@ -103,7 +103,7 @@ Read the full guide →
 
 Bandra's Hill & Linking Road quarter is the place for designer ateliers and boutique studios, with fixed prices and the shortest tailoring turnaround in the city.
 
-Our directory lists 41 stores for this quarter; 20 have public ratings, averaging 4.5/5 per store across 20,093 ratings.
+Our directory lists 42 stores for this quarter; 20 have public ratings, averaging 4.5/5 per store across 20,093 ratings.
 
 Best for: designer lehenga, groom's sherwani, styled fittings
 
@@ -133,7 +133,7 @@ Read the full guide →
 
 Store rosters on the ground shift lane to lane and season to season — this favours long-standing, easy-to-find names over an exhaustive list. Directory counts and public ratings come from our store listings and are not independently re-verified. Call ahead before a special trip, especially in Nov–Feb.
 
-**Want the full picture?** The map has 229 real Mumbai wedding-shopping listings — pan the city, filter by what you need, drop into a store page.
+**Want the full picture?** The map has 239 real Mumbai wedding-shopping listings — pan the city, filter by what you need, drop into a store page.
 
 Explore Mumbai Shopping Map →
 
@@ -197,11 +197,11 @@ Dry fruit boxes, bangle sets, guest-bag fillers bought in bulk.
 
 Crawford Market
 
-### Browse all 229 stores →
+### Browse all 239 stores →
 
 Every listing, filterable by category and area.
 
-Browse the directory by category: [Indian Wear (73)](https://bombay-bride.com/categories/indian-wear) [Wedding (78)](https://bombay-bride.com/categories/wedding) [Fashion (58)](https://bombay-bride.com/categories/fashion) [Jewellery (5)](https://bombay-bride.com/categories/jewellery) [Markets (3)](https://bombay-bride.com/categories/markets) [All 229 stores →](https://bombay-bride.com/stores)
+Browse the directory by category: [Indian Wear (73)](https://bombay-bride.com/categories/indian-wear) [Wedding (78)](https://bombay-bride.com/categories/wedding) [Fashion (58)](https://bombay-bride.com/categories/fashion) [Jewellery (5)](https://bombay-bride.com/categories/jewellery) [Markets (3)](https://bombay-bride.com/categories/markets) [All 239 stores →](https://bombay-bride.com/stores)
 
 Ranked best-of guides: [Bridal shops in Santacruz](https://bombay-bride.com/guides/bridal-shops-santacruz) [Bridal shops in Bandra & Khar](https://bombay-bride.com/guides/bridal-shops-bandra) [Bridal shops in Dadar](https://bombay-bride.com/guides/bridal-shops-dadar) [Bridal lehenga shops](https://bombay-bride.com/guides/bridal-lehenga-shops-mumbai) [Wedding gown shops](https://bombay-bride.com/guides/wedding-gown-shops-mumbai)
 
@@ -315,7 +315,7 @@ Best treated as accessory shopping, not the main list — export-surplus stalls,
 
 Is Bombay wedding shopping the same as Mumbai wedding shopping?
 
-Yes — Bombay is the city's former name, still used colloquially and by the diaspora, and Mumbai is its official name today. Bombay Bride covers the same six wedding-shopping quarters and 229 real stores under either name.
+Yes — Bombay is the city's former name, still used colloquially and by the diaspora, and Mumbai is its official name today. Bombay Bride covers the same six wedding-shopping quarters and 239 real stores under either name.
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

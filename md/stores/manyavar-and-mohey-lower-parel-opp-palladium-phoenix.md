@@ -59,6 +59,10 @@ PNG Jewellers, Prabhadevi
 
 Prabhadevi · Jewellery Store · 0.8 km from Manyavar and Mohey - Lower Parel Opp Palladium Phoenix
 
+Mridu Jewels
+
+Prabhadevi · Jewellery Store · 0.9 km from Manyavar and Mohey - Lower Parel Opp Palladium Phoenix
+
 House of Masaba - Palladium Mall
 
 Lower Parel · Designer Clothing Store · 1.1 km from Manyavar and Mohey - Lower Parel Opp Palladium Phoenix · ★ 4.4 (46 public ratings)
@@ -70,10 +74,6 @@ Lower Parel · Designer Clothing Store · 1.1 km from Manyavar and Mohey - Lower
 Rareism, Senapati Bapat Marg
 
 Lower Parel · Designer Clothing Store · 1.2 km from Manyavar and Mohey - Lower Parel Opp Palladium Phoenix · ★ 4.7 (233 public ratings)
-
-Ritu Kumar
-
-Lower Parel · Women's clothing store · 1.2 km from Manyavar and Mohey - Lower Parel Opp Palladium Phoenix · ★ 3.5 (13 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

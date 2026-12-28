@@ -59,6 +59,10 @@ Name, address, phone, category, and the public rating (4.5 / 5 from 33 ratings) 
 
 ##### Nearby stores
 
+Anmol Jewellers
+
+Bandra · Jewellery Store · 0.2 km from 7aatrang
+
 Lasa wedding gown
 
 Bandra · Wedding store · 0.4 km from 7aatrang · ★ 4.6 (351 public ratings)
@@ -76,10 +80,6 @@ Aza Fashions, Bandra, Mumbai.
 Bandra · Clothing Shop · 0.6 km from 7aatrang · ★ 4.5 (1500 public ratings)
 
 Tribhovandas Bhimji Zaveri, Bandra
-
-Bandra · Jewellery Store · 0.7 km from 7aatrang
-
-Kohar By Kanika
 
 Bandra · Jewellery Store · 0.7 km from 7aatrang
 
