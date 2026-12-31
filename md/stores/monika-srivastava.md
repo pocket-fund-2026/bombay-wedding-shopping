@@ -55,6 +55,10 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+Pristine by Unatti Gandhi
+
+Kandivali · Bridal shop · 0.0 km from Monika Srivastava
+
 Sneha Parekh
 
 Kandivali · Bridal shop · 0.0 km from Monika Srivastava
@@ -74,10 +78,6 @@ Kandivali · Bridal shop · 1.3 km from Monika Srivastava · ★ 4.4 (3200 publi
 New Designer Fashion
 
 Malad East · Bridal shop · 2.0 km from Monika Srivastava
-
-Kalki Fashion, Goregaon
-
-Goregaon · Bridal shop · 2.1 km from Monika Srivastava
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

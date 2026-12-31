@@ -59,6 +59,10 @@ Ghatkopar Cloth Stores
 
 Ghatkopar · Bridal shop · 0.1 km from Viraj Jewellers
 
+9 Blings
+
+Ghatkopar · Jewellery Store · 0.2 km from Viraj Jewellers
+
 Kalyan Jewellers, Ghatkopar East
 
 Ghatkopar · Jewellery Store · 0.4 km from Viraj Jewellers
@@ -70,10 +74,6 @@ Ghatkopar · Bridal shop · 0.9 km from Viraj Jewellers
 Textures Design Studio
 
 Ghatkopar · Designer Clothing Store · 1.1 km from Viraj Jewellers
-
-Chikoo Bridal
-
-Ghatkopar · Jewellery Store · 1.1 km from Viraj Jewellers
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

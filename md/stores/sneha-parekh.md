@@ -55,6 +55,10 @@ Monika Srivastava
 
 Kandivali · Designer Clothing Store · 0.0 km from Sneha Parekh
 
+Pristine by Unatti Gandhi
+
+Kandivali · Bridal shop · 0.1 km from Sneha Parekh
+
 Neeru's, Infiniti Mall
 
 Mumbai · Bridal shop · 1.0 km from Sneha Parekh
@@ -70,10 +74,6 @@ Kandivali · Bridal shop · 1.3 km from Sneha Parekh · ★ 4.4 (3200 public rat
 New Designer Fashion
 
 Malad East · Bridal shop · 2.0 km from Sneha Parekh
-
-Kalki Fashion, Goregaon
-
-Goregaon · Bridal shop · 2.0 km from Sneha Parekh
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -68,13 +68,13 @@ Mahalaxmi Jewellers India Pvt Ltd
 
 Chembur · Jewellery Store · 2.6 km from VaibhavLaxmi Designer Saree & Dresses
 
+9 Blings
+
+Ghatkopar · Jewellery Store · 3.7 km from VaibhavLaxmi Designer Saree & Dresses
+
 Ghatkopar Cloth Stores
 
 Ghatkopar · Bridal shop · 3.7 km from VaibhavLaxmi Designer Saree & Dresses
-
-Tribhovandas Bhimji Zaveri, Ghatkopar
-
-Ghatkopar · Jewellery Store · 3.8 km from VaibhavLaxmi Designer Saree & Dresses
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

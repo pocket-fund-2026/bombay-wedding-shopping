@@ -3,7 +3,7 @@ title: "Best Bridal Shops in Dadar & Matunga, Mumbai — Ranked | Bombay Bride"
 url: https://bombay-bride.com/guides/bridal-shops-dadar
 ---
 
-> 15 bridal shops in Dadar and Matunga, ranked by public rating. Address, phone and directions for each. Includes stores in Dadar-Matunga.
+> 16 bridal shops in Dadar and Matunga, ranked by public rating. Address, phone and directions for each. Includes stores in Dadar-Matunga.
 
 Skip to content
 
@@ -13,7 +13,7 @@ Ranked guide
 
 Dadar and Matunga are where many Mumbai families shop for the bride's lehenga, Nauvari saree and temple jewellery, at a lower price point than the western suburbs. These are the wedding-tagged stores in Dadar-Matunga, ranked by public rating.
 
-15 stores, best-rated first
+16 stores, best-rated first
 
 1. [Wear It Once Store Bridal shop · Dadar-Matunga ★ 4.9 (607 public ratings)](https://bombay-bride.com/stores/wear-it-once-store)
 2. [Sandhya Shah Designer clothing store Designer Clothing Store · Dadar-Matunga ★ 4.8 (370 public ratings)](https://bombay-bride.com/stores/sandhya-shah-designer-clothing-store)
@@ -29,7 +29,8 @@ Dadar and Matunga are where many Mumbai families shop for the bride's lehenga, N
 12. [Rajneesh NX Bridal shop · Dadar-Matunga No public rating on file](https://bombay-bride.com/stores/rajneesh-nx)
 13. [SIA Jewellery, Matunga Jewellery Store · Dadar-Matunga No public rating on file](https://bombay-bride.com/stores/sia-jewellery-matunga)
 14. [Sheetal Tipnis Jewellery Store · Dadar-Matunga No public rating on file](https://bombay-bride.com/stores/sheetal-tipnis)
-15. [Karleo Bridal shop · Dadar-Matunga ★ 4.3 (127 public ratings)](https://bombay-bride.com/stores/karleo) "Karleo made my wedding gown experience absolutely magical!"
+15. [Parshwa Designer Sarees Bridal shop · Dadar-Matunga No public rating on file](https://bombay-bride.com/stores/parshwa-designer-sarees)
+16. [Karleo Bridal shop · Dadar-Matunga ★ 4.3 (127 public ratings)](https://bombay-bride.com/stores/karleo) "Karleo made my wedding gown experience absolutely magical!"
 
 ## How we ranked these
 
@@ -39,7 +40,7 @@ Name, address, phone and public rating come from public Google Maps listings and
 
 ### How many bridal shops are there in Dadar and Matunga?
 
-Bombay Bride lists 15 bridal shops for Dadar and Matunga, each with address, phone and public rating.
+Bombay Bride lists 16 bridal shops for Dadar and Matunga, each with address, phone and public rating.
 
 ### Which is the highest-rated of these bridal shops?
 

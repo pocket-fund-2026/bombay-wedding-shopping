@@ -55,6 +55,10 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+Pleats by Kaksha & Dimple
+
+Borivali West · Bridal shop · 0.0 km from Elle Bridal Creations
+
 Pushkar Bridal
 
 Borivali West · Bridal shop · 0.2 km from Elle Bridal Creations
@@ -74,10 +78,6 @@ Borivali West · Jewellery Store · 0.2 km from Elle Bridal Creations
 TipTop Point Borivali
 
 Borivali West · Jewellery Store · 0.2 km from Elle Bridal Creations
-
-Shubh Wedding Collection
-
-Borivali West · Bridal shop · 0.2 km from Elle Bridal Creations
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -55,6 +55,10 @@ Forever Pretty
 
 Mumbai · Women's clothing store · 0.1 km from Rajkumari by Richa Haware · ★ 4.9 (1200 public ratings)
 
+Kalyan Jewellers, Thane West
+
+Thane · Jewellery Store · 3.9 km from Rajkumari by Richa Haware
+
 Label Bhavik
 
 Mumbai · Designer Clothing Store · 5.0 km from Rajkumari by Richa Haware · ★ 5.0 (26 public ratings)
@@ -70,10 +74,6 @@ Mulund · Jewellery Store · 5.7 km from Rajkumari by Richa Haware
 Only Paithani
 
 Mulund · Bridal shop · 5.7 km from Rajkumari by Richa Haware
-
-Unnati Doshi
-
-Mulund · Designer Clothing Store · 5.9 km from Rajkumari by Richa Haware
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

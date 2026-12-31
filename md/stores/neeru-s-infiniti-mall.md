@@ -55,6 +55,10 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+Pristine by Unatti Gandhi
+
+Kandivali · Bridal shop · 0.9 km from Neeru's, Infiniti Mall
+
 Monika Srivastava
 
 Kandivali · Designer Clothing Store · 0.9 km from Neeru's, Infiniti Mall
@@ -74,10 +78,6 @@ Kandivali · Jewellery Store · 2.1 km from Neeru's, Infiniti Mall
 Sushila Enterprises
 
 Kandivali · Bridal shop · 2.7 km from Neeru's, Infiniti Mall
-
-Manyavar and Mohey - SV Road - Borivali
-
-Borivali West · Bridal shop · 2.9 km from Neeru's, Infiniti Mall
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

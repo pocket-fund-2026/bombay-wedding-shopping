@@ -71,13 +71,13 @@ Nishly Fashion House
 
 Mumbai · Women's clothing store · 2.8 km from Shreeya Ethnic Couture · ★ 4.4 (323 public ratings)
 
+9 Blings
+
+Ghatkopar · Jewellery Store · 2.9 km from Shreeya Ethnic Couture
+
 Ghatkopar Cloth Stores
 
 Ghatkopar · Bridal shop · 3.1 km from Shreeya Ethnic Couture
-
-Tribhovandas Bhimji Zaveri, Ghatkopar
-
-Ghatkopar · Jewellery Store · 3.1 km from Shreeya Ethnic Couture
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -63,6 +63,10 @@ Soniya Creation
 
 Andheri West · Bridal shop · 0.1 km from Kalyan Jewellers, Andheri West
 
+Devam House Of Luxury
+
+Mumbai · Bridal shop · 0.1 km from Kalyan Jewellers, Andheri West
+
 Dezaki, Andheri Lokhandwala
 
 Andheri West · Bridal shop · 0.1 km from Kalyan Jewellers, Andheri West
@@ -70,10 +74,6 @@ Andheri West · Bridal shop · 0.1 km from Kalyan Jewellers, Andheri West
 Ashu Collections, Malad West
 
 Mumbai · Bridal shop · 0.7 km from Kalyan Jewellers, Andheri West
-
-Bharti's
-
-Andheri West · Bridal shop · 0.8 km from Kalyan Jewellers, Andheri West
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -57,6 +57,10 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+Parshwa Designer Sarees
+
+Dadar-Matunga · Bridal shop · 0.0 km from Sheetal Tipnis
+
 Vijayshree Saree
 
 Dadar-Matunga · Bridal shop · 0.0 km from Sheetal Tipnis
@@ -76,10 +80,6 @@ Dadar-Matunga · Jewellery Store · 0.7 km from Sheetal Tipnis
 Karleo
 
 Dadar-Matunga · Bridal shop · 0.7 km from Sheetal Tipnis · ★ 4.3 (127 public ratings)
-
-Simran
-
-Dadar-Matunga · Designer Clothing Store · 0.8 km from Sheetal Tipnis · ★ 4.6 (208 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

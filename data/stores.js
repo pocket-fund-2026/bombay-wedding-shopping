@@ -6897,5 +6897,295 @@ const STORES = [
     "geocodeConfidence": "area-level",
     "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/man-mandir-silks--e129926",
     "addedOn": "2026-12-28"
+  },
+  {
+    "id": "pleats-by-kaksha-dimple",
+    "slug": "pleats-by-kaksha-dimple",
+    "name": "Pleats by Kaksha & Dimple",
+    "area": "Borivali West",
+    "region": "western-mumbai",
+    "address": "301, A-Wing, Aquaria Grande, Devidas Lane, Cross Road, Borivali West 400103",
+    "phone": null,
+    "lat": 19.241703,
+    "lng": 72.850043,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/pleats-by-kaksha-&-dimple--e105102",
+    "addedOn": "2026-12-31"
+  },
+  {
+    "id": "doree-by-kavita-nagia",
+    "slug": "doree-by-kavita-nagia",
+    "name": "Doree by Kavita Nagia",
+    "area": "Kandivali",
+    "region": "western-mumbai",
+    "address": "19, EMP 62, Evershine Phase IV, Sun CHS, Thakur Village 400101",
+    "phone": null,
+    "lat": 19.206224,
+    "lng": 72.870129,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/doree-by-kavita-nagia--e241915",
+    "addedOn": "2026-12-31"
+  },
+  {
+    "id": "pristine-by-unatti-gandhi",
+    "slug": "pristine-by-unatti-gandhi",
+    "name": "Pristine by Unatti Gandhi",
+    "area": "Kandivali",
+    "region": "western-mumbai",
+    "address": "A 402, Sangeeta Cooperative Housing Society, SV Road, Opposite Bal Bharti School, Kandivali West 400067",
+    "phone": null,
+    "lat": 19.208025,
+    "lng": 72.838859,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/pristine-by-unatti-gandhi--e105656",
+    "addedOn": "2026-12-31"
+  },
+  {
+    "id": "renus-sarees",
+    "slug": "renus-sarees",
+    "name": "Renus Sarees",
+    "area": "Thane",
+    "region": "mumbai-region",
+    "address": "17/501, Siddhachal, Phase 3, Thane 400601",
+    "phone": null,
+    "lat": 19.211091,
+    "lng": 72.982865,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/renus-sarees--e54707",
+    "addedOn": "2026-12-31"
+  },
+  {
+    "id": "patel-sarees-pvt-ltd",
+    "slug": "patel-sarees-pvt-ltd",
+    "name": "Patel Sarees Pvt. Ltd.",
+    "area": "Thane",
+    "region": "mumbai-region",
+    "address": "Station Road, Thane West 400601",
+    "phone": null,
+    "lat": 19.211541,
+    "lng": 72.983165,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/patel-sarees-pvt-ltd--e219169",
+    "addedOn": "2026-12-31"
+  },
+  {
+    "id": "kalyan-jewellers-thane-west",
+    "slug": "kalyan-jewellers-thane-west",
+    "name": "Kalyan Jewellers, Thane West",
+    "area": "Thane",
+    "region": "mumbai-region",
+    "address": "Prabhat Plaza, Shivaji Road 400602, Thane West",
+    "phone": null,
+    "lat": 19.186494,
+    "lng": 72.997055,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "road-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/kalyan-jewellers-thane-west--e194081",
+    "addedOn": "2026-12-31"
+  },
+  {
+    "id": "9-blings",
+    "slug": "9-blings",
+    "name": "9 Blings",
+    "area": "Ghatkopar",
+    "region": "eastern-mumbai",
+    "address": "Shop 34, Saikrupa Shopping Centre, 104, Garodia Nagar, Ghatkopar East 400077",
+    "phone": null,
+    "lat": 19.079224,
+    "lng": 72.90566,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/9-blings--e104836",
+    "addedOn": "2026-12-31"
+  },
+  {
+    "id": "orra-powai",
+    "slug": "orra-powai",
+    "name": "Orra, Powai",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "19, Galleria Shopping Aracade, Hiranandani Gardens, Powai 400076",
+    "phone": null,
+    "lat": 19.122848,
+    "lng": 72.912281,
+    "categories": [
+      "jewellery",
+      "wedding"
+    ],
+    "tags": [
+      "jewellery",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Jewellery Store",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-jewellery/orra-powai--e131498",
+    "addedOn": "2026-12-31"
+  },
+  {
+    "id": "parshwa-designer-sarees",
+    "slug": "parshwa-designer-sarees",
+    "name": "Parshwa Designer Sarees",
+    "area": "Dadar-Matunga",
+    "region": "central-mumbai",
+    "address": "Shop No. 1, Bhiwandiwala Bldg, Dr. B. A. Road, Near Hindmata Cinema, Dadar (E) 400014",
+    "phone": null,
+    "lat": 19.018415,
+    "lng": 72.849956,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://weddingwire.in/bridal-lehenga/parshwa-designer-sarees--e54714",
+    "addedOn": "2026-12-31"
+  },
+  {
+    "id": "devam-house-of-luxury",
+    "slug": "devam-house-of-luxury",
+    "name": "Devam House Of Luxury",
+    "area": "Mumbai",
+    "region": "south-mumbai",
+    "address": "1121, Hubtown Solaris, N.S.Phadke Road 400053, Andheri East",
+    "phone": null,
+    "lat": 19.139895,
+    "lng": 72.829984,
+    "categories": [
+      "indian-wear",
+      "wedding"
+    ],
+    "tags": [
+      "indian-wear",
+      "wedding",
+      "bridal"
+    ],
+    "publicRating": null,
+    "publicReviewCount": null,
+    "sourceCategory": "Bridal shop",
+    "openingHoursNote": null,
+    "reviewQuote": null,
+    "approxLocation": true,
+    "geocodeConfidence": "area-level",
+    "sourceUrl": "https://www.weddingwire.in/bridal-lehenga/devam-house-of-luxury--e441992",
+    "addedOn": "2026-12-31"
   }
 ];

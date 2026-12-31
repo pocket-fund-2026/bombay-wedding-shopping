@@ -55,6 +55,10 @@ Shreeya Ethnic Couture
 
 Chembur · Bridal shop · 1.1 km from Mahalaxmi Jewellers India Pvt Ltd
 
+9 Blings
+
+Ghatkopar · Jewellery Store · 1.9 km from Mahalaxmi Jewellers India Pvt Ltd
+
 Ghatkopar Cloth Stores
 
 Ghatkopar · Bridal shop · 2.1 km from Mahalaxmi Jewellers India Pvt Ltd
@@ -70,10 +74,6 @@ Mumbai · Clothing store · 2.2 km from Mahalaxmi Jewellers India Pvt Ltd · ★
 Viraj Jewellers
 
 Ghatkopar · Jewellery Store · 2.2 km from Mahalaxmi Jewellers India Pvt Ltd
-
-Heritage Bridal Gown
-
-Mumbai · Bridal shop · 2.5 km from Mahalaxmi Jewellers India Pvt Ltd · ★ 4.5 (466 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

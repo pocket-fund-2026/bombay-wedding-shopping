@@ -55,6 +55,10 @@ Kalyan Jewellers, Andheri West
 
 Andheri West · Jewellery Store · 0.0 km from Malabar Gold & Diamonds
 
+Devam House Of Luxury
+
+Mumbai · Bridal shop · 0.1 km from Malabar Gold & Diamonds
+
 Senco Gold & Diamonds, Lokhandwala
 
 Andheri West · Jewellery Store · 0.1 km from Malabar Gold & Diamonds
@@ -70,10 +74,6 @@ Andheri West · Bridal shop · 0.2 km from Malabar Gold & Diamonds
 Ashu Collections, Malad West
 
 Mumbai · Bridal shop · 0.7 km from Malabar Gold & Diamonds
-
-Bharti's
-
-Andheri West · Bridal shop · 0.8 km from Malabar Gold & Diamonds
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

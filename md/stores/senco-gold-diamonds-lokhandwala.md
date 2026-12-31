@@ -67,13 +67,13 @@ Dezaki, Andheri Lokhandwala
 
 Andheri West · Bridal shop · 0.1 km from Senco Gold & Diamonds, Lokhandwala
 
+Devam House Of Luxury
+
+Mumbai · Bridal shop · 0.1 km from Senco Gold & Diamonds, Lokhandwala
+
 Ashu Collections, Malad West
 
 Mumbai · Bridal shop · 0.8 km from Senco Gold & Diamonds, Lokhandwala
-
-Bharti's
-
-Andheri West · Bridal shop · 0.8 km from Senco Gold & Diamonds, Lokhandwala
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

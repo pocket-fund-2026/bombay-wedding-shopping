@@ -60,6 +60,10 @@ Sushila Enterprises
 
 Kandivali · Bridal shop · 1.3 km from POPIN - KANDIVALI
 
+Pristine by Unatti Gandhi
+
+Kandivali · Bridal shop · 1.3 km from POPIN - KANDIVALI
+
 Monika Srivastava
 
 Kandivali · Designer Clothing Store · 1.3 km from POPIN - KANDIVALI
@@ -71,10 +75,6 @@ Kandivali · Bridal shop · 1.3 km from POPIN - KANDIVALI
 Neeru's, Infiniti Mall
 
 Mumbai · Bridal shop · 1.7 km from POPIN - KANDIVALI
-
-Bmby Wear
-
-Malad West · Bridal shop · 2.0 km from POPIN - KANDIVALI · ★ 4.8 (2500 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

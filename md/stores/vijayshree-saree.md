@@ -59,6 +59,10 @@ Sheetal Tipnis
 
 Dadar-Matunga · Jewellery Store · 0.0 km from Vijayshree Saree
 
+Parshwa Designer Sarees
+
+Dadar-Matunga · Bridal shop · 0.1 km from Vijayshree Saree
+
 Mogra Mumbai
 
 Dadar-Matunga · Clothing store · 0.7 km from Vijayshree Saree · ★ 3.6 (58 public ratings)
@@ -74,10 +78,6 @@ Dadar-Matunga · Jewellery Store · 0.7 km from Vijayshree Saree
 Karleo
 
 Dadar-Matunga · Bridal shop · 0.7 km from Vijayshree Saree · ★ 4.3 (127 public ratings)
-
-Simran
-
-Dadar-Matunga · Designer Clothing Store · 0.7 km from Vijayshree Saree · ★ 4.6 (208 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

@@ -67,13 +67,13 @@ Mahalaxmi Jewellers India Pvt Ltd
 
 Chembur · Jewellery Store · 3.0 km from Maisolos
 
+9 Blings
+
+Ghatkopar · Jewellery Store · 4.0 km from Maisolos
+
 Ghatkopar Cloth Stores
 
 Ghatkopar · Bridal shop · 4.1 km from Maisolos
-
-Tribhovandas Bhimji Zaveri, Ghatkopar
-
-Ghatkopar · Jewellery Store · 4.1 km from Maisolos
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

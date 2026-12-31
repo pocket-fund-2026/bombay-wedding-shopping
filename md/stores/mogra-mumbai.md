@@ -71,9 +71,9 @@ Sheetal Tipnis
 
 Dadar-Matunga · Jewellery Store · 0.7 km from Mogra Mumbai
 
-Kulswamini Paithani
+Parshwa Designer Sarees
 
-Dadar-Matunga · Women's clothing store · 1.1 km from Mogra Mumbai · ★ 4.9 (111 public ratings)
+Dadar-Matunga · Bridal shop · 0.7 km from Mogra Mumbai
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

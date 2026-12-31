@@ -59,6 +59,10 @@ Malabar Gold & Diamonds
 
 Andheri West · Jewellery Store · 0.8 km from Bharti's
 
+Devam House Of Luxury
+
+Mumbai · Bridal shop · 0.8 km from Bharti's
+
 Kalyan Jewellers, Andheri West
 
 Andheri West · Jewellery Store · 0.8 km from Bharti's
@@ -74,10 +78,6 @@ Andheri West · Bridal shop · 0.8 km from Bharti's
 Dezaki, Andheri Lokhandwala
 
 Andheri West · Bridal shop · 0.8 km from Bharti's
-
-Ashu Collections, Malad West
-
-Mumbai · Bridal shop · 1.3 km from Bharti's
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

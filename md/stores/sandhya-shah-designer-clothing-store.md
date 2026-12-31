@@ -67,6 +67,10 @@ New Sangam Cloth Store
 
 Dadar-Matunga · Bridal shop · 0.2 km from Sandhya Shah Designer clothing store
 
+Parshwa Designer Sarees
+
+Dadar-Matunga · Bridal shop · 0.6 km from Sandhya Shah Designer clothing store
+
 Sheetal Tipnis
 
 Dadar-Matunga · Jewellery Store · 0.7 km from Sandhya Shah Designer clothing store
@@ -74,10 +78,6 @@ Dadar-Matunga · Jewellery Store · 0.7 km from Sandhya Shah Designer clothing s
 Vijayshree Saree
 
 Dadar-Matunga · Bridal shop · 0.7 km from Sandhya Shah Designer clothing store
-
-Karleo
-
-Dadar-Matunga · Bridal shop · 1.2 km from Sandhya Shah Designer clothing store · ★ 4.3 (127 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

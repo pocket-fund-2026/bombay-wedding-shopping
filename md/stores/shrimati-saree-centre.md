@@ -59,6 +59,10 @@ Sheetal Tipnis
 
 Dadar-Matunga · Jewellery Store · 0.9 km from Shrimati Saree Centre
 
+Parshwa Designer Sarees
+
+Dadar-Matunga · Bridal shop · 0.9 km from Shrimati Saree Centre
+
 Simran
 
 Dadar-Matunga · Designer Clothing Store · 1.2 km from Shrimati Saree Centre · ★ 4.6 (208 public ratings)
@@ -70,10 +74,6 @@ Dadar-Matunga · Jewellery Store · 1.2 km from Shrimati Saree Centre
 Mogra Mumbai
 
 Dadar-Matunga · Clothing store · 1.2 km from Shrimati Saree Centre · ★ 3.6 (58 public ratings)
-
-P N Gadgil & Sons, Prabhadevi
-
-Prabhadevi · Jewellery Store · 1.2 km from Shrimati Saree Centre
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

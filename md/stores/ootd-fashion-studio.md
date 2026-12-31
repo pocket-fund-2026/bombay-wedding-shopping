@@ -63,13 +63,13 @@ Tanishq, R City Mall
 
 Ghatkopar · Jewellery Store · 1.5 km from OOTD Fashion Studio
 
+Orra, Powai
+
+Mumbai · Jewellery Store · 2.0 km from OOTD Fashion Studio
+
 Chikoo Bridal
 
 Ghatkopar · Jewellery Store · 2.4 km from OOTD Fashion Studio
-
-Textures Design Studio
-
-Ghatkopar · Designer Clothing Store · 2.4 km from OOTD Fashion Studio
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

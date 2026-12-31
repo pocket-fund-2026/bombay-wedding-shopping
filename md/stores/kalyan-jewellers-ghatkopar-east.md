@@ -67,13 +67,13 @@ Meena Bazaar, Ghatkopar
 
 Ghatkopar · Bridal shop · 0.5 km from Kalyan Jewellers, Ghatkopar East
 
+9 Blings
+
+Ghatkopar · Jewellery Store · 0.6 km from Kalyan Jewellers, Ghatkopar East
+
 Textures Design Studio
 
 Ghatkopar · Designer Clothing Store · 1.0 km from Kalyan Jewellers, Ghatkopar East
-
-Chikoo Bridal
-
-Ghatkopar · Jewellery Store · 1.0 km from Kalyan Jewellers, Ghatkopar East
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

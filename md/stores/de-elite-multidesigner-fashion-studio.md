@@ -67,13 +67,13 @@ Tanishq, R City Mall
 
 Ghatkopar · Jewellery Store · 1.3 km from De Elite Multidesigner Fashion Studio
 
+Orra, Powai
+
+Mumbai · Jewellery Store · 1.8 km from De Elite Multidesigner Fashion Studio
+
 Meena Bazaar, Ghatkopar
 
 Ghatkopar · Bridal shop · 2.1 km from De Elite Multidesigner Fashion Studio
-
-Chikoo Bridal
-
-Ghatkopar · Jewellery Store · 2.3 km from De Elite Multidesigner Fashion Studio
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

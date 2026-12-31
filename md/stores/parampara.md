@@ -55,6 +55,18 @@ Tulsi Studio
 
 Thane · Bridal shop · 0.0 km from Parampara · ★ 4.8 (12000 public ratings)
 
+Renus Sarees
+
+Thane · Bridal shop · 0.1 km from Parampara
+
+Patel Sarees Pvt. Ltd.
+
+Thane · Bridal shop · 0.1 km from Parampara
+
+Kalyan Jewellers, Thane West
+
+Thane · Jewellery Store · 3.1 km from Parampara
+
 Label Bhavik
 
 Mumbai · Designer Clothing Store · 4.7 km from Parampara · ★ 5.0 (26 public ratings)
@@ -62,18 +74,6 @@ Mumbai · Designer Clothing Store · 4.7 km from Parampara · ★ 5.0 (26 public
 Waman Hari Pethe Sons, Mulund
 
 Mulund · Jewellery Store · 4.7 km from Parampara
-
-Mads Fashion House
-
-Mulund · Bridal shop · 4.8 km from Parampara
-
-RJ Jeweller
-
-Mulund · Jewellery Store · 5.1 km from Parampara
-
-Only Paithani
-
-Mulund · Bridal shop · 5.1 km from Parampara
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

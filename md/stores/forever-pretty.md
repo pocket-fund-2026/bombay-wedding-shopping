@@ -56,6 +56,10 @@ Rajkumari by Richa Haware
 
 Mumbai · Bridal shop · 0.1 km from Forever Pretty · ★ 4.3 (429 public ratings)
 
+Kalyan Jewellers, Thane West
+
+Thane · Jewellery Store · 4.0 km from Forever Pretty
+
 Label Bhavik
 
 Mumbai · Designer Clothing Store · 5.0 km from Forever Pretty · ★ 5.0 (26 public ratings)
@@ -71,10 +75,6 @@ Mulund · Jewellery Store · 5.8 km from Forever Pretty
 Only Paithani
 
 Mulund · Bridal shop · 5.8 km from Forever Pretty
-
-Unnati Doshi
-
-Mulund · Designer Clothing Store · 5.9 km from Forever Pretty
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

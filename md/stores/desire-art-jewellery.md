@@ -51,6 +51,10 @@ Name, address, category and any phone number come from [this public page](https:
 
 ##### Nearby stores
 
+Doree by Kavita Nagia
+
+Kandivali · Bridal shop · 0.0 km from Desire Art Jewellery
+
 Sushila Enterprises
 
 Kandivali · Bridal shop · 0.8 km from Desire Art Jewellery
@@ -70,10 +74,6 @@ Malad East · Bridal shop · 2.9 km from Desire Art Jewellery · ★ 4.4 (242 pu
 Bmby Wear
 
 Malad West · Bridal shop · 3.1 km from Desire Art Jewellery · ★ 4.8 (2500 public ratings)
-
-Vivaaha
-
-Malad West · Outlet mall · 3.1 km from Desire Art Jewellery · ★ 4.2 (562 public ratings)
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml

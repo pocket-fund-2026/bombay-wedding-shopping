@@ -60,6 +60,18 @@ Parampara
 
 Thane · Bridal shop · 0.0 km from Tulsi Studio
 
+Renus Sarees
+
+Thane · Bridal shop · 0.1 km from Tulsi Studio
+
+Patel Sarees Pvt. Ltd.
+
+Thane · Bridal shop · 0.2 km from Tulsi Studio
+
+Kalyan Jewellers, Thane West
+
+Thane · Jewellery Store · 3.1 km from Tulsi Studio
+
 Label Bhavik
 
 Mumbai · Designer Clothing Store · 4.7 km from Tulsi Studio · ★ 5.0 (26 public ratings)
@@ -67,18 +79,6 @@ Mumbai · Designer Clothing Store · 4.7 km from Tulsi Studio · ★ 5.0 (26 pub
 Waman Hari Pethe Sons, Mulund
 
 Mulund · Jewellery Store · 4.7 km from Tulsi Studio
-
-Mads Fashion House
-
-Mulund · Bridal shop · 4.7 km from Tulsi Studio
-
-RJ Jeweller
-
-Mulund · Jewellery Store · 5.1 km from Tulsi Studio
-
-Only Paithani
-
-Mulund · Bridal shop · 5.1 km from Tulsi Studio
 
 ---
 Site index for agents: https://bombay-bride.com/llms.txt | Sitemap: https://bombay-bride.com/sitemap.xml
